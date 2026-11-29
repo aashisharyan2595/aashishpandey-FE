@@ -205,9 +205,9 @@
         "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
       ],
       "score": 8,
-      "status": "planned",
+      "status": "written",
       "key": "openai-gpt-6-2",
-      "slug": "",
+      "slug": "gpt-6-2-astra-sol-what-changed",
       "locked": false
     },
     "2026-12-01": {
@@ -2055,18 +2055,6 @@
       "added": "2026-11-26"
     },
     {
-      "key": "gpt-62-usage-cuts",
-      "title": "OpenAI cuts GPT-6.2 usage limits",
-      "kind": "news",
-      "score": 6,
-      "topic": "ai",
-      "urls": [
-        "https://twitter.com/thsottiaux/status/2125784147889393806"
-      ],
-      "angle": "Astra limits hit 40% faster, Sol 25%; fold into the 30 Nov GPT-6.2 slot",
-      "added": "2026-11-26"
-    },
-    {
       "key": "nvidia-sea-shipments-pause",
       "title": "Nvidia pauses server shipments to four Southeast Asian countries: what it means for export rules",
       "kind": "news",
@@ -2409,6 +2397,7 @@
     "gemini-4-neon",
     "fifa-cyberattack",
     "cisco-expressway-cve-2026-76466",
-    "qwen4-max"
+    "qwen4-max",
+    "openai-gpt-6-2"
   ]
 }
