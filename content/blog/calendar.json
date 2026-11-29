@@ -2369,6 +2369,30 @@
       ],
       "angle": "What the leak shows, what is confirmed vs not, why EA cancelled it (single outlet so far; needs a second source before writing)",
       "added": "2026-11-29"
+    },
+    {
+      "key": "new-balance-japan-breach-3-7m",
+      "title": "New Balance Japan breach exposes 3.7 million customer records: what shoppers should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+      ],
+      "angle": "What was exposed, what the company confirmed, what customers should do (single outlet so far; needs a second source before writing)",
+      "added": "2026-11-29"
+    },
+    {
+      "key": "rocket-shutting-down",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down: what it means for AI app builders",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      ],
+      "angle": "What happened, what users of AI app builders should do about lock-in and exports (single outlet so far)",
+      "added": "2026-11-29"
     }
   ],
   "covered": [

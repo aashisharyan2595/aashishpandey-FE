@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/": 1795081475158,
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/": 1795081475158,
     "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/": 1795106665181,
     "https://www.foxnews.com/tech/apple-photos-ai-watermark-tag-real-pictures": 1795106665181,
     "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/": 1795106665181,
@@ -609,7 +607,19 @@
     "https://github.com/pocketbase/pocketbase/issues/7872": 1795931067710,
     "https://blog.jsbarretto.com/post/understanding": 1795931067710,
     "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/": 1795945461036,
-    "https://www.attentionshoppers.net/": 1795945461036
+    "https://www.attentionshoppers.net/": 1795945461036,
+    "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-1-60-journey-is-wonderful-but-itll-need-to-get-its-endgame-itemisation-right-to-be-completely-whole/": 1795970652702,
+    "https://www.foxnews.com/tech/banks-warn-ai-agents-could-leave-you-paying-mistakes": 1795970652702,
+    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/": 1795970652702,
+    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/": 1795970652702,
+    "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": 1795970652702,
+    "https://twitter.com/complex_maths/status/2126864616538165581": 1795970652702,
+    "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/": 1795970652702,
+    "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/": 1795970652702,
+    "https://www.foxnews.com/tech/uber-kids-lets-10-year-olds-ride-alone": 1795970652702,
+    "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/": 1795970652702,
+    "https://github.com/google-antigravity/antigravity-cli/issues/1890": 1795970652702,
+    "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail": 1795970652702
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
