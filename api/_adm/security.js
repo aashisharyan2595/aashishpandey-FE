@@ -46,8 +46,14 @@ async function verifySecondStep(input, uid) {
 }
 
 // emails the full set of submissions as a spreadsheet and JSON, so there is a copy outside the database
-async function backup() {
+// The nightly run (onlyIfNew) skips the email when no record has been added since the last one was sent.
+async function backup(onlyIfNew) {
   const rows = await store.all(5000), day = new Date().toISOString().slice(0, 10);
+  const prev = await lastBackup(), since = (prev && (prev.sentAt || prev.at)) || 0;
+  if (onlyIfNew && prev && prev.ok && !rows.some((r) => r.created > since)) {
+    await redis('SET', 'admin:backup', JSON.stringify({ ...prev, at: Date.now(), skipped: true }));   // keeps "last backup" health checks green
+    return { ok: true, skipped: true, count: rows.length };
+  }
   try {
     await sendMail({
       to: env().admins, subject: `Backup ${day}: ${rows.length} records`,
@@ -55,10 +61,10 @@ async function backup() {
       html: `<p style="font-family:Arial,sans-serif;font-size:15px;">Nightly backup of the submissions database. ${rows.length} records attached as a spreadsheet and as JSON.</p>`,
       kind: 'backup', attachments: [{ filename: `submissions-${day}.xlsx`, content: X.xlsx(rows).toString('base64') }, { filename: `submissions-${day}.json`, content: Buffer.from(JSON.stringify(rows, null, 2)).toString('base64') }],
     });
-    await redis('SET', 'admin:backup', JSON.stringify({ at: Date.now(), count: rows.length, ok: true }));
+    await redis('SET', 'admin:backup', JSON.stringify({ at: Date.now(), sentAt: Date.now(), count: rows.length, ok: true }));
     return { ok: true, count: rows.length };
   } catch (e) {
-    await redis('SET', 'admin:backup', JSON.stringify({ at: Date.now(), count: rows.length, ok: false, error: String(e.message).slice(0, 200) }));
+    await redis('SET', 'admin:backup', JSON.stringify({ at: Date.now(), sentAt: since || undefined, count: rows.length, ok: false, error: String(e.message).slice(0, 200) }));
     return { ok: false, error: e.message };
   }
 }
