@@ -331,15 +331,16 @@
       "key": "spot-ai-images-video"
     },
     "2026-12-10": {
-      "title": "Grammarly vs ChatGPT for work writing",
-      "kind": "review",
-      "angle": "Editing quality, privacy, pricing, pros and cons.",
-      "urls": [],
-      "score": 5,
-      "status": "planned",
-      "slug": "",
-      "locked": false,
-      "key": "grammarly-vs-chatgpt"
+      "title": "EA brings back a late football commentator with AI in FC 27: why fans are split",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Family consent vs fan backlash; facts only",
+      "urls": [
+        "https://www.gamespot.com/articles/three-years-after-his-death-ea-is-using-ai-to-bring-back-a-famed-commentator-in-fc-27/",
+        "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/"
+      ],
+      "score": 8,
+      "status": "planned"
     },
     "2026-12-11": {
       "title": "How to write an AI use policy for a small team",
@@ -353,17 +354,15 @@
       "key": "ai-use-policy-small-team"
     },
     "2026-12-12": {
-      "title": "ElevenLabs review: AI voices, pros and cons",
-      "kind": "review",
-      "angle": "Quality, pricing, consent and misuse safeguards, who it is for. Include the new meeting notes and dictation app for teams (13 Nov 2026).",
+      "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
       "urls": [
-        "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/"
+        "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
       ],
-      "score": 5,
-      "status": "planned",
-      "slug": "",
-      "locked": false,
-      "key": "elevenlabs-review"
+      "score": 8,
+      "status": "planned"
     },
     "2026-11-12": {
       "title": "Jensen Huang resigns as Nvidia CEO: what we know",
@@ -503,6 +502,71 @@
       "urls": [],
       "score": 5,
       "status": "planned"
+    },
+    "2026-12-23": {
+      "title": "S&P considers Nvidia credit downgrade over governance and key-man risk",
+      "kind": "news",
+      "topic": "finance",
+      "angle": "What a credit watch means, what is stated",
+      "urls": [
+        "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+      ],
+      "score": 8,
+      "status": "planned"
+    },
+    "2026-12-24": {
+      "title": "What India’s DPDP rules mean for a small business",
+      "kind": "explainer",
+      "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
+      "urls": [],
+      "score": 5,
+      "status": "planned"
+    },
+    "2026-12-25": {
+      "title": "Cursor vs GitHub Copilot: which AI coding tool to pick",
+      "kind": "review",
+      "angle": "Features, pricing, team fit, pros and cons.",
+      "urls": [],
+      "score": 5,
+      "status": "planned"
+    },
+    "2026-12-26": {
+      "title": "Malicious GGUF models on Hugging Face reached 2,400 victims: how to vet local AI models",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Single research blog so far (2026-11-29); need independent coverage and the Hugging Face response.",
+      "urls": [
+        "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      ],
+      "score": 8,
+      "status": "planned"
+    },
+    "2026-12-27": {
+      "title": "GTA 6 morality system: what Rockstar says players may reject",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Quotes from Rockstar North only as reported.",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/"
+      ],
+      "score": 6,
+      "status": "planned"
+    },
+    "2026-12-28": {
+      "title": "How AI pricing works: tokens, seats and credits",
+      "kind": "explainer",
+      "angle": "How to estimate monthly cost for a small team.",
+      "urls": [],
+      "score": 5,
+      "status": "planned"
+    },
+    "2026-12-29": {
+      "title": "Perplexity review: pros and cons as a work search tool",
+      "kind": "review",
+      "angle": "Accuracy, citations, pricing, when Google is still better.",
+      "urls": [],
+      "score": 5,
+      "status": "planned"
     }
   },
   "backlog": [
@@ -614,15 +678,6 @@
       "added": "2026-11-15"
     },
     {
-      "key": "perplexity-work-search",
-      "title": "Perplexity review: pros and cons as a work search tool",
-      "kind": "review",
-      "score": 5,
-      "urls": [],
-      "angle": "Accuracy, citations, pricing, when Google is still better.",
-      "added": "2026-11-15"
-    },
-    {
       "key": "fake-ai-event-phishing",
       "title": "Fake AI event invites steal Microsoft and Google logins",
       "kind": "news",
@@ -679,15 +734,6 @@
         "https://www.foxnews.com/tech/instagrams-ai-may-catch-teens-lying-about-age"
       ],
       "angle": "How the age check works, privacy questions, what parents should know.",
-      "added": "2026-11-16"
-    },
-    {
-      "key": "cursor-vs-copilot",
-      "title": "Cursor vs GitHub Copilot: which AI coding tool to pick",
-      "kind": "review",
-      "score": 5,
-      "urls": [],
-      "angle": "Features, pricing, team fit, pros and cons.",
       "added": "2026-11-16"
     },
     {
@@ -923,15 +969,6 @@
         "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/"
       ],
       "angle": "Reported figure (attribute it), where the money comes from, what it means for AI prices for businesses.",
-      "added": "2026-11-19"
-    },
-    {
-      "key": "dpdp-rules-small-business",
-      "title": "What India’s DPDP rules mean for a small business",
-      "kind": "explainer",
-      "score": 5,
-      "urls": [],
-      "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
       "added": "2026-11-19"
     },
     {
@@ -1192,15 +1229,6 @@
         "https://www.foxnews.com/tech/android-tv-box-malware-found-devices"
       ],
       "angle": "What Google says Videostrong installed, how to check your box, what to do",
-      "added": "2026-11-23"
-    },
-    {
-      "key": "how-ai-pricing-works:-tokens,-",
-      "title": "How AI pricing works: tokens, seats and credits",
-      "kind": "explainer",
-      "score": 5,
-      "urls": [],
-      "angle": "How to estimate monthly cost for a small team.",
       "added": "2026-11-23"
     },
     {
@@ -1940,31 +1968,6 @@
       "added": "2026-11-26"
     },
     {
-      "key": "ea-fc27-ai-commentator",
-      "title": "EA brings back a late football commentator with AI in FC 27: why fans are split",
-      "kind": "news",
-      "topic": "gaming",
-      "score": 8,
-      "urls": [
-        "https://www.gamespot.com/articles/three-years-after-his-death-ea-is-using-ai-to-bring-back-a-famed-commentator-in-fc-27/",
-        "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/"
-      ],
-      "angle": "Family consent vs fan backlash; facts only",
-      "added": "2026-11-26"
-    },
-    {
-      "key": "sp-nvidia-credit-downgrade",
-      "title": "S&P considers Nvidia credit downgrade over governance and key-man risk",
-      "kind": "news",
-      "topic": "finance",
-      "score": 8,
-      "urls": [
-        "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-      ],
-      "angle": "What a credit watch means, what is stated",
-      "added": "2026-11-26"
-    },
-    {
       "key": "ny-ai-toy-ban",
       "title": "New York blocks AI toys for kids this Christmas: what the rule says",
       "kind": "news",
@@ -2308,6 +2311,64 @@
       ],
       "angle": "",
       "added": "2026-11-28"
+    },
+    {
+      "key": "anthropic-sabotage-denial",
+      "title": "Anthropic denies Claude is trained to sabotage work: what is claimed and what is known",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      ],
+      "angle": "Huge Hacker News thread; attribute claims carefully, no speculation on motives.",
+      "added": "2026-11-29"
+    },
+    {
+      "key": "openai-apple-countersuit",
+      "title": "OpenAI countersues Apple, alleging it pressured vendors: what the case is about",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      ],
+      "angle": "Legal claims only as stated in filings and outlets.",
+      "added": "2026-11-29"
+    },
+    {
+      "key": "gmail-send-as-ends",
+      "title": "Gmail Send as ends January 2027: what to do if you send from another address",
+      "kind": "explainer",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+      ],
+      "angle": "Single vendor blog so far; confirm with Google before writing.",
+      "added": "2026-11-29"
+    },
+    {
+      "key": "grammarly-vs-chatgpt-for-work-writing",
+      "title": "Grammarly vs ChatGPT for work writing",
+      "kind": "review",
+      "topic": "ai",
+      "score": 5,
+      "urls": [],
+      "angle": "Editing quality, privacy, pricing, pros and cons.",
+      "added": "2026-11-29"
+    },
+    {
+      "key": "elevenlabs-review-ai-voices-pros-and-con",
+      "title": "ElevenLabs review: AI voices, pros and cons",
+      "kind": "review",
+      "topic": "ai",
+      "score": 5,
+      "urls": [
+        "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/"
+      ],
+      "angle": "Quality, pricing, consent and misuse safeguards, who it is for. Include the new meeting notes and dictation app for teams (13 Nov 2026).",
+      "added": "2026-11-29"
     }
   ],
   "covered": [
