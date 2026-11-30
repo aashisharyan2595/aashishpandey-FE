@@ -2971,14 +2971,14 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   Object.assign(DL, {
     habit: {
       hour_usual: ["Right on time. This is our hour.", "You always show up around now. I've started setting a tiny alarm. Okay, I haven't.", "Same time as usual. I like that about you."],
-      hour_odd: ["This isn't our usual hour. Special occasion?", "Huh, you're early. Or late. Either way, different. I like different.", "Odd time for a ride. I'm into it."],
-      act_pet: ["You pet me more than anything else. I'm not complaining.", "I've noticed you're a petter. Good choice."],
+      hour_odd: ["This isn't our usual hour. Special occasion?", "Huh, you're early. Or late. Either way, I like different.", "Odd time for a ride. I'm into it."],
+      act_pet: ["You pet me more than anything else. Keep it up.", "I've noticed you're a petter. Good choice."],
       act_hf: ["High fives are your thing. Mine too. I have one good hand for it.", "You keep going for high fives. I'm ready every time."],
       act_fetch: ["You love a good stick throw. I've been practising my run.", "Fetch is your favourite, isn't it? I'm watching every stick."],
       act_rub: ["Belly rubs are your favourite. Mine too. Good team.", "You're a belly rub person. I'm a belly rub dinosaur. Perfect match."],
       stop_short: ["You never stay parked long. I'll keep close to the bike.", "Quick stops, huh. I'll stay near the seat then."],
       stop_long: ["You like a long stop. Fine by me, I'll go sniff around.", "You park for a while. That gives me time to explore. Thanks."],
-      region: ["The {r} is where you spend the most time. I think it's your spot.", "Most of our rides end up in the {r}. I'm not mad about it."] },
+      region: ["The {r} is where you spend the most time. I think it's your spot.", "Most of our rides end up in the {r}. I like it there too."] },
     bet: ["My gut says the {r} is next. That's where you usually go from here.", "Let me guess. The {r}? You head there from here a lot.", "I'd bet a snack on the {r} next."],
     callHit: ["Called it! The {r}, right on time.", "Ha! I knew it. I'm getting good at you.", "Told you. I read your mind. Mostly your tyres."],
     callMiss: ["Plot twist. I was sure you'd go somewhere else. Learning.", "Wrong guess. You surprised me. Don't get used to it.", "Not where I thought we were going. I'm writing that down."],
