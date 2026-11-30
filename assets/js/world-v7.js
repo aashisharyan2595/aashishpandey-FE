@@ -1637,7 +1637,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
 
   // ---- weather: region-tied rain / drizzle / snow / dust, rare ridge thunderstorms, morning mist
   await __y(); const WX = { target: 0, next: 25 + Math.random() * 40, storm: false, stormAmt: 0, rain: 0, drizzle: 0, snow: 0, dust: 0, oc: 0, wet: 0, mist: 0, flash: 0, nextBolt: 3, boltT: 0, ripT: 0, snowCover: 0, force: QS.get('weather') || null };
-  await __y(); const wxKind = () => { const f = WX.force; if (f && f !== 'auto' && f !== 'storm') return f; const r = REG.id; if (r === 'canyon' || r === 'savanna') return 'dust'; if (r === 'jungle') return 'rain'; if (r === 'snow') return 'snow'; if (season === 'winter' && r !== 'coast') return 'snow'; if (r === 'forest') return 'drizzle'; return 'rain'; };
+  await __y(); const wxKind = () => { const f = WX.force; if (f && f !== 'auto' && f !== 'storm') return f; const r = REG.id; if (r === 'canyon') return 'dust'; if (r === 'savanna') return 'none'; if (r === 'jungle') return 'rain'; if (r === 'snow') return 'snow'; if (season === 'winter' && r !== 'coast') return 'snow'; if (r === 'forest') return 'drizzle'; return 'rain'; };
   function wxTick(dt) { const f = WX.force;
     if (f && f !== 'auto') { WX.target = f === 'clear' || f === 'mist' ? 0 : 1; WX.storm = f === 'storm'; }
     else { WX.next -= dt; if (WX.next <= 0) { if (WX.target > 0) { WX.target = 0; WX.next = 70 + Math.random() * 110; } else { WX.target = 0.55 + Math.random() * 0.45; WX.next = 45 + Math.random() * 75; WX.storm = free && Math.random() < 0.22; } } }
@@ -1655,8 +1655,16 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     if (oc > 0.002) { e.top.lerp(wc.copy(WXC.tD).lerp(WXC.tN, night), oc * 0.7); e.mid.lerp(wc.copy(WXC.hD).lerp(WXC.hN, night), oc * 0.7); e.hor.lerp(wc.copy(WXC.hD).lerp(WXC.hN, night), oc * 0.6); e.fog.lerp(wc.copy(WXC.fD).lerp(WXC.fN, night), oc * 0.65); e.cl.lerp(wc.copy(WXC.cD).lerp(WXC.cN, night), oc * 0.8); e.ki *= 1 - oc * 0.5; e.kc.lerp(WXC.hD, oc * 0.4); e.fn *= 1 - oc * 0.6; e.ff *= 1 - oc * 0.45; }
     if (du > 0.002) { wc.copy(WXC.dust).lerp(WXC.dustN, night); e.fog.lerp(wc, du * 0.85); e.hor.lerp(wc, du * 0.7); e.mid.lerp(wc, du * 0.35); e.kc.lerp(wc, du * 0.4); e.fn *= 1 - du * 0.85; e.ff *= 1 - du * 0.75; }
     if (mi > 0.002) { wc.copy(WXC.mistD).lerp(WXC.mistN, night); e.fog.lerp(wc, mi * 0.5); e.fn *= 1 - mi * 0.7; e.ff *= 1 - mi * 0.4; }
-    if (WX.flash > 0.01) { e.hi += WX.flash * 2.5; e.hs.lerp(WXC.white, Math.min(1, WX.flash)); e.top.lerp(WXC.white, WX.flash * 0.25); } }
+    if (WX.flash > 0.01) { e.hi += WX.flash * 2.5; e.hs.lerp(WXC.white, Math.min(1, WX.flash)); e.top.lerp(WXC.white, WX.flash * 0.25); }
+    moodEnv(e, night); }
 
+  // ---- region mood: each biome tints sky, fog and light and sets its own fog length (?mood=off compares with the old look)
+  await __y(); const MOODON = QS.get('mood') !== 'off', MOODC = { jungle: [SC('#3f8f6a'), 0.5, 0.55], savanna: [SC('#e6b45c'), 0.45, 1.12], blossom: [SC('#f0b4d6'), 0.4, 0.85], snow: [SC('#c4dcf5'), 0.5, 0.7], canyon: [SC('#e2823c'), 0.45, 0.95], coast: [SC('#9fd0ee'), 0.3, 1.12], forest: [SC('#4f8060'), 0.28, 0.8], meadow: [SC('#dcd89c'), 0.18, 1], lake: [SC('#9cc0d8'), 0.25, 0.9], river: [SC('#a8c8c0'), 0.2, 0.9], ruins: [SC('#c8b890'), 0.25, 0.9] }, MOOD = { fs: 1, amt: 0, c: new THREE.Color() };
+  function moodEnv(e, night) { let tw = 0, k = 0, fs = 0; MOOD.c.setRGB(0, 0, 0);
+    if (MOODON && free) for (const id in MOODC) { const w = REG.w[id] || 0; if (w < 0.01) continue; const m = MOODC[id]; MOOD.c.r += m[0].r * w; MOOD.c.g += m[0].g * w; MOOD.c.b += m[0].b * w; tw += w; k += m[1] * w; fs += (m[2] - 1) * w; }
+    const wt = Math.min(1, tw), tgtA = tw > 0 ? Math.min(0.6, k / Math.max(tw, 1)) * wt : 0, tgtF = 1 + (tw > 0 ? fs / Math.max(tw, 1) * wt : 0);
+    MOOD.amt += (tgtA - MOOD.amt) * 0.04; MOOD.fs += (tgtF - MOOD.fs) * 0.04;
+    if (tw > 0.01) { wc.copy(MOOD.c).multiplyScalar(1 / tw); const a = MOOD.amt * (1 - night * 0.55); e.hor.lerp(wc, a); e.mid.lerp(wc, a * 0.55); e.fog.lerp(wc, a * 0.9); e.top.lerp(wc, a * 0.2); e.hs.lerp(wc, a * 0.35); } }
   // precipitation particles (world-space, wrapped around the camera)
   await __y(); const RN = lp ? 500 : 1300, rP = new Float32Array(RN * 3); await __y(); let rInit = false;
   await __y(); const rainMesh = new THREE.InstancedMesh(new THREE.BoxGeometry(0.012, 1, 0.012), new THREE.MeshBasicMaterial({ color: '#c8d6e6', transparent: true, opacity: 0.3, depthWrite: false }), RN); await __y(); rainMesh.name = 'rain'; await __y(); rainMesh.frustumCulled = false; await __y(); rainMesh.count = 0; await __y(); scene.add(rainMesh);
@@ -3726,7 +3734,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     skyU.top.value.copy(e.top); skyU.mid.value.copy(e.mid); skyU.hor.value.copy(e.hor); skyU.night.value = night; skyU.time.value = T;
     SUN.set(sunX, sunY, -0.86).normalize(); skyU.sunDir.value.copy(SUN);
     // fog takes the sky's horizon colour so far hills melt into the sky instead of showing as dark shapes, and the far limit is capped so no region keeps a long view
-    CULLF.v = e.ff * drawDist; if (FOGK.on) { scene.fog.color.copy(e.fog).lerp(FOGC.copy(e.hor).lerp(e.mid, 0.4), 0.85); scene.fog.far = Math.min(e.ff * drawDist * FOGK.f, 300); scene.fog.near = Math.min(e.fn * drawDist * FOGK.n, scene.fog.far * 0.3); }
+    CULLF.v = e.ff * drawDist; if (FOGK.on) { scene.fog.color.copy(e.fog).lerp(FOGC.copy(e.hor).lerp(e.mid, 0.4), 0.85); scene.fog.far = Math.min(e.ff * drawDist * FOGK.f, 300); scene.fog.near = Math.min(e.fn * drawDist * FOGK.n, scene.fog.far * 0.3); if (MOODON) { scene.fog.far *= MOOD.fs; scene.fog.near *= MOOD.fs; } }
     else { scene.fog.color.copy(e.fog); scene.fog.near = e.fn * drawDist; scene.fog.far = e.ff * drawDist; }
     FOGU.uFogBase.value = bp.y - 1.5; FOGU.uFogAmt.value = lerp(0.42, 0.66, night) + WX.mist * 0.35 + Math.min(1, WX.oc) * 0.12 + WX.dust * 0.3 + (FOGK.on ? Math.max(REG.w.savanna || 0, REG.w.canyon || 0) * (1 - night) * 0.3 : 0); FOGU.uFogHaze.value.copy(e.fog).lerp(HAZE_D, 0.3 * (1 - night)).lerp(HAZE_N, 0.4 * night);
     FOGU.uSunDir.value.copy(SUN).lerp(MOON, night).normalize(); FOGU.uSunCol.value.copy(SUNCOL).lerp(MOONCOL, night); FOGU.uSunAmt.value = lerp(0.6, 0.26, night);
