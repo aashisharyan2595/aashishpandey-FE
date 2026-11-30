@@ -42,7 +42,7 @@
 <script src="/assets/js/support.js" defer></script>
 <link rel="modulepreload" href="/assets/vendor/three-0.184.0/three.module.min.js" fetchpriority="low">
 <link rel="modulepreload" href="/assets/vendor/three-0.184.0/three.core.min.js" fetchpriority="low">
-<link rel="modulepreload" href="/assets/js/world-v7.js?v=10w" fetchpriority="low">
+<link rel="modulepreload" href="/assets/js/world-v7.js?v=10x" fetchpriority="low">
 <!-- ap-head:start -->
 <meta http-equiv="content-language" content="en">
 <script src="https://analytics.ahrefs.com/analytics.js" data-key="NLMsfOMIs451GqBmVggYOA" async></script>
@@ -1064,7 +1064,7 @@ class Component extends DCLogic {
     this.mapI = setInterval(() => this.drawMap(), 100);
     this.poll = setInterval(() => { if (this.score && this.score.on && this.world) this.score.update(this.world.getState()); this.rideTick(); }, 150);
     const lp = !!this.props.lowPower || (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4;
-    const loadWorld = () => import('/assets/js/world-v7.js?v=10w').then(async m => {
+    const loadWorld = () => import('/assets/js/world-v7.js?v=10x').then(async m => {
       if (!this.canvasHost.current) return;
       const gpu = m.probeGPU ? m.probeGPU() : {}; (window.__ap = this), this.world = await m.createWorld(this.canvasHost.current, { lowPower: lp || gpu.weak || gpu.igpu || this.state.lowGfx || innerWidth < 760, softGPU: !!gpu.soft, mobile: compactUI(), season: /[?&]season=/.test(location.search) ? undefined : dateSeason(), notes: NOTES.map(n => ({ t: n.t, side: n.side, text: n.text })).concat(SECRETS.map((s, k) => ({ region: s.region, sn: k + 1, side: 1, text: s.text }))),
         onNote: (i, x, y) => { this.blip(1180); if (i >= NOTES.length && !(this.state.found || []).includes(i)) { const found = [...(this.state.found || []), i]; this.setState({ found }); try { localStorage.setItem('apSecrets', JSON.stringify(found)); } catch (e) {} } this.world && this.world.setStick(0, 0); this.setState({ note: { i, x, y } }); clearTimeout(this.noteT); this.noteT = setTimeout(() => this.setState({ note: null }), 9000); },
@@ -1201,9 +1201,10 @@ class Component extends DCLogic {
   xpInfo(s) { s = s || this.state; const ps = this.progStats(s), done = CHALLENGES.filter(c => c.val(ps) >= c.goal); const xp = ps.secrets * 100 + (s.stamps || []).length * 150 + ps.spotted * 40 + ps.lanterns * 60 + done.length * 120 + Math.min(ps.orbs || 0, 1500) + ps.treasures * 200 + ps.postcards * 120 + (s.dailyDone || []).length * 250 + (s.evtDone || []).length * 250;
     let li = 0; for (let i = 0; i < LEVELS.length; i++) if (xp >= LEVELS[i][0]) li = i; const lo = LEVELS[li][0], hi = LEVELS[li + 1] ? LEVELS[li + 1][0] : lo; return { xp, lvl: li + 1, title: LEVELS[li][1], pct: hi > lo ? Math.round((xp - lo) / (hi - lo) * 100) : 100, toNext: hi - xp, done, ps }; }
   // San Andreas style place name, bottom right, when you ride into a new region
+  regionsFound() { const f = this.world && this.world.getRegions ? this.world.getRegions() : []; return f.filter(k => REGION_NAMES[k]); }
   regCard(id) { const now = Date.now(); if (id !== this.rcId) { this.rcId = id; this.rcAt = now; return; } if (!REGION_NAMES[id] || id === this.rcShown || now - this.rcAt < 1500) return; this.rcShown = id;
     let el = this.rcEl; if (!el) { el = this.rcEl = document.createElement('div'); el.setAttribute('aria-live', 'polite'); el.style.cssText = 'position:fixed;right:28px;bottom:130px;z-index:40;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(28px,5vw,54px);color:#fff6ea;text-shadow:0 2px 0 #000,0 0 18px rgba(0,0,0,.6);pointer-events:none;opacity:0;transition:opacity .8s'; document.body.appendChild(el); }
-    el.textContent = REGION_NAMES[id]; el.style.opacity = '1'; clearTimeout(this.rcT); this.rcT = setTimeout(() => { el.style.opacity = '0'; }, 3200); }
+    el.textContent = REGION_NAMES[id]; { const n = this.regionsFound().length, sub = document.createElement('div'); sub.style.cssText = 'font:600 13px/1.4 "JetBrains Mono",monospace;font-style:normal;letter-spacing:.12em;text-transform:uppercase;text-align:right;color:#cfe9e4;margin-top:4px'; sub.textContent = n + ' of ' + Object.keys(REGION_NAMES).length + ' places found'; el.appendChild(sub); } el.style.opacity = '1'; clearTimeout(this.rcT); this.rcT = setTimeout(() => { el.style.opacity = '0'; }, 3200); }
   rideTick() { const w = this.world; if (!w || !this.state.free) { this.lastPos = null; return; } const st = w.getState(), S = { ...(this.state.stats || {}) }; let ch = false;
     const kmh = Math.round(Math.abs(this.state.freeSpd || 0) * 6); if (kmh > (S.top || 0)) { S.top = kmh; ch = true; }
     if (this.lastPos) { const d = Math.hypot(st.x - this.lastPos.x, st.z - this.lastPos.z); if (d > 0.05 && d < 12) { S.dist = (S.dist || 0) + d; if (st.night > 0.6) S.nightDist = (S.nightDist || 0) + d; ch = true; } } this.lastPos = { x: st.x, z: st.z };
@@ -1224,7 +1225,7 @@ class Component extends DCLogic {
     const line = (pts, col, w) => { g.beginPath(); pts.forEach(([x, z], i) => i ? g.lineTo(x, z) : g.moveTo(x, z)); g.strokeStyle = col; g.lineWidth = w / k; g.lineJoin = 'round'; g.lineCap = 'round'; g.stroke(); };
     const disc = (x, z, r, fill) => { g.beginPath(); g.arc(x, z, r, 0, 6.283); g.fillStyle = fill; g.fill(); };
     const RC = { jungle: 'rgba(80,150,70,.34)', savanna: 'rgba(214,180,100,.3)', blossom: 'rgba(242,170,200,.32)', farm: 'rgba(212,196,90,.3)', tea: 'rgba(90,160,70,.34)', springs: 'rgba(236,229,214,.26)', canyon: 'rgba(200,100,60,.34)' };
-    (M.regions || []).forEach(R => { g.beginPath(); g.ellipse(R.x, R.z, R.sx, R.sz, 0, 0, 6.283); g.fillStyle = RC[R.id] || 'rgba(255,236,210,.12)'; g.fill(); });
+    const seen = this.regionsFound(); (M.regions || []).forEach(R => { const known = !REGION_NAMES[R.id] || seen.includes(R.id); g.beginPath(); g.ellipse(R.x, R.z, R.sx, R.sz, 0, 0, 6.283); g.fillStyle = known ? (RC[R.id] || 'rgba(255,236,210,.12)') : 'rgba(120,128,150,.22)'; g.fill(); if (!known) { g.save(); g.translate(R.x, R.z); g.scale(1 / k, 1 / k); g.fillStyle = 'rgba(230,236,255,.7)'; g.font = '600 34px "JetBrains Mono",monospace'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('?', 0, 0); g.restore(); } });
     if (M.peak) disc(M.peak.x, M.peak.z, M.peak.r, 'rgba(240,248,255,.22)');
     (M.sroads || []).forEach(p => line(p, 'rgba(243,234,217,.55)', 2.5)); if (M.loop) line(M.loop, 'rgba(243,234,217,.45)', 2); if (M.trail) line(M.trail, 'rgba(242,181,107,.55)', 1.5);
     disc(M.meadow.x, M.meadow.z, M.meadow.r, 'rgba(159,224,110,.16)'); disc(M.desert.x, M.desert.z, M.desert.r, 'rgba(226,192,125,.22)'); disc(M.lake.x, M.lake.z, M.lake.r, 'rgba(95,168,200,.5)');
@@ -1233,7 +1234,8 @@ class Component extends DCLogic {
     const lit = this.state.lanterns || []; (M.lanterns || []).forEach((L, i) => { const on = lit.includes(i); g.beginPath(); g.arc(L.x, L.z, 5 / k, 0, 6.283); g.lineWidth = 2 / k; g.strokeStyle = '#ffb347'; g.fillStyle = on ? '#ffb347' : 'rgba(10,13,32,.6)'; g.fill(); g.stroke(); });
     if (!this.pcSpots && this.world.getPostcardSpots) this.pcSpots = this.world.getPostcardSpots(); const gotPc = this.state.postcards || []; (this.pcSpots || []).forEach(P => { const on = gotPc.includes(P.k), q = 5 / k; g.lineWidth = 2 / k; g.strokeStyle = '#ff9ad5'; g.fillStyle = on ? '#ff9ad5' : 'rgba(10,13,32,.6)'; g.fillRect(P.x - q, P.z - q * 0.7, 2 * q, 1.4 * q); g.strokeRect(P.x - q, P.z - q * 0.7, 2 * q, 1.4 * q); });
     const found = this.state.found || []; SECRETS.forEach((s2, i) => { const q0 = M.secrets[s2.region]; if (!q0) return; const f = found.includes(NOTES.length + i), q = 6 / k; g.save(); g.translate(q0.x, q0.z); g.rotate(Math.PI / 4); g.lineWidth = 2 / k; g.strokeStyle = '#7ff3e1'; g.fillStyle = f ? '#7ff3e1' : 'rgba(10,13,32,.7)'; g.fillRect(-q, -q, 2 * q, 2 * q); g.strokeRect(-q, -q, 2 * q, 2 * q); g.restore(); });
-    g.restore(); g.save(); g.translate(W / 2, W / 2); g.rotate(-st.yaw); g.beginPath(); g.moveTo(0, -15); g.lineTo(10, 11); g.lineTo(0, 5); g.lineTo(-10, 11); g.closePath(); g.fillStyle = '#7ff3e1'; g.fill(); g.restore(); }
+    g.restore(); g.save(); g.translate(W / 2, W / 2); g.rotate(-st.yaw); g.beginPath(); g.moveTo(0, -15); g.lineTo(10, 11); g.lineTo(0, 5); g.lineTo(-10, 11); g.closePath(); g.fillStyle = '#7ff3e1'; g.fill(); g.restore();
+    g.font = '600 22px "JetBrains Mono",monospace'; g.textAlign = 'center'; g.fillStyle = 'rgba(207,233,228,.9)'; g.fillText(seen.length + '/' + Object.keys(REGION_NAMES).length, W / 2, W - 30); }
   startTour() { window.apTrack && window.apTrack('tour_start', {}); setTimeout(() => this.world && this.world.dinoReact && this.world.dinoReact('tour'), 2500); if (this.state.free) this.toggleFree(); this.stopTour(true); if (this.state.boot !== 'done') this.finishBoot(true); this.touring = true; this.setState({ touring: true, radio: false, journal: false });
     let i = Math.round(this.state.t * N); const step = () => { if (!this.touring) return; i++; if (i > N) { this.stopTour(); return; } this.jump(i); this.setState({ tourI: i }); this.tourT = setTimeout(step, 12500); };
     this.tourCancel = e => { if (e.type === 'keydown' && e.key !== 'Escape' && !/^(Arrow|Page)|^ $/.test(e.key)) return; this.stopTour(); };
