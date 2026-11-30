@@ -1,32 +1,5 @@
 {
   "seen": {
-    "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/": 1795139064167,
-    "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/": 1795139064167,
-    "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/": 1795139064167,
-    "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/": 1795139064167,
-    "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": 1795139064167,
-    "https://www.foxnews.com/tech/data-broker-opt-out-steps-retirees-need-before-holidays": 1795139064167,
-    "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/": 1795139064167,
-    "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/": 1795139064167,
-    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/": 1795139064167,
-    "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/": 1795139064167,
-    "https://www.anthropic.com/research/claude-black-hole-physics": 1795139064167,
-    "https://www.newscientist.com/article/2528235-pancreatic-cancer-halted-by-virus-injection-in-three-patients/": 1795139064167,
-    "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/": 1795139064167,
-    "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/": 1795139064167,
-    "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/": 1795139064167,
-    "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/": 1795139064167,
-    "https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/": 1795139064167,
-    "https://github.com/openjdk/jdk/pull/32781": 1795139064167,
-    "https://www.php.net/releases/8.6/en.php": 1795139064167,
-    "https://curiousbits.nl/blog/do-not-buy-ram-compress/": 1795139064167,
-    "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast": 1795139064167,
-    "https://openai.com/business/learn/deploying-daybreak-red": 1795139064167,
-    "https://openai.com/business/learn/pr-scans-demo": 1795139064167,
-    "https://openai.com/business/learn/codex-security-plugin-demo": 1795139064167,
-    "https://openai.com/business/learn/daybreak-blue-onboarding-demo": 1795139064167,
-    "https://www.youtube.com/watch?v=-TLCGUpoD6c": 1795139064167,
-    "https://krthr.co/paper-folds-and-whats-new-in-fanzines-app/": 1795153461374,
     "https://www.npr.org/2026/11/20/nx-s1-6043838/business-opportunity-or-security-threat-nvidia-case-raises-questions-about-china": 1795167852280,
     "https://www.foxnews.com/tech/former-secret-service-investigator-sounds-alarm-ai-scams-americans-grow-increasingly-anxious": 1795167852280,
     "https://globalcommercegraph.com/writing/the-ninety-eight-percent-slot-machine": 1795167852280,
@@ -619,7 +592,11 @@
     "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/": 1796003053294,
     "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/": 1796003053294,
     "https://bencane.com/posts/2026-11-25-failover-often/": 1796003053294,
-    "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/": 1796003053294
+    "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/": 1796003053294,
+    "https://bannedfromgoogle.com/": 1796017480236,
+    "https://twitter.com/AndrewCurran_/status/2127127873802911864": 1796017480236,
+    "https://ailately.com/articles/chip-smuggling-route-to-china": 1796017480236,
+    "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/": 1796017480236
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -647,6 +624,7 @@
     "fifa-cyberattack-data-stolen-what-we-know",
     "gemini-4-neon-review-pros-cons",
     "cisco-expressway-flaw-exploited-steps",
-    "qwen4-max-review-pros-cons-price"
+    "qwen4-max-review-pros-cons-price",
+    "gpt-6-2-astra-sol-what-changed"
   ]
 }

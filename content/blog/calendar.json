@@ -2465,6 +2465,19 @@
       ],
       "angle": "Regulator warning; paywalled, find open coverage before WRITE.",
       "added": "2026-11-30"
+    },
+    {
+      "key": "nvidia-chip-smuggling-cases",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://ailately.com/articles/chip-smuggling-route-to-china",
+        "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network"
+      ],
+      "angle": "Merge with china-banned-nvidia-chips and nvidia-chip-tracking; confirm the $974M figure with mainstream outlets before WRITE.",
+      "added": "2026-11-30"
     }
   ],
   "covered": [
