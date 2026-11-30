@@ -1,12 +1,18 @@
 // MujaSauros learner: a very small habit model that lives on the rider's device.
 // Counts and averages only. No network, no model, nothing leaves localStorage (key apDinoLearn).
-// It learns four things: which hours the rider shows up, which region they tend to go to next,
-// how long they usually stay parked, and which kinds of dino chatter they actually respond to.
+// It learns which hours the rider shows up, which region they tend to go to next, how long they
+// usually stay parked, which kinds of dino chatter they respond to, which lines it already said
+// (so it doesn't repeat itself across visits) and a few moments from the last visit.
 const KEY = 'apDinoLearn', clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const today = () => Math.floor(Date.now() / 864e5);
+const hash = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = (Math.imul(h, 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
 
 export function createLearner(store) {
   const d = Object.assign({ v: 1, min: [], tr: {}, stop: { n: 0, avg: 0 }, say: {}, act: {}, hits: 0 }, store.get(KEY, {}));
   if (!Array.isArray(d.min) || d.min.length !== 24) d.min = new Array(24).fill(0);
+  d.seen = d.seen || {}; d.liked = d.liked || {};
+  // last visit's moments move to prev when a new visit starts
+  if (d.now && Object.keys(d.now).length) d.prev = d.now; d.now = {}; d.prev = d.prev || {};
   let cur = null, bet = null, streak = 0, stopT = 0, since = 0, pending = null;
 
   // halve a count table once it gets big, so old habits fade and new ones can win
@@ -26,7 +32,7 @@ export function createLearner(store) {
     // first-order Markov chain over regions
     region(id) {
       if (id === cur) return null;
-      const from = cur; cur = id; if (!from) return null;
+      const from = cur; cur = id; d.now.reg = id; if (!from) return null;
       const row = d.tr[from] || (d.tr[from] = {}); row[id] = (row[id] || 0) + 1; fade(row, 60);
       let out = null;
       if (bet) { out = { hit: bet === id, streak: 0 }; streak = out.hit ? streak + 1 : 0; out.streak = streak; if (out.hit) d.hits++; bet = null; }
@@ -53,9 +59,22 @@ export function createLearner(store) {
     // what the rider does to the dino; a reaction soon after a line counts as that line landing
     act(kind, T) {
       d.act[kind] = (d.act[kind] || 0) + 1; fade(d.act, 400);
-      if (pending && T - pending.T < 14) { d.say[pending.cat][1]++; pending = null; }
+      if (pending && T - pending.T < 14) { if (pending.cat) d.say[pending.cat][1]++; if (pending.h) d.liked[pending.h] = (d.liked[pending.h] || 0) + 1; pending = null; }
     },
-    said(cat, T) { const s = d.say[cat] || (d.say[cat] = [0, 0]); s[0]++; if (s[0] > 200) { s[0] = Math.round(s[0] / 2); s[1] = Math.round(s[1] / 2); } pending = { cat, T }; },
+    // raw: the line as written (before {r} style fill-ins), so the same line is recognised next visit
+    said(cat, T, raw) {
+      if (cat) { const s = d.say[cat] || (d.say[cat] = [0, 0]); s[0]++; if (s[0] > 200) { s[0] = Math.round(s[0] / 2); s[1] = Math.round(s[1] / 2); } }
+      pending = { cat, T, h: raw ? hash(raw) : null };
+    },
+    // line memory: a line said in the last 4 days is stale; one the rider reacted to may come back after 1
+    heard(raw) {
+      d.seen[hash(raw)] = today(); const ks = Object.keys(d.seen);
+      if (ks.length > 400) { const cut = today() - 14; for (const k of ks) if (d.seen[k] < cut) delete d.seen[k]; if (Object.keys(d.seen).length > 400) d.seen = {}; }
+    },
+    fresh(raw) { const h = hash(raw), s = d.seen[h]; return s == null || today() - s >= (d.liked[h] ? 1 : 4); },
+    note(k, v) { d.now[k] = v; },
+    // what happened last visit, handed out once
+    recall() { const p = d.prev; d.prev = {}; return p; },
     rate(cat) { const s = d.say[cat] || [0, 0]; return (s[1] + 1) / (s[0] + 3); },
     // 80% the topic that lands best, 20% a random one, and anything tried under 3 times goes first
     pick(cats, rnd = Math.random) {

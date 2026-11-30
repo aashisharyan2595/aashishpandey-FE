@@ -1,5 +1,5 @@
 import * as THREE from '/assets/vendor/three-0.184.0/three.module.min.js';
-import { createLearner } from './dino-learn.js?v=1';
+import { createLearner } from './dino-learn.js?v=2';
 
 const L = 1575, Z0 = 20, NSTOP = 9;
 export const zAt = t => Z0 - t * L;
@@ -2982,16 +2982,31 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     bet: ["My gut says the {r} is next. That's where you usually go from here.", "Let me guess. The {r}? You head there from here a lot.", "I'd bet a snack on the {r} next."],
     callHit: ["Called it! The {r}, right on time.", "Ha! I knew it. I'm getting good at you.", "Told you. I read your mind. Mostly your tyres."],
     callMiss: ["Plot twist. I was sure you'd go somewhere else. Learning.", "Wrong guess. You surprised me. Don't get used to it.", "Not where I thought we were going. I'm writing that down."],
+    offer: {
+      fetch: ["I brought the stick. Just saying. It's right here.", "Stick! I found it again. Throw it?", "Look what I've got. You know what to do."],
+      hf: ["Paw's up. Don't leave me hanging.", "Up high! You always go for these.", "I'm holding my paw up. My arm is getting tired."],
+      pet: ["I've been good. Pets?", "My head's right here. Pet range.", "You usually pet me about now. I'm ready."],
+      rub: ["Belly's free if you want it. Long press, you know the drill.", "I'd lie on my back but I'm on a bike. Belly rub anyway?"] },
+    recall: {
+      left: ["You left me behind at the {r} last time. I've forgiven you. Mostly.", "Last time you rode off without me at the {r}. I'm watching you today."],
+      treasure: ["We dug up treasure last time. My nose is ready for more.", "Last visit we found treasure. I've been thinking about it ever since."],
+      reg: ["Last time we ended up at the {r}. Going back?", "We finished at the {r} last time. Some of it is still stuck in my claws."] },
     callStreak: ["That's {n} in a row. I'm basically psychic.", "{n} right guesses in a row. Ask me about next week's weather."] });
+  // when parked, MujaSauros suggests the game this rider plays most: brings the stick, lifts a paw, or asks for pets
+  function offerPlay() { const f = LRN.favAct(); if (!f) return;
+    if (f === 'fetch') { DB.offerStick = true; FETCH.m.visible = true; FETCH.st = 'carry'; FETCH.t = 0; FETCH.hideAt = 0; dinoForceOff = true; }
+    else if (f === 'hf') { DB.hfT = 0; DB.hfPop = false; }
+    else { DB.tilt = 1; DB.tiltSide = Math.random() < 0.5 ? -1 : 1; }
+    dinoWagBoost = 1; dinoReactT = 0.5; sayM(PL(DL.offer[f]), 'playful', true); }
   function sayHabit() { let fav = null, fm = 0, tot = 0; for (const k in DB.regTime) if (REGN[k]) { const v = DB.regTime[k]; tot += v; if (v > fm) { fm = v; fav = k; } }
     const o = LRN.insights(new Date().getHours(), fav && tot > 300 && fm / tot >= 0.35 ? fav : null); if (!o.length) return false;
     return say(PL(DL.habit[o[Math.floor(Math.random() * o.length)]]).replace('{r}', fav ? REGN[fav] : ''), false, 'habit'); }
   const cdm = Object.create(null), cd = (k, sec) => { if ((cdm[k] ?? -1e9) > v8.T) return false; cdm[k] = v8.T + sec; return true; };
-  const PLB = new WeakMap(), PL = a => { let b = PLB.get(a); if (!b || !b.length) { b = a.map((_, i) => i); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } if (b.length > 1 && b[b.length - 1] === a._last) b.unshift(b.pop()); PLB.set(a, b); } const i = b.pop(); a._last = i; return a[i]; }, NOSE = new THREE.Vector3();
+  let lastPick = null; const PLB = new WeakMap(), PL = a => { let b = PLB.get(a); if (!b || !b.length) { b = a.map((_, i) => i); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } if (b.length > 1 && b[b.length - 1] === a._last) b.unshift(b.pop()); PLB.set(a, b); } let i = b.pop(); for (let n = b.length; n > 0 && !LRN.fresh(a[i]); n--) { b.unshift(i); i = b.pop(); } a._last = i; LRN.heard(a[i]); lastPick = a[i]; return a[i]; }, riderBusy = () => free && (!grounded || boostAmt > 0.5 || (curSpeed > 16 && Math.abs(RG.yawRate) > 0.5)), NOSE = new THREE.Vector3();
   const ord = n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
   const REGN = { jungle: 'jungle', savanna: 'savanna', blossom: 'blossom valley', canyon: 'canyon', snow: 'snow peak', lake: 'lake', coast: 'coast', ruins: 'ruins', meadow: 'meadow', river: 'river', forest: 'forest', farm: 'farmland' };
   document.addEventListener('visibilitychange', () => { if (document.hidden) DB.awayAt = performance.now(); else if (DB.awayAt && performance.now() - DB.awayAt > 45000) DB.tabBack = true; });
-  const say = (txt, force, cat) => { if (!force && (v8.T - DB.lastSay < 10 || dinoBubbleT > 0)) return false; setDinoBubble(txt); RG.nodT = 0.8; if (!RG.act && curSpeed < 2 && Math.random() < 0.3) RG.q = 'watch'; DB.lastSay = v8.T; DB.next = v8.T + (26 + Math.random() * 20) * LRN.appetite(); if (cat) LRN.said(cat, v8.T); return true; };
+  const say = (txt, force, cat) => { if (!force && (v8.T - DB.lastSay < 10 || dinoBubbleT > 0)) return false; if (!force && riderBusy()) { DB.held = { txt, cat, at: v8.T }; return false; } setDinoBubble(txt); RG.nodT = 0.8; if (!RG.act && curSpeed < 2 && Math.random() < 0.3) RG.q = 'watch'; DB.lastSay = v8.T; DB.next = v8.T + (26 + Math.random() * 20) * LRN.appetite(); LRN.said(cat, v8.T, lastPick); lastPick = null; return true; };
   Object.assign(DL, {
     acc_scarf: ["Scarf on. Fashion and function.", "I packed a scarf. I pack for every occasion.", "Red scarf, cold nose. Very cosy."],
     acc_crown: ["Flower crown! I rule this valley now.", "Petals for my head. I look majestic, don't I?", "I made this crown myself. The wind helped."],
@@ -3053,7 +3068,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   function throwStick() { if (!free) return false; if (FETCH.st === 'fly' || FETCH.st === 'carry') { say(PL(DL.fetchBusy), true); return false; } if (dinoState === 'jumpon' || dinoState === 'jumpoff') return false;
     const fwx = -Math.sin(lastYaw), fwz = -Math.cos(lastYaw), sp = 8 + Math.min(10, curSpeed * 0.5); FETCH.m.position.set(lastBX + fwx * 0.6, groundY(lastBX, lastBZ) + 1.4, lastBZ + fwz * 0.6); FETCH.v.set(fwx * sp + (Math.random() - 0.5) * 2, 6.5, fwz * sp + (Math.random() - 0.5) * 2);
     LRN.act('fetch', v8.T); RG.q = 'throw'; FETCH.m.visible = true; FETCH.st = 'fly'; FETCH.t = 0; FETCH.hideAt = 0; if (dinoState === 'ride') dinoForceOff = true; sayM(PL(DL.fetchGo), 'thrilled', true); dinoReactT = 0.6; opts.onDino && opts.onDino('throw'); return true; }
-  function dropStick() { const S = FETCH.m, gy = groundY(S.position.x, S.position.z); FETCH.st = 'none'; S.position.y = gy + 0.04; S.rotation.set(0, Math.random() * 6, Math.PI / 2); FETCH.hideAt = v8.T + 5;
+  function dropStick() { const S = FETCH.m, gy = groundY(S.position.x, S.position.z); FETCH.st = 'none'; S.position.y = gy + 0.04; S.rotation.set(0, Math.random() * 6, Math.PI / 2); FETCH.hideAt = v8.T + 5; if (DB.offerStick) { DB.offerStick = false; FETCH.hideAt = v8.T + 25; dinoWagBoost = 1; dinoLingerT = 3; return; }
     DB.fetchN++; v8S.set('apDinoFetch', DB.fetchN); DB.bond++; v8S.set('apDinoBond', DB.bond); sayM(PL(DL.fetchBack), 'proud', true); dinoWagBoost = 1; dinoReactT = 0.7; dinoLingerT = 2; opts.onDino && opts.onDino('fetch', DB.fetchN); }
   function fetchTick(dt, bp) { if (FETCH.st === 'none') { if (FETCH.hideAt && v8.T > FETCH.hideAt) { FETCH.m.visible = false; FETCH.hideAt = 0; } return; } const S = FETCH.m; FETCH.t += dt;
     if (!free) { FETCH.st = 'none'; S.visible = false; return; }
@@ -3062,7 +3077,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     else if (FETCH.st === 'ground') { if (FETCH.t > 22) { FETCH.st = 'none'; FETCH.hideAt = v8.T + 1; say(PL(DL.fetchLost), true); return; }
       if (dinoState === 'roam') { dinoTarget.set(S.position.x, 0, S.position.z); dinoChaseFF = true; dinoLingerT = 0; dinoFleeT = 0; dinoSeekLake = dinoSeekBike = false; if (Math.hypot(dino.position.x - S.position.x, dino.position.z - S.position.z) < 0.75) { FETCH.st = 'carry'; FETCH.t = 0; dinoSnapT = 0.35; dinoReactT = 0.5; if (Math.random() < 0.5) say(PL(DL.fetchGot), true); } } }
     else if (FETCH.st === 'carry') { dHead.localToWorld(DWP.set(0, -0.06, -0.12)); S.position.copy(DWP); dino.getWorldQuaternion(TQ); S.quaternion.copy(TQ); S.rotateZ(Math.PI / 2);
-      if (dinoState === 'roam') { dinoTarget.set(bp.x, 0, bp.z); dinoChaseFF = true; dinoLingerT = 0; dinoSeekLake = dinoSeekBike = false; if (Math.hypot(dino.position.x - bp.x, dino.position.z - bp.z) < 1.9) dropStick(); } else dropStick(); } }
+      if (dinoState === 'roam') { dinoTarget.set(bp.x, 0, bp.z); dinoChaseFF = true; dinoLingerT = 0; dinoSeekLake = dinoSeekBike = false; if (Math.hypot(dino.position.x - bp.x, dino.position.z - bp.z) < 1.9) dropStick(); } else if (!dinoForceOff && dinoState !== 'jumpoff') dropStick(); } }
   function storyTick(dt, T) { const x = t * NSTOP, si = Math.round(x), atStop = Math.abs(x - si) < 0.02;
     if (atStop && si > 0 && STOPL[si] && !DB.stopSaid.has(si)) { DB.stopSaid.add(si); DB.stopQ = { si, at: T + 1.6 }; }
     if (DB.stopQ && T > DB.stopQ.at) { const q = DB.stopQ; DB.stopQ = null; if (Math.abs(t * NSTOP - q.si) < 0.06) say(PL(STOPL[q.si]), true); }
@@ -3266,7 +3281,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
   const sayM = (txt, mood, force) => { const pm = dinoMood; dinoMood = mood; const ok = say(txt, force); if (ok) { dinoMoodOv = mood; dinoMoodOvT = 5.5; } else dinoMood = pm; return ok; };
   const dirWord = (x, z) => { const vx = x - lastBX, vz = z - lastBZ, fo = vx * -Math.sin(lastYaw) + vz * -Math.cos(lastYaw), si = vx * Math.cos(lastYaw) + vz * -Math.sin(lastYaw); if (fo > 0 && Math.abs(si) < fo * 0.5) return 'straight ahead'; if (fo < 0 && Math.abs(si) < -fo * 0.6) return 'behind us'; return si > 0 ? 'to the right' : 'to the left'; };
   const cap1 = t => t.charAt(0).toUpperCase() + t.slice(1);
-  function brainReact(kind, arg) { if (kind === 'treasure' || kind === 'levelup') RG.q = 'fist'; if (RCD[kind] && !cd('r-' + kind, RCD[kind])) return; if (kind === 'combo') { if (arg >= 15) DB.zoomQ = true; say(PL(DL.combo), arg >= 15); dinoReactT = 0.6; return; }
+  function brainReact(kind, arg) { if (kind === 'treasure') LRN.note('treasure', 1); if (kind === 'treasure' || kind === 'levelup') RG.q = 'fist'; if (RCD[kind] && !cd('r-' + kind, RCD[kind])) return; if (kind === 'combo') { if (arg >= 15) DB.zoomQ = true; say(PL(DL.combo), arg >= 15); dinoReactT = 0.6; return; }
     if (kind === 'spot') { const a = String(arg || 'animal'); say(PL(DL.spot).replace('{a}', a).replace('{A}', cap1(a)), true); dinoReactT = 0.6; dinoSnapT = 0.35; if (RG.animal) { RG.pointP.copy(RG.animal); RG.q = 'point'; } return; }
     if (kind === 'trick') { if ((arg || 0) > 0.9 && cd('air', 40)) say(PL(DL.air)); return; }
     if (kind === 'levelup') DB.zoomQ = true;
@@ -3334,7 +3349,8 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     }
   }
   function brainTick(dt, T, bp, night) {
-    if (free && !DB.freeOn) { DB.freeOn = true; DB.hintAt = T + 60; { const hr = new Date().getHours(), tod = hr < 5 || hr >= 21 ? 'late' : hr < 12 ? 'morning' : hr < 17 ? 'afternoon' : 'evening'; const hf = DB.met ? LRN.hourFit(hr) : null; say(hf && Math.random() < 0.5 ? PL(DL.habit['hour_' + hf]) : DB.met && Math.random() < 0.35 ? PL(DL.clock[tod]) : PL(DB.met ? DL.back : DL.first), true); } DB.met++; v8S.set('apDinoMet', DB.met); }
+    if (free && !DB.freeOn) { DB.freeOn = true; DB.hintAt = T + 60; { const hr = new Date().getHours(), tod = hr < 5 || hr >= 21 ? 'late' : hr < 12 ? 'morning' : hr < 17 ? 'afternoon' : 'evening'; const hf = DB.met ? LRN.hourFit(hr) : null, pv = DB.met ? LRN.recall() : {}, rc = pv.left && REGN[pv.left] ? 'left' : pv.treasure ? 'treasure' : pv.reg && REGN[pv.reg] && Math.random() < 0.5 ? 'reg' : null;
+      if (rc) say(PL(DL.recall[rc]).replace('{r}', REGN[pv[rc === 'left' ? 'left' : 'reg']] || ''), true); else say(hf && Math.random() < 0.5 ? PL(DL.habit['hour_' + hf]) : DB.met && Math.random() < 0.35 ? PL(DL.clock[tod]) : PL(DB.met ? DL.back : DL.first), true); } DB.met++; v8S.set('apDinoMet', DB.met); }
     if (!free) DB.freeOn = false;
     // quirks, both modes
     const riding = dinoState === 'ride', react = dinoReactT > 0;
@@ -3350,7 +3366,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     if (DB.shakeT > 0) { DB.shakeT -= dt; dBody.rotation.z = Math.sin(T * 42) * 0.35 * (DB.shakeT / 0.9); if (DB.shakeT > 0.85 && dinoState !== 'ride') burst(dino.position.x, dino.position.y + 0.3, dino.position.z, 6, '#bfe6ff', 0.6, 0.6); } else dBody.rotation.z = 0;
     // left behind: the rider rides off while MujaSauros is on foot
     if ((dinoState === 'roam' || dinoState === 'run') && !digTarget && FETCH.st === 'none' && DB.rubT <= 0) { const dB = Math.hypot(bp.x - dino.position.x, bp.z - dino.position.z), away = dB > DB.lbPrev + 0.01 && curSpeed > 1.5; DB.lbPrev = dB;
-      if (DB.lb === 0 && dB > 9 && away) { DB.lb = 1; DB.lbN++; v8S.set('apDinoLeft', DB.lbN); sayM(PL(DB.lbN >= 3 && Math.random() < 0.5 ? DL.leftCount : DL.left1).replace('{n}', ord(DB.lbN)), 'worried', true); dinoReactT = 0.6; }
+      if (DB.lb === 0 && dB > 9 && away) { DB.lb = 1; DB.lbN++; LRN.note('left', REG.id); v8S.set('apDinoLeft', DB.lbN); sayM(PL(DB.lbN >= 3 && Math.random() < 0.5 ? DL.leftCount : DL.left1).replace('{n}', ord(DB.lbN)), 'worried', true); dinoReactT = 0.6; }
       else if (DB.lb === 1 && dB > 38 && away) { DB.lb = 2; sayM(PL(DL.left2), 'worried', true); dinoReactT = 0.6; }
       else if (DB.lb === 2 && dB > 95 && away) { DB.lb = 3; sayM(PL(DL.left3), 'grumpy', true); }
       if (DB.lb > 0 && dinoState === 'roam' && dinoFleeT <= 0) { dinoSeekLake = false; dinoSeekBike = false; dinoLingerT = 0; dinoState = 'run'; }
@@ -3413,6 +3429,9 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
         const n = DB.regAll.size; if (!known && n >= 3 && n % 3 === 0) say(PL(DL.regProgress).replace('{n}', String(n)), true); else if (known && Math.random() < 0.4) say(PL(DL.regionAgain).replace('{r}', REGN[REG.id] || REG.id)); else say(PL(RL)); } }
     if (DB.callQ && T > DB.callQ.at) { const c = DB.callQ.r, rn = REGN[REG.id] || ''; DB.callQ = null; dinoReactT = 0.6;
       if (c.hit) sayM((c.streak >= 3 && c.streak % 3 === 0 ? PL(DL.callStreak).replace('{n}', c.streak) : PL(DL.callHit)).replace('{r}', rn), 'proud', true); else sayM(PL(DL.callMiss), 'playful', true); }
+    if (DB.held && !riderBusy()) { const h = DB.held; DB.held = null; if (v8.T - h.at < 12) say(h.txt, false, h.cat); }
+    DB.parkT = riding && curSpeed < 0.3 ? (DB.parkT || 0) + dt : 0;
+    if (DB.parkT > 5 && !RG.act && FETCH.st === 'none' && DB.rubT <= 0 && DB.sulkT <= 0 && cd('offer', 200)) offerPlay();
     if (riding && !DB.betDone && REGN[REG.id] && T - DB.regAt > 40 && curSpeed > 2 && cd('bet', 150)) { DB.betDone = true; const pr = LRN.predict(REG.id); if (pr && say(PL(DL.bet).replace('{r}', REGN[pr.to]), false, 'habit')) LRN.placeBet(pr.to); }
     for (const p of PCS) if (!p.vis && Math.hypot(bp.x - p.x, bp.z - p.z) < p.r) { p.vis = true; v8S.set('apPlaces', PCS.filter(q => q.vis).map(q => q.k)); }
     let ch = null, chD = 1e9; for (const c of TREAS) { if (c.open) continue; const d = Math.hypot(c.x - bp.x, c.z - bp.z); if (d < chD) { chD = d; ch = c; } }
