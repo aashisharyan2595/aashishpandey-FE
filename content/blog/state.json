@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/": 1795106665181,
-    "https://www.foxnews.com/tech/apple-photos-ai-watermark-tag-real-pictures": 1795106665181,
-    "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/": 1795106665181,
-    "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/": 1795106665181,
-    "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/": 1795106665181,
-    "https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/": 1795106665181,
-    "https://www.technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal/": 1795106665181,
-    "https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff/": 1795106665181,
-    "https://www.npr.org/2026/11/19/nx-s1-6042558/anthropic-ipo-breaks-records-100-billion": 1795106665181,
-    "https://kapteko.com/15-million-webservers/": 1795106665181,
-    "https://verialabs.com/ruby2shell/": 1795106665181,
     "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/": 1795139064167,
     "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/": 1795139064167,
     "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/": 1795139064167,
@@ -619,7 +608,18 @@
     "https://www.foxnews.com/tech/uber-kids-lets-10-year-olds-ride-alone": 1795970652702,
     "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/": 1795970652702,
     "https://github.com/google-antigravity/antigravity-cli/issues/1890": 1795970652702,
-    "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail": 1795970652702
+    "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail": 1795970652702,
+    "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/": 1796003053294,
+    "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/": 1796003053294,
+    "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/": 1796003053294,
+    "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct": 1796003053294,
+    "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/": 1796003053294,
+    "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/": 1796003053294,
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/": 1796003053294,
+    "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/": 1796003053294,
+    "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/": 1796003053294,
+    "https://bencane.com/posts/2026-11-25-failover-often/": 1796003053294,
+    "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/": 1796003053294
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",

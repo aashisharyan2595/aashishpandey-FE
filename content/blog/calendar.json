@@ -2393,6 +2393,78 @@
       ],
       "angle": "What happened, what users of AI app builders should do about lock-in and exports (single outlet so far)",
       "added": "2026-11-29"
+    },
+    {
+      "key": "easydns-breach",
+      "title": "EasyDNS data breach: what domain owners should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://easydns.com/blog/2026/11/27/easydns-data-breach/"
+      ],
+      "angle": "Company notice of 27 Nov; what was exposed, what domain owners should change. Needs independent outlets before WRITE.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "jagex-runescape-breach",
+      "title": "Jagex confirms RuneScape data breach: what players should do",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://secure.runescape.com/m=news/november-28th-downtime?oldschool=1"
+      ],
+      "angle": "Official downtime notice 28 Nov; confirm scope with outlets before WRITE.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "obsidian-avowed-sequel-fallout",
+      "title": "Obsidian moved from Avowed sequel to Fallout: what Bethesda says",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/"
+      ],
+      "angle": "Studio reshuffle and the stated reason; separate confirmed from reported.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "rdr2-steam-record-gta6-fomo",
+      "title": "GTA 6 FOMO pushes Red Dead Redemption 2 to a Steam record",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/"
+      ],
+      "angle": "Concurrent-player record; check the number against SteamDB-reporting outlets.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "harvard-coding-agents-review-bottleneck",
+      "title": "Harvard study: AI coding agents moved the bottleneck to code review",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/"
+      ],
+      "angle": "What the study found and what it means for small dev teams; find the paper first.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "boe-bailey-unreleased-ai-encryption",
+      "title": "Bank of England governor on unreleased AI models and encryption risk",
+      "kind": "news",
+      "topic": "finance",
+      "score": 6,
+      "urls": [
+        "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae"
+      ],
+      "angle": "Regulator warning; paywalled, find open coverage before WRITE.",
+      "added": "2026-11-30"
     }
   ],
   "covered": [
