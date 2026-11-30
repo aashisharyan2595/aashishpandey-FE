@@ -403,14 +403,19 @@
       "locked": false
     },
     "2026-12-14": {
-      "title": "Former GitHub CEO launches a Git forge built for AI agents",
+      "title": "SAP confirms Project Granite incident: hackers reportedly used stolen GitHub tokens on source code",
       "kind": "news",
-      "angle": "What a forge for coding agents changes for dev teams",
+      "topic": "security",
+      "angle": "Held again 2026-11-27 16:44 UTC: SAP statement page still not fetchable and no L/C/R spread (only BleepingComputer, SecurityWeek, Handelsblatt, heise). Retry once Reuters/dpa or an SAP statement exists, or publish as --trade if allowed.",
       "urls": [
-        "https://www.geekwire.com/2026/former-github-ceo-launches-rival-platform-built-for-ai-coding-agents/"
+        "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+        "https://www.handelsblatt.com/technik/ki/sap-it-sicherheitsvorfall-haben-verdaechtige-aktivitaeten-identifiziert/100273138.html",
+        "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html",
+        "https://businessupturn.com/technology/sap-reports-suspicious-activity-after-github-source-code-attack-claims/"
       ],
-      "score": 6,
-      "status": "planned"
+      "score": 10,
+      "status": "planned",
+      "key": "sap-github-incident"
     },
     "2026-12-15": {
       "title": "Why you should pin your GitHub Actions",
@@ -567,6 +572,18 @@
       "urls": [],
       "score": 5,
       "status": "planned"
+    },
+    "2026-12-30": {
+      "title": "Android malware Godfather Tech targets 182 banks and uses AI to pick rich victims: how to protect your banking app",
+      "kind": "news",
+      "topic": "security",
+      "angle": "What the malware does, which bank apps it imitates, plain steps for Android users in India (sideloading, accessibility permission, official stores).",
+      "urls": [
+        "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "godfather-tech-android-182-banks"
     }
   },
   "backlog": [
@@ -574,10 +591,11 @@
       "key": "nvidia-chip-tracking",
       "title": "Nvidia could track its chips all along: what that means for export rules",
       "kind": "news",
-      "score": 6,
+      "score": 7,
       "urls": [
         "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-        "https://www.technologyreview.com/2026/11/13/1148551/the-download-silicon-valley-midterms-nvidia-chip-tracking/"
+        "https://www.technologyreview.com/2026/11/13/1148551/the-download-silicon-valley-midterms-nvidia-chip-tracking/",
+        "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
       ],
       "angle": "Chip location tracking vs public doubts; export controls; facts only, no personal-life angle",
       "added": "2026-11-13"
@@ -2117,21 +2135,6 @@
       "added": "2026-11-27"
     },
     {
-      "key": "sap-github-incident",
-      "title": "SAP confirms Project Granite incident: hackers reportedly used stolen GitHub tokens on source code",
-      "kind": "news",
-      "topic": "security",
-      "score": 10,
-      "urls": [
-        "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-        "https://www.handelsblatt.com/technik/ki/sap-it-sicherheitsvorfall-haben-verdaechtige-aktivitaeten-identifiziert/100273138.html",
-        "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html",
-        "https://businessupturn.com/technology/sap-reports-suspicious-activity-after-github-source-code-attack-claims/"
-      ],
-      "angle": "Held again 2026-11-27 16:44 UTC: SAP statement page still not fetchable and no L/C/R spread (only BleepingComputer, SecurityWeek, Handelsblatt, heise). Retry once Reuters/dpa or an SAP statement exists, or publish as --trade if allowed.",
-      "added": "2026-11-27"
-    },
-    {
       "key": "switzerland-ai-cyberattacks",
       "title": "Switzerland confirms AI-assisted cyberattacks hit critical infrastructure operators",
       "kind": "news",
@@ -2414,7 +2417,9 @@
       "topic": "gaming",
       "score": 7,
       "urls": [
-        "https://secure.runescape.com/m=news/november-28th-downtime?oldschool=1"
+        "https://secure.runescape.com/m=news/november-28th-downtime?oldschool=1",
+        "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+        "https://www.gamespot.com/articles/runescape-dev-urges-players-to-change-passwords-after-holiday-data-breach/"
       ],
       "angle": "Official downtime notice 28 Nov; confirm scope with outlets before WRITE.",
       "added": "2026-11-30"
@@ -2475,21 +2480,10 @@
       "score": 6,
       "urls": [
         "https://ailately.com/articles/chip-smuggling-route-to-china",
-        "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network"
+        "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+        "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
       ],
       "angle": "Merge with china-banned-nvidia-chips and nvidia-chip-tracking; confirm the $974M figure with mainstream outlets before WRITE.",
-      "added": "2026-11-30"
-    },
-    {
-      "key": "godfather-tech-android-182-banks",
-      "title": "Android malware Godfather Tech targets 182 banks and uses AI to pick rich victims: how to protect your banking app",
-      "kind": "news",
-      "topic": "security",
-      "score": 8,
-      "urls": [
-        "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
-      ],
-      "angle": "What the malware does, which bank apps it imitates, plain steps for Android users in India (sideloading, accessibility permission, official stores).",
       "added": "2026-11-30"
     },
     {
@@ -2514,6 +2508,150 @@
         "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
       ],
       "angle": "Trade-only topic; official advisory plus trade outlets. Who is affected (Erlang/Elixir teams), fixed versions.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "trojanpony-ai-coding-tools-400-repos",
+      "title": "TrojanPony malware targets AI coding tools and spreads across 400+ repos: what developers should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+      ],
+      "angle": "What the malware does, how it reaches AI coding tool users, plain steps (review extensions and repo hooks, rotate tokens).",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "react2keys-400-orgs-secrets",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations: what to rotate",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+      ],
+      "angle": "How the campaign finds exposed secrets, who is affected, which keys to rotate and how to check for leaks.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "anthropic-delays-model-amodei-laws",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier: what was said",
+      "kind": "news",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      ],
+      "angle": "What Anthropic said and what it did not, what the delay means for Claude users, the policy argument with both sides.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "nearly-2b-credentials-exposed",
+      "title": "Nearly 2 billion credentials exposed in a public database: what to check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.expressvpn.com/research/2billion-credentials-exposed"
+      ],
+      "angle": "Single research-firm source so far; confirm with a second outlet before writing. What the data contains, how to check and change passwords.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "rabbitmq-oauth2-flaw",
+      "title": "Critical RabbitMQ OAuth2 flaw could grant admin access without credentials: what to update",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+      ],
+      "angle": "Which versions, what an attacker gets, update and workaround steps.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "rubygems-registry-rce",
+      "title": "Critical RubyGems flaw could have let any gem publisher run code on the registry: what it means",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
+      ],
+      "angle": "What was found, whether it was exploited, what Ruby teams should do.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "pacific-blue-cross-cyberattack",
+      "title": "Pacific Blue Cross investigates cyberattack: what members should watch for",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
+      ],
+      "angle": "",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "amazon-ai-docs-sheets-slides",
+      "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google: pros and cons",
+      "kind": "news",
+      "topic": "tech",
+      "score": 7,
+      "urls": [
+        "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+      ],
+      "angle": "What launched, who it is for, honest pros and cons for small teams.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "threatbook-cyberstrikeai-killed",
+      "title": "ThreatBook kills open-source CyberStrikeAI after hackers use it to automate attacks",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+      ],
+      "angle": "",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "gta6-patch-xbox-60fps",
+      "title": "GTA 6 patch may have killed an Xbox 60fps trick: what players report",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/"
+      ],
+      "angle": "",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "dawn-of-war-4-review",
+      "title": "Warhammer 40,000: Dawn of War 4 reviews: what critics say",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/"
+      ],
+      "angle": "",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "former-github-ceo-git-forge",
+      "title": "Former GitHub CEO launches a Git forge built for AI agents",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://www.geekwire.com/2026/former-github-ceo-launches-rival-platform-built-for-ai-coding-agents/"
+      ],
+      "angle": "What a forge for coding agents changes for dev teams",
       "added": "2026-11-30"
     }
   ],
