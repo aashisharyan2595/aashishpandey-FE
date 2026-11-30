@@ -3165,6 +3165,13 @@ Object.assign(DL, {
       if (isL && on && RG.grassK > 0.01) { RT.lerp(RT2.set(-0.68, 0.42 + Math.sin(T * 9) * 0.04, -0.18), RG.grassK); op = Math.max(op, RG.grassK); if (RG.grassK > 0.75 && Math.random() < dt * 10) { A.gl.getWorldPosition(RT2); burst(RT2.x, RT2.y, RT2.z, 1, '#8fd16a', 0.5, 0.6); } }
       A.hand.lerp(RT, fh); A.op += (op - A.op) * fh; A.rz = rz; }
     for (const Lg of RIG.L) { const dn = on && Lg.s === RG.footSide ? RG.footK : 0; Lg.ank.set(Lg.s * (0.19 + dn * 0.15), 0.5 - dn * 0.38, -dn * 0.05); Lg.ext = dn; }
+    { // cloth and breath: tie and jacket sway with speed and turns, chest breathes (existing meshes only, no new draw calls)
+      let F = RG.fl; if (!F) { const R = RIG.rider; F = RG.fl = { tie: R.getObjectByName('tie'), hem: R.getObjectByName('jacket-hem'), lin: R.getObjectByName('jacket-lining'), w: 0 }; }
+      const sp = on ? clamp(curSpeed / 24, 0, 1) : 0; F.w += (sp * (0.6 + gustNear * 0.4) - F.w) * Math.min(1, dt * 4);
+      const fl = F.w * (0.6 + 0.4 * Math.sin(T * 17) * Math.sin(T * 5.3)) + 0.02 * Math.sin(T * 1.3);
+      if (F.tie) { F.tie.rotation.z = fl * 0.5 - RG.yawRate * 0.06; F.tie.rotation.x = F.w * 0.28 * (1 + 0.3 * Math.sin(T * 23)); }
+      if (F.hem) { F.hem.rotation.z = fl * 0.07 + RG.yawRate * 0.02; if (F.lin) F.lin.rotation.z = F.hem.rotation.z; }
+      const br = 1 + Math.sin(T * (on ? 1.5 + sp * 1.2 : 1.5)) * (stopped ? 0.012 : 0.006); RIG.spine.scale.set(1, br, 1); }
     RIG.apply(); }
   function awareTick(dt, T, bp) { const riding = dinoState === 'ride', now = performance.now(), f = 1 - Math.exp(-dt * 6);
     if (frameNo % 15 === 0) { let bd = 1e9, bq = null, flee = false; for (const d of deer) { const q = d.g.position, dd = Math.abs(q.x - bp.x) + Math.abs(q.z - bp.z); if (dd < bd) { bd = dd; bq = q; } if (d.state === 'flee' && dd < 14) flee = true; }
