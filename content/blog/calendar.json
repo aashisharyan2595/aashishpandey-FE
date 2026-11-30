@@ -223,8 +223,8 @@
       ],
       "score": 9,
       "topic": "gaming",
-      "status": "planned",
-      "slug": "",
+      "status": "written",
+      "slug": "gta-6-pc-port-leak-playable-yet",
       "locked": false,
       "key": "gta6-xbox-build-leak"
     },
@@ -2544,6 +2544,7 @@
     "fifa-cyberattack",
     "cisco-expressway-cve-2026-76466",
     "qwen4-max",
-    "openai-gpt-6-2"
+    "openai-gpt-6-2",
+    "gta6-xbox-build-leak"
   ]
 }
