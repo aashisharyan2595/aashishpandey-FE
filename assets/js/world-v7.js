@@ -1552,6 +1552,10 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     fragmentShader: 'uniform sampler2D map; varying float vL; varying vec3 vC; void main(){ float a=texture2D(map,gl_PointCoord).a*(1.-vL)*.5; if(a<.01) discard; gl_FragColor=vec4(vC,a); }' })); await __y(); dust2.name = 'dust2'; await __y(); dust2.frustumCulled = false; await __y(); scene.add(dust2);
   await __y(); const dG2 = new Float32Array(DN2).fill(0.6), SPRAY = new THREE.Color('#dcefff');
   await __y(); const DCOL2 = [new THREE.Color('#b8b0a4'), new THREE.Color('#9a7c58'), new THREE.Color('#e2cc98'), new THREE.Color('#e8e8ec')];
+  const SKN = lp ? 120 : 300, skidM = new THREE.InstancedMesh(new THREE.PlaneGeometry(0.13, 0.7).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({ color: 0x0b0b0e, transparent: true, opacity: 0.5, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }), SKN), skidD = new THREE.Object3D(), skidA = new Float32Array(SKN).fill(-1), skidX = new Float32Array(SKN), skidZ = new Float32Array(SKN), skidY = new Float32Array(SKN); let skidI = 0, skidAcc = 0, skidT = 0, skidLX = 0, skidLZ = 0;
+  skidM.frustumCulled = false; skidM.count = SKN; for (let i = 0; i < SKN; i++) { skidD.scale.setScalar(0); skidD.updateMatrix(); skidM.setMatrixAt(i, skidD.matrix); } scene.add(skidM);
+  function skidAdd(x, z, yaw) { const i = skidI++ % SKN; skidA[i] = 0; skidX[i] = x; skidZ[i] = z; skidY[i] = yaw; skidD.position.set(x, groundY(x, z) + 0.04, z); skidD.rotation.set(0, yaw, 0); skidD.scale.set(1, 1, 1); skidD.updateMatrix(); skidM.setMatrixAt(i, skidD.matrix); skidM.instanceMatrix.needsUpdate = true; }
+  function skidTick(dt) { skidT += dt; if (skidT < 0.2) return; const d = skidT; skidT = 0; let ch = false; for (let i = 0; i < SKN; i++) { if (skidA[i] < 0) continue; skidA[i] += d; const k = skidA[i] / 25; if (k >= 1) { skidA[i] = -1; skidD.scale.setScalar(0); } else skidD.scale.set(1 - k * k, 1, 1); skidD.position.set(skidX[i], groundY(skidX[i], skidZ[i]) + 0.04, skidZ[i]); skidD.rotation.set(0, skidY[i], 0); skidD.updateMatrix(); skidM.setMatrixAt(i, skidD.matrix); ch = true; } if (ch) skidM.instanceMatrix.needsUpdate = true; }
   function spawnDust(n, x, z, kind) { const c = DCOL2[kind] || DCOL2[1], y = groundY(x, z) + 0.15; for (let k = 0; k < n; k++) { const i = dI2++ % DN2, j = i * 3; dG2[i] = 0.6; dPos2[j] = x + (Math.random() - 0.5) * 0.4; dPos2[j + 1] = y; dPos2[j + 2] = z + (Math.random() - 0.5) * 0.4; dVel2[j] = (Math.random() - 0.5) * 2.2; dVel2[j + 1] = 0.6 + Math.random() * 1.4; dVel2[j + 2] = (Math.random() - 0.5) * 2.2; dLife2[i] = 0; dCol2[j] = c.r; dCol2[j + 1] = c.g; dCol2[j + 2] = c.b; } }
   function spawnSpray(n, x, y, z, pw, dx, dz) { dx = dx || 0; dz = dz || 0; for (let k = 0; k < n; k++) { const i = dI2++ % DN2, j = i * 3; dG2[i] = 9;
       dPos2[j] = x + (Math.random() - 0.5) * 0.5; dPos2[j + 1] = y + 0.05; dPos2[j + 2] = z + (Math.random() - 0.5) * 0.5;
@@ -1565,6 +1569,8 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   await __y(); hookAll();
   // ===== v3 · Living world: day clock, weather, gusts, regional flora + fauna, tyre tracks, seasons =====
   await __y(); const QS = new URLSearchParams(location.search);
+  // GTA San Andreas style: a close, thick haze so the world ends in fog and nothing pops in. Chunks are culled at fog.far, so this also draws less. 
+  const CULLF = { v: 560 }, FOGC = new THREE.Color(), FOGK = (() => { const q = QS.get('fog'), f = q === 'old' ? 1 : clamp(parseFloat(q) || 0.5, 0.3, 1); return { on: q !== 'old', n: f * 0.76, f }; })(); // ?fog=0.5 thicker, ?fog=old no change
   await __y(); let alarmR = 6, quietBike = true, gustNear = 0, bellT = 0, bellAt = 0;
   await __y(); const SC = c => new THREE.Color(c), TC = new THREE.Color();
   await __y(); const addSolid = (x, z, r, h) => { const i = solids.push(h === undefined ? { x, z, r } : { x, z, r, h }) - 1, k = Math.floor(x / SG) + ',' + Math.floor(z / SG); if (!solidGrid.has(k)) solidGrid.set(k, []); solidGrid.get(k).push(i); };
@@ -1631,7 +1637,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
 
   // ---- weather: region-tied rain / drizzle / snow / dust, rare ridge thunderstorms, morning mist
   await __y(); const WX = { target: 0, next: 25 + Math.random() * 40, storm: false, stormAmt: 0, rain: 0, drizzle: 0, snow: 0, dust: 0, oc: 0, wet: 0, mist: 0, flash: 0, nextBolt: 3, boltT: 0, ripT: 0, snowCover: 0, force: QS.get('weather') || null };
-  await __y(); const wxKind = () => { const f = WX.force; if (f && f !== 'auto' && f !== 'storm') return f; const r = REG.id; if (r === 'canyon' || r === 'savanna') return 'dust'; if (r === 'jungle') return 'rain'; if (r === 'snow') return 'snow'; if (season === 'winter' && r !== 'coast') return 'snow'; if (r === 'forest') return 'drizzle'; return 'rain'; };
+  await __y(); const wxKind = () => { const f = WX.force; if (f && f !== 'auto' && f !== 'storm') return f; const r = REG.id; if (r === 'canyon') return 'dust'; if (r === 'savanna') return 'none'; if (r === 'jungle') return 'rain'; if (r === 'snow') return 'snow'; if (season === 'winter' && r !== 'coast') return 'snow'; if (r === 'forest') return 'drizzle'; return 'rain'; };
   function wxTick(dt) { const f = WX.force;
     if (f && f !== 'auto') { WX.target = f === 'clear' || f === 'mist' ? 0 : 1; WX.storm = f === 'storm'; }
     else { WX.next -= dt; if (WX.next <= 0) { if (WX.target > 0) { WX.target = 0; WX.next = 70 + Math.random() * 110; } else { WX.target = 0.55 + Math.random() * 0.45; WX.next = 45 + Math.random() * 75; WX.storm = free && Math.random() < 0.22; } } }
@@ -1649,8 +1655,16 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     if (oc > 0.002) { e.top.lerp(wc.copy(WXC.tD).lerp(WXC.tN, night), oc * 0.7); e.mid.lerp(wc.copy(WXC.hD).lerp(WXC.hN, night), oc * 0.7); e.hor.lerp(wc.copy(WXC.hD).lerp(WXC.hN, night), oc * 0.6); e.fog.lerp(wc.copy(WXC.fD).lerp(WXC.fN, night), oc * 0.65); e.cl.lerp(wc.copy(WXC.cD).lerp(WXC.cN, night), oc * 0.8); e.ki *= 1 - oc * 0.5; e.kc.lerp(WXC.hD, oc * 0.4); e.fn *= 1 - oc * 0.6; e.ff *= 1 - oc * 0.45; }
     if (du > 0.002) { wc.copy(WXC.dust).lerp(WXC.dustN, night); e.fog.lerp(wc, du * 0.85); e.hor.lerp(wc, du * 0.7); e.mid.lerp(wc, du * 0.35); e.kc.lerp(wc, du * 0.4); e.fn *= 1 - du * 0.85; e.ff *= 1 - du * 0.75; }
     if (mi > 0.002) { wc.copy(WXC.mistD).lerp(WXC.mistN, night); e.fog.lerp(wc, mi * 0.5); e.fn *= 1 - mi * 0.7; e.ff *= 1 - mi * 0.4; }
-    if (WX.flash > 0.01) { e.hi += WX.flash * 2.5; e.hs.lerp(WXC.white, Math.min(1, WX.flash)); e.top.lerp(WXC.white, WX.flash * 0.25); } }
+    if (WX.flash > 0.01) { e.hi += WX.flash * 2.5; e.hs.lerp(WXC.white, Math.min(1, WX.flash)); e.top.lerp(WXC.white, WX.flash * 0.25); }
+    moodEnv(e, night); }
 
+  // ---- region mood: each biome tints sky, fog and light and sets its own fog length (?mood=off compares with the old look)
+  await __y(); const MOODON = QS.get('mood') !== 'off', MOODC = { jungle: [SC('#3f8f6a'), 0.5, 0.55], savanna: [SC('#e6b45c'), 0.45, 1.12], blossom: [SC('#f0b4d6'), 0.4, 0.85], snow: [SC('#c4dcf5'), 0.5, 0.7], canyon: [SC('#e2823c'), 0.45, 0.95], coast: [SC('#9fd0ee'), 0.3, 1.12], forest: [SC('#4f8060'), 0.28, 0.8], meadow: [SC('#dcd89c'), 0.18, 1], lake: [SC('#9cc0d8'), 0.25, 0.9], river: [SC('#a8c8c0'), 0.2, 0.9], ruins: [SC('#c8b890'), 0.25, 0.9] }, MOOD = { fs: 1, amt: 0, c: new THREE.Color() };
+  function moodEnv(e, night) { let tw = 0, k = 0, fs = 0; MOOD.c.setRGB(0, 0, 0);
+    if (MOODON && free) for (const id in MOODC) { const w = REG.w[id] || 0; if (w < 0.01) continue; const m = MOODC[id]; MOOD.c.r += m[0].r * w; MOOD.c.g += m[0].g * w; MOOD.c.b += m[0].b * w; tw += w; k += m[1] * w; fs += (m[2] - 1) * w; }
+    const wt = Math.min(1, tw), tgtA = tw > 0 ? Math.min(0.6, k / Math.max(tw, 1)) * wt : 0, tgtF = 1 + (tw > 0 ? fs / Math.max(tw, 1) * wt : 0);
+    MOOD.amt += (tgtA - MOOD.amt) * 0.04; MOOD.fs += (tgtF - MOOD.fs) * 0.04;
+    if (tw > 0.01) { wc.copy(MOOD.c).multiplyScalar(1 / tw); const a = MOOD.amt * (1 - night * 0.55); e.hor.lerp(wc, a); e.mid.lerp(wc, a * 0.55); e.fog.lerp(wc, a * 0.9); e.top.lerp(wc, a * 0.2); e.hs.lerp(wc, a * 0.35); } }
   // precipitation particles (world-space, wrapped around the camera)
   await __y(); const RN = lp ? 500 : 1300, rP = new Float32Array(RN * 3); await __y(); let rInit = false;
   await __y(); const rainMesh = new THREE.InstancedMesh(new THREE.BoxGeometry(0.012, 1, 0.012), new THREE.MeshBasicMaterial({ color: '#c8d6e6', transparent: true, opacity: 0.3, depthWrite: false }), RN); await __y(); rainMesh.name = 'rain'; await __y(); rainMesh.frustumCulled = false; await __y(); rainMesh.count = 0; await __y(); scene.add(rainMesh);
@@ -1991,7 +2005,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     if (!tileQ) tileQ = tiles.slice().sort((a, b) => Math.hypot(a.cx - cp.x, a.cz - cp.z) - Math.hypot(b.cx - cp.x, b.cz - cp.z));
     if (tileQ.length) { const t0 = performance.now(); while (tileQ.length && performance.now() - t0 < 5) { const J = tileJob(tileQ.shift(), COARSE); tileStep(J, 1e9); J.t.lo = tileBuild(J); } if (!tileQ.length && !tilesReady) { tilesReady = true; hookAll(); warmUp(); } return; }
     if (fineJob) { if (tileStep(fineJob, 3)) { const t = fineJob.t; t.hi = tileBuild(fineJob); if (t.lo) t.lo.visible = false; fineJob = null; } return; }
-    if (frameNo % 6 === 0) { const fineR = (lp ? 170 : 260) * (0.6 + 0.4 * drawDist), lim = scene.fog.far + 60; let best = null, bd = 1e9;
+    if (frameNo % 6 === 0) { const fineR = (lp ? 170 : 260) * (0.6 + 0.4 * drawDist), lim = CULLF.v + 60; let best = null, bd = 1e9;
       for (const t of tiles) { const d = Math.hypot(t.cx - cp.x, t.cz - cp.z) - t.r;
         if (t.hi && d > fineR * 1.8) { scene.remove(t.hi); t.hi.geometry.dispose(); t.hi = null; }
         if (!t.hi && d < fineR && d < bd) { bd = d; best = t; }
@@ -3325,7 +3339,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     if (T > DB.hintAt) { DB.hintAt = T + 95 + Math.random() * 40; let best = null, bd = 1e9; for (const p of PCS) { if (p.vis) continue; const d = Math.hypot(p.x - bp.x, p.z - bp.z); if (d < bd) { bd = d; best = p; } }
       if (best) say(PL(DL.hint).replace('{place}', best.name).replace('{dir}', cap1(dirWord(best.x, best.z))).replace('{dir}', dirWord(best.x, best.z)).replace('{d}', String(Math.max(50, Math.round(bd * 1.67 / 50) * 50)))); }
     if (T > DB.next && cd('idle', 50)) say(PL(DL.idle)); }
-  function v8Tick(dt, T, bp, night) { v8.T = T; const uS = renderer.domElement.height * 0.5 / Math.tan(camera.fov * Math.PI / 360); orbU.uScale.value = uS; orbU.uT.value = T; orbU.uFar.value = Math.min(420, scene.fog.far * 0.8); burstU.uScale.value = uS;
+  function v8Tick(dt, T, bp, night) { v8.T = T; const uS = renderer.domElement.height * 0.5 / Math.tan(camera.fov * Math.PI / 360); orbU.uScale.value = uS; orbU.uT.value = T; orbU.uFar.value = Math.min(420, CULLF.v * 0.8); burstU.uScale.value = uS;
     ORB.pts.visible = free; if (free) orbTick(dt, T, bp); burstTick(dt); chestTick(dt, T, bp); pcTick(T, bp); brainTick(dt, T, bp, night); if (orbBoostT > 0) orbBoostT -= dt; }
   function lanternTick(T, bp) { for (const L of LANTS) { if (L.lit) { L.gl.material.opacity = 0.7 + Math.sin(T * 3 + L.i) * 0.12; continue; } L.beacon.position.y = L.y + 4 + Math.sin(T * 2 + L.i) * 0.3; if (free && Math.abs(bp.x - L.x) < 3 && Math.abs(bp.z - L.z) < 3) lightL(L); } }
 
@@ -3356,7 +3370,44 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
 
     }
 
-  function v5Tick(dt, T, bp, night) { const cp = camera.position; v6Tick(dt, T, bp, night);
+  // ---------- v11 · San Andreas tricks: far night lights past the fog, a hill ring on the horizon, road traffic, a plane and a balloon, desert haze ----------
+  await __y(); const SA = (() => {
+    const pts = []; LANTS.forEach(L => pts.push(L.x, L.y + 2.2, L.z)); pts.push(LH.x, groundY(LH.x, LH.z) + 16, LH.z, MILL.x, groundY(MILL.x, MILL.z) + 4, MILL.z);
+    for (let i = 0; i < 160; i++) { const z = lerp(Z0 + 300, ZEND - 300, rnd()), x = roadX(z) + (rnd() < 0.5 ? -1 : 1) * (70 + rnd() * 520), y = groundY(x, z); if (y > -2) pts.push(x, y + 1.6, z); }
+    const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3));
+    const lm = new THREE.PointsMaterial({ map: GT, color: '#ffd8a0', size: 5, sizeAttenuation: false, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, fog: false });
+    const lights = new THREE.Points(lg, lm); lights.name = 'sa-far-lights'; lights.frustumCulled = false; scene.add(lights);
+    // horizon ring: low hills drawn beyond the fog in the fog's own colour, so the world never seems to end
+    const N = 120, R = 1300, rp = [], ri = []; for (let i = 0; i <= N; i++) { const a = i / N * Math.PI * 2, h = 40 + 70 * (0.5 + 0.5 * Math.sin(a * 5 + 1.3)) * (0.6 + 0.4 * Math.sin(a * 13 + 0.4)) + 25 * Math.sin(a * 31); rp.push(Math.cos(a) * R, -60, Math.sin(a) * R, Math.cos(a) * R, h, Math.sin(a) * R); if (i < N) { const k = i * 2; ri.push(k, k + 1, k + 2, k + 1, k + 3, k + 2); } }
+    const rg = new THREE.BufferGeometry(); rg.setAttribute('position', new THREE.Float32BufferAttribute(rp, 3)); rg.setIndex(ri);
+    const ringM = new THREE.MeshBasicMaterial({ color: '#888', fog: false, side: THREE.DoubleSide }); const ring = mk(rg, ringM, 'sa-horizon'); ring.frustumCulled = false; scene.add(ring);
+    // traffic: a few simple cars that drive the main road in Explore mode
+    const CARC = ['#c8402e', '#2f6fb0', '#e0c24a', '#e8e4da', '#3a8a5a'], cars = [];
+    for (let i = 0; i < 4; i++) { const g = new THREE.Group(), body = mk(new THREE.BoxGeometry(1.7, 0.6, 3.8), std(CARC[i % CARC.length], { roughness: 0.5 }), 'sa-car'); body.position.y = 0.55; g.add(body);
+      const cab = mk(new THREE.BoxGeometry(1.5, 0.5, 1.9), std('#22262e', { roughness: 0.3 }), 'sa-cab'); cab.position.set(0, 1.1, -0.2); g.add(cab);
+      const hl = glowSprite('#fff2cc', 1.6, 0), tl = glowSprite('#ff3020', 1.1, 0); hl.position.set(0, 0.6, 2); tl.position.set(0, 0.6, -2); g.add(hl, tl);
+      g.visible = false; scene.add(g); cars.push({ g, hl, tl, z: 0, dir: i % 2 ? 1 : -1, spd: 13 + rnd() * 6, on: false }); }
+    // sky traffic: a small plane with a blinking light, and a hot-air balloon by day
+    const plane = new THREE.Group(); { const pm = new THREE.MeshBasicMaterial({ color: '#d8dce4', fog: false }); const fu = mk(new THREE.BoxGeometry(1.2, 1.2, 9), pm, 'sa-plane'); const wi = mk(new THREE.BoxGeometry(11, 0.25, 1.8), pm, 'sa-wing'); const ta = mk(new THREE.BoxGeometry(3.6, 0.2, 1), pm, 'sa-tail'); ta.position.z = -4; plane.add(fu, wi, ta); }
+    const blink = glowSprite('#ff4030', 4, 0); plane.add(blink); scene.add(plane); const PL = { x: 0, z: 0, vx: 1, vz: 0, t: -1 };
+    const balloon = new THREE.Group(); { const env = mk(new THREE.SphereGeometry(6, 14, 10), new THREE.MeshLambertMaterial({ color: '#e2603a', flatShading: true }), 'sa-balloon'); env.scale.y = 1.2; const bk = mk(new THREE.BoxGeometry(1.6, 1.2, 1.6), std('#6b4a33'), 'sa-basket'); bk.position.y = -9; balloon.add(env, bk); }
+    scene.add(balloon); const BL = { x: 0, z: 0, t: -1 };
+    return { lights, lm, ring, ringM, cars, plane, blink, PL, balloon, BL };
+  })();
+  function saTick(dt, T, bp, night) { const cp = camera.position;
+    SA.lm.opacity = sstep(0.3, 0.75, night) * 0.95; SA.lights.visible = SA.lm.opacity > 0.01;
+    SA.ring.position.set(cp.x, Math.min(cp.y, 40) - 10, cp.z); SA.ringM.color.copy(scene.fog.color).multiplyScalar(lerp(0.86, 0.7, night)); SA.ring.visible = FOGK.on;
+    for (const c of SA.cars) { if (!free || !FOGK.on) { c.g.visible = false; c.on = false; continue; }
+      if (!c.on || Math.abs(c.z - bp.z) > 280) { c.z = bp.z + (rnd() < 0.5 ? -1 : 1) * (180 + rnd() * 80); c.on = true; }
+      const ahead = (bp.z - c.z) * c.dir, side = c.dir, x0 = roadX(c.z) + side * 1.5, slow = ahead > 0 && ahead < 9 && Math.abs(bp.x - x0) < 2.4 ? 0.15 : 1;
+      c.z += c.dir * c.spd * slow * dt; const x = roadX(c.z) + side * 1.5, xn = roadX(c.z + c.dir) + side * 1.5;
+      c.g.position.set(x, groundY(x, c.z), c.z); c.g.rotation.y = Math.atan2(xn - x, c.dir); c.g.visible = true;
+      c.hl.material.opacity = sstep(0.3, 0.7, night) * 0.9; c.tl.material.opacity = 0.25 + sstep(0.3, 0.7, night) * 0.6; }
+    const P = SA.PL; P.t -= dt; if (P.t < 0 || Math.hypot(P.x - cp.x, P.z - cp.z) > 1100) { const a = rnd() * Math.PI * 2; P.vx = Math.cos(a); P.vz = Math.sin(a); P.x = cp.x - P.vx * 900 + P.vz * (rnd() - 0.5) * 500; P.z = cp.z - P.vz * 900 - P.vx * (rnd() - 0.5) * 500; P.t = 70; }
+    P.x += P.vx * 38 * dt; P.z += P.vz * 38 * dt; SA.plane.position.set(P.x, Math.max(cp.y, 0) + 170, P.z); SA.plane.rotation.y = Math.atan2(P.vx, P.vz); SA.blink.material.opacity = (T % 1.2 < 0.12 ? 1 : 0) * lerp(0.3, 1, night); SA.plane.visible = FOGK.on;
+    const B = SA.BL; B.t -= dt; if (B.t < 0 || Math.hypot(B.x - cp.x, B.z - cp.z) > 900) { const a = rnd() * Math.PI * 2; B.x = cp.x + Math.cos(a) * 420; B.z = cp.z + Math.sin(a) * 420; B.t = 240; }
+    B.x += dt * 1.6; SA.balloon.position.set(B.x, groundY(B.x, B.z) + 95 + Math.sin(T * 0.2) * 4, B.z); SA.balloon.visible = FOGK.on && night < 0.5; }
+  function v5Tick(dt, T, bp, night) { const cp = camera.position; v6Tick(dt, T, bp, night); saTick(dt, T, bp, night);
     { const a = sstep(0.55, 0.9, night) * (1 - Math.min(1, WX.oc)) * lerp(0.3, 1, REG.w.snow || 0); auroraU.amt.value += (a - auroraU.amt.value) * Math.min(1, dt * 0.5); aur.visible = auroraU.amt.value > 0.01;
       if (aur.visible) aur.position.set(cp.x, Math.max(cp.y, 0) + 170, cp.z + 560); if (auroraU.amt.value > 0.45 && peakR(bp.x, bp.z) < 0.55) stamp('aurora'); }
     const nearPk = Math.abs(cp.x - PEAK.x) + Math.abs(cp.z - PEAK.z) < 900;
@@ -3450,8 +3501,8 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     if (e.target === canvas && now - lastRip > 90) { lastRip = now; const wp = waterHit(); if (wp) wU.rip.value[ripI++ % 8].set(wp.x, wp.z, wU.time.value); hover = hitNote(); canvas.style.cursor = hover >= 0 ? 'pointer' : fireHit() ? 'pointer' : hitDino() ? 'pointer' : down && down.drag ? 'grabbing' : 'grab'; } };
   await __y(); const onUp = e => { if (down && down.pad) { stickX = 0; stickY = 0; }
     if (down && !down.drag && e.target === canvas && performance.now() - down.t < 500) { toNDC(e); const n = hitNote(); if (n >= 0) opts.onNote && opts.onNote(n, e.clientX, e.clientY); else if (hitDino()) clickDino(); else if (riderClick()) {} else { const wp = waterHit(); if (wp) for (let k = 0; k < 3; k++) wU.rip.value[ripI++ % 8].set(wp.x + k * 0.01, wp.z, wU.time.value + k * 0.35); } } down = null; };
-  await __y(); const KM = { arrowleft: 'l', a: 'l', arrowright: 'r', d: 'r', arrowup: 'u', w: 'u', arrowdown: 'b', s: 'b', ' ': 'jump', shift: 'boost' };
-  await __y(); const onKey = e => { if (e.target && /input|textarea|select/i.test(e.target.tagName)) return; if (e.type === 'keydown' && !e.repeat && free && (e.key || '').toLowerCase() === 'f') { throwStick(); e.preventDefault(); return; } if (e.type === 'keydown' && !e.repeat && (e.key || '').toLowerCase() === 'b') { ringBell(); e.preventDefault(); return; } const m = KM[(e.key || '').toLowerCase()]; if (!m) return; if (!free && (m === 'u' || m === 'b' || m === 'jump')) return; keys[m] = e.type === 'keydown'; e.preventDefault(); };
+  await __y(); const KM = { arrowleft: 'l', a: 'l', arrowright: 'r', d: 'r', arrowup: 'u', w: 'u', arrowdown: 'b', s: 'b', ' ': 'hand', control: 'jump', shift: 'boost', q: 'lookL', e: 'lookR' };
+  await __y(); const onKey = e => { if (e.target && /input|textarea|select/i.test(e.target.tagName)) return; if (e.type === 'keydown' && !e.repeat && free && (e.key || '').toLowerCase() === 'f') { throwStick(); e.preventDefault(); return; } if (e.type === 'keydown' && !e.repeat && ['b', 'h'].includes((e.key || '').toLowerCase())) { ringBell(); e.preventDefault(); return; } const m = KM[(e.key || '').toLowerCase()]; if (!m) return; if (!free && (m === 'u' || m === 'b' || m === 'jump' || m === 'hand')) return; keys[m] = e.type === 'keydown'; e.preventDefault(); };
   await __y(); canvas.addEventListener('pointerdown', onDown); await __y(); window.addEventListener('pointermove', onMove); await __y(); window.addEventListener('pointerup', onUp); await __y(); window.addEventListener('keydown', onKey); await __y(); window.addEventListener('keyup', onKey);
   await __y(); const onResize = () => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; renderer.setSize(w, h); resizePost(); camera.aspect = w / h; camera.fov = w < h ? 64 : 52; camera.updateProjectionMatrix(); };
   await __y(); window.addEventListener('resize', onResize); await __y(); onResize();
@@ -3461,7 +3512,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
   await __y(); const CAM = [[0, 0, 0], [0.6, 1, 0], [0.6, 1, 0], [0.6, 1, 0], [0.6, 1, 0], [0.15, 0, 1.8], [0.6, 1, 0], [0.6, 1, 0], [1.25, 1, 1.4], [0.5, 0.15, -0.5]];
   await __y(); const camPos = new THREE.Vector3(), camLook = new THREE.Vector3(), tmp = new THREE.Vector3(), tmp2 = new THREE.Vector3();
   await __y(); let lastArrive = -1, fireBoost = 0, starT = -1, camRoll = 0, slip = 0, jumpHeld = false, lastGY = null, vyPrev = 0, boostAmt = 0, wheelie = 0, surf = 0, freePitch = 0, jBuf = 0, coyote = 0, jHoldT = 0;
-  let steerIn = 0, leanV = 0, lonAcc = 0, fsPrev = 0, rollS = 0, csN = 0, punch = 0, boostHold = 0, boostWas = false, punchCd = 0, punchFx = false;
+  let thrS = 0, handK = 0, steerIn = 0, leanV = 0, lonAcc = 0, fsPrev = 0, rollS = 0, csN = 0, punch = 0, boostHold = 0, boostWas = false, punchCd = 0, punchFx = false;
   await __y(); let introArmed = !opts.holdIntro, introStart = null, prevZ = zAt(0), last = performance.now(), running = true, raf = 0, readySent = false, lean = 0;
   await __y(); const clock0 = performance.now();
 
@@ -3543,7 +3594,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       o._apHide2 = px < (o._apHide2 ? PX * 1.3 : PX) || (c.note && d > farN); } };
   await __y(); const updateRoots = () => { const ch = scene.children; for (let i = 0; i < ch.length; i++) { const o = ch[i]; if (o._apHide || o.userData.apStatic) continue; o.updateMatrixWorld(); } };
   await __y(); const cullPass = () => {
-    const cp = camera.position, lim = scene.fog.far + 20, PX = (lp ? 3 : 1.4) * lvK, F = (renderer.domElement.height / 2) / Math.tan(camera.fov * Math.PI / 360);
+    const cp = camera.position, lim = CULLF.v + 20, PX = (lp ? 3 : 1.4) * lvK, F = (renderer.domElement.height / 2) / Math.tan(camera.fov * Math.PI / 360);
     for (let i = 0; i < cullList.length; i++) { const c = cullList[i], o = c.o, p = o.position, dx = p.x - cp.x, dy = p.y - cp.y, dz = p.z - cp.z, d = Math.sqrt(dx * dx + dy * dy + dz * dz) - c.r;
       const lim2 = Math.min(lim, c.r * F / PX + 30);   // beyond this the object is under about a pixel, or fully fogged
       if (o._apHide) { if (d < lim2 * 0.9) { o._apHide = false; o.updateMatrixWorld(true); } } else if (d > lim2) o._apHide = true; } };
@@ -3573,7 +3624,8 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     if (introStart === null && introArmed) introStart = now;
     const intro = introStart === null ? 0 : sstep(0, 1, (now - introStart) / 6500);
     { const gap = (target - t) * L, vmax = 34 + Math.max(0, Math.abs(gap) - 60) * 0.6, want = clamp(gap * 1.4, -vmax, vmax); vel += (want - vel) * (1 - Math.exp(-dt * 2.2)); t = clamp(t + vel * dt / L, 0, 1); if (Math.abs(gap) < 0.05 && Math.abs(vel) < 0.5) { t = target; vel = 0; } if (!free && CAMP.st !== 'ride') { t = 1; vel = 0; } }
-    if (!down && now - lastPan > 2500) { yawOff *= Math.exp(-dt * 1.2); pitchOff *= Math.exp(-dt * 1.2); }
+    { const lk = (keys.lookL ? 1 : 0) - (keys.lookR ? 1 : 0), lb = keys.lookL && keys.lookR; if (free && lk | lb) { yawOff += ((lb ? 3.1 : -lk * 1.45) - yawOff) * (1 - Math.exp(-dt * 8)); lastPan = now; } }
+    if (!down && now - lastPan > (free && (keys.lookL || keys.lookR) ? 1e9 : 2500)) { yawOff *= Math.exp(-dt * 1.2); pitchOff *= Math.exp(-dt * 1.2); }
     keyDir = clamp((keys.r || touch.r ? 1 : 0) - (keys.l || touch.l ? 1 : 0) + stickX, -1, 1); steerIn += (keyDir - steerIn) * (1 - Math.exp(-dt * (Math.abs(keyDir) >= Math.abs(steerIn) ? 10 : 12)));
     let bp, yaw, z, fr, spd, pitch;
     if (!free) {
@@ -3589,26 +3641,26 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       wheels.forEach(w => { w.rotation.x -= (prevZ - z) / 0.36; });
       fx = bp.x; fz = bp.z; fh = yaw; fs = 0;
     } else {
-      const thr = clamp((keys.u || touch.u ? 1 : 0) - (keys.b || touch.b ? 1 : 0) + stickY, -1, 1), boost = (keys.boost || touch.boost) && thr > 0 ? 1 : (orbBoostT > 0 && thr > 0 ? 0.8 : 0); boostAmt += (boost - boostAmt) * (1 - Math.exp(-dt * 4));
+      const thrRaw = clamp((keys.u || touch.u ? 1 : 0) - (keys.b || touch.b ? 1 : 0) + stickY, -1, 1); thrS += (thrRaw - thrS) * (1 - Math.exp(-dt * (thrRaw < thrS ? 22 : Math.abs(thrRaw) >= Math.abs(thrS) ? 14 : 10))); if (!thrRaw && Math.abs(thrS) < 0.04) thrS = 0; const thr = thrS, hand = !!(keys.hand || touch.hand), boost = (keys.boost || touch.boost) && thr > 0 ? 1 : (orbBoostT > 0 && thr > 0 ? 0.8 : 0); boostAmt += (boost - boostAmt) * (1 - Math.exp(-dt * 4));
       { const bKey = !!(keys.boost || touch.boost) && thr > 0; boostHold = bKey ? boostHold + dt : Math.max(0, boostHold - dt * 2); punchCd -= dt;
         if (bKey && !boostWas && punchCd <= 0 && grounded) { punch = 1; punchCd = 1.3; fs += 1.2; shake = Math.max(shake, 0.25); punchFx = true; }
         boostWas = bKey; punch *= Math.exp(-dt * 2.4); }
       const onRoad = roadDist(fx, fz) < roadW(fz) + 0.3, sandy = (zBand(fz, COAST.zHi, COAST.zLo, 1) > 0.5 && fx < coastX(fz) + 30) || Math.hypot(fx - DESERT.x, fz - DESERT.z) < DESERT.r * 1.2;
       surf = onRoad ? 0 : sandy ? 2 : 1;
       const onIce = FLAKE.y !== null && Math.hypot(fx - FLAKE.x, fz - FLAKE.z) < FLAKE.r - 0.4; iceOn = onIce;
-      const grip = onIce ? 0.5 : onRoad ? 9 : sandy ? 2.4 : 4.2, drag = onIce ? 0.12 : onRoad ? 0.5 : sandy ? 1.5 : 0.9, topS = (onRoad ? 26.67 : sandy ? 18 : 24) + Math.max(boostAmt, punch) * 3.33;
+      handK += ((hand && grounded && fs > 5 ? 1 : 0) - handK) * (1 - Math.exp(-dt * 8)); const grip = (onIce ? 0.5 : onRoad ? 9 : sandy ? 2.4 : 4.2) * (1 - handK * 0.85), drag = onIce ? 0.12 : onRoad ? 0.5 : sandy ? 1.5 : 0.9, topS = (onRoad ? 26.67 : sandy ? 18 : 24) + Math.max(boostAmt, punch) * 3.33;
       const gk = clamp(1 - clamp(WX.rain || 0, 0, 1) * (onRoad ? 0.24 : 0.12) - clamp(WX.snowCover || 0, 0, 1) * (onIce ? 0 : 0.28), 0.55, 1), aLat = (onIce ? 2.4 : onRoad ? 15 : sandy ? 6.5 : 9) * gk, brakeMax = (onIce ? 2.5 : onRoad ? 15 : sandy ? 7 : 10) * gk;
       if (grounded) {
         const accel = thr > 0 ? (fs < 0 ? 22 : 13 + boostAmt * (9 + 6 * sstep(0.3, 2.5, boostHold)) + punch * 34) * clamp((topS * 1.06 - Math.max(0, fs)) / (topS * 0.25), 0, 1) : thr < 0 ? (fs > 0 ? brakeMax : 7) : 0;
-        fs += thr * dt * accel;
+        fs += thr * dt * accel; if (handK > 0.05) fs -= Math.min(Math.abs(fs), handK * 0.5 * brakeMax * dt) * Math.sign(fs);
         if (thr) fs -= fs * dt * drag * 0.22; else { const c0 = onIce ? 0.35 : onRoad ? 1 : sandy ? 4 : 2.4, c1 = onIce ? 0.0008 : sandy ? 0.004 : 0.0045, rr = Math.min(Math.abs(fs), (c0 + c1 * fs * fs) * dt); fs -= Math.sign(fs) * rr; }
         const sa = groundY(fx - Math.sin(fh) * 1.2, fz - Math.cos(fh) * 1.2) - groundY(fx + Math.sin(fh) * 1.2, fz + Math.cos(fh) * 1.2); fs -= clamp(sa / 2.4, -0.8, 0.8) * 6.5 * dt;
       }
       fs = Math.max(fs, -6); if (fs > topS) fs += (topS - fs) * Math.min(1, dt * 10);
       lonAcc += (clamp((fs - fsPrev) / Math.max(dt, 1e-3), -30, 16) - lonAcc) * (1 - Math.exp(-dt * 9)); fsPrev = fs;
-      const turnRate = Math.min(4.2, aLat * 2.3 / Math.max(Math.abs(fs), 1) + 0.35) * (grounded ? 1 : 0.3);
+      const turnRate = Math.min(4.8, aLat * 2.3 / Math.max(Math.abs(fs), 1) + 0.35) * (grounded ? 1 : 0.3) * (1 - 0.3 * sstep(17, 27, Math.abs(fs))) * (1 + handK * 0.45);
       const yawRate = -steerIn * turnRate * clamp(Math.abs(fs) / 1.5, 0.3, 1) * (fs < 0 ? -1 : 1); fh += yawRate * dt; iceSpin = onIce && grounded ? iceSpin + yawRate * dt : 0;
-      slip += -yawRate * Math.abs(fs) * 0.1 * (grounded ? (onIce ? 3 : onRoad ? 0.5 : 1.3) : 0.2) * dt;
+      slip += -yawRate * Math.abs(fs) * 0.1 * (grounded ? (onIce ? 3 : onRoad ? 0.5 : 1.3) * (1 + handK * 5) : 0.2) * dt;
       if (grounded) { if (thr < 0 && fs > 6) slip += -yawRate * Math.abs(fs) * 0.1 * (onIce ? 2 : onRoad ? 0.5 : 1.3) * dt; csN = (groundY(fx - Math.cos(fh) * 0.6, fz + Math.sin(fh) * 0.6) - groundY(fx + Math.cos(fh) * 0.6, fz - Math.sin(fh) * 0.6)) / 1.2; if (Math.abs(csN) > 0.32 && !onRoad) slip += clamp(csN, -1, 1) * 2.4 * dt; } else csN = 0; slip *= Math.exp(-dt * (grounded ? grip : 0.4)); slip = clamp(slip, -7, 7);
       const fwx = -Math.sin(fh), fwz = -Math.cos(fh), rtx = Math.cos(fh), rtz = -Math.sin(fh);
       { const inS = collideAt(fx, fz, 0.25, airY + 0.1); if (inS) { const pdx = fx - inS.x, pdz = fz - inS.z, pl = Math.hypot(pdx, pdz) || 1, need = inS.r + 0.27; fx = inS.x + pdx / pl * need; fz = inS.z + pdz / pl * need; } }
@@ -3641,6 +3693,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       const pT = grounded ? Math.atan2(ga - gb, 1.6) + wheelie + lonAcc * 0.003 : clamp(Math.atan2(airVel, Math.max(4, Math.abs(fs))) * 0.6, -0.5, 0.45); freePitch += (pT - freePitch) * (1 - Math.exp(-dt * (grounded ? 14 : 4))); if (!isFinite(freePitch)) freePitch = 0; pitch = freePitch;
       { const lT = clamp(Math.atan(-yawRate * fs / 9.81) * 0.68 + slip * 0.05, -0.6, 0.6); leanV += ((lT - lean) * 70 - leanV * 11) * dt; lean += leanV * dt; rollS += ((grounded ? Math.atan(clamp(csN, -1, 1)) * 0.35 : 0) - rollS) * (1 - Math.exp(-dt * 6)); }
       if (grounded && (surf > 0 && Math.abs(fs) > 5 || Math.abs(slip) > 1.6) && Math.random() < dt * (Math.abs(fs) * 1.6 + Math.abs(slip) * 10)) spawnDust(1, fx - fwx * 0.75, fz - fwz * 0.75, Math.abs(slip) > 1.6 && surf === 0 ? 3 : surf);
+      { const hardBrake = thr < -0.5 && fs > 8, slide = Math.abs(slip) > 1.4 || handK > 0.5 || hardBrake; if (slide && grounded && !onIce && !reduceMotion && surf < 2) { const sx = fx - fwx * 0.75, sz = fz - fwz * 0.75; skidAcc += Math.hypot(sx - skidLX, sz - skidLZ); if (skidAcc > 0.55) { skidAcc = 0; skidAdd(sx, sz, Math.atan2(-(fwx * fs + rtx * slip), -(fwz * fs + rtz * slip))); } } skidLX = fx - fwx * 0.75; skidLZ = fz - fwz * 0.75; }
       { const wS = waterAt(fx, fz), wet = wS !== null && airY <= wS + 0.08, as = Math.abs(fs);
         if (wet) { const depth = clamp(wS - (hFast || H)(fx, fz), 0, 2.5); fs *= Math.exp(-dt * (0.5 + depth * 0.8));
           if (!wasGrounded && grounded) { const pw = clamp(0.9 + (-vyPrev) * 0.05 + as * 0.03, 0.9, 2); spawnSpray(34, fx, wS, fz, pw); addRipple(fx, fz); addRipple(fx + fwx * 1.5, fz + fwz * 1.5); shake = Math.max(shake, 0.35); opts.onSplash && opts.onSplash(pw); }
@@ -3653,8 +3706,8 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       fr = { f: new THREE.Vector3(-Math.sin(fh), 0, -Math.cos(fh)), r: new THREE.Vector3(Math.cos(fh), 0, -Math.sin(fh)) };
       if (opts.onFree && T - lastFreeCb > 0.25) { lastFreeCb = T; opts.onFree(clamp((Z0 - fz) / L, 0, 1), fs); }
     }
-    if (!free) { punch *= Math.exp(-dt * 5); boostHold = 0; boostWas = false; rollS *= Math.exp(-dt * 5); lonAcc *= Math.exp(-dt * 5); steerIn *= Math.exp(-dt * 8); leanV = 0; }
-    prevZ = z; lastYaw = yaw;
+    if (!free) { thrS = 0; handK = 0; punch *= Math.exp(-dt * 5); boostHold = 0; boostWas = false; rollS *= Math.exp(-dt * 5); lonAcc *= Math.exp(-dt * 5); steerIn *= Math.exp(-dt * 8); leanV = 0; }
+    prevZ = z; lastYaw = yaw; skidTick(dt);
     if (susY === null) susY = bp.y;
     susVel += (bp.y - susY) * 300 * dt; susVel *= Math.max(0, 1 - dt * 16); if (PH.landK > 0.001) PH.landK *= Math.exp(-dt * 4); susY += susVel * dt;
     const susTravel = clamp(bp.y - susY, -0.19, 0.25); susY = bp.y - susTravel;
@@ -3680,11 +3733,13 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     wxTick(dt); wxEnv(e, night);
     skyU.top.value.copy(e.top); skyU.mid.value.copy(e.mid); skyU.hor.value.copy(e.hor); skyU.night.value = night; skyU.time.value = T;
     SUN.set(sunX, sunY, -0.86).normalize(); skyU.sunDir.value.copy(SUN);
-    scene.fog.color.copy(e.fog); scene.fog.near = e.fn * drawDist; scene.fog.far = e.ff * drawDist;
-    FOGU.uFogBase.value = bp.y - 1.5; FOGU.uFogAmt.value = lerp(0.42, 0.66, night) + WX.mist * 0.35 + Math.min(1, WX.oc) * 0.12 + WX.dust * 0.3; FOGU.uFogHaze.value.copy(e.fog).lerp(HAZE_D, 0.3 * (1 - night)).lerp(HAZE_N, 0.4 * night);
+    // fog takes the sky's horizon colour so far hills melt into the sky instead of showing as dark shapes, and the far limit is capped so no region keeps a long view
+    CULLF.v = e.ff * drawDist; if (FOGK.on) { scene.fog.color.copy(e.fog).lerp(FOGC.copy(e.hor).lerp(e.mid, 0.4), 0.85); scene.fog.far = Math.min(e.ff * drawDist * FOGK.f, 300); scene.fog.near = Math.min(e.fn * drawDist * FOGK.n, scene.fog.far * 0.3); if (MOODON) { scene.fog.far *= MOOD.fs; scene.fog.near *= MOOD.fs; } }
+    else { scene.fog.color.copy(e.fog); scene.fog.near = e.fn * drawDist; scene.fog.far = e.ff * drawDist; }
+    FOGU.uFogBase.value = bp.y - 1.5; FOGU.uFogAmt.value = lerp(0.42, 0.66, night) + WX.mist * 0.35 + Math.min(1, WX.oc) * 0.12 + WX.dust * 0.3 + (FOGK.on ? Math.max(REG.w.savanna || 0, REG.w.canyon || 0) * (1 - night) * 0.3 : 0); FOGU.uFogHaze.value.copy(e.fog).lerp(HAZE_D, 0.3 * (1 - night)).lerp(HAZE_N, 0.4 * night);
     FOGU.uSunDir.value.copy(SUN).lerp(MOON, night).normalize(); FOGU.uSunCol.value.copy(SUNCOL).lerp(MOONCOL, night); FOGU.uSunAmt.value = lerp(0.6, 0.26, night);
     TERU.uRimCol.value.copy(e.hor).lerp(MOONCOL, night * 0.75); TERU.uRimAmt.value = lerp(0.15, 0.28, night);
-    if (frameNo % 8 === 0) { const lim = scene.fog.far + 20, cp = camera.position; for (const c of chunks) { const u = c.userData, d = Math.hypot(u.cx - cp.x, u.cz - cp.z) - u.r, vis = d < (u.dd ? Math.min(lim, u.dd * (0.6 + 0.4 * drawDist)) : lim); if (u.lo) { const far = d > u.lodD * drawDist; c.visible = vis && !far; u.lo.visible = vis && far; } else c.visible = vis; } }
+    if (frameNo % 8 === 0) { const lim = CULLF.v + 20, cp = camera.position; for (const c of chunks) { const u = c.userData, d = Math.hypot(u.cx - cp.x, u.cz - cp.z) - u.r, vis = d < (u.dd ? Math.min(lim, u.dd * (0.6 + 0.4 * drawDist)) : lim); if (u.lo) { const far = d > u.lodD * drawDist; c.visible = vis && !far; u.lo.visible = vis && far; } else c.visible = vis; } }
     hemi.color.copy(e.hs); hemi.groundColor.copy(e.hg); hemi.intensity = e.hi;
     const ld = tmp2.copy(SUN).lerp(MOON, lerp(sstep(0.42, 0.62, tE), sstep(0.3, 0.7, night), dayMix)); ld.y = Math.max(ld.y, 0.4); ld.normalize();
     key.color.copy(e.kc); key.intensity = e.ki; key.position.copy(bp).addScaledVector(ld, 60); key.target.position.copy(bp);
