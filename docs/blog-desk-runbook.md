@@ -38,7 +38,7 @@ Goal: learn which topics, headlines, lengths, banner hooks and layouts work, put
 4. `node scripts/blog-desk/desk.js ping` (free IndexNow notification for posts that went live), commit `content/blog/calendar.json` and `content/blog/state.json` if changed, push.
 
 ## JOB evening (6:00 pm IST): write tomorrow's post
-1. Tomorrow's slot (IST date + 1). If it already has a written post file, stop. Run `node scripts/blog-desk/desk.js next` (80:20 slot and the title style, length, banner hook and picture to try, see Feedback loop). If the slot is empty, pick the best backlog item or an evergreen idea that fits it.
+1. Tomorrow's slot (IST date + 1). If it already has a written post file, stop. Run `node scripts/blog-desk/desk.js next` (80:20 slot and the title style, length, banner hook and picture to try, see Feedback loop). If the slot is empty, pick the best backlog item or an evergreen idea that fits it. If the latest `learn-log.md` entry names a banner variant for the next EXPERIMENT slot, use it for that post (`banner_variant` in the draft) and note it in the post's email.
 2. WRITE (below) with `--at <tomorrow>T09:00:00+05:30`. Push to main. Save the email file to `content/blog/outbox/<date>.html` (the build writes it with `--email`) and push; the site's outbox sender emails it at 9:00 pm.
 3. If you cannot produce a post that passes every check, do not publish: write nothing live, put a one-line reason in `content/blog/outbox/<date>.txt`, and say so in your final message.
 

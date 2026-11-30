@@ -83,101 +83,312 @@
       "hook": "question",
       "image": "drawn",
       "words": 1236
+    },
+    {
+      "slug": "nginx-http2-rce-flaws-patch",
+      "publishAt": 1795318200000,
+      "views7": 2,
+      "reads7": 2,
+      "ctr": 0.143,
+      "topic": "security",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1553
+    },
+    {
+      "slug": "chatgpt-wallet-review-pros-cons",
+      "publishAt": 1795231800000,
+      "views7": 1,
+      "reads7": 1,
+      "ctr": 0,
+      "topic": "ai",
+      "kind": "review",
+      "headline": "statement",
+      "length": "long",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1317
+    },
+    {
+      "slug": "gta-6-launch-numbers-explained",
+      "publishAt": 1795183288879,
+      "views7": 4,
+      "reads7": 1,
+      "ctr": 0.077,
+      "topic": "gaming",
+      "kind": "news",
+      "headline": "number",
+      "length": "long",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "yes",
+      "palette": "bold",
+      "words": 1277
+    },
+    {
+      "slug": "perplexity-teammates-review-pros-cons",
+      "publishAt": 1795145400000,
+      "views7": 2,
+      "reads7": 0,
+      "ctr": 0.077,
+      "topic": "ai",
+      "kind": "review",
+      "headline": "statement",
+      "length": "long",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1287
+    },
+    {
+      "slug": "united-bans-ai-agents-flight-booking",
+      "publishAt": 1795059000000,
+      "views7": 3,
+      "reads7": 0,
+      "ctr": 0.077,
+      "topic": "ai",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1529
+    },
+    {
+      "slug": "california-sues-openai-hugging-face-hack",
+      "publishAt": 1794972600000,
+      "views7": 3,
+      "reads7": 2,
+      "ctr": 0.154,
+      "topic": "ai",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 1383
+    },
+    {
+      "slug": "ai-voice-cloning-scams-how-to-stay-safe",
+      "publishAt": 1794886200000,
+      "views7": 2,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "explainer",
+      "headline": "statement",
+      "length": "long",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "yes",
+      "palette": "dark",
+      "words": 1467
+    },
+    {
+      "slug": "gemini-4-hydrogen-review-pros-cons",
+      "publishAt": 1794799800000,
+      "views7": 6,
+      "reads7": 0,
+      "ctr": null,
+      "topic": "ai",
+      "kind": "review",
+      "headline": "statement",
+      "length": "long",
+      "hook": "question",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1564
     }
   ],
   "adj": {},
   "adjAt": 1795425256764,
   "topics": {
     "ai": {
-      "n": 3,
-      "sum": 14,
-      "mean": 4.7,
-      "rel": 0.95
+      "n": 8,
+      "sum": 29,
+      "mean": 3.6,
+      "rel": 0.96
     },
     "security": {
-      "n": 1,
-      "sum": 6,
-      "mean": 6,
-      "rel": 1.04
+      "n": 3,
+      "sum": 10,
+      "mean": 3.3,
+      "rel": 0.93
     },
     "tech": {
       "n": 2,
       "sum": 11,
       "mean": 5.5,
-      "rel": 1.03
+      "rel": 1.17
+    },
+    "gaming": {
+      "n": 1,
+      "sum": 4,
+      "mean": 4,
+      "rel": 1.01
     }
   },
   "kinds": {
     "review": {
-      "n": 2,
-      "sum": 7,
-      "mean": 3.5,
-      "rel": 0.87
+      "n": 5,
+      "sum": 16,
+      "mean": 3.2,
+      "rel": 0.89
     },
     "news": {
-      "n": 2,
-      "sum": 13,
-      "mean": 6.5,
-      "rel": 1.1
+      "n": 6,
+      "sum": 25,
+      "mean": 4.2,
+      "rel": 1.05
     },
     "breaking": {
       "n": 2,
       "sum": 11,
       "mean": 5.5,
-      "rel": 1.03
+      "rel": 1.17
+    },
+    "explainer": {
+      "n": 1,
+      "sum": 2,
+      "mean": 2,
+      "rel": 0.88
     }
   },
   "headlines": {
     "statement": {
-      "n": 4,
-      "sum": 20,
-      "mean": 5,
-      "rel": 1
+      "n": 11,
+      "sum": 39,
+      "mean": 3.5,
+      "rel": 0.99
+    },
+    "number": {
+      "n": 1,
+      "sum": 4,
+      "mean": 4,
+      "rel": 1.03
     }
   },
   "lengths": {
     "long": {
-      "n": 3,
-      "sum": 17,
-      "mean": 5.7,
-      "rel": 1.07
+      "n": 11,
+      "sum": 40,
+      "mean": 3.6,
+      "rel": 1.01
     },
     "short": {
       "n": 1,
       "sum": 3,
       "mean": 3,
-      "rel": 0.9
+      "rel": 0.96
     }
   },
   "hooks": {
     "words": {
-      "n": 2,
-      "sum": 10,
-      "mean": 5,
-      "rel": 1
+      "n": 7,
+      "sum": 22,
+      "mean": 3.1,
+      "rel": 0.91
     },
     "number": {
-      "n": 1,
-      "sum": 7,
-      "mean": 7,
-      "rel": 1.1
+      "n": 3,
+      "sum": 12,
+      "mean": 4,
+      "rel": 1.06
     },
     "question": {
-      "n": 1,
-      "sum": 3,
-      "mean": 3,
-      "rel": 0.9
+      "n": 2,
+      "sum": 9,
+      "mean": 4.5,
+      "rel": 1.1
     }
   },
   "images": {
     "drawn": {
-      "n": 4,
-      "sum": 20,
-      "mean": 5,
+      "n": 12,
+      "sum": 43,
+      "mean": 3.6,
       "rel": 1
     }
   },
-  "ab": {},
-  "abAt": 1795425256764,
-  "updated": 1795425256764
+  "ab": {
+    "nl": {
+      "b": {
+        "v": 14,
+        "r": 11
+      },
+      "a": {
+        "v": 22,
+        "r": 12
+      }
+    },
+    "cover": {
+      "b": {
+        "v": 17,
+        "r": 9
+      },
+      "a": {
+        "v": 19,
+        "r": 14
+      }
+    },
+    "list": {
+      "a": {
+        "v": 2,
+        "r": 0
+      },
+      "b": {
+        "v": 9,
+        "r": 8
+      }
+    }
+  },
+  "abAt": 1796011575062,
+  "updated": 1796011575062,
+  "widgets": {
+    "no": {
+      "n": 10,
+      "sum": 37,
+      "mean": 3.7,
+      "rel": 1.03
+    },
+    "yes": {
+      "n": 2,
+      "sum": 6,
+      "mean": 3,
+      "rel": 0.93
+    }
+  },
+  "palettes": {
+    "dark": {
+      "n": 6,
+      "sum": 16,
+      "mean": 2.7,
+      "rel": 0.83
+    },
+    "bold": {
+      "n": 1,
+      "sum": 4,
+      "mean": 4,
+      "rel": 1.03
+    },
+    "light": {
+      "n": 1,
+      "sum": 3,
+      "mean": 3,
+      "rel": 0.96
+    }
+  }
 }
