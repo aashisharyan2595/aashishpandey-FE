@@ -2024,6 +2024,48 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       const p = sp[4], q = sp[9], dx = q.x - p.x, dz = q.z - p.z, dl = Math.hypot(dx, dz) || 1, sx = p.x - dz / dl * 4.2, sz = p.z + dx / dl * 4.2, sy = H(sx, sz), yaw = Math.atan2(dx, dz) - Math.PI / 2;
       const post = mk(new THREE.CylinderGeometry(0.08, 0.09, 2.6, 8), darkWood, 'region-sign-post'); post.position.set(sx, sy + 1.3, sz); scene.add(post);
       [[LBL[si] + ' →', 0], ['← ' + LBL[si], Math.PI]].forEach(([tx, r]) => { const b = mk(new THREE.PlaneGeometry(2.3, 0.58), face(tx), 'region-sign'); b.position.set(sx, sy + 2.3, sz); b.rotation.y = yaw + r; b.translateZ(0.03); scene.add(b); }); addSolid(sx, sz, 0.3); }); }
+  // Biome identity: one tall landmark per side-road biome (with a night lamp you can steer by), a few local props, and road edges that change before the biome does
+  await __y(); const LMKM = new THREE.MeshBasicMaterial({ color: '#ffd27a', transparent: true, opacity: 0, fog: false }), LMKG = [];
+  { const spotNear = (R, ox, oz, clr) => { for (let t = 0; t < 60; t++) { const a = t * 2.4, r = t * 2.2, x = R.x + ox + Math.cos(a) * r, z = R.z + oz + Math.sin(a) * r; if (regW(R, x, z) > 0.7 && sroadD(x, z) > clr && waterAt(x, z) === null && !collideAt(x, z, clr * 0.5)) return [x, z]; } return [R.x + ox, R.z + oz]; };
+    const grp = (x, z, name) => { const g = new THREE.Group(); g.name = name; g.position.set(x, H(x, z) - 0.3, z); scene.add(g); return g; };
+    const part = (g, geo, mat, x, y, z, ry = 0, n = 'biome-part') => { const m = mk(geo, mat, n); m.position.set(x, y, z); m.rotation.y = ry; m.castShadow = !lp; g.add(m); return m; };
+    const lamp = (g, y, s) => { const b = part(g, new THREE.SphereGeometry(0.5, 8, 6), LMKM, 0, y, 0, 0, 'landmark-lamp'); const sp = glowSprite('#ffc870', s, 0); sp.position.set(0, y, 0); g.add(sp); LMKG.push(sp); return b; };
+    const ring = (R, cx, cz, n, r0, r1, clr) => { const out = []; for (let t = 0; t < n * 8 && out.length < n; t++) { const a = rnd() * 6.283, r = r0 + rnd() * (r1 - r0), x = cx + Math.cos(a) * r, z = cz + Math.sin(a) * r; if (regW(R, x, z) < 0.6 || sroadD(x, z) < clr || waterAt(x, z) !== null || collideAt(x, z, clr * 0.6) || out.some(q => Math.hypot(q[0] - x, q[1] - z) < 14)) continue; out.push([x, z]); } return out; };
+    // Jungle: a giant ancient tree with buttress roots, and stilt huts around it
+    { const [x, z] = spotNear(JUNGLE, 25, 15, 14), g = grp(x, z, 'jungle-giant-tree'), bark = std('#4a3628'), leaf = std('#2c5a2a'), leaf2 = std('#3a6e30');
+      part(g, new THREE.CylinderGeometry(2.1, 3.4, 34, 9).translate(0, 17, 0), bark, 0, 0, 0);
+      for (let k = 0; k < 5; k++) { const a = k / 5 * 6.283, rt = part(g, new THREE.ConeGeometry(1.4, 7, 4).translate(0, 3.5, 0), bark, Math.cos(a) * 2.8, -0.5, Math.sin(a) * 2.8, a); rt.rotation.z = Math.cos(a) * 0.35; rt.rotation.x = -Math.sin(a) * 0.35; }
+      [[0, 36, 0, 11, leaf], [7, 32, 3, 8, leaf2], [-6, 33, -4, 8.5, leaf2], [3, 30, -7, 7, leaf], [-4, 29, 6, 7, leaf]].forEach(([px, py, pz, r, m]) => { const c = part(g, new THREE.IcosahedronGeometry(r, 1), m, px, py, pz, 0, 'giant-crown'); c.scale.y = 0.6; });
+      lamp(g, 24, 9); addSolid(x, z, 3.8);
+      const thatch = std('#8a7448'), plank = std('#6b4a33');
+      ring(JUNGLE, x, z, 3, 22, 42, 6).forEach(([hx, hz], i) => { const h = grp(hx, hz, 'stilt-hut'), ry = rnd() * 6.283; h.rotation.y = ry;
+        [[-1.6, -1.6], [1.6, -1.6], [-1.6, 1.6], [1.6, 1.6]].forEach(([a, b]) => part(h, new THREE.CylinderGeometry(0.14, 0.16, 3.2, 5).translate(0, 1.6, 0), plank, a, 0, b));
+        part(h, new THREE.BoxGeometry(4.2, 0.25, 4.2), plank, 0, 3.2, 0); part(h, new THREE.BoxGeometry(3.4, 2, 3.4), std('#a0805a'), 0, 4.3, 0); part(h, new THREE.ConeGeometry(3.4, 2.4, 4).translate(0, 1.2, 0), thatch, 0, 5.3, 0, Math.PI / 4);
+        addSolid(hx, hz, 2.6); }); }
+    // Savanna: a huge lone baobab, and a small safari camp of tents
+    { const [x, z] = spotNear(SAVANNA, -10, 30, 14), g = grp(x, z, 'savanna-great-baobab'), bark = std('#8c7462'), leaf = std('#6f7a3a');
+      part(g, new THREE.CylinderGeometry(3.2, 4.6, 16, 9).translate(0, 8, 0), bark, 0, 0, 0);
+      for (let k = 0; k < 6; k++) { const a = k / 6 * 6.283 + 0.3, b = part(g, new THREE.CylinderGeometry(0.35, 0.7, 7, 5).translate(0, 3.5, 0), bark, Math.cos(a) * 1.8, 15, Math.sin(a) * 1.8, 0, 'baobab-branch'); b.rotation.z = Math.cos(a) * 0.8; b.rotation.x = -Math.sin(a) * 0.8;
+        const c = part(g, new THREE.IcosahedronGeometry(2.6, 0), leaf, Math.cos(a) * 6, 20.5, Math.sin(a) * 6, 0, 'baobab-crown'); c.scale.y = 0.45; }
+      lamp(g, 23, 8); addSolid(x, z, 5);
+      const canvas = std('#e8dcc0'), flap = std('#b89a6a');
+      ring(SAVANNA, x, z, 3, 26, 46, 6).forEach(([tx, tz]) => { const t = grp(tx, tz, 'safari-tent'); t.rotation.y = rnd() * 6.283;
+        const body = part(t, new THREE.CylinderGeometry(0.01, 2.6, 2.6, 4, 1).translate(0, 1.3, 0), canvas, 0, 0, 0, Math.PI / 4); body.scale.z = 1.6; part(t, new THREE.BoxGeometry(0.9, 1.4, 0.05), flap, 0, 0.7, 2.05);
+        addSolid(tx, tz, 2.4); }); }
+    // Blossom valley: a five-tier pagoda on its own rise, and stone lanterns around it
+    { const [x, z] = spotNear(BLOSSOM, 30, -20, 14), g = grp(x, z, 'blossom-pagoda'), wall = std('#efe2cc'), roof = std('#7a2e2e'), trim = std('#c0413a');
+      part(g, new THREE.BoxGeometry(10, 1.2, 10), std('#8a8078'), 0, 0.6, 0);
+      for (let k = 0; k < 5; k++) { const w = 6.4 - k * 0.95, y = 1.2 + k * 3.6; part(g, new THREE.BoxGeometry(w, 2.6, w), k % 2 ? wall : trim, 0, y + 1.3, 0); const r = part(g, new THREE.ConeGeometry(w * 0.95, 1.4, 4).translate(0, 0.7, 0), roof, 0, y + 2.6, 0, Math.PI / 4); r.scale.set(1, 1, 1); }
+      part(g, new THREE.CylinderGeometry(0.12, 0.2, 4, 6).translate(0, 2, 0), std('#c9a24a'), 0, 19.6, 0); lamp(g, 21, 7); addSolid(x, z, 5.5);
+      const stone = std('#9a948a');
+      ring(BLOSSOM, x, z, 6, 12, 26, 3).forEach(([lx, lz]) => { const l = grp(lx, lz, 'stone-lantern');
+        part(l, new THREE.CylinderGeometry(0.45, 0.55, 0.4, 6).translate(0, 0.2, 0), stone, 0, 0, 0); part(l, new THREE.CylinderGeometry(0.16, 0.2, 1.1, 6).translate(0, 0.55, 0), stone, 0, 0.4, 0);
+        part(l, new THREE.BoxGeometry(0.6, 0.5, 0.6), LMKM, 0, 1.75, 0); part(l, new THREE.ConeGeometry(0.62, 0.45, 4).translate(0, 0.22, 0), stone, 0, 2, 0, Math.PI / 4); addSolid(lx, lz, 0.6); }); }
+    // Road edges: each side road gets its own edge markers from the junction in, so the road says where you are going
+    const EDGE = [{ geo: new THREE.CylinderGeometry(0.07, 0.08, 1.7, 5).translate(0, 0.85, 0), cols: ['#7a9a3a', '#8aa848', '#6a8a30'], n: 'edge-bamboo' }, { geo: new THREE.DodecahedronGeometry(0.38, 0).translate(0, 0.25, 0), cols: ['#e8e0d0', '#d8ccb4', '#c4b498'], n: 'edge-stones' }, { geo: new THREE.CylinderGeometry(0.09, 0.09, 0.9, 6).translate(0, 0.45, 0), cols: ['#c0413a', '#b0352f', '#c84a40'], n: 'edge-posts' }];
+    SROADS.forEach((S, si) => { const E = EDGE[[JUNGLE, SAVANNA, BLOSSOM].indexOf(S.R)]; if (!E) return; const N = Math.floor(S.len / 9) * 2, m = inst(E.geo, std('#ffffff'), N, E.n); let k = 0;
+      for (let u = 22 / S.len; u < 1 && k < N; u += 9 / S.len) { const [px, pz, dx, dz] = polyAt(S, u); for (const sd of [-1, 1]) { const x = px - dz * 3.6 * sd, z = pz + dx * 3.6 * sd; if (sroadD(x, z) < 2.9 || waterAt(x, z) !== null || k >= N) continue; putI(m, k++, x, H(x, z), z, rnd() * 6, 1, 0.85 + rnd() * 0.3, 1, SC(E.cols[k % 3])); } }
+      m.count = k; scene.add(m); }); }
   // Pools (lagoon + two waterfall plunge pools) share the lake shader
   await __y(); WPOOLS.forEach(P => { const S2 = P.r * 3, N2 = 40, sd = new Uint8Array(N2 * N2 * 4);
     for (let j = 0; j < N2; j++) for (let i = 0; i < N2; i++) { const x = P.x - S2 / 2 + (i + 0.5) / N2 * S2, z = P.z - S2 / 2 + (j + 0.5) / N2 * S2, o = (j * N2 + i) * 4; sd[o] = Math.round(clamp((P.y - H(x, z)) / 4, 0, 1) * 255); sd[o + 3] = 255; }
@@ -3395,7 +3437,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     return { lights, lm, ring, ringM, cars, plane, blink, PL, balloon, BL };
   })();
   function saTick(dt, T, bp, night) { const cp = camera.position;
-    SA.lm.opacity = sstep(0.3, 0.75, night) * 0.95; SA.lights.visible = SA.lm.opacity > 0.01;
+    SA.lm.opacity = sstep(0.3, 0.75, night) * 0.95; SA.lights.visible = SA.lm.opacity > 0.01; LMKM.opacity = sstep(0.35, 0.7, night); for (const sp of LMKG) sp.material.opacity = LMKM.opacity * 0.85;
     SA.ring.position.set(cp.x, Math.min(cp.y, 40) - 10, cp.z); SA.ringM.color.copy(scene.fog.color).multiplyScalar(lerp(0.86, 0.7, night)); SA.ring.visible = FOGK.on;
     for (const c of SA.cars) { if (!free || !FOGK.on) { c.g.visible = false; c.on = false; continue; }
       if (!c.on || Math.abs(c.z - bp.z) > 280) { c.z = bp.z + (rnd() < 0.5 ? -1 : 1) * (180 + rnd() * 80); c.on = true; }
@@ -4054,6 +4096,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       const w = WX.snow > 0.2 ? 'snowfall' : WX.stormAmt > 0.3 ? 'storm' : WX.rain > 0.25 ? 'rain' : WX.drizzle > 0.25 ? 'drizzle' : WX.dust > 0.25 ? 'dust' : WX.mist > 0.35 ? 'mist' : '';
       return { place: REGN[REG.id] || '', when, weather: w, night: curNight, kmh: Math.round(curSpeed * 6) }; },
     snapshot() { renderer.setRenderTarget(null); renderer.render(postScene, postCam); return canvas.toDataURL('image/jpeg', 0.92); },
+    getRegions() { return [...(DB.regAll || [])]; },
     getMapInfo() { const P = (x, z) => [Math.round(x), Math.round(z)], road = [], coast = [], river = []; for (let z = Z0 + 140; z >= ZEND - 6; z -= 20) road.push(P(roadX(z), z)); for (let z = COAST.zHi; z >= COAST.zLo; z -= 25) coast.push(P(coastX(z), z)); for (let z = RIV.zHi; z >= RIV.zLo; z -= 20) river.push(P(riverX(z), z));
       return { road, coast, river, lake: { x: LAKE.x, z: LAKE.z, r: LAKE.r }, desert: { x: DESERT.x, z: DESERT.z, r: DESERT.r }, meadow: { x: MEADOW.x, z: MEADOW.z, r: MEADOW.r }, fire: { x: FIRE.x, z: FIRE.z }, secrets: SECRET_POS, regions: NREG.map(R => ({ id: R.id, x: R.x, z: R.z, sx: R.sx, sz: R.sz })), sroads: SROADS.map(S => S.pts.map(p => P(p[0], p[1]))), loop: LOOP.pts.map(p => P(p[0], p[1])), trail: TRAIL.pts.map(p => P(p[0], p[1])), peak: { x: PEAK.x, z: PEAK.z, r: PEAK.rE }, lanterns: LANTS.map(L => ({ x: L.x, z: L.z, lit: L.lit })), bounds: { x0: WB.x0, x1: WB.x1, z0: WB.z0, z1: ZEND - 230 }, stops: Array.from({ length: NSTOP + 1 }, (_, i) => { const z = zAt(i / NSTOP); return P(roadX(z), z); }) }; },
     getTier() { return tier; },
