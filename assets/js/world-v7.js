@@ -1309,14 +1309,15 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   // night fin glow: soft additive halos along the spine
   await __y(); const finTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.35, 'rgba(255,255,255,.45)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
   await __y(); const finHalo = []; await __y(); for (let i = 0; i < 6; i++) { const p = i / 5, h = new THREE.Sprite(new THREE.SpriteMaterial({ map: finTex, color: '#5ff0d0', transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, fog: false })); h.name = 'dino-fin-halo'; h.position.set(0, 0.215 - p * 0.02, -0.1 + p * 0.32); h.scale.setScalar(0.1); h.visible = false; h.renderOrder = 5; dino.add(h); finHalo.push(h); }
-  await __y(); const ACC = {}; await __y(); { const mkG = n => { const g = new THREE.Group(); g.name = n; g.scale.setScalar(0.001); g.visible = false; return g; };
+  await __y(); const HAT = { on: false }; await __y(); const ACC = {}; await __y(); { const mkG = n => { const g = new THREE.Group(); g.name = n; g.scale.setScalar(0.001); g.visible = false; return g; };
     const sc = mkG('dino-scarf'), ring = mk(new THREE.TorusGeometry(0.078, 0.024, 10, 28), accRed, 'scarf-wrap'); ring.rotation.x = Math.PI / 2 - 0.25; sc.add(ring);
     for (let i = 0; i < 3; i++) { const st = mk(new THREE.TorusGeometry(0.078, 0.0245, 6, 12, 0.32), accWhite, 'scarf-stripe'); st.rotation.set(Math.PI / 2 - 0.25, 0, i * 2.1); sc.add(st); }
     const tl = mk(new THREE.BoxGeometry(0.04, 0.11, 0.014), accRed, 'scarf-tail'); tl.position.set(0.055, -0.05, -0.05); tl.rotation.set(0.2, 0.3, 0.25); sc.add(tl); sc.userData.tail = tl; sc.position.set(0, 0.205, -0.09); dino.add(sc); ACC.scarf = { g: sc, k: 0 };
     const cr = mkG('dino-flower-crown'); for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2, f = mk(new THREE.SphereGeometry(0.016, 8, 6), i % 2 ? accWhite : accPink, 'crown-flower'); f.position.set(Math.cos(a) * 0.06, 0, Math.sin(a) * 0.06); f.scale.set(1, 0.6, 1); cr.add(f); const c = mk(new THREE.SphereGeometry(0.006, 6, 4), accYel, 'crown-centre'); c.position.set(Math.cos(a) * 0.062, 0.008, Math.sin(a) * 0.062); cr.add(c); }
     cr.position.set(0, 0.078, 0.005); cr.rotation.x = -0.15; dHead.add(cr); ACC.crown = { g: cr, k: 0 };
     const gl = mkG('dino-sunglasses'); [-1, 1].forEach(s => { const l = mk(new THREE.CylinderGeometry(0.027, 0.027, 0.008, 16), accBlack, 'shade-lens'); l.rotation.x = Math.PI / 2; l.position.set(s * 0.056, 0, 0); gl.add(l); }); gl.add(mk(new THREE.BoxGeometry(0.06, 0.006, 0.006), accBlack, 'shade-bridge')); gl.position.set(0, 0.018, -0.092); dHead.add(gl); ACC.shades = { g: gl, k: 0 };
-    const um = mkG('dino-leaf-hat'), lf = mk(new THREE.ConeGeometry(0.16, 0.05, 9, 1, true), accLeaf, 'leaf-hat'); lf.position.y = 0.17; um.add(lf); const stm = mk(new THREE.CylinderGeometry(0.004, 0.004, 0.17, 4), stickM, 'leaf-stem'); stm.position.y = 0.085; um.add(stm); um.position.set(0, 0.06, 0.02); dHead.add(um); ACC.leaf = { g: um, k: 0 }; }
+    const um = mkG('dino-leaf-hat'), lf = mk(new THREE.ConeGeometry(0.16, 0.05, 9, 1, true), accLeaf, 'leaf-hat'); lf.position.y = 0.17; um.add(lf); const stm = mk(new THREE.CylinderGeometry(0.004, 0.004, 0.17, 4), stickM, 'leaf-stem'); stm.position.y = 0.085; um.add(stm); um.position.set(0, 0.06, 0.02); dHead.add(um); ACC.leaf = { g: um, k: 0 };
+    const eh = mkG('dino-explorer-hat'), khaki = std('#c8b07a'); const dome = mk(new THREE.SphereGeometry(0.075, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), khaki, 'explorer-dome'); dome.position.y = 0.02; eh.add(dome); eh.add(mk(new THREE.CylinderGeometry(0.12, 0.12, 0.008, 18), khaki, 'explorer-brim')); const band = mk(new THREE.CylinderGeometry(0.077, 0.077, 0.016, 18, 1, true), accRed, 'explorer-band'); band.position.y = 0.03; eh.add(band); eh.position.set(0, 0.085, 0.005); dHead.add(eh); ACC.explorer = { g: eh, k: 0 }; }
   await __y(); const FETCH = { st: 'none', m: null, v: new THREE.Vector3(), t: 0, hideAt: 0 }; await __y(); { const g = new THREE.Group(); g.name = 'fetch-stick'; g.add(mk(new THREE.CylinderGeometry(0.03, 0.036, 0.5, 6), stickM, 'stick')); const b = mk(new THREE.CylinderGeometry(0.012, 0.018, 0.16, 5), stickM, 'stick-twig'); b.position.set(0.04, 0.08, 0); b.rotation.z = -0.8; g.add(b); g.visible = false; scene.add(g); FETCH.m = g; }
   await __y(); dLegs && [-0.075, 0.075, -0.08, 0.08].forEach((x, i) => { const claw = mk(new THREE.ConeGeometry(0.01, 0.022, 5), dnHorn, 'dino-claw'); claw.position.set(x, 0.008, (i < 2 ? -1 : 1) * 0.09 - 0.03); claw.rotation.x = Math.PI / 2; dino.add(claw); });
   await __y(); const dinoHit = mk(new THREE.SphereGeometry(0.22, 10, 8), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false }), 'dino-hit'); await __y(); dinoHit.position.set(0, 0.18, -0.04); await __y(); dino.add(dinoHit);
@@ -1593,7 +1594,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     w.jungle = regW(JUNGLE, x, z); w.savanna = regW(SAVANNA, x, z); w.blossom = regW(BLOSSOM, x, z);
     let m = 0; for (const k in w) if (k !== 'forest') m = Math.max(m, w[k]);
     w.forest = sstep(0.5, 0.56, prog) * (1 - sstep(0.9, 0.95, prog)) * (1 - m);
-    w.forest = Math.max(w.forest, regW(TEA, x, z) * 0.7); let best = 'road', bv = 0.35; for (const k in w) if (w[k] > bv) { bv = w[k]; best = k; } REG.id = best; w.forest = Math.max(w.forest, w.jungle * 0.9); w.meadow = Math.max(w.meadow, w.savanna * 0.8, w.blossom * 0.55); w.river = Math.max(w.river, w.blossom * 0.3, w.jungle * 0.25); }
+    w.forest = Math.max(w.forest, regW(TEA, x, z) * 0.7); let best = 'road', bv = 0.35; for (const k in w) if (w[k] > bv) { bv = w[k]; best = k; } REG.id = best; for (const R of [JUNGLE, SAVANNA, BLOSSOM]) { const d = Math.hypot((x - R.x) / R.sx, (z - R.z) / R.sz); w[R.id] = Math.max(w[R.id], (1 - sstep(1.0, 1.3 + 150 / Math.min(R.sx, R.sz), d)) * 0.7); } w.forest = Math.max(w.forest, w.jungle * 0.9); w.meadow = Math.max(w.meadow, w.savanna * 0.8, w.blossom * 0.55); w.river = Math.max(w.river, w.blossom * 0.3, w.jungle * 0.25); }
 
   // ---- seasons: palette swaps over the instanced flora (random per visitor session)
   await __y(); let season = (opts.season || QS.get('season') || '').toLowerCase();
@@ -2013,10 +2014,10 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       if (best) fineJob = tileJob(best, FINE); } }
   await __y(); const polyAt = (S, u) => { const L1 = u * S.len; let i = 1; while (i < S.pts.length - 1 && S.cum[i] < L1) i++; const a = S.pts[i - 1], b = S.pts[i], f = clamp((L1 - S.cum[i - 1]) / (S.cum[i] - S.cum[i - 1]), 0, 1), dl = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [lerp(a[0], b[0], f), lerp(a[1], b[1], f), (b[0] - a[0]) / dl, (b[1] - a[1]) / dl]; };
   // Side roads: dirt ribbons into the new regions, each with a signpost at the junction
-  await __y(); { const rm = std('#ffffff', { vertexColors: true, side: THREE.DoubleSide }), RDC = [SC('#8a6a44'), SC('#7b5d3b'), SC('#94744a')], LBL = ['JUNGLE', 'SAVANNA', 'BLOSSOM VALLEY', 'FARMS', 'TEA ESTATE', 'RED CANYON'];
+  await __y(); { const rm = std('#ffffff', { vertexColors: true, side: THREE.DoubleSide }), RDC = [SC('#8a6a44'), SC('#7b5d3b'), SC('#94744a')], RDB = { jungle: [SC('#7a4630'), SC('#6c3c28'), SC('#84503a')], savanna: [SC('#c9a568'), SC('#bb965a'), SC('#d2b074')], blossom: [SC('#a8948c'), SC('#9a867e'), SC('#b4a29a')] }, LBL = ['JUNGLE', 'SAVANNA', 'BLOSSOM VALLEY', 'FARMS', 'TEA ESTATE', 'RED CANYON'];
     SROADS.forEach((S, si) => { const pos = [], cols = [], idx = [], sp = new THREE.CatmullRomCurve3(S.pts.map(p => new THREE.Vector3(p[0], 0, p[1])), false, 'centripetal').getSpacedPoints(Math.ceil(S.len / 3));
       for (let k = 0; k < sp.length; k++) { const p = sp[k], q = sp[Math.min(sp.length - 1, k + 1)], o = sp[Math.max(0, k - 1)], dx = q.x - o.x, dz = q.z - o.z, dl = Math.hypot(dx, dz) || 1, px = -dz / dl, pz = dx / dl, w = k < 3 ? 2.2 + k * 0.1 : 2.4;
-        for (const sd of [-1, 1]) { const x = p.x + px * w * sd, z = p.z + pz * w * sd; pos.push(x, H(x, z) + 0.12, z); const c = RDC[Math.floor(h2(k, sd + 5) * 3)]; cols.push(c.r, c.g, c.b); }
+        for (const sd of [-1, 1]) { const x = p.x + px * w * sd, z = p.z + pz * w * sd; pos.push(x, H(x, z) + 0.12, z); const c = (RDB[S.R.id] || RDC)[Math.floor(h2(k, sd + 5) * 3)]; cols.push(c.r, c.g, c.b); }
         if (k) idx.push(2 * k - 2, 2 * k - 1, 2 * k, 2 * k - 1, 2 * k + 1, 2 * k); }
       const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3)); g.setIndex(idx); g.computeVertexNormals();
       const road = mk(g, rm, 'side-road'); road.receiveShadow = !lp; scene.add(road);
@@ -2025,7 +2026,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       const post = mk(new THREE.CylinderGeometry(0.08, 0.09, 2.6, 8), darkWood, 'region-sign-post'); post.position.set(sx, sy + 1.3, sz); scene.add(post);
       [[LBL[si] + ' →', 0], ['← ' + LBL[si], Math.PI]].forEach(([tx, r]) => { const b = mk(new THREE.PlaneGeometry(2.3, 0.58), face(tx), 'region-sign'); b.position.set(sx, sy + 2.3, sz); b.rotation.y = yaw + r; b.translateZ(0.03); scene.add(b); }); addSolid(sx, sz, 0.3); }); }
   // Biome identity: one tall landmark per side-road biome (with a night lamp you can steer by), a few local props, and road edges that change before the biome does
-  await __y(); const LMKM = new THREE.MeshBasicMaterial({ color: '#ffd27a', transparent: true, opacity: 0, fog: false }), LMKG = [];
+  await __y(); const SMOKE = [], LMKM = new THREE.MeshBasicMaterial({ color: '#ffd27a', transparent: true, opacity: 0, fog: false }), LMKG = [];
   { const spotNear = (R, ox, oz, clr) => { for (let t = 0; t < 60; t++) { const a = t * 2.4, r = t * 2.2, x = R.x + ox + Math.cos(a) * r, z = R.z + oz + Math.sin(a) * r; if (regW(R, x, z) > 0.7 && sroadD(x, z) > clr && waterAt(x, z) === null && !collideAt(x, z, clr * 0.5)) return [x, z]; } return [R.x + ox, R.z + oz]; };
     const grp = (x, z, name) => { const g = new THREE.Group(); g.name = name; g.position.set(x, H(x, z) - 0.3, z); scene.add(g); return g; };
     const part = (g, geo, mat, x, y, z, ry = 0, n = 'biome-part') => { const m = mk(geo, mat, n); m.position.set(x, y, z); m.rotation.y = ry; m.castShadow = !lp; g.add(m); return m; };
@@ -2051,7 +2052,8 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       const canvas = std('#e8dcc0'), flap = std('#b89a6a');
       ring(SAVANNA, x, z, 3, 26, 46, 6).forEach(([tx, tz]) => { const t = grp(tx, tz, 'safari-tent'); t.rotation.y = rnd() * 6.283;
         const body = part(t, new THREE.CylinderGeometry(0.01, 2.6, 2.6, 4, 1).translate(0, 1.3, 0), canvas, 0, 0, 0, Math.PI / 4); body.scale.z = 1.6; part(t, new THREE.BoxGeometry(0.9, 1.4, 0.05), flap, 0, 0.7, 2.05);
-        addSolid(tx, tz, 2.4); }); }
+        addSolid(tx, tz, 2.4); });
+      ring(SAVANNA, x, z, 1, 30, 55, 9).forEach(([lx, lz]) => { const l = grp(lx, lz, 'safari-lodge'); l.rotation.y = rnd() * 6.283; part(l, new THREE.BoxGeometry(9, 2.6, 4.5), std('#b88a5a'), 0, 1.3, 0); const rf = part(l, new THREE.CylinderGeometry(0.01, 6.2, 1.8, 4, 1).translate(0, 0.9, 0), std('#c8a860'), 0, 2.6, 0, Math.PI / 4); rf.scale.set(1.15, 1, 0.6); part(l, new THREE.BoxGeometry(9.6, 0.2, 2), std('#7a5a3e'), 0, 0.15, 3); addSolid(lx, lz, 5); }); }
     // Blossom valley: a five-tier pagoda on its own rise, and stone lanterns around it
     { const [x, z] = spotNear(BLOSSOM, 30, -20, 14), g = grp(x, z, 'blossom-pagoda'), wall = std('#efe2cc'), roof = std('#7a2e2e'), trim = std('#c0413a');
       part(g, new THREE.BoxGeometry(10, 1.2, 10), std('#8a8078'), 0, 0.6, 0);
@@ -2061,6 +2063,24 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       ring(BLOSSOM, x, z, 6, 12, 26, 3).forEach(([lx, lz]) => { const l = grp(lx, lz, 'stone-lantern');
         part(l, new THREE.CylinderGeometry(0.45, 0.55, 0.4, 6).translate(0, 0.2, 0), stone, 0, 0, 0); part(l, new THREE.CylinderGeometry(0.16, 0.2, 1.1, 6).translate(0, 0.55, 0), stone, 0, 0.4, 0);
         part(l, new THREE.BoxGeometry(0.6, 0.5, 0.6), LMKM, 0, 1.75, 0); part(l, new THREE.ConeGeometry(0.62, 0.45, 4).translate(0, 0.22, 0), stone, 0, 2, 0, Math.PI / 4); addSolid(lx, lz, 0.6); }); }
+    // Snow peak: a summit beacon (lamp + cairn) and a mountain cabin with chimney smoke lower down
+    { const hy = (x, z) => H(x, z); let top = [PEAK.x, PEAK.z], ty = -1e9; for (let t = 0; t < 120; t++) { const a = t * 2.4, r = t * 0.6, x = PEAK.x + Math.cos(a) * r, z = PEAK.z + Math.sin(a) * r, y = hy(x, z); if (y > ty) { ty = y; top = [x, z]; } }
+      const g = grp(top[0], top[1], 'snow-summit-beacon'), rock = std('#6e6a66');
+      for (let k = 0; k < 4; k++) part(g, new THREE.DodecahedronGeometry(1.1 - k * 0.22, 0), rock, 0, 0.6 + k * 0.85, 0, k);
+      part(g, new THREE.CylinderGeometry(0.12, 0.15, 7, 6).translate(0, 3.5, 0), std('#4a3a2e'), 0, 1, 0); part(g, new THREE.BoxGeometry(0.9, 0.9, 0.9), LMKM, 0, 8.4, 0); const sp = glowSprite('#ffc870', 9, 0); sp.position.set(0, 8.4, 0); g.add(sp); LMKG.push(sp); addSolid(top[0], top[1], 1.4);
+      let cab = null; for (let t = 0; t < 200 && !cab; t++) { const a = rnd() * 6.283, r = 0.5 + rnd() * 0.2, x = PEAK.x + Math.cos(a) * r * (Math.cos(a) < 0 ? PEAK.rW : PEAK.rE), z = PEAK.z + Math.sin(a) * r * (Math.sin(a) < 0 ? PEAK.rS : PEAK.rN), y = hy(x, z); if (!okSpot(x, z, 8) || collideAt(x, z, 4) || waterAt(x, z) !== null) continue; if (Math.abs(hy(x + 4, z) - y) + Math.abs(hy(x, z + 4) - y) > 2.6) continue; cab = [x, z]; }
+      if (cab) { const c = grp(cab[0], cab[1], 'snow-cabin'), log = std('#5a4030'); c.rotation.y = rnd() * 6.283; part(c, new THREE.BoxGeometry(5, 3, 4), log, 0, 1.5, 0); const rf = part(c, new THREE.CylinderGeometry(0.01, 3.6, 2.2, 4, 1).translate(0, 1.1, 0), std('#eef3fb'), 0, 3, 0, Math.PI / 4); rf.scale.z = 0.85; part(c, new THREE.BoxGeometry(0.7, 2.2, 0.7), std('#7a706a'), 1.4, 4, 0.6); part(c, new THREE.BoxGeometry(0.7, 0.6, 0.06), LMKM, 0, 1.6, 2.02); addSolid(cab[0], cab[1], 3.2);
+        const sm = new THREE.SpriteMaterial({ map: GT, color: '#d8dce4', transparent: true, opacity: 0.35, depthWrite: false }); for (let i = 0; i < 5; i++) { const s0 = new THREE.Sprite(sm); s0.userData.ph = i / 5; s0.position.set(1.4, 5.3, 0.6); c.add(s0); SMOKE.push(s0); } } }
+    // Coast: three beach huts on stilts above the sand
+    { const hut = std('#d9c7a2'), roofM = std('#5f8aa8'), post = std('#7a5a3e'); let n = 0;
+      for (let t = 0; t < 120 && n < 3; t++) { const z = lerp(COAST.zHi - 60, COAST.zLo + 60, rnd()), x = coastX(z) + 14 + rnd() * 10; if (Math.abs(z - PIER.z) < 25 || Math.hypot(x - LH.x, z - LH.z) < 30 || H(x, z) < SEA_Y + 0.8 || roadDist(x, z) < 8 || collideAt(x, z, 3)) continue;
+        const h = grp(x, z, 'beach-hut'); h.rotation.y = -Math.PI / 2 + (rnd() - 0.5) * 0.3; [[-1.3, -1], [1.3, -1], [-1.3, 1], [1.3, 1]].forEach(([a, b]) => part(h, new THREE.CylinderGeometry(0.1, 0.12, 1.4, 5).translate(0, 0.7, 0), post, a, 0, b));
+        part(h, new THREE.BoxGeometry(3, 2.2, 2.4), hut, 0, 2.5, 0); const rf = part(h, new THREE.CylinderGeometry(0.01, 2.5, 1.3, 4, 1).translate(0, 0.65, 0), roofM, 0, 3.6, 0, Math.PI / 4); rf.scale.z = 0.85; addSolid(x, z, 2); n++; } }
+    // Jungle: a rope bridge across the waterfall pool
+    { const g = new THREE.Group(); g.name = 'rope-bridge'; g.position.set(JPOOL.x, JPOOL.y + 4.2, JPOOL.z); scene.add(g); const L = JPOOL.r * 2 + 6, pl = std('#7a5a3e'), rope = std('#c8b48a');
+      for (let i = 0; i < 18; i++) { const u = i / 17, sag = Math.sin(u * Math.PI) * 1.1; part(g, new THREE.BoxGeometry(1.6, 0.08, 0.5), pl, 0, -sag, -L / 2 + u * L); }
+      [-0.8, 0.8].forEach(sx => { for (let i = 0; i < 12; i++) { const u0 = i / 12, u1 = (i + 1) / 12, y0 = 1 - Math.sin(u0 * Math.PI) * 1.1, y1 = 1 - Math.sin(u1 * Math.PI) * 1.1, z0 = -L / 2 + u0 * L, z1 = -L / 2 + u1 * L, d = Math.hypot(z1 - z0, y1 - y0), r = part(g, new THREE.CylinderGeometry(0.03, 0.03, d, 4), rope, sx, (y0 + y1) / 2, (z0 + z1) / 2); r.rotation.x = Math.PI / 2 - Math.atan2(y1 - y0, z1 - z0); }
+        [-L / 2, L / 2].forEach(pz => part(g, new THREE.CylinderGeometry(0.12, 0.14, 4, 5), pl, sx, -0.6, pz)); }); }
     // Road edges: each side road gets its own edge markers from the junction in, so the road says where you are going
     const EDGE = [{ geo: new THREE.CylinderGeometry(0.07, 0.08, 1.7, 5).translate(0, 0.85, 0), cols: ['#7a9a3a', '#8aa848', '#6a8a30'], n: 'edge-bamboo' }, { geo: new THREE.DodecahedronGeometry(0.38, 0).translate(0, 0.25, 0), cols: ['#e8e0d0', '#d8ccb4', '#c4b498'], n: 'edge-stones' }, { geo: new THREE.CylinderGeometry(0.09, 0.09, 0.9, 6).translate(0, 0.45, 0), cols: ['#c0413a', '#b0352f', '#c84a40'], n: 'edge-posts' }];
     SROADS.forEach((S, si) => { const E = EDGE[[JUNGLE, SAVANNA, BLOSSOM].indexOf(S.R)]; if (!E) return; const N = Math.floor(S.len / 9) * 2, m = inst(E.geo, std('#ffffff'), N, E.n); let k = 0;
@@ -3334,7 +3354,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     if (finGlow < 0.2) DB.glowSaid = false;
     DB.closedEyes = false;
     // accessories by region / weather
-    { const r = REG.id, want = { scarf: r === 'snow' || WX.snow > 0.3, crown: r === 'blossom' || r === 'meadow', shades: night < 0.5 && WX.oc < 0.5 && (r === 'savanna' || r === 'coast' || r === 'canyon'), leaf: WX.rain > 0.3 || r === 'jungle' }; if (want.leaf) want.crown = false;
+    { const r = REG.id, want = { scarf: r === 'snow' || WX.snow > 0.3, crown: r === 'blossom' || r === 'meadow', shades: night < 0.5 && WX.oc < 0.5 && (r === 'savanna' || r === 'coast' || r === 'canyon'), leaf: WX.rain > 0.3 || r === 'jungle' }; if (want.leaf) want.crown = false; want.explorer = HAT.on && !want.leaf && !want.crown;
       for (const k in ACC) { const a = ACC[k], w = want[k] ? 1 : 0; if (w && !a.on) { a.on = true; if (a.k < 0.5 && cd('acc-' + k, 240)) say(PL(DL['acc_' + k])); } else if (!w) a.on = false; a.k += (w - a.k) * Math.min(1, dt * 5); a.g.scale.setScalar(a.k < 0.01 ? 0.001 : a.k * (1 + Math.sin(a.k * Math.PI) * 0.25)); a.g.visible = a.k > 0.01; }
       if (ACC.scarf.g.visible) ACC.scarf.g.userData.tail.rotation.z = 0.25 + Math.sin(T * 6) * 0.15 * (0.4 + Math.min(1, curSpeed / 10)); }
     // music: head bobs on hits, tail and body sway with the level
@@ -3437,7 +3457,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     return { lights, lm, ring, ringM, cars, plane, blink, PL, balloon, BL };
   })();
   function saTick(dt, T, bp, night) { const cp = camera.position;
-    SA.lm.opacity = sstep(0.3, 0.75, night) * 0.95; SA.lights.visible = SA.lm.opacity > 0.01; LMKM.opacity = sstep(0.35, 0.7, night); for (const sp of LMKG) sp.material.opacity = LMKM.opacity * 0.85;
+    SA.lm.opacity = sstep(0.3, 0.75, night) * 0.95; SA.lights.visible = SA.lm.opacity > 0.01; LMKM.opacity = sstep(0.35, 0.7, night); for (const sp of LMKG) sp.material.opacity = LMKM.opacity * 0.85; for (const s0 of SMOKE) { const u = (T * 0.12 + s0.userData.ph) % 1; s0.position.y = 5.3 + u * 7; s0.position.x = 1.4 + u * 2.2; const sc = 0.8 + u * 3; s0.scale.set(sc, sc, sc); s0.material.opacity = 0.35; }
     SA.ring.position.set(cp.x, Math.min(cp.y, 40) - 10, cp.z); SA.ringM.color.copy(scene.fog.color).multiplyScalar(lerp(0.86, 0.7, night)); SA.ring.visible = FOGK.on;
     for (const c of SA.cars) { if (!free || !FOGK.on) { c.g.visible = false; c.on = false; continue; }
       if (!c.on || Math.abs(c.z - bp.z) > 280) { c.z = bp.z + (rnd() < 0.5 ? -1 : 1) * (180 + rnd() * 80); c.on = true; }
@@ -4096,6 +4116,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       const w = WX.snow > 0.2 ? 'snowfall' : WX.stormAmt > 0.3 ? 'storm' : WX.rain > 0.25 ? 'rain' : WX.drizzle > 0.25 ? 'drizzle' : WX.dust > 0.25 ? 'dust' : WX.mist > 0.35 ? 'mist' : '';
       return { place: REGN[REG.id] || '', when, weather: w, night: curNight, kmh: Math.round(curSpeed * 6) }; },
     snapshot() { renderer.setRenderTarget(null); renderer.render(postScene, postCam); return canvas.toDataURL('image/jpeg', 0.92); },
+    setExplorerHat(on) { HAT.on = !!on; },
     getRegions() { return [...(DB.regAll || [])]; },
     getMapInfo() { const P = (x, z) => [Math.round(x), Math.round(z)], road = [], coast = [], river = []; for (let z = Z0 + 140; z >= ZEND - 6; z -= 20) road.push(P(roadX(z), z)); for (let z = COAST.zHi; z >= COAST.zLo; z -= 25) coast.push(P(coastX(z), z)); for (let z = RIV.zHi; z >= RIV.zLo; z -= 20) river.push(P(riverX(z), z));
       return { road, coast, river, lake: { x: LAKE.x, z: LAKE.z, r: LAKE.r }, desert: { x: DESERT.x, z: DESERT.z, r: DESERT.r }, meadow: { x: MEADOW.x, z: MEADOW.z, r: MEADOW.r }, fire: { x: FIRE.x, z: FIRE.z }, secrets: SECRET_POS, regions: NREG.map(R => ({ id: R.id, x: R.x, z: R.z, sx: R.sx, sz: R.sz })), sroads: SROADS.map(S => S.pts.map(p => P(p[0], p[1]))), loop: LOOP.pts.map(p => P(p[0], p[1])), trail: TRAIL.pts.map(p => P(p[0], p[1])), peak: { x: PEAK.x, z: PEAK.z, r: PEAK.rE }, lanterns: LANTS.map(L => ({ x: L.x, z: L.z, lit: L.lit })), bounds: { x0: WB.x0, x1: WB.x1, z0: WB.z0, z1: ZEND - 230 }, stops: Array.from({ length: NSTOP + 1 }, (_, i) => { const z = zAt(i / NSTOP); return P(roadX(z), z); }) }; },
