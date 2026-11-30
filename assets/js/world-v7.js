@@ -2081,7 +2081,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     { const g = new THREE.Group(); g.name = 'rope-bridge'; g.position.set(JPOOL.x, JPOOL.y + 4.2, JPOOL.z); scene.add(g); const L = JPOOL.r * 2 + 6, pl = std('#7a5a3e'), rope = std('#c8b48a');
       for (let i = 0; i < 18; i++) { const u = i / 17, sag = Math.sin(u * Math.PI) * 1.1; part(g, new THREE.BoxGeometry(1.6, 0.08, 0.5), pl, 0, -sag, -L / 2 + u * L); }
       [-0.8, 0.8].forEach(sx => { for (let i = 0; i < 12; i++) { const u0 = i / 12, u1 = (i + 1) / 12, y0 = 1 - Math.sin(u0 * Math.PI) * 1.1, y1 = 1 - Math.sin(u1 * Math.PI) * 1.1, z0 = -L / 2 + u0 * L, z1 = -L / 2 + u1 * L, d = Math.hypot(z1 - z0, y1 - y0), r = part(g, new THREE.CylinderGeometry(0.03, 0.03, d, 4), rope, sx, (y0 + y1) / 2, (z0 + z1) / 2); r.rotation.x = Math.PI / 2 - Math.atan2(y1 - y0, z1 - z0); }
-        [-L / 2, L / 2].forEach(pz => part(g, new THREE.CylinderGeometry(0.12, 0.14, 4, 5), pl, sx, -0.6, pz)); }); }
+        [-L / 2, L / 2].forEach(pz => { const lo = hFast(JPOOL.x + sx, JPOOL.z + pz) - g.position.y - 0.3, hi = 1.4; part(g, new THREE.CylinderGeometry(0.12, 0.14, hi - lo, 5), pl, sx, (hi + lo) / 2, pz); }); }); } // end posts reach the ground (they used to stop 2 m above it)
     // Road edges: each side road gets its own edge markers from the junction in, so the road says where you are going
     const EDGE = [{ geo: new THREE.CylinderGeometry(0.07, 0.08, 1.7, 5).translate(0, 0.85, 0), cols: ['#7a9a3a', '#8aa848', '#6a8a30'], n: 'edge-bamboo' }, { geo: new THREE.DodecahedronGeometry(0.38, 0).translate(0, 0.25, 0), cols: ['#e8e0d0', '#d8ccb4', '#c4b498'], n: 'edge-stones' }, { geo: new THREE.CylinderGeometry(0.09, 0.09, 0.9, 6).translate(0, 0.45, 0), cols: ['#c0413a', '#b0352f', '#c84a40'], n: 'edge-posts' }];
     SROADS.forEach((S, si) => { const E = EDGE[[JUNGLE, SAVANNA, BLOSSOM].indexOf(S.R)]; if (!E) return; const N = Math.floor(S.len / 9) * 2, m = inst(E.geo, std('#ffffff'), N, E.n); let k = 0;
@@ -2125,6 +2125,11 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   await __y(); const grassPatch = (R, name, N, amp, GC, spread, hMin, hVar) => { const gm = std('#ffffff'); windify(gm, amp, 1); const gg = inst(new THREE.ConeGeometry(0.042, 1, 3).translate(0, 0.5, 0), gm, N, name); let k = 0;
     for (let i = 0; i < N && k < N; i++) { const q = inReg(R, 1, 3); if (!q) continue; const [cx, cz] = q; for (let j = 0; j < 8 && k < N; j++) { const x = cx + (rnd() - 0.5) * spread, z = cz + (rnd() - 0.5) * spread; putI(gg, k++, x, hFast(x, z) - 0.03, z, 0, 1, hMin + rnd() * hVar, 1, pick(GC), (rnd() - 0.5) * 0.45, (rnd() - 0.5) * 0.45); } }
     gg.count = k; scene.add(gg); };
+  // A fern is a few arched fronds that start at one point on the ground and fan outwards (the old inverted cone had its wide end in the air, so it looked like it floated)
+  function fernGeo() { const P = [], F = 5, SEG = 2; for (let f = 0; f < F; f++) { const a = f / F * Math.PI * 2, ca = Math.cos(a), sa = Math.sin(a), px = -sa, pz = ca; let prev = null;
+      for (let k = 0; k <= SEG; k++) { const t = k / SEG, r = 0.5 * t, y = 1.6 * t - 1.1 * t * t, w = 0.1 * (1 - t) + 0.01, L = [ca * r + px * w, y, sa * r + pz * w], Rr = [ca * r - px * w, y, sa * r - pz * w];
+        if (prev) P.push(...prev.L, ...prev.R, ...L, ...prev.R, ...Rr, ...L); prev = { L, R: Rr }; } }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.computeVertexNormals(); return g; }
   await __y(); deferred.push(() => { const n = lp ? 0.5 : 1, R = JUNGLE, JC = ['#2f5e2a', '#3a6e30', '#2a5226', '#467a34', '#355f2c'];
     { const NT = Math.round(320 * n), tr = inst(new THREE.CylinderGeometry(0.3, 0.55, 1, 7).translate(0, 0.5, 0), std('#5a4232'), NT, 'jungle-trunks'), cm = std('#ffffff'); windify(cm, 0.16);
       const cr = inst(new THREE.IcosahedronGeometry(1, 1), cm, NT * 3, 'jungle-crowns'), vm = inst(new THREE.CylinderGeometry(0.02, 0.012, 1, 3).translate(0, -0.5, 0), std('#4a6a2a'), NT * 3, 'jungle-vines'); let k = 0, c = 0, v = 0;
@@ -2140,7 +2145,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
         for (let j = 0; j < 6; j++) putY(lv, q2++, x, y, z, j / 6 * 6.28 + rnd() * 0.4, 0.5 + rnd() * 0.5, s, s * (0.8 + rnd() * 0.4), s, col); }
       lv.count = q2; scene.add(lv); }
     { const NF = Math.round(900 * n), fm = std('#ffffff', { side: THREE.DoubleSide }); windify(fm, 0.3);
-      const fr = inst(new THREE.ConeGeometry(0.5, 1, 5, 1, true).rotateX(Math.PI).translate(0, 0.5, 0), fm, NF, 'jungle-ferns'), FC = ['#3a6e2c', '#467a30', '#2f5e26']; let k = 0;
+      const fr = inst(fernGeo(), fm, NF, 'jungle-ferns'), FC = ['#3a6e2c', '#467a30', '#2f5e26']; let k = 0;
       for (let i = 0; i < NF * 2 && k < NF; i++) { const q = inReg(R, 1, 3); if (!q) continue; const [x, z] = q, s = 0.6 + rnd() * 0.8; putI(fr, k++, x, hFast(x, z) - 0.05, z, rnd() * 6, s * 1.4, s * 0.7, s * 1.4, pick(FC)); } fr.count = k; scene.add(fr); }
     grassPatch(R, 'jungle-grass', Math.round(3600 * n), 0.5, ['#4f8a34', '#5a9a3a', '#447a2e', '#62a040'], 1.2, 0.5, 0.8);
     { const NM = Math.round(260 * n), st = inst(new THREE.CylinderGeometry(0.03, 0.045, 1, 6).translate(0, 0.5, 0), std('#e8e0d0'), NM, 'jungle-shroom-stems'), cp = inst(new THREE.SphereGeometry(0.18, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), shroomMat, NM, 'jungle-shroom-caps'); let k = 0;
