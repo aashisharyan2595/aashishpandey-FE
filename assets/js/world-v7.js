@@ -3618,7 +3618,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
   await __y(); const CAM = [[0, 0, 0], [0.6, 1, 0], [0.6, 1, 0], [0.6, 1, 0], [0.6, 1, 0], [0.15, 0, 1.8], [0.6, 1, 0], [0.6, 1, 0], [1.25, 1, 1.4], [0.5, 0.15, -0.5]];
   await __y(); const camPos = new THREE.Vector3(), camLook = new THREE.Vector3(), tmp = new THREE.Vector3(), tmp2 = new THREE.Vector3();
   await __y(); let lastArrive = -1, fireBoost = 0, starT = -1, camRoll = 0, slip = 0, jumpHeld = false, lastGY = null, vyPrev = 0, boostAmt = 0, wheelie = 0, surf = 0, freePitch = 0, jBuf = 0, coyote = 0, jHoldT = 0;
-  let thrS = 0, handK = 0, steerIn = 0, leanV = 0, lonAcc = 0, fsPrev = 0, rollS = 0, csN = 0, punch = 0, boostHold = 0, boostWas = false, punchCd = 0, punchFx = false;
+  let thrS = 0, crashT = 0, handK = 0, steerIn = 0, leanV = 0, lonAcc = 0, fsPrev = 0, rollS = 0, csN = 0, punch = 0, boostHold = 0, boostWas = false, punchCd = 0, punchFx = false;
   await __y(); let introArmed = !opts.holdIntro, introStart = null, prevZ = zAt(0), last = performance.now(), running = true, raf = 0, readySent = false, lean = 0;
   await __y(); const clock0 = performance.now();
 
@@ -3747,7 +3747,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       wheels.forEach(w => { w.rotation.x -= (prevZ - z) / 0.36; });
       fx = bp.x; fz = bp.z; fh = yaw; fs = 0;
     } else {
-      const thrRaw = clamp((keys.u || touch.u ? 1 : 0) - (keys.b || touch.b ? 1 : 0) + stickY, -1, 1); thrS += (thrRaw - thrS) * (1 - Math.exp(-dt * (thrRaw < thrS ? 22 : Math.abs(thrRaw) >= Math.abs(thrS) ? 14 : 10))); if (!thrRaw && Math.abs(thrS) < 0.04) thrS = 0; const thr = thrS, hand = !!(keys.hand || touch.hand), boost = (keys.boost || touch.boost) && thr > 0 ? 1 : (orbBoostT > 0 && thr > 0 ? 0.8 : 0); boostAmt += (boost - boostAmt) * (1 - Math.exp(-dt * 4));
+      crashT = Math.max(0, crashT - dt); const thrRaw = crashT > 0 ? 0 : clamp((keys.u || touch.u ? 1 : 0) - (keys.b || touch.b ? 1 : 0) + stickY, -1, 1); thrS += (thrRaw - thrS) * (1 - Math.exp(-dt * (thrRaw < thrS ? 22 : Math.abs(thrRaw) >= Math.abs(thrS) ? 14 : 10))); if (!thrRaw && Math.abs(thrS) < 0.04) thrS = 0; const thr = thrS, hand = !!(keys.hand || touch.hand), boost = (keys.boost || touch.boost) && thr > 0 ? 1 : (orbBoostT > 0 && thr > 0 ? 0.8 : 0); boostAmt += (boost - boostAmt) * (1 - Math.exp(-dt * 4));
       { const bKey = !!(keys.boost || touch.boost) && thr > 0; boostHold = bKey ? boostHold + dt : Math.max(0, boostHold - dt * 2); punchCd -= dt;
         if (bKey && !boostWas && punchCd <= 0 && grounded) { punch = 1; punchCd = 1.3; fs += 1.2; shake = Math.max(shake, 0.25); punchFx = true; }
         boostWas = bKey; punch *= Math.exp(-dt * 2.4); }
@@ -3781,7 +3781,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       if (edgeOk && !sea && !wall && !hit) { fx = nx; fz = nz; }
       else if (hit && edgeOk && !sea && !wall) { const pdx = nx - hit.x, pdz = nz - hit.z, pl = Math.hypot(pdx, pdz) || 1, n2x = pdx / pl, n2z = pdz / pl, mvx = nx - fx, mvz = nz - fz, ml = Math.hypot(mvx, mvz) || 1, vn = mvx * n2x + mvz * n2z, headOn = clamp(-vn / ml, 0, 1);
         const sx2 = fx + mvx - n2x * Math.min(0, vn), sz2 = fz + mvz - n2z * Math.min(0, vn); if (!collideAt(sx2, sz2, 0.25, airY + 0.1)) { fx = sx2; fz = sz2; }
-        const imp = Math.abs(fs) * headOn; if (grounded && headOn > 0.85 && Math.abs(fs) > 9) { fs *= -0.22; opts.onBrake && opts.onBrake(); spawnDust(8, fx + fwx * 0.8, fz + fwz * 0.8, 1); } else fs *= 1 - headOn * (grounded ? 0.5 : 0.25) * Math.min(1, dt * 30); shake = Math.max(shake, Math.min(0.8, imp / 18)); }
+        const imp = Math.abs(fs) * headOn; if (grounded && headOn < 0.85) { const tx = -n2z, tz = n2x, tg = (tx * fwx + tz * fwz) >= 0 ? 1 : -1, hT = Math.atan2(tx * tg * -1, tz * tg * -1); let dh = hT - fh; dh = Math.atan2(Math.sin(dh), Math.cos(dh)); fh += dh * Math.min(1, dt * 5) * (1 - headOn) * 0.6; } if (grounded && headOn > 0.85 && Math.abs(fs) > 9) { crashT = 0.3; fs *= -0.22; opts.onBrake && opts.onBrake(); spawnDust(8, fx + fwx * 0.8, fz + fwz * 0.8, 1); } else fs *= 1 - headOn * (grounded ? 0.5 : 0.25) * Math.min(1, dt * 30); shake = Math.max(shake, Math.min(0.8, imp / 18)); }
       else { const imp = Math.abs(fs); fs *= -0.35; slip *= -0.3; shake = Math.min(1, 0.3 + imp / 16); opts.onBrake && opts.onBrake(); if (imp > 6) spawnDust(10, fx + fwx * 0.8, fz + fwz * 0.8, 1); }
       z = fz; const gy0 = groundY(fx, fz); if (lastGY === null) { lastGY = gy0; airY = gy0; }
       const jumpDown = keys.jump || touch.jump; if (!jumpDown) jumpHeld = false; if (jumpDown && !jumpHeld) jBuf = 0.15; else jBuf = Math.max(0, jBuf - dt); coyote = grounded ? 0.12 : Math.max(0, coyote - dt);
@@ -3791,7 +3791,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
         if ((Math.abs(fs) > 7 && gyS < pred - 0.07 && vyPrev > -1) || gyS < lastGY - 0.35) { grounded = false; airVel = vyPrev; airY = lastGY + vyPrev * dt; }
         else { airY = gyS; vyPrev = clamp(gv, -30, 30); } }
       if (!grounded) { const hold = jumpDown && jHoldT > 0 && airVel > 0; jHoldT -= dt; airVel -= (hold ? 12 : airVel < 0 ? 26 : 22) * dt; airY += airVel * dt;
-        if (airY <= gyS) { const impact = -airVel; airY = gyS; grounded = true; vyPrev = 0; airVel = 0; shake = Math.max(shake, clamp(impact / 12, 0.25, 1)); susVel -= clamp(impact * 0.3, 0, 5); PH.landK = Math.max(PH.landK, clamp(impact / 14, 0, 1)); if (impact > 9) fs *= 0.92; spawnDust(Math.round(clamp(impact * 1.5, 6, 26)), fx, fz, surf); opts.onBrake && impact > 10 && opts.onBrake(); } }
+        if (airY <= gyS) { const impact = -airVel; airY = gyS; grounded = true; vyPrev = 0; airVel = 0; shake = Math.max(shake, clamp(impact / 12, 0.25, 1)); susVel -= clamp(impact * 0.3, 0, 5); PH.landK = Math.max(PH.landK, clamp(impact / 14, 0, 1)); if (impact > 6) { const kUp = clamp((groundY(fx + fwx * 1.2, fz + fwz * 1.2) - groundY(fx - fwx * 1.2, fz - fwz * 1.2)) / 2.4, -0.8, 0.8); fs *= 1 - clamp(impact / 14, 0, 1) * (0.1 + 0.1 * kUp); } spawnDust(Math.round(clamp(impact * 1.5, 6, 26)), fx, fz, surf); opts.onBrake && impact > 10 && opts.onBrake(); } }
       lastGY = gyS; airY = Math.max(airY, gyS);
       bp = tmp.set(fx, airY, fz); yaw = fh;
       const ga = groundY(fx - Math.sin(fh) * 0.8, fz - Math.cos(fh) * 0.8), gb = groundY(fx + Math.sin(fh) * 0.8, fz + Math.cos(fh) * 0.8);
@@ -3799,7 +3799,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       const pT = grounded ? Math.atan2(ga - gb, 1.6) + wheelie + lonAcc * 0.003 : clamp(Math.atan2(airVel, Math.max(4, Math.abs(fs))) * 0.6, -0.5, 0.45); freePitch += (pT - freePitch) * (1 - Math.exp(-dt * (grounded ? 14 : 4))); if (!isFinite(freePitch)) freePitch = 0; pitch = freePitch;
       { const lT = clamp(Math.atan(-yawRate * fs / 9.81) * 0.68 + slip * 0.05, -0.6, 0.6); leanV += ((lT - lean) * 70 - leanV * 11) * dt; lean += leanV * dt; rollS += ((grounded ? Math.atan(clamp(csN, -1, 1)) * 0.35 : 0) - rollS) * (1 - Math.exp(-dt * 6)); }
       if (grounded && (surf > 0 && Math.abs(fs) > 5 || Math.abs(slip) > 1.6) && Math.random() < dt * (Math.abs(fs) * 1.6 + Math.abs(slip) * 10)) spawnDust(1, fx - fwx * 0.75, fz - fwz * 0.75, Math.abs(slip) > 1.6 && surf === 0 ? 3 : surf);
-      { const hardBrake = thr < -0.5 && fs > 8, slide = Math.abs(slip) > 1.4 || handK > 0.5 || hardBrake; if (slide && grounded && !onIce && !reduceMotion && surf < 2) { const sx = fx - fwx * 0.75, sz = fz - fwz * 0.75; skidAcc += Math.hypot(sx - skidLX, sz - skidLZ); if (skidAcc > 0.55) { skidAcc = 0; skidAdd(sx, sz, Math.atan2(-(fwx * fs + rtx * slip), -(fwz * fs + rtz * slip))); } } skidLX = fx - fwx * 0.75; skidLZ = fz - fwz * 0.75; }
+      { const hardBrake = thr < -0.5 && fs > 8, slide = Math.abs(slip) > 1.4 || handK > 0.5 || hardBrake; if (slide && grounded && !onIce && !reduceMotion && surf < 2) { const sx = fx - fwx * 0.75, sz = fz - fwz * 0.75; skidAcc += Math.hypot(sx - skidLX, sz - skidLZ); if (skidAcc > 0.55) { const sy = Math.atan2(-(fwx * fs + rtx * slip), -(fwz * fs + rtz * slip)), n = Math.min(4, Math.floor(skidAcc / 0.55)); for (let q = 1; q <= n; q++) skidAdd(skidLX + (sx - skidLX) * q / n, skidLZ + (sz - skidLZ) * q / n, sy); skidAcc = 0; } } skidLX = fx - fwx * 0.75; skidLZ = fz - fwz * 0.75; }
       { const wS = waterAt(fx, fz), wet = wS !== null && airY <= wS + 0.08, as = Math.abs(fs);
         if (wet) { const depth = clamp(wS - (hFast || H)(fx, fz), 0, 2.5); fs *= Math.exp(-dt * (0.5 + depth * 0.8));
           if (!wasGrounded && grounded) { const pw = clamp(0.9 + (-vyPrev) * 0.05 + as * 0.03, 0.9, 2); spawnSpray(34, fx, wS, fz, pw); addRipple(fx, fz); addRipple(fx + fwx * 1.5, fz + fwz * 1.5); shake = Math.max(shake, 0.35); opts.onSplash && opts.onSplash(pw); }
