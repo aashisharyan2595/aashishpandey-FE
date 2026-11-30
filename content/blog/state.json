@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.npr.org/2026/11/20/nx-s1-6043838/business-opportunity-or-security-threat-nvidia-case-raises-questions-about-china": 1795167852280,
-    "https://www.foxnews.com/tech/former-secret-service-investigator-sounds-alarm-ai-scams-americans-grow-increasingly-anxious": 1795167852280,
-    "https://globalcommercegraph.com/writing/the-ninety-eight-percent-slot-machine": 1795167852280,
     "https://www.foxnews.com/tech/ai-newsletter-platforms-generated-terror-plans-feds-find": 1795193038446,
     "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/": 1795193038446,
     "https://alpo.ge/remark.pdf": 1795193038446,
@@ -596,7 +593,14 @@
     "https://bannedfromgoogle.com/": 1796017480236,
     "https://twitter.com/AndrewCurran_/status/2127127873802911864": 1796017480236,
     "https://ailately.com/articles/chip-smuggling-route-to-china": 1796017480236,
-    "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/": 1796017480236
+    "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/": 1796017480236,
+    "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/": 1796031858735,
+    "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html": 1796031858735,
+    "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/": 1796031858735,
+    "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/": 1796031858735,
+    "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html": 1796031858735,
+    "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": 1796031858735,
+    "https://radar.cloudflare.com/post-quantum": 1796031858735
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",

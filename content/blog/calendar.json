@@ -2401,7 +2401,8 @@
       "topic": "security",
       "score": 7,
       "urls": [
-        "https://easydns.com/blog/2026/11/27/easydns-data-breach/"
+        "https://easydns.com/blog/2026/11/27/easydns-data-breach/",
+        "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
       ],
       "angle": "Company notice of 27 Nov; what was exposed, what domain owners should change. Needs independent outlets before WRITE.",
       "added": "2026-11-30"
@@ -2477,6 +2478,42 @@
         "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network"
       ],
       "angle": "Merge with china-banned-nvidia-chips and nvidia-chip-tracking; confirm the $974M figure with mainstream outlets before WRITE.",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "godfather-tech-android-182-banks",
+      "title": "Android malware Godfather Tech targets 182 banks and uses AI to pick rich victims: how to protect your banking app",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+      ],
+      "angle": "What the malware does, which bank apps it imitates, plain steps for Android users in India (sideloading, accessibility permission, official stores).",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "dwp-cyberattack-nov-2026",
+      "title": "UK Department for Work and Pensions takes systems offline after cyberattack: what is known",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
+      ],
+      "angle": "Single outlet so far; needs a second independent report and the official statement before writing. Confirmed vs not (data theft not confirmed).",
+      "added": "2026-11-30"
+    },
+    {
+      "key": "erlang-otp-tls-flaw",
+      "title": "Critical Erlang/OTP TLS flaw lets attackers impersonate servers: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+      ],
+      "angle": "Trade-only topic; official advisory plus trade outlets. Who is affected (Erlang/Elixir teams), fixed versions.",
       "added": "2026-11-30"
     }
   ],
