@@ -229,17 +229,16 @@
       "key": "gta6-xbox-build-leak"
     },
     "2026-12-02": {
-      "title": "Genie 4 review: Google DeepMind world model, pros and cons",
-      "kind": "review",
-      "angle": "What Genie 4 / Project Genie does now that it is available, who can use it, limits, price",
-      "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
-      ],
-      "score": 7,
-      "status": "planned",
-      "slug": "",
+      "title": "Can your bank freeze your account? RBI's new rules",
+      "kind": "news",
+      "angle": "RBI debit hold SOP for money mule accounts (27 Nov)",
+      "urls": [],
+      "score": 9,
+      "topic": "finance",
+      "status": "written",
+      "slug": "rbi-debit-hold-rules-money-mule-accounts",
       "locked": false,
-      "key": "genie-4-review"
+      "key": "rbi-debit-hold-money-mule"
     },
     "2026-12-03": {
       "title": "VMware patches critical ESX and vCenter flaws, including a second 9.8 auth bypass after zero-day exploitation: what to patch",
@@ -2789,6 +2788,18 @@
       ],
       "angle": "New granular setting announced Monday; how to find it; confirm with Google post",
       "added": "2026-12-01"
+    },
+    {
+      "key": "genie-4-review",
+      "title": "Genie 4 review: Google DeepMind world model, pros and cons",
+      "kind": "review",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+      ],
+      "angle": "What Genie 4 / Project Genie does now that it is available, who can use it, limits, price",
+      "added": "2026-12-01"
     }
   ],
   "covered": [
@@ -2820,6 +2831,7 @@
     "qwen4-max",
     "openai-gpt-6-2",
     "gta6-xbox-build-leak",
-    "anthropic-lattice-crypto-attack"
+    "anthropic-lattice-crypto-attack",
+    "rbi-debit-hold-money-mule"
   ]
 }
