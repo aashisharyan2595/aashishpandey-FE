@@ -1404,10 +1404,11 @@
       "title": "Huang to testify in Senate; Megaspeed headed for US blacklist",
       "kind": "news",
       "topic": "tech",
-      "score": 7,
+      "score": 8,
       "urls": [
         "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-        "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions"
+        "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
+        "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
       ],
       "angle": "Follow-up to the Nvidia reinstatement post; wait for the hearing.",
       "added": "2026-11-24"
@@ -2799,6 +2800,78 @@
         "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
       ],
       "angle": "What Genie 4 / Project Genie does now that it is available, who can use it, limits, price",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "jera-power-hack",
+      "title": "Japan's largest power company JERA hacked: what is known",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+      ],
+      "angle": "",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "docker-sandboxes-agent-kit-key-theft",
+      "title": "Docker Sandboxes flaw lets malicious AI agent kit updates steal developers' API keys: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+      ],
+      "angle": "",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "uefi-secure-boot-ai-found-flaw",
+      "title": "AI-found 18-year-old UEFI flaw can bypass Secure Boot: who is affected",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+      ],
+      "angle": "",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "pro-iran-water-systems-attack-platform",
+      "title": "Pro-Iran group builds attack platform aimed at US water systems",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems"
+      ],
+      "angle": "",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "fake-game-cheat-malware-hf-github",
+      "title": "5,000+ fake game cheat lures on Hugging Face and GitHub carry malware: how gamers stay safe",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+      ],
+      "angle": "",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "kirby-game-key-card",
+      "title": "Kirby on a game-key card: why players are annoyed",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.gamespot.com/articles/the-latest-kirby-is-on-a-game-key-card-and-players-have-some-thoughts/"
+      ],
+      "angle": "",
       "added": "2026-12-01"
     }
   ],
