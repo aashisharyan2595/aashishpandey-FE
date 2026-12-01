@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627": 1795239850749,
-    "https://scottaaronson.blog/?p=10344": 1795239850749,
-    "https://ninlive.com/": 1795254245561,
-    "https://slopstrap.mikelacher.com/": 1795254245561,
-    "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off": 1795254245561,
     "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/": 1795279427779,
     "https://www.npr.org/2026/11/21/nx-s1-6047916/killer-robots-un-drones": 1795279427779,
     "https://www.foxnews.com/tech/500m-investment-bring-ai-robots-workplace": 1795279427779,
@@ -670,7 +665,21 @@
     "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": 1796103845920,
     "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": 1796103845920,
     "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/": 1796103845920,
-    "https://cirg.org/statements/1/": 1796103845920
+    "https://cirg.org/statements/1/": 1796103845920,
+    "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/": 1796118260995,
+    "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": 1796118260995,
+    "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": 1796118260995,
+    "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": 1796118260995,
+    "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/": 1796118260995,
+    "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": 1796118260995,
+    "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack": 1796118260995,
+    "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": 1796118260995,
+    "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": 1796118260995,
+    "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents": 1796118260995,
+    "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf": 1796118260995,
+    "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/": 1796118260995,
+    "https://usb2shell.com/": 1796118260995,
+    "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses": 1796118260995
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",

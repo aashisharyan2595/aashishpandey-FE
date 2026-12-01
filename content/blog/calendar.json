@@ -2541,7 +2541,8 @@
       "topic": "ai",
       "score": 7,
       "urls": [
-        "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
       ],
       "angle": "What Anthropic said and what it did not, what the delay means for Claude users, the policy argument with both sides.",
       "added": "2026-11-30"
@@ -2737,6 +2738,56 @@
         "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
       ],
       "angle": "actively exploited flaws, what small teams running file servers or TYPO3 should check",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "canada-nexcol-ai-assisted-attack",
+      "title": "Canada's military export permit system breached in suspected AI-assisted attack",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+        "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+      ],
+      "angle": "Government statement: NEXCOL offline, restored Saturday; no word on data stolen; pair with Switzerland item as AI-assisted attacks on governments",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "usb2shell-linux-kernel-cve-2026-98232",
+      "title": "USB2Shell: Linux kernel flaw lets a USB device get root, who is exposed and how to fix it",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+        "https://usb2shell.com/"
+      ],
+      "angle": "Fixed upstream in September, physical access needed, no attacks seen; kiosks, EV chargers, car units exposed; list fixed kernel versions",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "wp-rocket-rce-exploited",
+      "title": "WP Rocket critical flaw exploited: WordPress sites should update now",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+      ],
+      "angle": "Actively exploited unauthenticated RCE in a caching plugin; small-business site owners; confirm fixed version from vendor before writing",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "google-ai-training-optout-search-history",
+      "title": "Google lets you stop AI training on your data without losing search history",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+      ],
+      "angle": "New granular setting announced Monday; how to find it; confirm with Google post",
       "added": "2026-12-01"
     }
   ],
