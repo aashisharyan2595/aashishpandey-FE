@@ -176,7 +176,6 @@ async function blogIndex(q) {
   const groups = [];
   rows.filter((p) => p !== lead).forEach((p) => { const g = groups.find((x) => x.t === topic(p)); g ? g.list.push(p) : groups.push({ t: topic(p), list: [p] }); });
   if (lead) { const small = groups.filter((g) => g.list.length < 3), more = []; small.forEach((g) => { more.push(...g.list); groups.splice(groups.indexOf(g), 1); }); if (more.length) groups.push({ t: 'More', list: more.sort((x, y) => y.publishAt - x.publishAt) }); }  // one-post topics would leave gaps in the grid
-  let shown = 0;  // the first two rows of cards load at once; the rest wait until they are near the screen
   const topTags = Object.entries(tags).sort((a, b) => b[1] - a[1]).slice(0, 10).map((x) => x[0]);
   const searchForm = `<form class="bl-search" action="/blog" role="search"><input type="search" name="q" value="${esc(find)}" placeholder="Search the blog" aria-label="Search the blog" maxlength="60"><button type="submit">Search</button></form>`;
   const body = `<header class="bl-top"><div class="bl-wrap">${crumbs([{ t: 'Home', href: '/' }, { t: 'Blog' }])}
@@ -186,7 +185,7 @@ ${topTags.length ? `<div class="bl-filter" role="group" aria-label="Topics"><a c
 </div></header>
 <div class="bl-wrap bl-list"><div class="bl-lay"><div class="bl-lay__main">
 ${lead ? leadCard(lead) : `<p class="bl-count">${rows.length} ${rows.length === 1 ? 'post' : 'posts'}${tag ? ' under ' + esc(tag) : ''}${find ? ' for ' + esc(find) : ''}</p>`}
-${groups.map((g) => `<section class="bl-topic"><h2 class="bl-sech">${lead ? esc(g.t) : ''}${lead ? ` <span>${g.list.length}</span>` : ''}</h2><div class="bl-grid bl-grid--3">${g.list.map((p) => card(p, false, shown++ < 6)).join('')}</div></section>`).join('')}${rows.length ? '' : `<div class="bl-empty"><h2>${find ? 'Nothing found for ' + esc(find) : tag ? 'Nothing under ' + esc(tag) + ' yet' : 'The first posts are on the way'}</h2><p>${tag || find ? '<a href="/blog">See all posts</a>' : 'In the meantime, the <a href="/tools">free tools</a> and <a href="/case-studies">case studies</a> are live.'}</p></div>`}
+${groups.map((g) => `<section class="bl-topic"><h2 class="bl-sech">${lead ? esc(g.t) : ''}${lead ? ` <span>${g.list.length}</span>` : ''}</h2><div class="bl-grid bl-grid--3">${g.list.map((p) => card(p, false, true)).join('')}</div></section>`).join('')}${rows.length ? '' : `<div class="bl-empty"><h2>${find ? 'Nothing found for ' + esc(find) : tag ? 'Nothing under ' + esc(tag) + ' yet' : 'The first posts are on the way'}</h2><p>${tag || find ? '<a href="/blog">See all posts</a>' : 'In the meantime, the <a href="/tools">free tools</a> and <a href="/case-studies">case studies</a> are live.'}</p></div>`}
 </div><aside class="bl-lay__side" aria-label="Blog sidebar">
 <nav class="bl-box bl-topics" aria-label="Topics"><b class="bl-box__h">Topics</b><a href="/blog"${tag ? '' : ' aria-current="page"'}>All<span>${all.length}</span></a>${topTags.map((t) => `<a href="/blog?tag=${encodeURIComponent(t)}"${t === tag ? ' aria-current="page"' : ''}>${esc(t)}<span>${tags[t]}</span></a>`).join('')}</nav>
 ${newsCard('blog-side')}
