@@ -2653,6 +2653,79 @@
       ],
       "angle": "What a forge for coding agents changes for dev teams",
       "added": "2026-11-30"
+    },
+    {
+      "key": "steam-next-fest-canceled",
+      "title": "Valve cancels February Steam Next Fest as AI-flooded store strains",
+      "kind": "news",
+      "score": 7,
+      "topic": "gaming",
+      "urls": [
+        "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+        "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/"
+      ],
+      "angle": "what Valve said and what is unknown",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "google-authenticator-ios27-crash",
+      "title": "Google Authenticator update crashes on iOS 27 and blocks 2FA codes: what to do",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+      ],
+      "angle": "practical steps for locked-out users",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "gta6-billboard-number-one",
+      "title": "GTA 6 soundtrack is the first game soundtrack to hit No. 1 on Billboard 200",
+      "kind": "news",
+      "score": 7,
+      "topic": "gaming",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/"
+      ],
+      "angle": "record context",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "google-ai-training-policy-reversal",
+      "title": "Google backtracks on controversial AI training policy",
+      "kind": "news",
+      "score": 6,
+      "topic": "ai",
+      "urls": [
+        "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+      ],
+      "angle": "what changed and why",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "weight2shell-ai-backdoor",
+      "title": "Weight2Shell hides AI backdoors that activate on specific hardware",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+      ],
+      "angle": "what local-model users should check",
+      "added": "2026-12-01"
+    },
+    {
+      "key": "dm-bazaarvoice-breach",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "kind": "news",
+      "score": 6,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+      ],
+      "angle": "third-party review vendor breach",
+      "added": "2026-12-01"
     }
   ],
   "covered": [
@@ -2683,6 +2756,7 @@
     "cisco-expressway-cve-2026-76466",
     "qwen4-max",
     "openai-gpt-6-2",
-    "gta6-xbox-build-leak"
+    "gta6-xbox-build-leak",
+    "anthropic-lattice-crypto-attack"
   ]
 }

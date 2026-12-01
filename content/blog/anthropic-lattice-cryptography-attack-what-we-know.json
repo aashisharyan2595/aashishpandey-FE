@@ -1,0 +1,82 @@
+{
+  "title": "Anthropic's lattice crypto attack: what we know",
+  "slug": "anthropic-lattice-cryptography-attack-what-we-know",
+  "excerpt": "A group of cryptographers says Anthropic found a quantum attack on some post-quantum encryption. Here is what they say and what is still unknown.",
+  "body": "> **Quick answer.** A group of cryptographers says Anthropic shared a quantum algorithm that weakens some lattice-based post-quantum encryption in theory. They say it needs a large quantum computer and far more computation than earlier attacks, and falls far short of compromising current NIST standards.\n\n## What happened\n\nOn 30 November 2026 the [Cryptography Incident Review Group](https://cirg.org/statements/1/) published an initial assessment of results Anthropic shared with several of its members on 16 November. They cover lattice cryptography, a family of \"post-quantum\" encryption designed to hold up against future quantum computers. The group welcomed the disclosure.\n\nThe headline claim is a quantum algorithm that runs in quasi-polynomial time against certain module-lattice problems, including some versions of Ring-LWE and Module-LWE. Anthropic told the group it found no better classical attacks on mainstream lattice systems.\n\n## What the reviewers say, and what is unknown\n\nThe group says that against today's NIST standards, ML-KEM and ML-DSA, the new attack needs far more computation than the best earlier attacks, which are already far out of practical reach. It also needs large-scale quantum computation. The gain is asymptotic: if the standards were scaled up in a certain way, their quantum security would grow more slowly than people thought. The group expects the attack to be improved.\n\nScott Aaronson, a quantum computing theorist, [wrote](https://scottaaronson.blog/?p=10405) the same day that this is a big development in cryptanalysis but no imminent danger, because it needs a quantum computer, the constants are huge, and these systems apparently are not used in isolation. He adds that if the claimed result is correct, Ring-LWE and Module-LWE can no longer be considered hard for quantum computers, and that constants often get improved. He expects Anthropic to publish a paper with a long title about quasi-polynomial quantum algorithms for lattices.\n\nI could not find Anthropic's own paper or announcement when I wrote this. Everything above comes from the cryptographers' statement and Aaronson's reading of it.\n\nSeparately, a weekend rumour said AI had cracked the factoring of large numbers, which would threaten RSA. [MIT Technology Review](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/) says there is no evidence of that beyond rumours, and that Anthropic and OpenAI had not commented when it published. This lattice result is not that.\n\n![Three needs of the reported lattice attack: a large quantum computer, far more computation, no classical gain](/assets/blog/anthropic-lattice-cryptography-attack-what-we-know-art-what-it-needs-hd.jpg \"What the cryptographers say about the attack: it needs large-scale quantum computing and far more computation than the best earlier attacks, and no classical attack got better.\")\n\n## What it means\n\nThe group says the attack falls far short of compromising the current NIST standards. It recommends continuing the move to post-quantum cryptography, picking the highest security level an application can support, combining schemes built on different maths, and designing systems so a scheme can be swapped quickly. It also wants NIST to standardise more alternatives.\n\n## My take\n\nReading the statement, I'd take this as a sign of how fast AI-assisted cryptanalysis is moving. I see no reason to panic today. If you run systems that need to last a decade, I'd ask your vendors how quickly they could swap an algorithm.\n\n## Frequently asked questions\n\n### Has Anthropic broken encryption?\n\nNot in practice, according to the cryptographers who reviewed the results. They say the attack needs large-scale quantum computing and far more computation than the best earlier attacks on today's NIST standards, and that it falls far short of compromising them. They also expect it to be improved.\n\n### What is lattice cryptography?\n\nIt is a family of post-quantum encryption built on hard maths problems about lattices, designed to resist future quantum computers. Some NIST standards, including ML-KEM and ML-DSA, rely on structured lattices. The reported attack targets certain structured lattice problems such as Ring-LWE and Module-LWE.\n\n### Does this break RSA?\n\nThere is no evidence of that. This lattice result is separate from weekend rumours about factoring, which MIT Technology Review says have no evidence beyond rumour. Much web traffic already uses post-quantum key exchange that does not rely on factoring, and the lattice attack needs a quantum computer.\n\n### What should organisations do now?\n\nThe reviewing cryptographers recommend continuing the transition to post-quantum cryptography, choosing the highest security level each application supports, using hybrids that combine schemes with different mathematical foundations, and building systems where one scheme can be replaced quickly if needed.\n\n## Sources\n\n1. [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/), MIT Technology Review\n2. [Initial Assessment of Anthropic’s Findings on Lattice Cryptography](https://cirg.org/statements/1/), cirg.org\n3. [Shtetl-Optimized &raquo; Blog Archive &raquo; Now It Can Be Told](https://scottaaronson.blog/?p=10405), scottaaronson.blog\n",
+  "cover": {
+    "src": "/assets/blog/anthropic-lattice-cryptography-attack-what-we-know-cover-hd.jpg",
+    "alt": "A grid of linked dots with one link cut, headline \"Quantum only. Not yet.\""
+  },
+  "category": "Security",
+  "tags": [
+    "Anthropic",
+    "encryption",
+    "post-quantum cryptography",
+    "lattice cryptography",
+    "ML-KEM",
+    "cybersecurity"
+  ],
+  "publishAt": 1796089587250,
+  "updated": 1796089611146,
+  "words": 658,
+  "mins": 3,
+  "seo": {
+    "title": "Anthropic lattice encryption attack: what we know",
+    "description": "Anthropic reportedly found a quantum attack on lattice cryptography. What the cryptographers who reviewed it say, and what is still unknown or rumour.",
+    "ogImage": "/assets/blog/anthropic-lattice-cryptography-attack-what-we-know-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "security",
+    "faq": [
+      {
+        "q": "Has Anthropic broken encryption?",
+        "a": "Not in practice, according to the cryptographers who reviewed the results. They say the attack needs large-scale quantum computing and far more computation than the best earlier attacks on today's NIST standards, and that it falls far short of compromising them. They also expect it to be improved."
+      },
+      {
+        "q": "What is lattice cryptography?",
+        "a": "It is a family of post-quantum encryption built on hard maths problems about lattices, designed to resist future quantum computers. Some NIST standards, including ML-KEM and ML-DSA, rely on structured lattices. The reported attack targets certain structured lattice problems such as Ring-LWE and Module-LWE."
+      },
+      {
+        "q": "Does this break RSA?",
+        "a": "There is no evidence of that. This lattice result is separate from weekend rumours about factoring, which MIT Technology Review says have no evidence beyond rumour. Much web traffic already uses post-quantum key exchange that does not rely on factoring, and the lattice attack needs a quantum computer."
+      },
+      {
+        "q": "What should organisations do now?",
+        "a": "The reviewing cryptographers recommend continuing the transition to post-quantum cryptography, choosing the highest security level each application supports, using hybrids that combine schemes with different mathematical foundations, and building systems where one scheme can be replaced quickly if needed."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "title": "Here’s what you need to know about AI’s potential threat to encryption | MIT Technology Review",
+        "outlet": "MIT Technology Review"
+      },
+      {
+        "url": "https://cirg.org/statements/1/",
+        "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+        "outlet": "cirg.org"
+      },
+      {
+        "url": "https://scottaaronson.blog/?p=10405",
+        "title": "Shtetl-Optimized &raquo; Blog Archive &raquo; Now It Can Be Told",
+        "outlet": "scottaaronson.blog"
+      }
+    ],
+    "kind": "breaking",
+    "about": [
+      "Anthropic",
+      "Lattice-based cryptography",
+      "ML-KEM",
+      "NIST post-quantum standards",
+      "RSA"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Quantum only. Not yet.",
+      "headline": "Anthropic finds a lattice weakness"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
