@@ -141,10 +141,10 @@ const crumbLd = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.
 const tagChips = (tags, base) => (tags || []).map((t) => `<a class="bl-tag" href="${base}?tag=${encodeURIComponent(t)}">${esc(t)}</a>`).join('');
 const base = (p) => (p.type === 'case' ? '/work/' : '/blog/') + p.slug;
 
-function card(p, big) {
+function card(p, big, eager) {
   const meta = p.type === 'case' ? [p.case && p.case.client, p.case && p.case.year].filter(Boolean).join(' · ') : [fmtDate(p.publishAt), (p.mins || 1) + ' min read'].join(' · ');
   return `<article class="bl-card${big ? ' bl-card--big' : ''}" data-cid="${p.id}">
-<a class="bl-card__img" href="${base(p)}" tabindex="-1" aria-hidden="true">${p.cover && p.cover.src ? `<img src="${esc(p.cover.src)}"${srcset(p.cover.src, '(max-width: 640px) 100vw, (max-width: 1100px) 50vw, 360px')} alt="" loading="lazy" decoding="async"${/^\/assets\/blog\//.test(p.cover.src) ? ' width="1200" height="630"' : ''}>` : `<span class="bl-card__ph">${esc((p.title || '').slice(0, 1))}</span>`}</a>
+<a class="bl-card__img" href="${base(p)}" tabindex="-1" aria-hidden="true">${p.cover && p.cover.src ? `<img src="${esc(p.cover.src)}"${srcset(p.cover.src, '(max-width: 640px) 100vw, (max-width: 1100px) 50vw, 360px')} alt=""${eager ? '' : ' loading="lazy"'} decoding="async"${/^\/assets\/blog\//.test(p.cover.src) ? ' width="1200" height="630"' : ''}>` : `<span class="bl-card__ph">${esc((p.title || '').slice(0, 1))}</span>`}</a>
 <div class="bl-card__b">
 ${p.category || (p.tags && p.tags[0]) ? `<span class="bl-kick">${esc(p.category || p.tags[0])}</span>` : ''}
 <h3><a class="bl-card__a" href="${base(p)}">${esc(p.title)}</a></h3>
@@ -156,7 +156,7 @@ ${p.category || (p.tags && p.tags[0]) ? `<span class="bl-kick">${esc(p.category 
 /* the newest post: full cover (never cropped) with the title under it */
 function leadCard(p) {
   return `<article class="bl-lead2" data-cid="${p.id}">
-<a class="bl-card__img" href="${base(p)}" tabindex="-1" aria-hidden="true">${p.cover && p.cover.src ? `<img src="${esc(p.cover.src)}"${srcset(p.cover.src, '(max-width: 980px) 100vw, 860px')} alt="" decoding="async" fetchpriority="high"${/^\/assets\/blog\//.test(p.cover.src) ? ' width="1200" height="630"' : ''}>` : `<span class="bl-card__ph">${esc((p.title || '').slice(0, 1))}</span>`}</a>
+<a class="bl-card__img" href="${base(p)}" tabindex="-1" aria-hidden="true">${p.cover && p.cover.src ? `<img src="${esc(p.cover.src.replace(/-cover-hd\.jpg$/, '-cover-v2.jpg'))}" alt="" decoding="async" fetchpriority="high"${/^\/assets\/blog\//.test(p.cover.src) ? ' width="1200" height="630"' : ''}>` : `<span class="bl-card__ph">${esc((p.title || '').slice(0, 1))}</span>`}</a>
 <span class="bl-kick"><em class="bl-kick__new">Latest</em> · ${esc(p.category || (p.tags && p.tags[0]) || '')} · <time datetime="${isoDate(p.publishAt)}">${esc(fmtDate(p.publishAt))}</time> · ${p.mins || 1} min read</span>
 <h2><a class="bl-card__a" href="${base(p)}">${esc(p.title)}</a></h2>
 <p>${esc(trunc(p.excerpt, 240))}</p></article>`;
@@ -185,7 +185,7 @@ ${topTags.length ? `<div class="bl-filter" role="group" aria-label="Topics"><a c
 </div></header>
 <div class="bl-wrap bl-list"><div class="bl-lay"><div class="bl-lay__main">
 ${lead ? leadCard(lead) : `<p class="bl-count">${rows.length} ${rows.length === 1 ? 'post' : 'posts'}${tag ? ' under ' + esc(tag) : ''}${find ? ' for ' + esc(find) : ''}</p>`}
-${groups.map((g) => `<section class="bl-topic"><h2 class="bl-sech">${lead ? esc(g.t) : ''}${lead ? ` <span>${g.list.length}</span>` : ''}</h2><div class="bl-grid bl-grid--3">${g.list.map((p) => card(p)).join('')}</div></section>`).join('')}${rows.length ? '' : `<div class="bl-empty"><h2>${find ? 'Nothing found for ' + esc(find) : tag ? 'Nothing under ' + esc(tag) + ' yet' : 'The first posts are on the way'}</h2><p>${tag || find ? '<a href="/blog">See all posts</a>' : 'In the meantime, the <a href="/tools">free tools</a> and <a href="/case-studies">case studies</a> are live.'}</p></div>`}
+${groups.map((g) => `<section class="bl-topic"><h2 class="bl-sech">${lead ? esc(g.t) : ''}${lead ? ` <span>${g.list.length}</span>` : ''}</h2><div class="bl-grid bl-grid--3">${g.list.map((p) => card(p, false, true)).join('')}</div></section>`).join('')}${rows.length ? '' : `<div class="bl-empty"><h2>${find ? 'Nothing found for ' + esc(find) : tag ? 'Nothing under ' + esc(tag) + ' yet' : 'The first posts are on the way'}</h2><p>${tag || find ? '<a href="/blog">See all posts</a>' : 'In the meantime, the <a href="/tools">free tools</a> and <a href="/case-studies">case studies</a> are live.'}</p></div>`}
 </div><aside class="bl-lay__side" aria-label="Blog sidebar">
 <nav class="bl-box bl-topics" aria-label="Topics"><b class="bl-box__h">Topics</b><a href="/blog"${tag ? '' : ' aria-current="page"'}>All<span>${all.length}</span></a>${topTags.map((t) => `<a href="/blog?tag=${encodeURIComponent(t)}"${t === tag ? ' aria-current="page"' : ''}>${esc(t)}<span>${tags[t]}</span></a>`).join('')}</nav>
 ${newsCard('blog-side')}
