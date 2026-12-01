@@ -2726,6 +2726,18 @@
       ],
       "angle": "third-party review vendor breach",
       "added": "2026-12-01"
+    },
+    {
+      "key": "rejetto-hfs-typo3-cisa-kev",
+      "title": "CISA adds Rejetto HFS and TYPO3 flaws to exploited list: what to patch",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+      ],
+      "angle": "actively exploited flaws, what small teams running file servers or TYPO3 should check",
+      "added": "2026-12-01"
     }
   ],
   "covered": [

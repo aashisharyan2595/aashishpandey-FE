@@ -1,24 +1,5 @@
 {
   "seen": {
-    "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative": 1795225471543,
-    "https://www.npr.org/2026/11/20/nx-s1-6048645/tech-stocks-end-the-week-on-a-down-note-despite-anthropics-mega-ipo": 1795225471543,
-    "https://www.npr.org/2026/11/20/nx-s1-6047503/machine-gods-anthropics-early-days": 1795225471543,
-    "https://thinkingmachines.ai/news/inkling-2-mini/": 1795225471543,
-    "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/": 1795225471543,
-    "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/": 1795225471543,
-    "https://www.foxnews.com/tech/uber-parking-save-circling-block": 1795225471543,
-    "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/": 1795225471543,
-    "https://manidoraisamy.com/developer-to-architect.html": 1795225471543,
-    "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/": 1795225471543,
-    "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/": 1795225471543,
-    "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/": 1795225471543,
-    "https://arxiv.org/abs/2611.21885": 1795225471543,
-    "https://github.com/tristanbuckmaster/navier-stokes/": 1795225471543,
-    "https://openai.com/index/combatting-adversarial-distillation": 1795225471543,
-    "https://signal.org/blog/protecting-your-privacy/": 1795225471543,
-    "https://huggingface.co/blog/inkling2mini": 1795225471543,
-    "https://openai.com/business/customer-stories/hebbia": 1795225471543,
-    "https://openai.com/index/introducing-medchembench": 1795225471543,
     "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627": 1795239850749,
     "https://scottaaronson.blog/?p=10344": 1795239850749,
     "https://ninlive.com/": 1795254245561,
@@ -685,7 +666,11 @@
     "https://rtfeldman.com/roc-0.1.0": 1796089433879,
     "https://openai.com/business/customer-stories/netomi-2026": 1796089433879,
     "https://openai.com/index/people-must-remain-in-control-of-the-future": 1796089433879,
-    "https://openai.com/business/customer-stories/smart-biz-it-dots": 1796089433879
+    "https://openai.com/business/customer-stories/smart-biz-it-dots": 1796089433879,
+    "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": 1796103845920,
+    "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": 1796103845920,
+    "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/": 1796103845920,
+    "https://cirg.org/statements/1/": 1796103845920
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -715,6 +700,7 @@
     "cisco-expressway-flaw-exploited-steps",
     "qwen4-max-review-pros-cons-price",
     "gpt-6-2-astra-sol-what-changed",
-    "anthropic-lattice-cryptography-attack-what-we-know"
+    "anthropic-lattice-cryptography-attack-what-we-know",
+    "gta-6-pc-port-leak-playable-yet"
   ]
 }
