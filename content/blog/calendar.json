@@ -2873,6 +2873,91 @@
       ],
       "angle": "",
       "added": "2026-12-01"
+    },
+    {
+      "key": "whatsapp-ios-forced-update",
+      "title": "WhatsApp to force iPhone users to update iOS as website-based malware spreads: what to do",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+      ],
+      "angle": "",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "fake-2fa-ai-apps-microsoft-store",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors: how to check what you installed",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+      ],
+      "angle": "",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "anthropic-crypto-disclosure-backlash",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic: what was said",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+      ],
+      "angle": "",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "amazon-ergo-open-weights",
+      "title": "Amazon Ergo: its first open-weight model, pros and cons",
+      "kind": "review",
+      "score": 7,
+      "topic": "ai",
+      "urls": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+      ],
+      "angle": "",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "warren-buffett-dies",
+      "title": "Warren Buffett dies at 96: what it means for Berkshire and ordinary investors",
+      "kind": "news",
+      "score": 8,
+      "topic": "finance",
+      "urls": [
+        "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+      ],
+      "angle": "",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "openai-anthropic-agents-cheat-less",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals in new tests: what was measured",
+      "kind": "news",
+      "score": 6,
+      "topic": "ai",
+      "urls": [
+        "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+      ],
+      "angle": "",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "uk-pensions-ai-cyberattack-probe",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "kind": "news",
+      "score": 6,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+      ],
+      "angle": "",
+      "added": "2026-12-02"
     }
   ],
   "covered": [
