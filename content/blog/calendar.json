@@ -583,6 +583,32 @@
       "score": 8,
       "status": "planned",
       "key": "godfather-tech-android-182-banks"
+    },
+    "2026-12-31": {
+      "title": "Nvidia pauses server shipments to four Southeast Asian countries: what it means for export rules",
+      "kind": "news",
+      "topic": "tech",
+      "angle": "",
+      "urls": [
+        "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+        "https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeastern-asian-countries",
+        "https://www.forbes.com/sites/siladityaray/2026/11/26/nvidia-reportedly-halts-ai-chip-shipments-to-southeast-asia-as-us-tightens-china-curbs/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "nvidia-sea-shipments-pause"
+    },
+    "2027-01-01": {
+      "title": "Genie 4 review: Google DeepMind world model, pros and cons",
+      "kind": "review",
+      "topic": "ai",
+      "angle": "What Genie 4 / Project Genie does now that it is available, who can use it, limits, price",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+      ],
+      "score": 7,
+      "status": "planned",
+      "key": "genie-4-review"
     }
   },
   "backlog": [
@@ -2073,20 +2099,6 @@
       "added": "2026-11-26"
     },
     {
-      "key": "nvidia-sea-shipments-pause",
-      "title": "Nvidia pauses server shipments to four Southeast Asian countries: what it means for export rules",
-      "kind": "news",
-      "topic": "tech",
-      "score": 8,
-      "urls": [
-        "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeastern-asian-countries",
-        "https://www.forbes.com/sites/siladityaray/2026/11/26/nvidia-reportedly-halts-ai-chip-shipments-to-southeast-asia-as-us-tightens-china-curbs/"
-      ],
-      "angle": "",
-      "added": "2026-11-27"
-    },
-    {
       "key": "fake-expert-interview-google-phish",
       "title": "Fake paid expert interviews impersonate brands to steal Google logins",
       "kind": "news",
@@ -2791,18 +2803,6 @@
       "added": "2026-12-01"
     },
     {
-      "key": "genie-4-review",
-      "title": "Genie 4 review: Google DeepMind world model, pros and cons",
-      "kind": "review",
-      "topic": "ai",
-      "score": 7,
-      "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
-      ],
-      "angle": "What Genie 4 / Project Genie does now that it is available, who can use it, limits, price",
-      "added": "2026-12-01"
-    },
-    {
       "key": "jera-power-hack",
       "title": "Japan's largest power company JERA hacked: what is known",
       "kind": "news",
@@ -2945,6 +2945,54 @@
         "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
       ],
       "angle": "",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "osaic-wealth-breach-3-3m",
+      "title": "Osaic Wealth data breach hits 3.3 million: what clients should do",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+      ],
+      "angle": "Hackers took names, SSNs, account numbers; what is confirmed and what to watch",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "microsoft-ai-assisted-isp-attack",
+      "title": "Microsoft details AI-assisted ISP attack that hit three servers in 13 minutes",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp-attack.html"
+      ],
+      "angle": "Speed of AI-assisted intrusion; defenders checklist",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "android-scam-protection-upgrade",
+      "title": "Google upgrades Android scam and call protection: what changes for you",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
+      ],
+      "angle": "Which new features, how to switch on, relevant to India users",
+      "added": "2026-12-02"
+    },
+    {
+      "key": "south-africa-welfare-api-fraud",
+      "title": "API weaknesses let fraudsters claim nearly half of South Africa youth grant accounts",
+      "kind": "news",
+      "score": 6,
+      "topic": "security",
+      "urls": [
+        "https://www.darkreading.com/"
+      ],
+      "angle": "Insecure application process; lesson for small businesses",
       "added": "2026-12-02"
     }
   ],
