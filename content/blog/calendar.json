@@ -2924,18 +2924,6 @@
       "added": "2026-12-02"
     },
     {
-      "key": "warren-buffett-dies",
-      "title": "Warren Buffett dies at 96: what it means for Berkshire and ordinary investors",
-      "kind": "news",
-      "score": 8,
-      "topic": "finance",
-      "urls": [
-        "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
-      ],
-      "angle": "",
-      "added": "2026-12-02"
-    },
-    {
       "key": "openai-anthropic-agents-cheat-less",
       "title": "OpenAI and Anthropic AI agents cheat far less than rivals in new tests: what was measured",
       "kind": "news",
@@ -2990,6 +2978,7 @@
     "openai-gpt-6-2",
     "gta6-xbox-build-leak",
     "anthropic-lattice-crypto-attack",
-    "rbi-debit-hold-money-mule"
+    "rbi-debit-hold-money-mule",
+    "warren-buffett-dies"
   ]
 }
