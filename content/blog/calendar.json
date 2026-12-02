@@ -250,8 +250,8 @@
       ],
       "score": 9,
       "topic": "security",
-      "status": "planned",
-      "slug": "",
+      "status": "written",
+      "slug": "vmware-vcenter-two-auth-bypass-patch",
       "locked": false,
       "key": "vmware-vcenter-esx-critical"
     },
@@ -3027,6 +3027,7 @@
     "gta6-xbox-build-leak",
     "anthropic-lattice-crypto-attack",
     "rbi-debit-hold-money-mule",
-    "warren-buffett-dies"
+    "warren-buffett-dies",
+    "vmware-vcenter-esx-critical"
   ]
 }
