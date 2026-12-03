@@ -24,7 +24,7 @@
       "locked": false
     },
     "2026-11-16": {
-      "title": "Gemini 4 Hydrogen review: Google’s fast new model, pros and cons",
+      "title": "Gemini 4 Hydrogen review: Google\u2019s fast new model, pros and cons",
       "kind": "review",
       "angle": "Flash successor now in Search for all users and the Gemini app: speed, price, benchmarks vs Argon, what changes for everyday search and for developers",
       "urls": [
@@ -263,10 +263,11 @@
         "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/"
       ],
       "score": 7,
-      "status": "planned",
-      "slug": "",
+      "status": "written",
+      "slug": "gemini-mac-computer-use-pros-cons",
       "locked": false,
-      "key": "gemini-mac-computer-use"
+      "key": "gemini-mac-computer-use",
+      "topic": "ai"
     },
     "2026-12-05": {
       "title": "NSA says move to post-quantum cryptography now: what it means outside government",
@@ -361,7 +362,7 @@
       "status": "planned"
     },
     "2026-12-12": {
-      "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
+      "title": "College Board confirms data breach after students\u2019 passwords were changed without permission: what students should do",
       "kind": "news",
       "topic": "security",
       "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
@@ -527,7 +528,7 @@
       "status": "planned"
     },
     "2026-12-24": {
-      "title": "What India’s DPDP rules mean for a small business",
+      "title": "What India\u2019s DPDP rules mean for a small business",
       "kind": "explainer",
       "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
       "urls": [],
@@ -697,7 +698,7 @@
     },
     {
       "key": "china-banned-nvidia-chips",
-      "title": "Export-banned Nvidia chips behind China’s top AI models",
+      "title": "Export-banned Nvidia chips behind China\u2019s top AI models",
       "kind": "news",
       "score": 6,
       "urls": [
@@ -708,7 +709,7 @@
     },
     {
       "key": "apple-local-ai-app",
-      "title": "Apple’s coming Mac app for running local AI models: what it means",
+      "title": "Apple\u2019s coming Mac app for running local AI models: what it means",
       "kind": "news",
       "score": 6,
       "urls": [
@@ -2393,7 +2394,7 @@
     },
     {
       "key": "ea-star-wars-orca-leak",
-      "title": "Leaked footage shows EA’s canceled Star Wars game, codenamed Orca",
+      "title": "Leaked footage shows EA\u2019s canceled Star Wars game, codenamed Orca",
       "kind": "news",
       "topic": "gaming",
       "score": 6,
@@ -3408,6 +3409,7 @@
     "anthropic-lattice-crypto-attack",
     "rbi-debit-hold-money-mule",
     "warren-buffett-dies",
-    "vmware-vcenter-esx-critical"
+    "vmware-vcenter-esx-critical",
+    "gemini-mac-computer-use"
   ]
 }
