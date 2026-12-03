@@ -269,14 +269,17 @@
       "key": "gemini-mac-computer-use"
     },
     "2026-12-05": {
-      "title": "Inkling 2 Mini review: Thinking Machines model for local setups, pros and cons",
-      "kind": "review",
-      "angle": "New open model for running on your own computer; HN 669 points; need independent hands-on coverage before writing",
+      "title": "NSA says move to post-quantum cryptography now: what it means outside government",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Ties to the lattice-attack story already covered; what ordinary firms should do",
       "urls": [
-        "https://thinkingmachines.ai/news/inkling-2-mini/",
-        "https://huggingface.co/blog/inkling2mini"
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "https://words.filippo.io/nsa-advisory/",
+        "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
       ],
-      "score": 7,
+      "score": 9,
       "status": "planned"
     },
     "2026-12-06": {
@@ -400,7 +403,8 @@
       "topic": "security",
       "angle": "What Perplexity says happened, what is unconfirmed, what teams with AI keys should check",
       "urls": [
-        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
       ],
       "score": 8,
       "status": "planned"
@@ -3052,20 +3056,6 @@
       "added": "2026-12-02"
     },
     {
-      "key": "nsa-post-quantum-now",
-      "title": "NSA says move to post-quantum cryptography now: what it means outside government",
-      "kind": "news",
-      "topic": "security",
-      "score": 8,
-      "urls": [
-        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "https://openai.com/index/joint-statement-post-quantum-cryptography",
-        "https://words.filippo.io/nsa-advisory/"
-      ],
-      "angle": "Ties to the lattice-attack story already covered; what ordinary firms should do",
-      "added": "2026-12-02"
-    },
-    {
       "key": "canada-gov-data-stolen-ai-threat",
       "title": "Canada confirms government data stolen as Carney warns of AI threat",
       "kind": "news",
@@ -3334,6 +3324,55 @@
         "https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group/"
       ],
       "angle": "",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "vbulletin-unauth-rce-public-exploit",
+      "title": "Critical vBulletin flaw has a public exploit: what forum owners should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+      ],
+      "angle": "Unauthenticated RCE (CVE-2026-137330) on self-hosted forums; what to patch",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "teamcity-build-agent-hijack",
+      "title": "Critical TeamCity flaw lets attackers hijack build agents: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+      ],
+      "angle": "Auth bypass on on-prem TeamCity; supply-chain risk for dev teams",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "ghana-banks-cyberattacks",
+      "title": "Cyberattacks on Ghanaian banks: what is confirmed and what is not",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms"
+      ],
+      "angle": "Vague official statements, unconfirmed AI-swarm claims",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "inkling-2-mini",
+      "title": "Inkling 2 Mini review: Thinking Machines model for local setups, pros and cons",
+      "kind": "review",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://thinkingmachines.ai/news/inkling-2-mini/",
+        "https://huggingface.co/blog/inkling2mini"
+      ],
+      "angle": "New open model for running on your own computer; HN 669 points; need independent hands-on coverage before writing",
       "added": "2026-12-03"
     }
   ],
