@@ -319,15 +319,19 @@
       "locked": false
     },
     "2026-12-09": {
-      "title": "How to check if a photo or video is AI-made",
-      "kind": "explainer",
-      "angle": "Practical checks, tools, limits of detectors.",
-      "urls": [],
-      "score": 5,
-      "status": "planned",
-      "slug": "",
-      "locked": false,
-      "key": "spot-ai-images-video"
+      "title": "Huang to testify in Senate; Megaspeed headed for US blacklist",
+      "kind": "news",
+      "topic": "tech",
+      "angle": "Follow-up to the Nvidia reinstatement post; wait for the hearing.",
+      "urls": [
+        "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+        "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
+        "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security"
+      ],
+      "score": 8,
+      "status": "planned"
     },
     "2026-12-10": {
       "title": "EA brings back a late football commentator with AI in FC 27: why fans are split",
@@ -342,15 +346,16 @@
       "status": "planned"
     },
     "2026-12-11": {
-      "title": "How to write an AI use policy for a small team",
-      "kind": "explainer",
-      "angle": "What to allow, what to ban, data rules, a simple template outline.",
-      "urls": [],
-      "score": 5,
-      "status": "planned",
-      "slug": "",
-      "locked": false,
-      "key": "ai-use-policy-small-team"
+      "title": "Twitch CEO Dan Clancy steps down: what we know",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Facts and stated reasons only; what it means for streamers",
+      "urls": [
+        "https://www.gamespot.com/articles/twitch-ceo-dan-clancy-announces-shock-departure/",
+        "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/"
+      ],
+      "score": 7,
+      "status": "planned"
     },
     "2026-12-12": {
       "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
@@ -390,16 +395,15 @@
       "key": "anthropic-ipo"
     },
     "2026-12-13": {
-      "title": "Google Tabletop review: shared AI spaces for groups",
-      "kind": "review",
-      "angle": "Pros and cons for teams",
+      "title": "Perplexity says it caught an autonomous AI hacker trying to steal tokens",
+      "kind": "news",
+      "topic": "security",
+      "angle": "What Perplexity says happened, what is unconfirmed, what teams with AI keys should check",
       "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/"
+        "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
       ],
-      "score": 6,
-      "status": "planned",
-      "slug": "",
-      "locked": false
+      "score": 8,
+      "status": "planned"
     },
     "2026-12-14": {
       "title": "SAP confirms Project Granite incident: hackers reportedly used stolen GitHub tokens on source code",
@@ -609,6 +613,28 @@
       "score": 7,
       "status": "planned",
       "key": "genie-4-review"
+    },
+    "2027-01-02": {
+      "title": "Google fixes Android video decoder and IMS flaws that allow RCE with no user action",
+      "kind": "news",
+      "topic": "security",
+      "angle": "What to update, which phones; trade sources only",
+      "urls": [
+        "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+      ],
+      "score": 7,
+      "status": "planned"
+    },
+    "2027-01-03": {
+      "title": "Bernie Sanders calls AI a national emergency: what he proposes",
+      "kind": "news",
+      "topic": "ai",
+      "angle": "Policy explainer, both sides, no political side",
+      "urls": [
+        "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+      ],
+      "score": 6,
+      "status": "planned"
     }
   },
   "backlog": [
@@ -1426,20 +1452,6 @@
       "added": "2026-11-24"
     },
     {
-      "key": "megaspeed-huang-senate",
-      "title": "Huang to testify in Senate; Megaspeed headed for US blacklist",
-      "kind": "news",
-      "topic": "tech",
-      "score": 8,
-      "urls": [
-        "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-        "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
-        "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
-      ],
-      "angle": "Follow-up to the Nvidia reinstatement post; wait for the hearing.",
-      "added": "2026-11-24"
-    },
-    {
       "key": "gofundme-donor-breach",
       "title": "GoFundMe says donor information was exposed in a data breach: what donors should check",
       "kind": "news",
@@ -2093,7 +2105,8 @@
       "score": 7,
       "topic": "gaming",
       "urls": [
-        "https://www.pcgamer.com/gaming-industry/rockstar-workers-vote-overwhelmingly-against-union-recognition/"
+        "https://www.pcgamer.com/gaming-industry/rockstar-workers-vote-overwhelmingly-against-union-recognition/",
+        "https://www.pcgamer.com/games/grand-theft-auto/rockstar-employees-who-rejected-union-say-theyre-happy-with-conditions-disappointed-by-some-union-messaging/"
       ],
       "angle": "IWGB says only 25% voted in favour; labour story, facts and company statements only",
       "added": "2026-11-26"
@@ -2858,7 +2871,8 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+        "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+        "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
       ],
       "angle": "",
       "added": "2026-12-01"
@@ -2969,7 +2983,8 @@
       "score": 8,
       "topic": "security",
       "urls": [
-        "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp-attack.html"
+        "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp-attack.html",
+        "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp"
       ],
       "angle": "Speed of AI-assisted intrusion; defenders checklist",
       "added": "2026-12-02"
@@ -3189,6 +3204,86 @@
       ],
       "angle": "",
       "added": "2026-12-02"
+    },
+    {
+      "key": "college-board-breach-fox",
+      "title": "College Board data breach puts students at risk",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.foxnews.com/tech/college-board-data-breach-puts-students-risk"
+      ],
+      "angle": "Already planned 12 Dec as College Board breach; extra source",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "nvidia-spacex-space-datacenters",
+      "title": "Nvidia and SpaceX plan datacenters in space",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+      ],
+      "angle": "What was announced vs hype",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "dan-houser-new-game",
+      "title": "Dan Houser's new GTA-like game is in full-scale development",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/"
+      ],
+      "angle": "What was said; nothing about GTA 6 internals",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "xbox-arkane-buyer-blade",
+      "title": "Xbox reportedly found a buyer for Arkane so Blade can ship",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
+      ],
+      "angle": "Report only; attribute",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "how-to-check-if-a-photo-or-video-is-ai-m",
+      "title": "How to check if a photo or video is AI-made",
+      "kind": "explainer",
+      "topic": "explainer",
+      "score": 5,
+      "urls": [],
+      "angle": "Practical checks, tools, limits of detectors.",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "how-to-write-an-ai-use-policy-for-a-smal",
+      "title": "How to write an AI use policy for a small team",
+      "kind": "explainer",
+      "topic": "explainer",
+      "score": 5,
+      "urls": [],
+      "angle": "What to allow, what to ban, data rules, a simple template outline.",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "google-tabletop-review-shared-ai-spaces-",
+      "title": "Google Tabletop review: shared AI spaces for groups",
+      "kind": "review",
+      "topic": "explainer",
+      "score": 6,
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/"
+      ],
+      "angle": "Pros and cons for teams",
+      "added": "2026-12-03"
     }
   ],
   "covered": [
