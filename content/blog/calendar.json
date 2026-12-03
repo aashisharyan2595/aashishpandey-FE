@@ -24,7 +24,7 @@
       "locked": false
     },
     "2026-11-16": {
-      "title": "Gemini 4 Hydrogen review: Google\u2019s fast new model, pros and cons",
+      "title": "Gemini 4 Hydrogen review: Google’s fast new model, pros and cons",
       "kind": "review",
       "angle": "Flash successor now in Search for all users and the Gemini app: speed, price, benchmarks vs Argon, what changes for everyday search and for developers",
       "urls": [
@@ -362,7 +362,7 @@
       "status": "planned"
     },
     "2026-12-12": {
-      "title": "College Board confirms data breach after students\u2019 passwords were changed without permission: what students should do",
+      "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
       "kind": "news",
       "topic": "security",
       "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
@@ -528,7 +528,7 @@
       "status": "planned"
     },
     "2026-12-24": {
-      "title": "What India\u2019s DPDP rules mean for a small business",
+      "title": "What India’s DPDP rules mean for a small business",
       "kind": "explainer",
       "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
       "urls": [],
@@ -698,7 +698,7 @@
     },
     {
       "key": "china-banned-nvidia-chips",
-      "title": "Export-banned Nvidia chips behind China\u2019s top AI models",
+      "title": "Export-banned Nvidia chips behind China’s top AI models",
       "kind": "news",
       "score": 6,
       "urls": [
@@ -709,7 +709,7 @@
     },
     {
       "key": "apple-local-ai-app",
-      "title": "Apple\u2019s coming Mac app for running local AI models: what it means",
+      "title": "Apple’s coming Mac app for running local AI models: what it means",
       "kind": "news",
       "score": 6,
       "urls": [
@@ -2394,7 +2394,7 @@
     },
     {
       "key": "ea-star-wars-orca-leak",
-      "title": "Leaked footage shows EA\u2019s canceled Star Wars game, codenamed Orca",
+      "title": "Leaked footage shows EA’s canceled Star Wars game, codenamed Orca",
       "kind": "news",
       "topic": "gaming",
       "score": 6,
@@ -3375,6 +3375,66 @@
       ],
       "angle": "New open model for running on your own computer; HN 669 points; need independent hands-on coverage before writing",
       "added": "2026-12-03"
+    },
+    {
+      "key": "uk-ransomware-payment-ban-public-sector",
+      "title": "UK to ban public sector bodies from paying ransomware gangs",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+      ],
+      "angle": "Ban also covers critical infrastructure; mandatory reporting for medium and large firms.",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "copilot-zero-click-data-theft",
+      "title": "Zero-click attacks in Microsoft 365 Copilot enabled data theft",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+      ],
+      "angle": "What small teams using Copilot should check.",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "device-code-phishing-entra-305",
+      "title": "Device-code phishing plants rogue devices in 305 Entra tenants",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+      ],
+      "angle": "What admins should block.",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "accenture-inc-ransomware-claims",
+      "title": "Accenture responds to INC ransomware data theft claims",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+      ],
+      "angle": "Claim vs confirmation.",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "port-of-rotterdam-breach",
+      "title": "Port of Rotterdam Authority discloses data breach",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+      ],
+      "angle": "",
+      "added": "2026-12-03"
     }
   ],
   "covered": [
@@ -3410,6 +3470,7 @@
     "rbi-debit-hold-money-mule",
     "warren-buffett-dies",
     "vmware-vcenter-esx-critical",
-    "gemini-mac-computer-use"
+    "gemini-mac-computer-use",
+    "foxconn-whitearmor-breach"
   ]
 }
