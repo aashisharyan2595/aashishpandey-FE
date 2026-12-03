@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://spelunkr.tv/": 1795412701073,
-    "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth": 1795412701073,
     "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html": 1795427054171,
     "https://github.com/AFK-surf/xnulinux": 1795427054171,
     "https://www.pcgamer.com/games/roguelike/binding-of-isaac-dlc-adds-ai-music-in-gta-6-parodying-update-despite-not-having-an-ai-disclosure-steam-reviews-drop-to-overwhelmingly-negative-music-gets-pulled/": 1795427054171,
@@ -842,7 +840,11 @@
     "https://openai.com/index/expanding-our-salesforce-partnership": 1796262316341,
     "https://huggingface.co/blog/voice-code-bench": 1796262316341,
     "https://openai.com/business/customer-stories/godaddy": 1796262316341,
-    "https://openai.com/business/customer-stories/momentic": 1796262316341
+    "https://openai.com/business/customer-stories/momentic": 1796262316341,
+    "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": 1796276786771,
+    "https://huggingface.co/blog/qvac/visionpsy2-blog": 1796276786771,
+    "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/": 1796276786771,
+    "https://openai.com/index/joint-statement-post-quantum-cryptography": 1796276786771
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -875,6 +877,7 @@
     "anthropic-lattice-cryptography-attack-what-we-know",
     "gta-6-pc-port-leak-playable-yet",
     "rbi-debit-hold-rules-money-mule-accounts",
-    "warren-buffett-dies-berkshire-what-happens-next"
+    "warren-buffett-dies-berkshire-what-happens-next",
+    "vmware-vcenter-two-auth-bypass-patch"
   ]
 }

@@ -2857,9 +2857,10 @@
       "title": "Pro-Iran group builds attack platform aimed at US water systems",
       "kind": "news",
       "topic": "security",
-      "score": 7,
+      "score": 8,
       "urls": [
-        "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems"
+        "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+        "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
       ],
       "angle": "",
       "added": "2026-12-01"
@@ -3057,7 +3058,9 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "https://words.filippo.io/nsa-advisory/"
       ],
       "angle": "Ties to the lattice-attack story already covered; what ordinary firms should do",
       "added": "2026-12-02"
@@ -3283,6 +3286,54 @@
         "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/"
       ],
       "angle": "Pros and cons for teams",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "openai-cursor-spacex",
+      "title": "OpenAI reverses Cursor cutoff after new SpaceX deal: what changed",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+      ],
+      "angle": "",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "android-dec-rce-no-click",
+      "title": "Google fixes Android video decoder and IMS flaws that allow RCE with no user action",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+      ],
+      "angle": "Android 17 QPR2, 85 flaws; how to update",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "sanders-ai-national-emergency",
+      "title": "Bernie Sanders calls AI a national emergency: what he is asking Congress for",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon"
+      ],
+      "angle": "",
+      "added": "2026-12-03"
+    },
+    {
+      "key": "peta-gta6-burger-shot",
+      "title": "PETA protests the real-life GTA 6 Burger Shot pop-up",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.gamespot.com/articles/peta-protests-real-life-gta-6-burger-pop-up-using-gtas-in-game-activist-group/"
+      ],
+      "angle": "",
       "added": "2026-12-03"
     }
   ],
