@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://stalw.art/blog/microsoft-exchange-replacement/": 1795499077815,
-    "https://github.com/anthropics/formal-math/tree/main/vp-vnp": 1795499077815,
     "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html": 1795513458823,
     "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html": 1795513458823,
     "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription": 1795513458823,
@@ -849,7 +847,13 @@
     "https://drawsolve.com/blog/building-with-ai": 1796363066495,
     "https://huggingface.co/blog/qwen4": 1796363066495,
     "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/": 1796363066495,
-    "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": 1796363066495
+    "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": 1796363066495,
+    "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/": 1796377441133,
+    "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": 1796377441133,
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/": 1796377441133,
+    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": 1796377441133,
+    "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": 1796377441133,
+    "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": 1796377441133
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -885,6 +889,7 @@
     "warren-buffett-dies-berkshire-what-happens-next",
     "vmware-vcenter-two-auth-bypass-patch",
     "foxconn-breach-whitearmor-15-million-ransom",
-    "gemini-mac-computer-use-pros-cons"
+    "gemini-mac-computer-use-pros-cons",
+    "woolworths-data-breach-14-million-what-to-do"
   ]
 }
