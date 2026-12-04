@@ -839,7 +839,17 @@
     "https://github.com/MiniMax-AI/MiniMax-M4": 1796348666522,
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": 1796348666522,
     "https://openai.com/index/how-we-measure-alignment": 1796348666522,
-    "https://openai.com/business/customer-stories/pillsbury": 1796348666522
+    "https://openai.com/business/customer-stories/pillsbury": 1796348666522,
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/": 1796363066495,
+    "https://www.pcgamer.com/games/life-sim/petit-planet-codes/": 1796363066495,
+    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": 1796363066495,
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/": 1796363066495,
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": 1796363066495,
+    "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/": 1796363066495,
+    "https://drawsolve.com/blog/building-with-ai": 1796363066495,
+    "https://huggingface.co/blog/qwen4": 1796363066495,
+    "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/": 1796363066495,
+    "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": 1796363066495
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -874,6 +884,7 @@
     "rbi-debit-hold-rules-money-mule-accounts",
     "warren-buffett-dies-berkshire-what-happens-next",
     "vmware-vcenter-two-auth-bypass-patch",
-    "foxconn-breach-whitearmor-15-million-ransom"
+    "foxconn-breach-whitearmor-15-million-ransom",
+    "gemini-mac-computer-use-pros-cons"
   ]
 }

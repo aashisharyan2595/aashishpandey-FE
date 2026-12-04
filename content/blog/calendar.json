@@ -3559,6 +3559,31 @@
       ],
       "angle": "",
       "added": "2026-12-04"
+    },
+    {
+      "key": "acronis-cpanel-whm-exploited",
+      "title": "Acronis Backup plugin for cPanel and WHM exploited: what hosting users should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      ],
+      "angle": "CISA added the flaw to its exploited list on 3 Dec; who is affected, what to patch, what is not confirmed. Trade-only so far.",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "qwen4-open-models",
+      "title": "Qwen 4 open models land on Hugging Face: what runs on your own machine",
+      "kind": "review",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://huggingface.co/blog/qwen4",
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ],
+      "angle": "Alibaba Qwen4 on-device/open weights; pros and cons for small teams; needs independent coverage before writing.",
+      "added": "2026-12-04"
     }
   ],
   "covered": [
