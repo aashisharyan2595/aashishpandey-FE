@@ -310,31 +310,33 @@
       "locked": false
     },
     "2026-12-08": {
-      "title": "Binding of Isaac DLC AI music backlash: what happened",
+      "title": "DoorDash breach: AI tools used to steal customer contacts, what to do",
       "kind": "news",
-      "topic": "gaming",
-      "angle": "Steam reviews dropped to Overwhelmingly Negative; music pulled.",
+      "topic": "security",
+      "angle": "Breach 22 Oct to 25 Nov, names, emails, phones, delivery addresses exposed, no passwords or cards; attackers used automated AI tools. What customers and Dashers should check.",
       "urls": [
-        "https://www.pcgamer.com/games/roguelike/binding-of-isaac-dlc-adds-ai-music-in-gta-6-parodying-update-despite-not-having-an-ai-disclosure-steam-reviews-drop-to-overwhelmingly-negative-music-gets-pulled/"
+        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
       ],
-      "score": 7,
-      "status": "planned",
-      "slug": "",
-      "locked": false
+      "score": 9,
+      "status": "planned"
     },
     "2026-12-09": {
-      "title": "Huang to testify in Senate; Megaspeed headed for US blacklist",
+      "title": "Huang's Senate hearing: what he said and what Warren wants",
       "kind": "news",
       "topic": "tech",
-      "angle": "Follow-up to the Nvidia reinstatement post; wait for the hearing.",
+      "angle": "The hearing happened 3 Dec. What he said on chip smuggling and China, the credibility questions, Warren calling for prosecution, and what is unconfirmed.",
       "urls": [
         "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
         "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
         "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
         "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-        "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security"
+        "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
+        "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+        "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
       ],
-      "score": 8,
+      "score": 9,
       "status": "planned"
     },
     "2026-12-10": {
@@ -2694,7 +2696,8 @@
       "topic": "gaming",
       "urls": [
         "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
-        "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/"
+        "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
+        "https://www.gamespot.com/articles/with-steam-skipping-februarys-next-fest-here-are-the-many-alternatives-popping-up/"
       ],
       "angle": "what Valve said and what is unknown",
       "added": "2026-12-01"
@@ -3435,6 +3438,127 @@
       ],
       "angle": "",
       "added": "2026-12-03"
+    },
+    {
+      "key": "binding-of-isaac-ai-music",
+      "title": "Binding of Isaac DLC AI music backlash: what happened",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/games/roguelike/binding-of-isaac-dlc-adds-ai-music-in-gta-6-parodying-update-despite-not-having-an-ai-disclosure-steam-reviews-drop-to-overwhelmingly-negative-music-gets-pulled/"
+      ],
+      "angle": "Steam reviews dropped to Overwhelmingly Negative; music pulled.",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "doordash-ai-breach",
+      "title": "DoorDash discloses breach caused by AI-powered cyberattack",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+      ],
+      "angle": "",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "aba-ai-cyberattack",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+      ],
+      "angle": "",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "linux-ipv6-firewall-bypass",
+      "title": "21-year-old Linux kernel flaw bypasses IPv6 firewall rules: what to update",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+        "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+      ],
+      "angle": "",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "fake-mcp-servers-github",
+      "title": "Fake MCP servers on GitHub target Claude and Cursor users with crypto stealers",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+      ],
+      "angle": "",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "gta6-pc-commercial-release",
+      "title": "Take-Two confirms a commercial GTA 6 PC release while taking down fan ports",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 8,
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+      ],
+      "angle": "",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "uk-ransom-payment-ban",
+      "title": "UK to ban ransom payments and mandate incident reporting",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
+      ],
+      "angle": "",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "codesys-industrial-flaw",
+      "title": "Critical CODESYS flaw lets hackers take over industrial controllers",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+      ],
+      "angle": "",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "mindseye-sabotage-mission",
+      "title": "MindsEye quietly removes the mission about sabotage against it",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/"
+      ],
+      "angle": "",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "minimax-m4",
+      "title": "MiniMax-M4 open-weight multimodal MoE model",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://github.com/MiniMax-AI/MiniMax-M4"
+      ],
+      "angle": "",
+      "added": "2026-12-04"
     }
   ],
   "covered": [
