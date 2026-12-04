@@ -1,0 +1,111 @@
+{
+  "title": "Meta scam ads: what did the EU find?",
+  "slug": "meta-scam-ads-eu-finding-what-it-means",
+  "excerpt": "The European Commission says Meta did not do enough about scam ads on Facebook and Instagram. Here is what it found, what Meta says, and what happens next.",
+  "body": "> **Quick answer.** On 3 December 2026 the European Commission said, as a preliminary view, that Meta broke the Digital Services Act by not doing enough about scam ads on Facebook and Instagram. Nothing is final. Meta rejects the findings, can reply, and any fine is capped at 6% of its worldwide turnover.\n\n## What happened?\n\nOn Thursday 3 December 2026 the European Commission [published preliminary findings](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and) against Meta. Its view is that Meta did not protect people on Facebook and Instagram from scam advertisements, which breaks the Digital Services Act, the EU's online rules for big platforms. The Commission says its investigation found millions of deceptive ads that together produced billions of impressions in the EU, and that this exposed users to a risk of severe financial losses.\n\nThe key word is preliminary. Nothing has been decided, and [Meta gets to read the evidence and answer in writing](https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings) first.\n\n![The four things the EU Commission wants Meta to do about scam ads: verify advertisers, ease reporting, share signals with banks, train reviewers](/assets/blog/meta-scam-ads-eu-finding-what-it-means-art-four-asks-hd.jpg \"The Commission wants advertiser checks, easier reporting, shared signals with banks and better trained reviewers.\")\n\n## What does the Commission say Meta got wrong?\n\nThe complaint has two parts. The first is about spotting the problem. According to the Commission, Meta did not properly assess the tactics scammers use again and again. The example it gives is [ads built with AI-generated or altered content that imitates a public figure](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/) and falsely suggests the person made money from an investment. A person who clicks usually lands on a fraudulent page that asks for payment details.\n\nThe second part is about what Meta did once it knew. The Commission says the measures were not proportionate, reasonable or effective. It points at three things:\n\n- Meta identified the scam ad risk in its first four annual risk assessments, and [the risk stayed largely unchanged across all four](https://qz.com/eu-meta-ai-scam-ads-facebook-instagram-120326).\n- It did not put measures in place to detect fake accounts created to post large volumes of scam ads, often automatically.\n- Users who spotted a scam did not get adequate tools to report it.\n\nA senior EU official added that Meta had some measures, but called them [easily circumventable](https://www.digitaljournal.com/article/eu-says-meta-failing-to-protect-facebook-instagram-users-from-scam-ads/) and said they failed to establish who the scam advertiser was.\n\n## What would the Commission like Meta to do?\n\nThe Commission wants Meta to verify who is behind an ad, make it easy to report large numbers of suspected scam ads, share signals about suspicious content with trusted third parties including banks, and give human reviewers proper training and resources. [The evidence behind the case](https://itdaily.com/news/security/meta-eu-fine-scam-ads/) comes partly from Meta's own answers to the Commission's information requests and from complaints by the digital services coordinators of Ireland, Czechia and Austria.\n\nEU tech chief Henna Virkkunen put it this way: \"Users should be able to engage and interact on Facebook and Instagram without the fear of being scammed.\"\n\n## What does Meta say?\n\nMeta rejects the findings. A spokesperson pointed to what the company has already cleared out: 16 million accounts tied to criminal scam centres since last year, and more than 159 million scam ads, 92 percent gone before a user reported them (AFP quotes the ad figure as covering the last year; BleepingComputer gives it as 2025). Meta says it will keep talking to the Commission. A Meta communications executive said the findings [do not fully account for what the company does that people never see](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/).\n\nMy reading is that the two sides are answering different questions. Meta cites what it removes. The Commission's complaint is about how well Meta assessed the risk and whether its safeguards worked.\n\n## How big could the fine be?\n\nShould the Commission stand by its view, the penalty tops out at 6% of Meta's worldwide annual turnover. That is a ceiling, not a forecast. Fines under this law so far include [120 million euros for X in December 2025 and 200 million euros for Temu in May](https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings). PPC Land also lists a 550 million euro fine on AliExpress in July 2026, so counts differ between outlets.\n\nThere is also a way out before a fine. Quartz, citing Bloomberg, reports that [Meta can offer commitments](https://qz.com/eu-meta-ai-scam-ads-facebook-instagram-120326) that could head off a penalty. Earlier the same week the Commission made binding Meta's commitments to simplify how EU users report illegal content, which closed two parts of the wider probe without a fine.\n\n## Why does it matter outside the EU?\n\nThe finding covers EU users under EU law, and the sources I read do not say whether Meta would change anything outside the EU. What it does show is how regulators now frame the problem. The Commission's case turns on whether the platform that carried the ads did enough, and it names AI-made celebrity endorsements as a risk Meta did not sufficiently assess.\n\nAFP cites official estimates that consumers in the EU lost 4.2 billion euros to payment fraud in 2025. BleepingComputer also looks back at a November 2025 Reuters report on [Meta's own projection that 10% of its 2024 revenue would come from scam and banned-goods ads](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/). That report is separate from this finding, and I haven't seen Meta's reply to it.\n\n## What we don't know yet\n\nThe sources give no date for a final decision and no figure for a fine. We also don't know whether Meta will offer commitments or fight the findings in full. The proceedings opened in April 2024, and PPC Land counts 947 days from then to these findings, so a final decision may take a while.\n\n## What to watch\n\nMeta's written reply, any commitments on advertiser checks and reporting tools, and the Commission's consultation with the European Board for Digital Services. Advertisers may care most about the advertiser-verification demand.\n\n## My take\n\nI'd read this as a sign of where regulators are heading. To me the strongest point in the Commission's case is the paper trail, though it is still only a preliminary view: the same risk sat in four annual reports with little change. For anyone who clicks on ads, the safe habit is the same whoever wins. A celebrity telling you about an easy investment, followed by a page asking for card details, is the pattern the Commission describes, so I'd treat it as a stop sign.\n\nOne note on sourcing. The Commission's release page is a short summary, so most detail here comes from AFP's report, Quartz citing Bloomberg, and several trade and tech sites. I did not find coverage from the wider mainstream outlets I usually compare when I wrote this.\n\n## Frequently asked questions\n\n### What did the EU say about Meta and scam ads?\n\nOn 3 December 2026 the European Commission said, as a preliminary view, that Meta breached the Digital Services Act. It says Meta failed to protect Facebook and Instagram users from scam ads, which it says produced billions of impressions in the EU. Meta rejects the findings and can reply in writing.\n\n### Has Meta been fined over scam ads?\n\nNo. The finding is preliminary and no fine has been imposed. Only if the Commission confirms its view after Meta replies can a decision follow, with a penalty capped at 6% of Meta's total worldwide annual turnover. According to Bloomberg via Quartz, Meta can also offer commitments that might head off a fine.\n\n### What does Meta say in response?\n\nMeta rejects the findings. A spokesperson said the company removed 16 million accounts tied to criminal scam centres since last year and took down more than 159 million scam ads, 92 percent before users reported them. Meta says it will keep engaging with the Commission.\n\n### What does the Commission want Meta to change?\n\nIt wants Meta to verify who is behind ads, make it easy to report large numbers of suspected scam ads, share signals about suspicious content with trusted third parties including banks, and give human reviewers proper training and resources. It also faults Meta for not detecting fake accounts that post scam ads in bulk.\n\n### Does this apply to Facebook and Instagram users outside the EU?\n\nThe finding concerns EU users under the Digital Services Act. The reports I read do not say whether Meta would change its systems outside the EU, so that part is unknown. The Commission's description of the scam pattern, a fake celebrity investment ad leading to a payment page, is still a useful warning for anyone.\n\n## Sources\n\n1. [Meta faces massive EU fine over Facebook, Instagram scam ads](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/), bleepingcomputer.com\n2. [Brussels charges Meta over scam ads on Facebook and Instagram](https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings), thenextweb.com\n3. [Meta faces EU fine of up to 6% over scam ads on Facebook and Instagram](https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/), ppc.land\n4. [EU says Meta failing to protect Facebook, Instagram users from scam ads](https://www.digitaljournal.com/article/eu-says-meta-failing-to-protect-facebook-instagram-users-from-scam-ads/), digitaljournal.com\n5. [Meta risks EU fine over scam ads](https://itdaily.com/news/security/meta-eu-fine-scam-ads/), itdaily.com\n6. [EU says Meta broke the Digital Services Act by letting AI scam ads run on Facebook and Instagram](https://startupfortune.com/eu-says-meta-broke-the-digital-services-act-by-letting-ai-scam-ads-run-on-facebook-and-instagram/), startupfortune.com\n7. [Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and), digital-strategy.ec.europa.eu\n8. [E.U. preliminarily finds Meta failed to stop AI scam ads](https://qz.com/eu-meta-ai-scam-ads-facebook-instagram-120326), qz.com\n",
+  "cover": {
+    "src": "/assets/blog/meta-scam-ads-eu-finding-what-it-means-cover-hd.jpg",
+    "alt": "A phone showing a fake celebrity investment ad with a warning flag, headline \"Who pays for scam ads?\""
+  },
+  "category": "Tech news",
+  "tags": [
+    "Meta",
+    "scam ads",
+    "Digital Services Act",
+    "European Commission",
+    "Facebook",
+    "Instagram"
+  ],
+  "publishAt": 1796441400000,
+  "updated": 1796386968900,
+  "words": 1404,
+  "mins": 7,
+  "seo": {
+    "title": "Meta scam ads: what the EU found",
+    "description": "The EU says Meta did not do enough about scam ads on Facebook and Instagram. What the preliminary finding says, what Meta replies, and what could come next.",
+    "ogImage": "/assets/blog/meta-scam-ads-eu-finding-what-it-means-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "tech",
+    "faq": [
+      {
+        "q": "What did the EU say about Meta and scam ads?",
+        "a": "On 3 December 2026 the European Commission said, as a preliminary view, that Meta breached the Digital Services Act. It says Meta failed to protect Facebook and Instagram users from scam ads, which it says produced billions of impressions in the EU. Meta rejects the findings and can reply in writing."
+      },
+      {
+        "q": "Has Meta been fined over scam ads?",
+        "a": "No. The finding is preliminary and no fine has been imposed. Only if the Commission confirms its view after Meta replies can a decision follow, with a penalty capped at 6% of Meta's total worldwide annual turnover. According to Bloomberg via Quartz, Meta can also offer commitments that might head off a fine."
+      },
+      {
+        "q": "What does Meta say in response?",
+        "a": "Meta rejects the findings. A spokesperson said the company removed 16 million accounts tied to criminal scam centres since last year and took down more than 159 million scam ads, 92 percent before users reported them. Meta says it will keep engaging with the Commission."
+      },
+      {
+        "q": "What does the Commission want Meta to change?",
+        "a": "It wants Meta to verify who is behind ads, make it easy to report large numbers of suspected scam ads, share signals about suspicious content with trusted third parties including banks, and give human reviewers proper training and resources. It also faults Meta for not detecting fake accounts that post scam ads in bulk."
+      },
+      {
+        "q": "Does this apply to Facebook and Instagram users outside the EU?",
+        "a": "The finding concerns EU users under the Digital Services Act. The reports I read do not say whether Meta would change its systems outside the EU, so that part is unknown. The Commission's description of the scam pattern, a fake celebrity investment ad leading to a payment page, is still a useful warning for anyone."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+        "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+        "outlet": "bleepingcomputer.com"
+      },
+      {
+        "url": "https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings",
+        "title": "Brussels charges Meta over scam ads on Facebook and Instagram",
+        "outlet": "thenextweb.com"
+      },
+      {
+        "url": "https://ppc.land/meta-faces-eu-fine-of-up-to-6-over-scam-ads-on-facebook-and-instagram/",
+        "title": "Meta faces EU fine of up to 6% over scam ads on Facebook and Instagram",
+        "outlet": "ppc.land"
+      },
+      {
+        "url": "https://www.digitaljournal.com/article/eu-says-meta-failing-to-protect-facebook-instagram-users-from-scam-ads/",
+        "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads - Digital Journal",
+        "outlet": "digitaljournal.com"
+      },
+      {
+        "url": "https://itdaily.com/news/security/meta-eu-fine-scam-ads/",
+        "title": "Meta risks EU fine over scam ads",
+        "outlet": "itdaily.com"
+      },
+      {
+        "url": "https://startupfortune.com/eu-says-meta-broke-the-digital-services-act-by-letting-ai-scam-ads-run-on-facebook-and-instagram/",
+        "title": "EU says Meta broke the Digital Services Act by letting AI scam ads run on Facebook and Instagram - Startup Fortune",
+        "outlet": "startupfortune.com"
+      },
+      {
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+        "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements | Shaping Europe’s digital future",
+        "outlet": "digital-strategy.ec.europa.eu"
+      },
+      {
+        "url": "https://qz.com/eu-meta-ai-scam-ads-facebook-instagram-120326",
+        "title": "E.U. preliminarily finds Meta failed to stop AI scam ads",
+        "outlet": "qz.com"
+      }
+    ],
+    "kind": "news",
+    "about": [
+      "Meta",
+      "Facebook",
+      "Instagram",
+      "Digital Services Act",
+      "European Commission"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Who pays for scam ads?",
+      "headline": "Who pays for scam ads?"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
