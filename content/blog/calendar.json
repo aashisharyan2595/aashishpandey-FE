@@ -290,7 +290,8 @@
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
         "https://openai.com/index/joint-statement-post-quantum-cryptography",
         "https://words.filippo.io/nsa-advisory/",
-        "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+        "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+        "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
       ],
       "score": 9,
       "status": "planned"
@@ -3346,11 +3347,12 @@
       "title": "Critical TeamCity flaw lets attackers hijack build agents: what to patch",
       "kind": "news",
       "topic": "security",
-      "score": 8,
+      "score": 9,
       "urls": [
-        "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+        "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+        "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
       ],
-      "angle": "Auth bypass on on-prem TeamCity; supply-chain risk for dev teams",
+      "angle": "Auth bypass on on-prem TeamCity; supply-chain risk for dev teams; now exploited one day after disclosure (SecurityWeek)",
       "added": "2026-12-03"
     },
     {
@@ -3385,7 +3387,8 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+        "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+        "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
       ],
       "angle": "Ban also covers critical infrastructure; mandatory reporting for medium and large firms.",
       "added": "2026-12-03"
@@ -3618,6 +3621,127 @@
         "https://thehackernews.com"
       ],
       "angle": "Months of prompt theft at AI hosting firms; what AI users should check.",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "veeam-flaws-exploited",
+      "title": "Hackers exploit critical Veeam flaws patched in August: what to check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+        "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
+      ],
+      "angle": "Backup software under attack; patch from August still not applied by many",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "acquia-breach-credentials",
+      "title": "Acquia data breach puts customer credentials at risk: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+      ],
+      "angle": "Single outlet so far; confirm with a second before writing",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "alibaba-cloud-prompt-injects-agents",
+      "title": "Alibaba Cloud accused of prompt-injecting AI agents for local data",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+      ],
+      "angle": "Single outlet so far; verify",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "roblox-youtube-malware-820",
+      "title": "820 YouTube videos push Roblox-themed malware: what parents should know",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+      ],
+      "angle": "Consumer and family angle",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "openemr-bugs-exploited",
+      "title": "OpenEMR bugs exploited for credential theft: what clinics should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+      ],
+      "angle": "Healthcare software, niche audience",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "github-80409-espionage-commands",
+      "title": "GitHub commit history exposes 80,409 espionage commands from Chinese-speaking hackers",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+      ],
+      "angle": "Single outlet so far",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "chrome-distrust-p256-2027",
+      "title": "Chrome to distrust P-256 CA keys in March 2027",
+      "kind": "tech",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      ],
+      "angle": "Fold into the NSA post-quantum post (Dec 6) rather than a separate post",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "banks-ssn-ad-trackers",
+      "title": "US banks reportedly share Social Security numbers with ad platforms",
+      "kind": "news",
+      "topic": "finance",
+      "score": 7,
+      "urls": [
+        "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+      ],
+      "angle": "Source is a researcher blog via Hacker News; needs mainstream confirmation before any post",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "windows-update-pcs-not-starting",
+      "title": "Windows update leaves some PCs unable to start: the fix commands",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/"
+      ],
+      "angle": "Microsoft confirmed; check KB number and affected versions",
+      "added": "2026-12-04"
+    },
+    {
+      "key": "steam-9000-releases-no-players",
+      "title": "9,000 Steam releases failed to reach 10 concurrent players last month",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/"
+      ],
+      "angle": "Pairs with Steam Next Fest cancellation item",
       "added": "2026-12-04"
     }
   ],
