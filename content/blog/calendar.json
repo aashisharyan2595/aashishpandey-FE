@@ -428,25 +428,29 @@
       "key": "sap-github-incident"
     },
     "2026-12-15": {
-      "title": "Why you should pin your GitHub Actions",
-      "kind": "explainer",
-      "angle": "Supply-chain risk in plain English, how pinning works, simple steps for small dev teams.",
+      "title": "Boston Scientific data breach exposes personal and medical info: what to do",
+      "kind": "news",
+      "angle": "",
       "urls": [
-        "https://hugovk.dev/blog/2026/lock-github-actions/"
+        "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
       ],
-      "score": 6,
-      "status": "planned"
+      "score": 8,
+      "topic": "security",
+      "status": "planned",
+      "key": "boston-scientific-data-breach"
     },
     "2026-12-16": {
-      "title": "Microsoft 365 Copilot review: is it worth it for small teams?",
-      "kind": "review",
-      "angle": "Features, pricing, pros and cons, who should skip it.",
-      "urls": [],
-      "score": 5,
+      "title": "Critical TeamCity flaw lets attackers hijack build agents: what to patch",
+      "kind": "news",
+      "angle": "Auth bypass on on-prem TeamCity; supply-chain risk for dev teams; now exploited one day after disclosure (SecurityWeek)",
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+        "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+      ],
+      "score": 9,
+      "topic": "security",
       "status": "planned",
-      "slug": "",
-      "locked": false,
-      "key": "microsoft-365-copilot"
+      "key": "teamcity-build-agent-hijack"
     },
     "2026-12-17": {
       "title": "Java4Shell: RCE flaw in OpenJDK Base64 handling",
@@ -462,15 +466,16 @@
       "key": "java4shell-openjdk-rce"
     },
     "2026-12-18": {
-      "title": "What is an AI agent, really?",
-      "kind": "explainer",
-      "angle": "Plain-English explainer: agents vs chatbots, where they fail, how to try one safely.",
-      "urls": [],
-      "score": 5,
+      "title": "Chrome 158 patches 229 vulnerabilities: how to update and what it means",
+      "kind": "news",
+      "angle": "Biggest Chrome patch batch; plain steps to update, who is exposed",
+      "urls": [
+        "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
+      ],
+      "score": 8,
+      "topic": "security",
       "status": "planned",
-      "slug": "",
-      "locked": false,
-      "key": "what-is-an-ai-agent"
+      "key": "chrome-158-229-vulns"
     },
     "2026-12-19": {
       "title": "Why Microsoft offered 60,000 employees buyouts, in Nadella's words",
@@ -920,9 +925,11 @@
         "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
         "https://www.npr.org/2026/11/17/nx-s1-6044213/jensen-huang-nvidia-congress",
         "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627",
-        "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/"
+        "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
+        "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
       ],
-      "angle": "Follow-up to the Huang exit post; fold into the Nvidia after-earnings piece Update 21 Nov: Reuters-sourced report says the SEC probe is examining possible accounting issues (MarketScreener).",
+      "angle": "Follow-up to the Huang exit post; fold into the Nvidia after-earnings piece Update 21 Nov: Reuters-sourced report says the SEC probe is examining possible accounting issues (MarketScreener). Update 5 Dec: new SEC filing (TechCrunch) and Huang testimony coverage; fold into the 9 Dec hearing post.",
       "added": "2026-11-18"
     },
     {
@@ -2289,18 +2296,6 @@
       "added": "2026-11-28"
     },
     {
-      "key": "boston-scientific-data-breach",
-      "title": "Boston Scientific data breach exposes personal and medical info: what to do",
-      "kind": "news",
-      "score": 8,
-      "topic": "security",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
-      ],
-      "angle": "",
-      "added": "2026-11-28"
-    },
-    {
       "key": "black-friday-webrtc-card-skimmer",
       "title": "Card skimmers using WebRTC found on shopping sites this Black Friday: how to shop safely",
       "kind": "explainer",
@@ -3023,18 +3018,6 @@
       "added": "2026-12-02"
     },
     {
-      "key": "chrome-158-229-vulns",
-      "title": "Chrome 158 patches 229 vulnerabilities: how to update and what it means",
-      "kind": "news",
-      "topic": "security",
-      "score": 8,
-      "urls": [
-        "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
-      ],
-      "angle": "Biggest Chrome patch batch; plain steps to update, who is exposed",
-      "added": "2026-12-02"
-    },
-    {
       "key": "hpe-two-cvss-10-flaws",
       "title": "HPE patches two CVSS 10.0 flaws and hardcoded credentials in Networking COP: who should update",
       "kind": "news",
@@ -3340,19 +3323,6 @@
         "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
       ],
       "angle": "Unauthenticated RCE (CVE-2026-137330) on self-hosted forums; what to patch",
-      "added": "2026-12-03"
-    },
-    {
-      "key": "teamcity-build-agent-hijack",
-      "title": "Critical TeamCity flaw lets attackers hijack build agents: what to patch",
-      "kind": "news",
-      "topic": "security",
-      "score": 9,
-      "urls": [
-        "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-        "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
-      ],
-      "angle": "Auth bypass on on-prem TeamCity; supply-chain risk for dev teams; now exploited one day after disclosure (SecurityWeek)",
       "added": "2026-12-03"
     },
     {
@@ -3743,6 +3713,72 @@
       ],
       "angle": "Pairs with Steam Next Fest cancellation item",
       "added": "2026-12-04"
+    },
+    {
+      "key": "microsoft-365-copilot-review-is-it-worth",
+      "title": "Microsoft 365 Copilot review: is it worth it for small teams?",
+      "kind": "review",
+      "score": 5,
+      "urls": [],
+      "angle": "Features, pricing, pros and cons, who should skip it.",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "why-you-should-pin-your-github-actions",
+      "title": "Why you should pin your GitHub Actions",
+      "kind": "explainer",
+      "score": 6,
+      "urls": [
+        "https://hugovk.dev/blog/2026/lock-github-actions/"
+      ],
+      "angle": "Supply-chain risk in plain English, how pinning works, simple steps for small dev teams.",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "what-is-an-ai-agent-really-",
+      "title": "What is an AI agent, really?",
+      "kind": "explainer",
+      "score": 5,
+      "urls": [],
+      "angle": "Plain-English explainer: agents vs chatbots, where they fail, how to try one safely.",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "gskill-site-malware",
+      "title": "G.SKILL website hacked to push malware in downloads: what to check",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+      ],
+      "angle": "Supply-chain style hit on a hardware vendor site; needs a second outlet before writing.",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "openai-evaluators-restricted",
+      "title": "OpenAI is restricting independent evaluators, Apollo Research exec says",
+      "kind": "news",
+      "score": 6,
+      "topic": "ai",
+      "urls": [
+        "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      ],
+      "angle": "Attribute to the Apollo exec; get OpenAI response.",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "game-awards-2026-tech",
+      "title": "The Game Awards 2026: what Geoff Keighley says will be revealed",
+      "kind": "news",
+      "score": 6,
+      "topic": "gaming",
+      "urls": [
+        "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+        "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/"
+      ],
+      "angle": "Preview piece; time before the show.",
+      "added": "2026-12-05"
     }
   ],
   "covered": [
