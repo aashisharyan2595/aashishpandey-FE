@@ -294,7 +294,8 @@
         "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
       ],
       "score": 9,
-      "status": "planned"
+      "status": "written",
+      "slug": "nsa-post-quantum-warning-what-to-do"
     },
     "2026-12-07": {
       "title": "Ghostscript sandbox-escape RCE via crafted uploads: what to patch",
@@ -3843,6 +3844,7 @@
     "gemini-mac-computer-use",
     "foxconn-whitearmor-breach",
     "woolworths-everyday-rewards-breach",
-    "meta-eu-scam-ads-dsa"
+    "meta-eu-scam-ads-dsa",
+    "nsa-post-quantum-warning"
   ]
 }
