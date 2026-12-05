@@ -649,6 +649,17 @@
       ],
       "score": 6,
       "status": "planned"
+    },
+    "2027-01-04": {
+      "title": "Take-Two confirms a commercial GTA 6 PC release while taking down fan ports",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+      ],
+      "score": 8,
+      "status": "planned"
     }
   },
   "backlog": [
@@ -1355,9 +1366,10 @@
       "score": 8,
       "urls": [
         "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/",
-        "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
+        "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
+        "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
       ],
-      "angle": "What to check on home and small-office routers.",
+      "angle": "What to check on home and small-office routers. | 2026-12-05: GL.iNet admits it used reverse shells on customer routers during breach response",
       "added": "2026-11-23"
     },
     {
@@ -3476,18 +3488,6 @@
       "added": "2026-12-04"
     },
     {
-      "key": "gta6-pc-commercial-release",
-      "title": "Take-Two confirms a commercial GTA 6 PC release while taking down fan ports",
-      "kind": "news",
-      "topic": "gaming",
-      "score": 8,
-      "urls": [
-        "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
-      ],
-      "angle": "",
-      "added": "2026-12-04"
-    },
-    {
       "key": "uk-ransom-payment-ban",
       "title": "UK to ban ransom payments and mandate incident reporting",
       "kind": "news",
@@ -3604,7 +3604,8 @@
       "score": 8,
       "urls": [
         "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-        "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
+        "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+        "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
       ],
       "angle": "Backup software under attack; patch from August still not applied by many",
       "added": "2026-12-04"
@@ -3805,6 +3806,54 @@
         "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
       ],
       "angle": "Three critical flaws under active exploitation, patch advice for IT teams",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "ctm360-fake-app-store-casino-scams",
+      "title": "Fake Google Play and App Store pages push casino scams: how to spot them",
+      "kind": "explainer",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+      ],
+      "angle": "CTM360 report; how to check an app is real; one source so far",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "bitcoin-crash-ai-crypto-security",
+      "title": "Bitcoin crash and AI threats to crypto security: what Bloomberg says",
+      "kind": "news",
+      "topic": "finance",
+      "score": 6,
+      "urls": [
+        "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security"
+      ],
+      "angle": "Ties to the NSA/lattice post-quantum thread; facts only from outlets",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "california-human-support-bill",
+      "title": "California bill would require businesses to offer human customer support",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://calmatters.digitaldemocracy.org/bills/b-29278"
+      ],
+      "angle": "What the bill says, status, who it affects; check it is still a bill",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "crusader-kings-3-ai-writing",
+      "title": "Crusader Kings 3 director admits AI-written DLC events: what players found",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/"
+      ],
+      "angle": "Ties to Binding of Isaac AI music backlash; need a second outlet",
       "added": "2026-12-05"
     }
   ],
