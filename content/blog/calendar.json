@@ -3781,6 +3781,30 @@
       ],
       "angle": "Preview piece; time before the show.",
       "added": "2026-12-05"
+    },
+    {
+      "key": "ultramob-iphone-spyware-app-store",
+      "title": "UltraMob spyware sat on Apple App Store for six months: what iPhone users should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+      ],
+      "angle": "Italian vendor Robco SpA reportedly got a commercial spyware app past App Store review for six months; what is confirmed, what users can check",
+      "added": "2026-12-05"
+    },
+    {
+      "key": "cisa-pingidm-azure-apim-kev",
+      "title": "CISA adds PingIDM and Azure API Management flaws to exploited list: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+      ],
+      "angle": "Three critical flaws under active exploitation, patch advice for IT teams",
+      "added": "2026-12-05"
     }
   ],
   "covered": [
