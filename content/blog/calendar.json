@@ -3855,6 +3855,45 @@
       ],
       "angle": "Ties to Binding of Isaac AI music backlash; need a second outlet",
       "added": "2026-12-05"
+    },
+    {
+      "key": "openai-anthropic-joint-crypto-statement",
+      "title": "OpenAI and Anthropic joint statement: cryptography flaws found in AI testing, what it means for ordinary users",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilit"
+      ],
+      "angle": "Follow-up to the NSA post-quantum post; official statement says not an immediate threat.",
+      "added": "2026-12-06"
+    },
+    {
+      "key": "mixpanel-new-breach",
+      "title": "Mixpanel discloses a new security breach affecting customers: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impa"
+      ],
+      "angle": "Single outlet so far; needs more coverage.",
+      "added": "2026-12-06"
+    },
+    {
+      "key": "youtube-ai-music-payouts",
+      "title": "YouTube cuts fully AI-made tracks from subscription payouts: what it means for creators",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscr"
+      ],
+      "angle": "Creator angle.",
+      "added": "2026-12-06"
     }
   ],
   "covered": [
