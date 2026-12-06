@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/": 1795671886165,
-    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": 1795671886165,
-    "https://www.pcgamer.com/games/visual-novel/the-latest-adult-game-in-the-muv-luv-series-has-some-woeful-ai-translation-and-players-arent-happy-about-it/": 1795671886165,
-    "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html": 1795671886165,
-    "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html": 1795671886165,
-    "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features": 1795671886165,
     "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/": 1795686281176,
     "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/": 1795686281176,
     "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers": 1795686281176,
@@ -780,7 +774,10 @@
     "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": 1796521446359,
     "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/": 1796535864278,
     "https://toolbox.rss.here.now/": 1796535864278,
-    "https://www.int08h.com/post/how-cooked-are-your-keys/": 1796535864278
+    "https://www.int08h.com/post/how-cooked-are-your-keys/": 1796535864278,
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": 1796550256804,
+    "https://www.openbridge.no/": 1796550256804,
+    "https://blog.ovalerio.net/archives/3359": 1796550256804
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
