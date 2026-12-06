@@ -298,16 +298,14 @@
       "slug": "nsa-post-quantum-warning-what-to-do"
     },
     "2026-12-07": {
-      "title": "Ghostscript sandbox-escape RCE via crafted uploads: what to patch",
-      "kind": "news",
-      "topic": "security",
-      "angle": "Popular apps that process uploads are exposed.",
-      "urls": [
-        "https://thehackernews.com"
-      ],
-      "score": 8,
-      "status": "planned",
-      "slug": "",
+      "title": "Can Claude Ship approve your code safely? Pros, cons",
+      "kind": "review",
+      "topic": "ai",
+      "angle": "Pros and cons of Anthropic Claude Ship (review, fix, approve PRs); trade sources only",
+      "urls": [],
+      "score": 7,
+      "status": "written",
+      "slug": "claude-ship-review-pros-cons",
       "locked": false
     },
     "2026-12-08": {
@@ -1466,18 +1464,6 @@
         "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/"
       ],
       "angle": "What was taken and what fans should do.",
-      "added": "2026-11-24"
-    },
-    {
-      "key": "claude-ship-launch",
-      "title": "Anthropic launches Claude Ship: AI agents review, fix and approve code",
-      "kind": "news",
-      "topic": "ai",
-      "score": 7,
-      "urls": [
-        "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
-      ],
-      "angle": "Review with pros and cons once hands-on coverage exists.",
       "added": "2026-11-24"
     },
     {
@@ -3895,6 +3881,18 @@
       ],
       "angle": "Creator angle.",
       "added": "2026-12-06"
+    },
+    {
+      "key": "ghostscript-sandbox-rce",
+      "title": "Ghostscript sandbox-escape RCE via crafted uploads: what to patch",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com"
+      ],
+      "angle": "Popular apps that process uploads are exposed.",
+      "added": "2026-12-06",
+      "topic": "security"
     }
   ],
   "covered": [
@@ -3934,6 +3932,7 @@
     "foxconn-whitearmor-breach",
     "woolworths-everyday-rewards-breach",
     "meta-eu-scam-ads-dsa",
-    "nsa-post-quantum-warning"
+    "nsa-post-quantum-warning",
+    "claude-ship"
   ]
 }

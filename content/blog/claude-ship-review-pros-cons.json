@@ -1,0 +1,110 @@
+{
+  "title": "Can Claude Ship approve your code safely? Pros, cons",
+  "slug": "claude-ship-review-pros-cons",
+  "excerpt": "Anthropic's Claude Ship can review a pull request, fix it and approve it under your rules. Here are the pros, the cons and who should wait.",
+  "body": "> **Quick answer.** Claude Ship is Anthropic's beta suite that reviews GitHub pull requests, fixes failing checks and can approve routine changes under a policy your team writes. It aims to cut review time, but Anthropic itself says it may miss bugs, so start in observe-only mode on one repository.\n\n## What is Claude Ship?\n\n![Pros and cons of Claude Ship: Review, fixes and approval sit in one flow, Approval rules live in a file your team controls, Observe-only mode lets you test befo](/assets/blog/claude-ship-review-pros-cons-proscons.jpg \"Pros and cons at a glance\")\n\nClaude Ship is a set of three agents from Anthropic that look after a pull request once the code is written. [Anthropic introduced it on November 23, 2026](https://claude.com/resources/articles/introducing-claude-ship) with a plain goal: \"ship code as fast as teams write it\". It reviews the change, fixes what breaks, and can approve the routine ones under rules your team sets.\n\nThe pitch is aimed at a bottleneck most teams know: once agents write much of the code, the queue of changes waiting for a person grows long.\n\nI haven't used it myself. This is built from Anthropic's announcement and the coverage that followed.\n\n## What's new compared with plain code review?\n\nAI code review isn't new. [TechCrunch](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/) points out that the interesting part is the approval agent, which can sign off on changes by itself when a team's policy allows it.\n\nThere are three pieces: Code Review, which is out of beta, plus PR Steward and Claude Approvals, which still carry the beta label.\n\n## How does it work in practice?\n\nCode Review reads the pull request against the codebase from several angles, checks its own findings and posts them on the PR. Teams pick a Quick, Standard or Deep level per repository, according to [Help Net Security](https://www.helpnetsecurity.com/?p=392127). [TechRepublic](https://www.techrepublic.com/article/news-anthropic-claude-ship-github-pull-requests/) says a review takes about 20 minutes on average.\n\nPR Steward picks up what comes back: failing CI checks, merge conflicts and reviewer feedback. After every push it comments on what it changed and how to undo it. You can steer it with @claude or stop it with @claude stop. Its job stops short of approving or merging.\n\nClaude Approvals then applies a policy your team writes as a file in the repository. A team could let it approve a docs fix and still send changes to billing or login code to a person. TechRepublic names the file as .claude/approvals.yml.\n\nDevelopers without admin rights can try a smaller version through a /ship command in Claude Code. It pushes the change, opens the PR and works through feedback and failing checks.\n\n## What are the pros?\n\n- One flow instead of three chores. Review, fixes and an approval decision happen in one place, so a PR doesn't wait for its author to come back.\n- The rules are yours. The approval policy is a file in the repo, so the team can read, change and review it like any other code.\n- You can test before you trust it. Anthropic suggests a trial run in observe-only mode: Claude states what it would decide, but nothing gets approved.\n- Fixes can be undone. PR Steward explains each push and says how to reverse it.\n- It fits what you have. According to Anthropic, it works with existing branch protection and required checks, and an admin turns it on one repository at a time.\n\n## What are the cons?\n\n- It's early. PR Steward and Claude Approvals are beta. [IT Pro](https://itpro.com/software-engineering/anthropics-new-claude-ship-service-hands-the-reins-to-agents-to-fix-and-review-code-changes-but-the-company-warns-it-may-miss-bugs-security-vulnerabilities-or-other-issues) reports that the company warns the tool \"may miss bugs, security vulnerabilities, or other issues\".\n- The evidence is Anthropic's own. Anthropic says merged PRs on its own Claude Code team more than doubled from June to September, and the share reverted fell by over 40%. It adds that review is one layer of a wider process there, and TechRepublic calls the figures company-reported, not an independent benchmark.\n- An approval can be a real approval. TechRepublic says Claude's approval counts as a GitHub approval, so under some branch rules it could be enough to merge unless you add restrictions.\n- Comments can steer it. TechRepublic says Anthropic warns that agents reading review comments can be manipulated, so trusted collaborators matter.\n- Green checks aren't proof. TechRepublic cites an Anthropic Rust rewrite of an API that passed about 98% of integration tests yet matched the original on only about a quarter of production inputs at first.\n- Limits on who can use it. You need a Claude Team or Enterprise plan and GitHub repositories. Organizations on Zero Data Retention, the HIPAA configuration or customer-managed encryption keys are locked out.\n\nOne developer on AWS Builder Center sums up the shift: [the question moves from who has time to review to who reviews the reviewer](https://builder.aws.com/content/3MikZB17KlyzNhyIFsPXwGGgIsK/claude-ship-can-now-review-fix-and-approve-your-prs-so-who-checks-the-checker).\n\n![Two steps for Claude Approvals: observe-only mode first, then enforce once its calls match your reviewers](/assets/blog/claude-ship-review-pros-cons-art-observe-then-enforce-hd.jpg \"Anthropic suggests running Claude Approvals in observe-only mode first, so you can compare its decisions with your reviewers before it approves anything.\")\n\n## Who is Claude Ship for, and who should skip it?\n\nIt suits teams that already use AI to write code and have a review queue that slows them down. Start with a repository where a wrong approval costs little.\n\nIf your code touches payments, logins or deployment, I'd keep a human on those paths in the policy.\n\n## What does it cost?\n\nBilling is by tokens, so the bill depends on how many PRs you cover, the review level and how often reviews run. TechRepublic says Anthropic's documentation puts a typical review at $15 to $25, and running one after every push can cost much more. Admins can set monthly spend limits.\n\nClaude Approvals has no base fee. Any classifier in your policy burns tokens, and if the policy leans on Claude's review, you pay for a Code Review even while only observing.\n\nEligible Enterprise organizations can claim at least $10,000 in credits by January 15, 2027, and must use them within 30 days of claiming.\n\n## My take\n\nFor a small team I'd run Code Review first and add PR Steward on one repository. I'd leave Approvals in observe-only mode until its calls match my reviewers' for a few weeks, and I'd write the human-only list before turning anything on. Treat the vendor's numbers as a claim to test, not a promise.\n\nThe sources here are Anthropic's announcement, TechCrunch and trade and developer sites. Broader news outlets hadn't covered it in what I found, so I haven't attributed any viewpoint spread beyond those.\n\n## Frequently asked questions\n\n### What is Claude Ship?\n\nClaude Ship is an Anthropic suite that reviews GitHub pull requests, fixes failing checks and can approve routine changes under a policy your team writes. It combines Code Review, which is generally available, with PR Steward and Claude Approvals, both in beta. Anthropic introduced it on November 23, 2026.\n\n### Can Claude Ship approve code without a human?\n\nYes, if your policy allows it. Claude Approvals can approve routine changes on its own, while changes the policy marks as sensitive go to a person. Anthropic suggests an observe-only trial first, where Claude states its decision but approves nothing.\n\n### How much does Claude Ship cost?\n\nBilling is by tokens, so it depends on pull request size, review level and how often reviews run. TechRepublic says Anthropic's documentation puts a typical review at $15 to $25. Admins can set monthly spend limits, and Claude Approvals has no base charge.\n\n### Who can use Claude Ship?\n\nYou need a Claude Team or Enterprise plan and repositories on GitHub. Organizations on Zero Data Retention, the HIPAA configuration or customer-managed encryption keys can't use it. Developers can also try a smaller version through the /ship command in Claude Code.\n\n### Is Claude Ship safe to use on important code?\n\nAnthropic says it may miss bugs, security vulnerabilities or other issues. Start with one repository, keep humans on sensitive areas like logins and payments, and compare its approvals with your reviewers before enforcing them. Treat Anthropic's own results as a claim to test.\n\n## Sources\n\n1. [Introducing Claude Ship](https://claude.com/resources/articles/introducing-claude-ship), claude.com\n2. [Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/), TechCrunch\n3. [Good news for AI coders — Anthropic's Claude Ship is now able to review pull requests and even ship code fixes](https://techradar.com/pro/good-news-for-ai-coders-anthropics-claude-ship-is-now-able-to-review-pull-requests-and-even-ship-code-fixes-all-on-its-own), techradar.com\n4. [Anthropic Claude Ship: GitHub AI Code Reviews, Fixes, and Approvals](https://www.techrepublic.com/article/news-anthropic-claude-ship-github-pull-requests/), techrepublic.com\n5. [Anthropic's new Claude Ship service hands the reins to agents to fix and review code changes – but the company](https://itpro.com/software-engineering/anthropics-new-claude-ship-service-hands-the-reins-to-agents-to-fix-and-review-code-changes-but-the-company-warns-it-may-miss-bugs-security-vulnerabilities-or-other-issues), itpro.com\n6. [Claude Ship gives AI a seat on both sides of code review](https://www.helpnetsecurity.com/?p=392127), helpnetsecurity.com\n7. [Claude Ship Can Now Review, Fix and Approve Your PRs — So Who Checks the Checker?](https://builder.aws.com/content/3MikZB17KlyzNhyIFsPXwGGgIsK/claude-ship-can-now-review-fix-and-approve-your-prs-so-who-checks-the-checker), builder.aws.com\n8. [Anthropic Introduces Claude Ship to Bring AI Agents Into Code Approval](https://analyticsindiamag.com/ai-news/anthropics-claude-ship-brings-ai-agents-into-code-approval), analyticsindiamag.com\n",
+  "cover": {
+    "src": "/assets/blog/claude-ship-review-pros-cons-cover-hd.jpg",
+    "alt": "A pull request card with a green APPROVED BY CLAUDE stamp and an empty dashed slot labelled human, headline \"Who signs off?\""
+  },
+  "category": "AI tools",
+  "tags": [
+    "Claude Ship",
+    "Anthropic",
+    "code review",
+    "AI agents",
+    "GitHub"
+  ],
+  "publishAt": 1796614200000,
+  "updated": 1796559711822,
+  "words": 1305,
+  "mins": 7,
+  "seo": {
+    "title": "Claude Ship review: pros, cons and who it suits",
+    "description": "Claude Ship reviews, fixes and approves GitHub pull requests under your policy. See how it works, what it costs, the pros and cons, and who should wait.",
+    "ogImage": "/assets/blog/claude-ship-review-pros-cons-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "ai",
+    "faq": [
+      {
+        "q": "What is Claude Ship?",
+        "a": "Claude Ship is an Anthropic suite that reviews GitHub pull requests, fixes failing checks and can approve routine changes under a policy your team writes. It combines Code Review, which is generally available, with PR Steward and Claude Approvals, both in beta. Anthropic introduced it on November 23, 2026."
+      },
+      {
+        "q": "Can Claude Ship approve code without a human?",
+        "a": "Yes, if your policy allows it. Claude Approvals can approve routine changes on its own, while changes the policy marks as sensitive go to a person. Anthropic suggests an observe-only trial first, where Claude states its decision but approves nothing."
+      },
+      {
+        "q": "How much does Claude Ship cost?",
+        "a": "Billing is by tokens, so it depends on pull request size, review level and how often reviews run. TechRepublic says Anthropic's documentation puts a typical review at $15 to $25. Admins can set monthly spend limits, and Claude Approvals has no base charge."
+      },
+      {
+        "q": "Who can use Claude Ship?",
+        "a": "You need a Claude Team or Enterprise plan and repositories on GitHub. Organizations on Zero Data Retention, the HIPAA configuration or customer-managed encryption keys can't use it. Developers can also try a smaller version through the /ship command in Claude Code."
+      },
+      {
+        "q": "Is Claude Ship safe to use on important code?",
+        "a": "Anthropic says it may miss bugs, security vulnerabilities or other issues. Start with one repository, keep humans on sensitive areas like logins and payments, and compare its approvals with your reviewers before enforcing them. Treat Anthropic's own results as a claim to test."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://claude.com/resources/articles/introducing-claude-ship",
+        "title": "Introducing Claude Ship | Claude by Anthropic",
+        "outlet": "claude.com"
+      },
+      {
+        "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+        "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes | TechCrunch",
+        "outlet": "TechCrunch"
+      },
+      {
+        "url": "https://techradar.com/pro/good-news-for-ai-coders-anthropics-claude-ship-is-now-able-to-review-pull-requests-and-even-ship-code-fixes-all-on-its-own",
+        "title": "Good news for AI coders — Anthropic's Claude Ship is now able to review pull requests and even ship code fixes all on its own | TechRadar",
+        "outlet": "techradar.com"
+      },
+      {
+        "url": "https://www.techrepublic.com/article/news-anthropic-claude-ship-github-pull-requests/",
+        "title": "Anthropic Claude Ship: GitHub AI Code Reviews, Fixes, and Approvals - TechRepublic",
+        "outlet": "techrepublic.com"
+      },
+      {
+        "url": "https://itpro.com/software-engineering/anthropics-new-claude-ship-service-hands-the-reins-to-agents-to-fix-and-review-code-changes-but-the-company-warns-it-may-miss-bugs-security-vulnerabilities-or-other-issues",
+        "title": "Anthropic's new Claude Ship service hands the reins to agents to fix and review code changes – but the company warns it may 'miss bugs, security vulnerabilities, or other issues' | IT Pro",
+        "outlet": "itpro.com"
+      },
+      {
+        "url": "https://www.helpnetsecurity.com/?p=392127",
+        "title": "Claude Ship gives AI a seat on both sides of code review - Help Net Security",
+        "outlet": "helpnetsecurity.com"
+      },
+      {
+        "url": "https://builder.aws.com/content/3MikZB17KlyzNhyIFsPXwGGgIsK/claude-ship-can-now-review-fix-and-approve-your-prs-so-who-checks-the-checker",
+        "title": "Claude Ship Can Now Review, Fix and Approve Your PRs — So Who Checks the Checker? | AWS Builder Center",
+        "outlet": "builder.aws.com"
+      },
+      {
+        "url": "https://analyticsindiamag.com/ai-news/anthropics-claude-ship-brings-ai-agents-into-code-approval",
+        "title": "Anthropic Introduces Claude Ship to Bring AI Agents Into Code Approval",
+        "outlet": "analyticsindiamag.com"
+      }
+    ],
+    "kind": "review",
+    "about": [
+      "Claude Ship",
+      "Anthropic",
+      "GitHub",
+      "Pull request",
+      "Claude Code"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Who signs off?",
+      "headline": "Who signs off on the code?"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
