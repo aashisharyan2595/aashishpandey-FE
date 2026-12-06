@@ -3677,7 +3677,8 @@
       "topic": "security",
       "score": 6,
       "urls": [
-        "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+        "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+        "https://www.int08h.com/post/how-cooked-are-your-keys/"
       ],
       "angle": "Fold into the NSA post-quantum post (Dec 6) rather than a separate post",
       "added": "2026-12-04"

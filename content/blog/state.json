@@ -777,7 +777,10 @@
     "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": 1796521446359,
     "https://openai.com/index/joint-statement-recent-advances-cryptography": 1796521446359,
     "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity": 1796521446359,
-    "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": 1796521446359
+    "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": 1796521446359,
+    "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/": 1796535864278,
+    "https://toolbox.rss.here.now/": 1796535864278,
+    "https://www.int08h.com/post/how-cooked-are-your-keys/": 1796535864278
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -815,6 +818,7 @@
     "foxconn-breach-whitearmor-15-million-ransom",
     "gemini-mac-computer-use-pros-cons",
     "woolworths-data-breach-14-million-what-to-do",
-    "meta-scam-ads-eu-finding-what-it-means"
+    "meta-scam-ads-eu-finding-what-it-means",
+    "nsa-post-quantum-warning-what-to-do"
   ]
 }
