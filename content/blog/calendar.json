@@ -3431,7 +3431,8 @@
       "topic": "security",
       "score": 9,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "https://www.foxnews.com/tech/doordash-data-breach-exposes-personal-info-ai-attack"
       ],
       "angle": "",
       "added": "2026-12-04"
@@ -3893,6 +3894,42 @@
       "angle": "Popular apps that process uploads are exposed.",
       "added": "2026-12-06",
       "topic": "security"
+    },
+    {
+      "key": "monash-ivf-breach",
+      "title": "Monash IVF data breach exposes fertility and patient data: what patients should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+      ],
+      "angle": "Health data breach; facts and what affected patients can do; no private individuals",
+      "added": "2026-12-06"
+    },
+    {
+      "key": "tabletop-sim-zero-ai-assets",
+      "title": "Tabletop Simulator says 2.0 uses zero AI assets: why fans doubted it",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/"
+      ],
+      "angle": "Community suspicion vs creator statement",
+      "added": "2026-12-06"
+    },
+    {
+      "key": "gta6-stephen-root-15000-lines",
+      "title": "GTA 6 voice work: actor says he recorded 15,000 lines of incidental dialogue",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/"
+      ],
+      "angle": "Single-source for now; facts only",
+      "added": "2026-12-06"
     }
   ],
   "covered": [
