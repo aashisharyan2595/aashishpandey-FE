@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug/": 1795758310868,
-    "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/": 1795758310868,
-    "https://techstackups.com/articles/google-workspace-ai-agents-mcp/": 1795758310868,
-    "https://commandcode.ai/moat": 1795758310868,
     "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/": 1795772663846,
     "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/": 1795772663846,
     "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/": 1795772663846,
@@ -755,7 +751,20 @@
     "https://blog.everstrike.io/mt-gox-repayment-timeline/": 1796607894013,
     "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": 1796607894013,
     "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/": 1796622266824,
-    "https://twitter.com/game00dev/status/2129709935953076495": 1796622266824
+    "https://twitter.com/game00dev/status/2129709935953076495": 1796622266824,
+    "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/": 1796636641879,
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/": 1796636641879,
+    "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": 1796636641879,
+    "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": 1796636641879,
+    "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/": 1796636641879,
+    "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": 1796636641879,
+    "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": 1796636641879,
+    "https://chetaslua.github.io/pelican-ride/": 1796636641879,
+    "https://www.math.ias.edu/~bhatt/resolutions/index.html": 1796636641879,
+    "https://twitter.com/rohanpaul_ai/status/2128994665320079536": 1796636641879,
+    "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/": 1796636641879,
+    "https://ecdlp.live/": 1796636641879,
+    "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned": 1796636641879
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -795,6 +804,7 @@
     "woolworths-data-breach-14-million-what-to-do",
     "meta-scam-ads-eu-finding-what-it-means",
     "nsa-post-quantum-warning-what-to-do",
-    "claude-ship-review-pros-cons"
+    "claude-ship-review-pros-cons",
+    "exchange-owa-zero-day-no-patch-mitigation"
   ]
 }

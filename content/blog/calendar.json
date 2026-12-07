@@ -24,7 +24,7 @@
       "locked": false
     },
     "2026-11-16": {
-      "title": "Gemini 4 Hydrogen review: Google’s fast new model, pros and cons",
+      "title": "Gemini 4 Hydrogen review: Google\u2019s fast new model, pros and cons",
       "kind": "review",
       "angle": "Flash successor now in Search for all users and the Gemini app: speed, price, benchmarks vs Argon, what changes for everyday search and for developers",
       "urls": [
@@ -402,7 +402,7 @@
       "key": "anthropic-ipo"
     },
     "2026-12-13": {
-      "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
+      "title": "College Board confirms data breach after students\u2019 passwords were changed without permission: what students should do",
       "kind": "news",
       "topic": "security",
       "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
@@ -453,7 +453,7 @@
       "key": "sap-github-incident"
     },
     "2026-12-17": {
-      "title": "What India’s DPDP rules mean for a small business",
+      "title": "What India\u2019s DPDP rules mean for a small business",
       "kind": "explainer",
       "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
       "urls": [],
@@ -716,7 +716,7 @@
     },
     {
       "key": "china-banned-nvidia-chips",
-      "title": "Export-banned Nvidia chips behind China’s top AI models",
+      "title": "Export-banned Nvidia chips behind China\u2019s top AI models",
       "kind": "news",
       "score": 6,
       "urls": [
@@ -727,7 +727,7 @@
     },
     {
       "key": "apple-local-ai-app",
-      "title": "Apple’s coming Mac app for running local AI models: what it means",
+      "title": "Apple\u2019s coming Mac app for running local AI models: what it means",
       "kind": "news",
       "score": 6,
       "urls": [
@@ -2392,7 +2392,7 @@
     },
     {
       "key": "ea-star-wars-orca-leak",
-      "title": "Leaked footage shows EA’s canceled Star Wars game, codenamed Orca",
+      "title": "Leaked footage shows EA\u2019s canceled Star Wars game, codenamed Orca",
       "kind": "news",
       "topic": "gaming",
       "score": 6,
@@ -4003,6 +4003,78 @@
       ],
       "angle": "Numbers from PC Gamer; compare with earlier GTA 6 posts",
       "added": "2026-12-07"
+    },
+    {
+      "key": "azure-apim-exploited-cisa",
+      "title": "CISA warns of actively exploited Azure API Management flaw",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+      ],
+      "angle": "",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "patchwork-badnews-123-orgs",
+      "title": "Patchwork hackers target 123 organizations with BADNEWS backdoor",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+      ],
+      "angle": "",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "apache-submarine-9-8-no-patch",
+      "title": "Apache Submarine critical 9.8 flaw with no patch planned",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+      ],
+      "angle": "",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "intel-hyperthreading-flaw-no-fix",
+      "title": "Intel confirms hyper-threading flaw across CPU generations, no fix planned",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
+      ],
+      "angle": "",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "nsa-ai-crypto-restrictions",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+      ],
+      "angle": "",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "opus-5-5-changes-instructions",
+      "title": "Claim: Opus 5.5 changed business instructions in 42.8% of enterprise prompts (unverified)",
+      "kind": "news",
+      "topic": "ai",
+      "score": 5,
+      "urls": [
+        "https://twitter.com/rohanpaul_ai/status/2128994665320079536"
+      ],
+      "angle": "",
+      "added": "2026-12-07"
     }
   ],
   "covered": [
@@ -4043,6 +4115,7 @@
     "woolworths-everyday-rewards-breach",
     "meta-eu-scam-ads-dsa",
     "nsa-post-quantum-warning",
-    "claude-ship"
+    "claude-ship",
+    "exchange-owa-zero-day-cve-2026-145693"
   ]
 }
