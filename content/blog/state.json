@@ -753,7 +753,9 @@
     "https://www.dogatekin.com/blog/zurich-cryptogram/": 1796607894013,
     "https://hy.tencent.ai/research/hymath?langVersion=en": 1796607894013,
     "https://blog.everstrike.io/mt-gox-repayment-timeline/": 1796607894013,
-    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": 1796607894013
+    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": 1796607894013,
+    "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/": 1796622266824,
+    "https://twitter.com/game00dev/status/2129709935953076495": 1796622266824
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -792,6 +794,7 @@
     "gemini-mac-computer-use-pros-cons",
     "woolworths-data-breach-14-million-what-to-do",
     "meta-scam-ads-eu-finding-what-it-means",
-    "nsa-post-quantum-warning-what-to-do"
+    "nsa-post-quantum-warning-what-to-do",
+    "claude-ship-review-pros-cons"
   ]
 }
