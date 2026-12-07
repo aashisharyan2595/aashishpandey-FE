@@ -3930,6 +3930,79 @@
       ],
       "angle": "Single-source for now; facts only",
       "added": "2026-12-06"
+    },
+    {
+      "key": "liberty-mutual-redwire-breach",
+      "title": "Liberty Mutual investigates a data breach after hackers emailed customers",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+      ],
+      "angle": "Insurer says it is investigating; reports tie it to a vendor; confirm with a second outlet",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "principal-financial-cyberattack",
+      "title": "Principal Financial Group takes systems offline after a cyberattack",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+      ],
+      "angle": "Pension and insurance customers; what is confirmed vs not; need a second outlet",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "nvidia-lutnick-probes-fbi",
+      "title": "Reports say Commerce Secretary meddled in Nvidia probes; AG says no crimes",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+        "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+      ],
+      "angle": "Political story; keep attributed, all viewpoints",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "fbi-automated-defenses-ai-attacks",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+      ],
+      "angle": "What small businesses can do",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "anything-vibe-coding-shutdown",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      ],
+      "angle": "What it says about vibe-coding startups",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "gta6-steam-november-dip",
+      "title": "GTA 6 left Steam with a weaker November than last year",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/"
+      ],
+      "angle": "Numbers from PC Gamer; compare with earlier GTA 6 posts",
+      "added": "2026-12-07"
     }
   ],
   "covered": [
