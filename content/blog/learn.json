@@ -211,88 +211,288 @@
       "widget": "no",
       "palette": "dark",
       "words": 1564
+    },
+    {
+      "slug": "qwen4-max-review-pros-cons-price",
+      "publishAt": 1795923000000,
+      "views7": 1,
+      "reads7": 1,
+      "ctr": 0.1,
+      "topic": "ai",
+      "kind": "review",
+      "headline": "statement",
+      "length": "long",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 1287
+    },
+    {
+      "slug": "cisco-expressway-flaw-exploited-steps",
+      "publishAt": 1795836600000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "news",
+      "headline": "number",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 1136
+    },
+    {
+      "slug": "gemini-4-neon-review-pros-cons",
+      "publishAt": 1795750200000,
+      "views7": 1,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "ai",
+      "kind": "review",
+      "headline": "number",
+      "length": "long",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 1337
+    },
+    {
+      "slug": "fifa-cyberattack-data-stolen-what-we-know",
+      "publishAt": 1795744074362,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "breaking",
+      "headline": "statement",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 658
+    },
+    {
+      "slug": "ai-chip-export-rule-remote-access",
+      "publishAt": 1795663800000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "tech",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 1323
+    },
+    {
+      "slug": "1password-breach-employee-github-customer-emails",
+      "publishAt": 1795657724342,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "breaking",
+      "headline": "number",
+      "length": "short",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 774
+    },
+    {
+      "slug": "rbi-cash-transfer-limits-2026-explained",
+      "publishAt": 1795577400000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "finance",
+      "kind": "news",
+      "headline": "statement",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 1208
+    },
+    {
+      "slug": "cert-in-ai-attacks-indian-banks-checks",
+      "publishAt": 1795491000000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "news",
+      "headline": "statement",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 1242
+    },
+    {
+      "slug": "crowdstrike-buys-zscaler-43-9-billion-deal",
+      "publishAt": 1795484815974,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "breaking",
+      "headline": "number",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 690
+    },
+    {
+      "slug": "banks-ai-agents-customer-liability",
+      "publishAt": 1795456289439,
+      "views7": 3,
+      "reads7": 3,
+      "ctr": 0.133,
+      "topic": "security",
+      "kind": "news",
+      "headline": "statement",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 1165
+    },
+    {
+      "slug": "nvidia-reinstates-jensen-huang-ceo",
+      "publishAt": 1795452478820,
+      "views7": 3,
+      "reads7": 3,
+      "ctr": 0.133,
+      "topic": "tech",
+      "kind": "breaking",
+      "headline": "statement",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 847
+    },
+    {
+      "slug": "anthropic-nasdaq-debut-first-day-explained",
+      "publishAt": 1795404600000,
+      "views7": 5,
+      "reads7": 4,
+      "ctr": 0.2,
+      "topic": "ai",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1407
     }
   ],
-  "adj": {},
-  "adjAt": 1795425256764,
+  "adj": {
+    "security": -1
+  },
+  "adjAt": 1796616382372,
   "topics": {
     "ai": {
-      "n": 8,
-      "sum": 29,
-      "mean": 3.6,
-      "rel": 0.96
+      "n": 11,
+      "sum": 36,
+      "mean": 3.3,
+      "rel": 1.21
     },
     "security": {
-      "n": 3,
-      "sum": 10,
-      "mean": 3.3,
-      "rel": 0.93
+      "n": 9,
+      "sum": 13,
+      "mean": 1.4,
+      "rel": 0.67
     },
     "tech": {
-      "n": 2,
-      "sum": 11,
-      "mean": 5.5,
-      "rel": 1.17
+      "n": 4,
+      "sum": 14,
+      "mean": 3.5,
+      "rel": 1.2
     },
     "gaming": {
       "n": 1,
       "sum": 4,
       "mean": 4,
-      "rel": 1.01
+      "rel": 1.14
+    },
+    "finance": {
+      "n": 1,
+      "sum": 0,
+      "mean": 0,
+      "rel": 0.75
     }
   },
   "kinds": {
     "review": {
-      "n": 5,
-      "sum": 16,
-      "mean": 3.2,
-      "rel": 0.89
+      "n": 7,
+      "sum": 18,
+      "mean": 2.6,
+      "rel": 1
     },
     "news": {
-      "n": 6,
-      "sum": 25,
-      "mean": 4.2,
+      "n": 12,
+      "sum": 33,
+      "mean": 2.8,
       "rel": 1.05
     },
     "breaking": {
-      "n": 2,
-      "sum": 11,
-      "mean": 5.5,
-      "rel": 1.17
+      "n": 6,
+      "sum": 14,
+      "mean": 2.3,
+      "rel": 0.94
     },
     "explainer": {
       "n": 1,
       "sum": 2,
       "mean": 2,
-      "rel": 0.88
+      "rel": 0.94
     }
   },
   "headlines": {
     "statement": {
-      "n": 11,
-      "sum": 39,
-      "mean": 3.5,
-      "rel": 0.99
+      "n": 17,
+      "sum": 48,
+      "mean": 2.8,
+      "rel": 1.06
     },
     "number": {
-      "n": 1,
-      "sum": 4,
-      "mean": 4,
-      "rel": 1.03
+      "n": 3,
+      "sum": 5,
+      "mean": 1.7,
+      "rel": 0.81
     }
   },
   "lengths": {
     "long": {
-      "n": 11,
-      "sum": 40,
-      "mean": 3.6,
-      "rel": 1.01
+      "n": 15,
+      "sum": 47,
+      "mean": 3.1,
+      "rel": 1.15
     },
     "short": {
-      "n": 1,
-      "sum": 3,
-      "mean": 3,
-      "rel": 0.96
+      "n": 5,
+      "sum": 6,
+      "mean": 1.2,
+      "rel": 0.66
     }
   },
   "hooks": {
@@ -300,95 +500,95 @@
       "n": 7,
       "sum": 22,
       "mean": 3.1,
-      "rel": 0.91
+      "rel": 1.13
     },
     "number": {
-      "n": 3,
-      "sum": 12,
-      "mean": 4,
-      "rel": 1.06
+      "n": 11,
+      "sum": 22,
+      "mean": 2,
+      "rel": 0.81
     },
     "question": {
       "n": 2,
       "sum": 9,
       "mean": 4.5,
-      "rel": 1.1
+      "rel": 1.28
     }
   },
   "images": {
     "drawn": {
-      "n": 12,
-      "sum": 43,
-      "mean": 3.6,
+      "n": 20,
+      "sum": 53,
+      "mean": 2.6,
       "rel": 1
     }
   },
   "ab": {
     "nl": {
-      "b": {
-        "v": 14,
-        "r": 11
-      },
       "a": {
+        "v": 30,
+        "r": 16
+      },
+      "b": {
         "v": 22,
-        "r": 12
+        "r": 15
       }
     },
     "cover": {
-      "b": {
-        "v": 17,
-        "r": 9
-      },
       "a": {
-        "v": 19,
+        "v": 24,
+        "r": 17
+      },
+      "b": {
+        "v": 28,
         "r": 14
       }
     },
     "list": {
       "a": {
-        "v": 2,
-        "r": 0
+        "v": 7,
+        "r": 3
       },
       "b": {
-        "v": 9,
-        "r": 8
+        "v": 14,
+        "r": 11
       }
     }
   },
-  "abAt": 1796011575062,
-  "updated": 1796011575062,
+  "abAt": 1796616382372,
+  "updated": 1796616382372,
   "widgets": {
     "no": {
-      "n": 10,
-      "sum": 37,
-      "mean": 3.7,
-      "rel": 1.03
+      "n": 18,
+      "sum": 47,
+      "mean": 2.6,
+      "rel": 0.99
     },
     "yes": {
       "n": 2,
       "sum": 6,
       "mean": 3,
-      "rel": 0.93
+      "rel": 1.05
     }
   },
   "palettes": {
     "dark": {
-      "n": 6,
-      "sum": 16,
-      "mean": 2.7,
-      "rel": 0.83
+      "n": 7,
+      "sum": 21,
+      "mean": 3,
+      "rel": 1.09
     },
     "bold": {
       "n": 1,
       "sum": 4,
       "mean": 4,
-      "rel": 1.03
+      "rel": 1.13
     },
     "light": {
-      "n": 1,
-      "sum": 3,
-      "mean": 3,
-      "rel": 0.96
+      "n": 8,
+      "sum": 8,
+      "mean": 1,
+      "rel": 0.55
     }
   }
 }

@@ -1,0 +1,25 @@
+<!-- subject: Blog desk weekly review: 2026-12-07 -->
+<h1>Blog desk weekly review, 7 December 2026</h1>
+<p>Honest caveat first: the blog gets very little traffic. 26 posts have a closed first week, and the average post gets about 2.6 views in it. One visitor can swing a result, so everything below is a direction, not proof.</p>
+<h2>What the numbers say</h2>
+<ul>
+<li>Topics: ai 3.3 views (11 posts), tech 3.5 (4), security 1.4 (9), gaming 4 (1), finance 0 (1). Security trails by a real margin over 9 posts.</li>
+<li>Long posts (3.1, 15 posts) beat short ones (1.2, 5 posts). Banner hooks: questions 4.5 (2 posts), words 3.1 (7), numbers 2 (11).</li>
+<li>Image palette: dark covers 3 views (7 posts), light covers 1 (8 posts). That is the opposite of the light default. Too small to act on; if dark leads again next week with 4+ posts per arm I will move the default.</li>
+<li>Blog index card click rate: 5.8% (19 posts).</li>
+<li>Layout tests (cover, newsletter spot, index layout) have 7 to 30 views per arm. They need about 150, so there is no winner yet.</li>
+</ul>
+<h2>What changed</h2>
+<ul>
+<li>Security topic nudge: -1 (base weight +2 becomes +1). Nothing else moved.</li>
+<li>The next 14 days of the calendar were 12 news posts in a row. I respread days 9 to 31 December to news, news, explainer, news, news, review and so on. Same stories, only the dates moved.</li>
+<li>No SEO experiment: Search Console is not connected to the site, so there are no impressions or CTR numbers to judge a rewrite.</li>
+<li>New banner arm: variant <code>clean</code> (fewer decorations) goes on the next EXPERIMENT post after the <code>bold</code> one (bold has 1 post so far).</li>
+</ul>
+<h2>How to undo</h2>
+<ul>
+<li>Banner arm: <code>node scripts/blog-desk/desk.js rebanner &lt;slug&gt; --variant paper</code>.</li>
+<li>Layout tests: empty <code>TESTS</code> in assets/blog.js.</li>
+<li>Calendar order or the security nudge: say "revert the weekly review" and it is undone, or revert the commit.</li>
+</ul>
+<p>Full entry: content/blog/learn-log.md.</p>

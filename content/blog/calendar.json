@@ -352,6 +352,18 @@
       "status": "planned"
     },
     "2026-12-11": {
+      "title": "The Riemann Hypothesis claims, explained: what an AI and a human each claimed, and what is unverified",
+      "kind": "explainer",
+      "angle": "Explainer, now with mainstream coverage (TechCrunch) and Terry Tao commentary; attribute every claim, say clearly nothing is verified, plain-English what the hypothesis is",
+      "urls": [
+        "https://alpo.ge/remark.pdf",
+        "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+        "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
+      ],
+      "score": 8,
+      "status": "planned"
+    },
+    "2026-12-12": {
       "title": "Twitch CEO Dan Clancy steps down: what we know",
       "kind": "news",
       "topic": "gaming",
@@ -361,17 +373,6 @@
         "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/"
       ],
       "score": 7,
-      "status": "planned"
-    },
-    "2026-12-12": {
-      "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
-      "kind": "news",
-      "topic": "security",
-      "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
-      ],
-      "score": 8,
       "status": "planned"
     },
     "2026-11-12": {
@@ -401,6 +402,30 @@
       "key": "anthropic-ipo"
     },
     "2026-12-13": {
+      "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      ],
+      "score": 8,
+      "status": "planned"
+    },
+    "2026-12-14": {
+      "title": "Yogurt review: free open-source meeting notes vs Granola",
+      "kind": "review",
+      "angle": "Private, local meeting notes; setup effort; compare with Granola; who should use it.",
+      "urls": [
+        "https://github.com/FrigadeHQ/yogurt"
+      ],
+      "score": 6,
+      "status": "planned",
+      "slug": "",
+      "locked": false,
+      "key": "yogurt-meeting-notes"
+    },
+    "2026-12-15": {
       "title": "Perplexity says it caught an autonomous AI hacker trying to steal tokens",
       "kind": "news",
       "topic": "security",
@@ -412,7 +437,7 @@
       "score": 8,
       "status": "planned"
     },
-    "2026-12-14": {
+    "2026-12-16": {
       "title": "SAP confirms Project Granite incident: hackers reportedly used stolen GitHub tokens on source code",
       "kind": "news",
       "topic": "security",
@@ -427,7 +452,15 @@
       "status": "planned",
       "key": "sap-github-incident"
     },
-    "2026-12-15": {
+    "2026-12-17": {
+      "title": "What India’s DPDP rules mean for a small business",
+      "kind": "explainer",
+      "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
+      "urls": [],
+      "score": 5,
+      "status": "planned"
+    },
+    "2026-12-18": {
       "title": "Boston Scientific data breach exposes personal and medical info: what to do",
       "kind": "news",
       "angle": "",
@@ -439,7 +472,7 @@
       "status": "planned",
       "key": "boston-scientific-data-breach"
     },
-    "2026-12-16": {
+    "2026-12-19": {
       "title": "Critical TeamCity flaw lets attackers hijack build agents: what to patch",
       "kind": "news",
       "angle": "Auth bypass on on-prem TeamCity; supply-chain risk for dev teams; now exploited one day after disclosure (SecurityWeek)",
@@ -452,7 +485,15 @@
       "status": "planned",
       "key": "teamcity-build-agent-hijack"
     },
-    "2026-12-17": {
+    "2026-12-20": {
+      "title": "NotebookLM review: pros and cons for research and study",
+      "kind": "review",
+      "angle": "What it does well, limits, privacy, who it is for.",
+      "urls": [],
+      "score": 5,
+      "status": "planned"
+    },
+    "2026-12-21": {
       "title": "Java4Shell: RCE flaw in OpenJDK Base64 handling",
       "kind": "news",
       "angle": "What the flaw is, who is affected, patch status; trade-only sourcing",
@@ -465,7 +506,7 @@
       "locked": false,
       "key": "java4shell-openjdk-rce"
     },
-    "2026-12-18": {
+    "2026-12-22": {
       "title": "Chrome 158 patches 229 vulnerabilities: how to update and what it means",
       "kind": "news",
       "angle": "Biggest Chrome patch batch; plain steps to update, who is exposed",
@@ -477,7 +518,15 @@
       "status": "planned",
       "key": "chrome-158-229-vulns"
     },
-    "2026-12-19": {
+    "2026-12-23": {
+      "title": "How AI pricing works: tokens, seats and credits",
+      "kind": "explainer",
+      "angle": "How to estimate monthly cost for a small team.",
+      "urls": [],
+      "score": 5,
+      "status": "planned"
+    },
+    "2026-12-24": {
       "title": "Why Microsoft offered 60,000 employees buyouts, in Nadella's words",
       "kind": "news",
       "angle": "Numbers, dates and stated reason only; what is not known; confirm with a second outlet.",
@@ -490,40 +539,7 @@
       "locked": false,
       "key": "nadella-60k-buyouts"
     },
-    "2026-12-20": {
-      "title": "Yogurt review: free open-source meeting notes vs Granola",
-      "kind": "review",
-      "angle": "Private, local meeting notes; setup effort; compare with Granola; who should use it.",
-      "urls": [
-        "https://github.com/FrigadeHQ/yogurt"
-      ],
-      "score": 6,
-      "status": "planned",
-      "slug": "",
-      "locked": false,
-      "key": "yogurt-meeting-notes"
-    },
-    "2026-12-21": {
-      "title": "The Riemann Hypothesis claims, explained: what an AI and a human each claimed, and what is unverified",
-      "kind": "explainer",
-      "angle": "Explainer, now with mainstream coverage (TechCrunch) and Terry Tao commentary; attribute every claim, say clearly nothing is verified, plain-English what the hypothesis is",
-      "urls": [
-        "https://alpo.ge/remark.pdf",
-        "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-        "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
-      ],
-      "score": 8,
-      "status": "planned"
-    },
-    "2026-12-22": {
-      "title": "NotebookLM review: pros and cons for research and study",
-      "kind": "review",
-      "angle": "What it does well, limits, privacy, who it is for.",
-      "urls": [],
-      "score": 5,
-      "status": "planned"
-    },
-    "2026-12-23": {
+    "2026-12-25": {
       "title": "S&P considers Nvidia credit downgrade over governance and key-man risk",
       "kind": "news",
       "topic": "finance",
@@ -534,15 +550,7 @@
       "score": 8,
       "status": "planned"
     },
-    "2026-12-24": {
-      "title": "What India’s DPDP rules mean for a small business",
-      "kind": "explainer",
-      "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
-      "urls": [],
-      "score": 5,
-      "status": "planned"
-    },
-    "2026-12-25": {
+    "2026-12-26": {
       "title": "Cursor vs GitHub Copilot: which AI coding tool to pick",
       "kind": "review",
       "angle": "Features, pricing, team fit, pros and cons.",
@@ -550,7 +558,7 @@
       "score": 5,
       "status": "planned"
     },
-    "2026-12-26": {
+    "2026-12-27": {
       "title": "Malicious GGUF models on Hugging Face reached 2,400 victims: how to vet local AI models",
       "kind": "news",
       "topic": "security",
@@ -561,7 +569,7 @@
       "score": 8,
       "status": "planned"
     },
-    "2026-12-27": {
+    "2026-12-28": {
       "title": "GTA 6 morality system: what Rockstar says players may reject",
       "kind": "news",
       "topic": "gaming",
@@ -570,14 +578,6 @@
         "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/"
       ],
       "score": 6,
-      "status": "planned"
-    },
-    "2026-12-28": {
-      "title": "How AI pricing works: tokens, seats and credits",
-      "kind": "explainer",
-      "angle": "How to estimate monthly cost for a small team.",
-      "urls": [],
-      "score": 5,
       "status": "planned"
     },
     "2026-12-29": {
