@@ -4076,6 +4076,58 @@
       ],
       "angle": "",
       "added": "2026-12-07"
+    },
+    {
+      "key": "nrg-energy-data-breach",
+      "title": "NRG Energy discloses customer data breach",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+      ],
+      "angle": "What customers of a Fortune 500 power company should check",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "tesla-spacex-merger-off",
+      "title": "Tesla and SpaceX call off merger over valuation",
+      "kind": "news",
+      "score": 7,
+      "topic": "tech",
+      "urls": [],
+      "angle": "What was proposed and why it stalled",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "azure-apim-kev",
+      "title": "CISA adds exploited Azure API Management flaw to KEV",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [],
+      "angle": "What Azure admins should check",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "pingidm-exploited",
+      "title": "Critical PingIDM flaws exploited in attacks",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [],
+      "angle": "Patch advice for identity admins",
+      "added": "2026-12-07"
+    },
+    {
+      "key": "epic-fortnite-ai-backlash",
+      "title": "Epic boss doubles down on AI in Fortnite amid backlash",
+      "kind": "news",
+      "score": 6,
+      "topic": "gaming",
+      "urls": [],
+      "angle": "What players object to and what Epic says",
+      "added": "2026-12-07"
     }
   ],
   "covered": [
@@ -4118,6 +4170,7 @@
     "nsa-post-quantum-warning",
     "claude-ship",
     "exchange-owa-zero-day-cve-2026-145693",
-    "john-motson-ai-voice-ea-fc-27"
+    "john-motson-ai-voice-ea-fc-27",
+    "teamviewer-cvss-10-rce"
   ]
 }

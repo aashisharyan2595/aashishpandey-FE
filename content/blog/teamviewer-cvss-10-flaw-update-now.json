@@ -1,0 +1,99 @@
+{
+  "title": "TeamViewer CVSS 10 flaw: update now, patch is out",
+  "slug": "teamviewer-cvss-10-flaw-update-now",
+  "excerpt": "TeamViewer fixed CVE-2026-125690, a maximum-severity remote code execution chain. No sign of attacks so far. Here is what to update and what is not known.",
+  "body": "> **Quick answer.** TeamViewer released fixes on December 7, 2026 for CVE-2026-125690, a CVSS 10.0 chain that could let an attacker run code over a network. The company says there are no signs of attacks. Update to 15.84.7 or the matching fixed build.\n\n## What happened?\n\nOn Monday, December 7, 2026, TeamViewer released security updates for all supported platforms. They fix a vulnerability chain tracked as [CVE-2026-125690](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/). The company's bulletin says that successful exploitation \"could allow an attacker to execute code on affected devices over a network,\" and urges everyone to update immediately.\n\nThe score is 10.0, the top of the CVSS scale. The vector string in the bulletin describes an attack over the network that needs no login and no click from the user, and that is not hard to carry out. The [GitHub advisory entry](https://github.com/advisories/GHSA-m3gf-q6p9-3hwr) lists the same metrics. A researcher reported it through TeamViewer's bug bounty program late on Friday, December 4, according to [The Hacker News](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html), and the company says it worked through the weekend on fixes.\n\n## Who is affected?\n\nBleepingComputer and the GitHub advisory name the affected products as TeamViewer Remote, Tensor and ONE. Three other products in the family, DEX, Frontline and Engage, are outside this bug. [BleepingComputer](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/) adds that the company says there are no proof-of-concept exploits for the flaw.\n\n## What is confirmed, and what is not?\n\nConfirmed by TeamViewer: the flaw is fixed, and \"there is no indication that the vulnerability chain has been exploited.\" To its knowledge it was not public before the bulletin.\n\nNot known: how the chain works. TeamViewer is withholding the technical details until customers have had time to update, and says it will add them to the bulletin later. It also has not said how long its stopgap will stay in place, or how many devices still run affected builds, a gap [SQ Magazine](https://sqmagazine.co.uk/teamviewer-cvss-10-flaw-remote-code-execution/) points out.\n\n## What is the server-side block?\n\nAs a precaution, TeamViewer changed its servers so that a device on an affected version only accepts connections from partners it has connected to before. New connections work only after that device is updated. [CyberInsider](https://cyberinsider.com/teamviewer-critical-vulnerability-remote-code-execution/) puts it plainly: new partners cannot start sessions until the target is patched. TeamViewer says this \"does not replace the security update.\"\n\nThere is a practical side effect for support teams. SQ Magazine notes that a help desk's first session with a new customer fails until that customer's client is updated.\n\n![The TeamViewer builds that fix CVE-2026-125690: 15.84.7 on desktop, 15.64.12 on Windows 7 and 8, 14.7.48883 on version 14.7, and mobile app updates](/assets/blog/teamviewer-cvss-10-flaw-update-now-art-fixed-builds-hd.jpg \"TeamViewer lists a fixed build for every supported line, and the oldest ones update only from inside the app.\")\n\n## What should you do today?\n\n- Update TeamViewer on every machine that runs it. The desktop Full Client, Host and Quick Support builds on Windows, Linux and macOS are fixed in 15.84.7, and so is the Windows-only Portable build. Older lines have their own fixed builds, such as 15.64.12 for Windows 7 and 8 and 14.7.48883 for version 14.7, and some of those can only be updated from inside the client.\n- Check mobile devices too. The bulletin lists fixed mobile builds, for example Quick Support 15.84.325 on Android and 15.84.419 on iOS.\n- If you cannot update right now, TeamViewer's advice is to shut down the app and its services on those devices until then.\n- Turn on automatic updates, which the company recommends so fixes arrive faster.\n- If you build an app on the Android TeamViewerSDK, the fixed version is 15.84.316, delivered through a Maven feed, so the app's developer has to ship it.\n\n## Why does this one matter?\n\nRemote access tools sit in a powerful spot: they are built to give someone control of a computer. BleepingComputer notes that criminals, including ransomware gangs, have often abused TeamViewer to get into victims' systems, and that the company warned about high-severity flaws as recently as late September. CyberInsider says TeamViewer reports more than 600,000 customers. A small business with TeamViewer on an office PC or a shop laptop is exactly who this update is for.\n\n## My take\n\nI would treat this as a same-day job. TeamViewer reports no attacks, but it plans to publish the technical details once users have had time to update, so I would not count on a long gap. If you look after other people's computers, send them the version numbers above today.\n\nNo mainstream news outlets had covered this when I wrote it, so the sources are the official record and trade sites.\n\n## Frequently asked questions\n\n### What is CVE-2026-125690?\n\nIt is a vulnerability chain in TeamViewer clients that TeamViewer says could let an attacker execute code on affected devices over a network. It scores 10.0 on the CVSS scale. TeamViewer released fixes on December 7, 2026 and says it has no indication the chain has been exploited.\n\n### Which TeamViewer products are affected?\n\nTeamViewer Remote, TeamViewer Tensor and TeamViewer ONE clients are affected, according to BleepingComputer and the GitHub advisory. The company's bulletin says its DEX, Frontline and Engage products are not part of this problem.\n\n### Which TeamViewer version fixes the flaw?\n\nThe Full Client, Host and Quick Support builds on Windows, Linux and macOS are fixed in version 15.84.7, and so is the Windows-only Portable build. Older lines have their own fixed builds, such as 15.64.12 for Windows 7 and 8 and 14.7.48883 for version 14.7. Check the bulletin for your platform.\n\n### What if I cannot update TeamViewer right away?\n\nIf patching has to wait, the company's advice is to shut down the TeamViewer app and its services on that device until you can install the update. It also says its server-side block, which limits new connections to unpatched devices, does not replace the security update.\n\n### Why can't new partners connect to my TeamViewer device?\n\nTeamViewer added a server-side precaution. A device on an affected version only accepts connections from partners it has connected to before. New connections become possible once that device is updated to a fixed version.\n\n## Sources\n\n1. [TV-2026](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/), teamviewer.com\n2. [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html), thehackernews.com\n3. [TeamViewer urges customers to patch max severity RCE chain](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/), bleepingcomputer.com\n4. [TeamViewer patches max-severity flaw, blocks connections to unpatched devices](https://cyberinsider.com/teamviewer-critical-vulnerability-remote-code-execution/), cyberinsider.com\n5. [A chain of vulnerabilities in TeamViewer Remote, Tensor... · CVE-2026-125690 · GitHub Advisory Database · GitH](https://github.com/advisories/GHSA-m3gf-q6p9-3hwr), github.com\n6. [TeamViewer Patches Critical 10.0 CVSS Security Flaw](https://sqmagazine.co.uk/teamviewer-cvss-10-flaw-remote-code-execution/), sqmagazine.co.uk\n",
+  "cover": {
+    "src": "/assets/blog/teamviewer-cvss-10-flaw-update-now-cover-hd.jpg",
+    "alt": "A computer monitor with a cursor and a 10.0 severity badge, headline \"Score: 10.0\""
+  },
+  "category": "Security",
+  "tags": [
+    "TeamViewer",
+    "CVE-2026-125690",
+    "remote access",
+    "patch",
+    "remote code execution"
+  ],
+  "publishAt": 1796662157703,
+  "updated": 1796662188231,
+  "words": 948,
+  "mins": 5,
+  "seo": {
+    "title": "TeamViewer CVE-2026-125690: CVSS 10, update now",
+    "description": "TeamViewer patched CVE-2026-125690, a CVSS 10.0 remote code execution flaw. See the fixed versions, who is affected and what to do if you can't update.",
+    "ogImage": "/assets/blog/teamviewer-cvss-10-flaw-update-now-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "security",
+    "faq": [
+      {
+        "q": "What is CVE-2026-125690?",
+        "a": "It is a vulnerability chain in TeamViewer clients that TeamViewer says could let an attacker execute code on affected devices over a network. It scores 10.0 on the CVSS scale. TeamViewer released fixes on December 7, 2026 and says it has no indication the chain has been exploited."
+      },
+      {
+        "q": "Which TeamViewer products are affected?",
+        "a": "TeamViewer Remote, TeamViewer Tensor and TeamViewer ONE clients are affected, according to BleepingComputer and the GitHub advisory. The company's bulletin says its DEX, Frontline and Engage products are not part of this problem."
+      },
+      {
+        "q": "Which TeamViewer version fixes the flaw?",
+        "a": "The Full Client, Host and Quick Support builds on Windows, Linux and macOS are fixed in version 15.84.7, and so is the Windows-only Portable build. Older lines have their own fixed builds, such as 15.64.12 for Windows 7 and 8 and 14.7.48883 for version 14.7. Check the bulletin for your platform."
+      },
+      {
+        "q": "What if I cannot update TeamViewer right away?",
+        "a": "If patching has to wait, the company's advice is to shut down the TeamViewer app and its services on that device until you can install the update. It also says its server-side block, which limits new connections to unpatched devices, does not replace the security update."
+      },
+      {
+        "q": "Why can't new partners connect to my TeamViewer device?",
+        "a": "TeamViewer added a server-side precaution. A device on an affected version only accepts connections from partners it has connected to before. New connections become possible once that device is updated to a fixed version."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "title": "TV-2026-1017",
+        "outlet": "teamviewer.com"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+        "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+        "outlet": "thehackernews.com"
+      },
+      {
+        "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "outlet": "bleepingcomputer.com"
+      },
+      {
+        "url": "https://cyberinsider.com/teamviewer-critical-vulnerability-remote-code-execution/",
+        "title": "TeamViewer patches max-severity flaw, blocks connections to unpatched devices",
+        "outlet": "cyberinsider.com"
+      },
+      {
+        "url": "https://github.com/advisories/GHSA-m3gf-q6p9-3hwr",
+        "title": "A chain of vulnerabilities in TeamViewer Remote, Tensor... · CVE-2026-125690 · GitHub Advisory Database · GitHub",
+        "outlet": "github.com"
+      },
+      {
+        "url": "https://sqmagazine.co.uk/teamviewer-cvss-10-flaw-remote-code-execution/",
+        "title": "TeamViewer Patches Critical 10.0 CVSS Security Flaw",
+        "outlet": "sqmagazine.co.uk"
+      }
+    ],
+    "kind": "breaking",
+    "about": [
+      "TeamViewer",
+      "CVE-2026-125690",
+      "Remote code execution",
+      "CVSS"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "CVSS 10. Patch now.",
+      "headline": "CVSS 10 on a remote tool"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
