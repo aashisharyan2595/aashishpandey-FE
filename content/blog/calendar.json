@@ -24,7 +24,7 @@
       "locked": false
     },
     "2026-11-16": {
-      "title": "Gemini 4 Hydrogen review: Google\u2019s fast new model, pros and cons",
+      "title": "Gemini 4 Hydrogen review: Google’s fast new model, pros and cons",
       "kind": "review",
       "angle": "Flash successor now in Search for all users and the Gemini app: speed, price, benchmarks vs Argon, what changes for everyday search and for developers",
       "urls": [
@@ -309,15 +309,17 @@
       "locked": false
     },
     "2026-12-08": {
-      "title": "DoorDash breach: AI tools used to steal customer contacts, what to do",
+      "title": "John Motson's AI voice in FC 27: should EA have done it?",
       "kind": "news",
-      "topic": "security",
-      "angle": "Breach 22 Oct to 25 Nov, names, emails, phones, delivery addresses exposed, no passwords or cards; attackers used automated AI tools. What customers and Dashers should check.",
+      "topic": "gaming",
+      "angle": "Family consent vs fan backlash; facts only",
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+        "https://www.gamespot.com/articles/three-years-after-his-death-ea-is-using-ai-to-bring-back-a-famed-commentator-in-fc-27/",
+        "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/"
       ],
-      "score": 9,
-      "status": "planned"
+      "score": 8,
+      "status": "written",
+      "slug": "john-motson-ai-voice-ea-fc-27"
     },
     "2026-12-09": {
       "title": "Huang's Senate hearing: what he said and what Warren wants",
@@ -340,15 +342,14 @@
       "status": "planned"
     },
     "2026-12-10": {
-      "title": "EA brings back a late football commentator with AI in FC 27: why fans are split",
+      "title": "DoorDash breach: AI tools used to steal customer contacts, what to do",
       "kind": "news",
-      "topic": "gaming",
-      "angle": "Family consent vs fan backlash; facts only",
+      "topic": "security",
+      "angle": "Breach 22 Oct to 25 Nov, names, emails, phones, delivery addresses exposed, no passwords or cards; attackers used automated AI tools. What customers and Dashers should check.",
       "urls": [
-        "https://www.gamespot.com/articles/three-years-after-his-death-ea-is-using-ai-to-bring-back-a-famed-commentator-in-fc-27/",
-        "https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/"
+        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
       ],
-      "score": 8,
+      "score": 9,
       "status": "planned"
     },
     "2026-12-11": {
@@ -402,7 +403,7 @@
       "key": "anthropic-ipo"
     },
     "2026-12-13": {
-      "title": "College Board confirms data breach after students\u2019 passwords were changed without permission: what students should do",
+      "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
       "kind": "news",
       "topic": "security",
       "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
@@ -453,7 +454,7 @@
       "key": "sap-github-incident"
     },
     "2026-12-17": {
-      "title": "What India\u2019s DPDP rules mean for a small business",
+      "title": "What India’s DPDP rules mean for a small business",
       "kind": "explainer",
       "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
       "urls": [],
@@ -716,7 +717,7 @@
     },
     {
       "key": "china-banned-nvidia-chips",
-      "title": "Export-banned Nvidia chips behind China\u2019s top AI models",
+      "title": "Export-banned Nvidia chips behind China’s top AI models",
       "kind": "news",
       "score": 6,
       "urls": [
@@ -727,7 +728,7 @@
     },
     {
       "key": "apple-local-ai-app",
-      "title": "Apple\u2019s coming Mac app for running local AI models: what it means",
+      "title": "Apple’s coming Mac app for running local AI models: what it means",
       "kind": "news",
       "score": 6,
       "urls": [
@@ -2392,7 +2393,7 @@
     },
     {
       "key": "ea-star-wars-orca-leak",
-      "title": "Leaked footage shows EA\u2019s canceled Star Wars game, codenamed Orca",
+      "title": "Leaked footage shows EA’s canceled Star Wars game, codenamed Orca",
       "kind": "news",
       "topic": "gaming",
       "score": 6,
@@ -4116,6 +4117,7 @@
     "meta-eu-scam-ads-dsa",
     "nsa-post-quantum-warning",
     "claude-ship",
-    "exchange-owa-zero-day-cve-2026-145693"
+    "exchange-owa-zero-day-cve-2026-145693",
+    "john-motson-ai-voice-ea-fc-27"
   ]
 }
