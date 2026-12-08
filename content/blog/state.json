@@ -1,22 +1,5 @@
 {
   "seen": {
-    "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/": 1795830275394,
-    "https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70/": 1795830275394,
-    "https://www.pcgamer.com/games/action/all-i-want-for-christmas-is-plastic-crap-based-on-armored-core/": 1795830275394,
-    "https://www.pcgamer.com/games/sports/skate-is-dropping-seasons-and-season-passes-in-favor-of-regular-agile-content-updates/": 1795830275394,
-    "https://www.pcgamer.com/hardware/i-went-completely-cordless-and-for-usd185-you-can-get-better-prices-on-better-products-than-i-did-with-these-black-friday-pc-peripheral-deals/": 1795830275394,
-    "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform": 1795830275394,
-    "https://www.pcgamer.com/hardware/controllers/after-falling-in-love-with-ps5-haptic-feedback-in-gta-6-im-eyeing-these-black-friday-deals-on-dualsense-controllers/": 1795830275394,
-    "https://neuralnetworksanddeeplearning.com/": 1795830275394,
-    "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/": 1795830275394,
-    "https://www.foxnews.com/tech/ai-newsletter-locals-never-seen-nothing-like-hulking-meta-data-center": 1795830275394,
-    "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/": 1795830275394,
-    "https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight": 1795830275394,
-    "https://www.pcgamer.com/hardware/good-coffee-is-one-of-our-last-comforts-in-a-cruel-universe-which-is-why-im-tempted-by-this-black-friday-coffee-grinder-deal/": 1795830275394,
-    "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/": 1795830275394,
-    "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html": 1795830275394,
-    "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer": 1795830275394,
-    "https://bouncemarket.minhanhday.com/": 1795830275394,
     "https://research.google/blog/supercharging-transformer-residual-connections/": 1795844661360,
     "https://github.com/convex/convex-backend-skill/issues/64": 1795844661360,
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html": 1795859068108,
@@ -811,7 +794,9 @@
     "https://www.int08h.com/post/p-256-obituary/": 1796694252755,
     "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2": 1796694252755,
     "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/": 1796694252755,
-    "https://matduggan.com/so-all-software-is-free-as-in-money-now/": 1796694252755
+    "https://matduggan.com/so-all-software-is-free-as-in-money-now/": 1796694252755,
+    "https://cohere.com/blog/transcribe-2": 1796708640589,
+    "https://news.ycombinator.com/item?id=50796504": 1796708640589
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -853,6 +838,7 @@
     "nsa-post-quantum-warning-what-to-do",
     "claude-ship-review-pros-cons",
     "exchange-owa-zero-day-no-patch-mitigation",
-    "teamviewer-cvss-10-flaw-update-now"
+    "teamviewer-cvss-10-flaw-update-now",
+    "john-motson-ai-voice-ea-fc-27"
   ]
 }

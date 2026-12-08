@@ -4237,6 +4237,18 @@
       ],
       "angle": "Export controls context; attribute claims.",
       "added": "2026-12-08"
+    },
+    {
+      "key": "cohere-transcribe-2",
+      "title": "Cohere Transcribe 2: open-weight speech recognition, pros and cons",
+      "kind": "review",
+      "score": 6,
+      "topic": "ai",
+      "urls": [
+        "https://cohere.com/blog/transcribe-2"
+      ],
+      "angle": "Open-weight speech-to-text from Cohere; what it does, licence, accuracy claims, who it suits",
+      "added": "2026-12-08"
     }
   ],
   "covered": [
