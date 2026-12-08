@@ -339,7 +339,8 @@
         "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
       ],
       "score": 9,
-      "status": "planned"
+      "status": "written",
+      "slug": "huang-senate-hearing-nvidia-chips-china"
     },
     "2026-12-10": {
       "title": "DoorDash breach: AI tools used to steal customer contacts, what to do",
@@ -4330,6 +4331,7 @@
     "claude-ship",
     "exchange-owa-zero-day-cve-2026-145693",
     "john-motson-ai-voice-ea-fc-27",
-    "teamviewer-cvss-10-rce"
+    "teamviewer-cvss-10-rce",
+    "huang-senate-hearing"
   ]
 }
