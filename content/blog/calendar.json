@@ -4288,6 +4288,55 @@
       ],
       "angle": "CEO says outage was necessary and deliberate; what we know and do not know; what policyholders should check. Needs a second outlet.",
       "added": "2026-12-08"
+    },
+    {
+      "key": "nestle-cyberattack-claimed",
+      "title": "Nestlé investigates cyberattack as two groups claim theft of 987,000 employee and partner records: what is known",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+        "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
+      ],
+      "angle": "Claims only so far; company investigating. Needs Nestlé statement.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "nyt-sues-spacexai-grok",
+      "title": "New York Times sues SpaceXAI over Grok training on its articles: what it means",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrigh"
+      ],
+      "angle": "",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "zoom-codec-zero-day-rce",
+      "title": "Researcher finds zero-day RCE in Zoom custom video codec: what to update",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://mrbruh.com/zoom/"
+      ],
+      "angle": "Hacker News front page; needs Zoom advisory and trade coverage before writing.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "nvidia-chip-diversion-journalists",
+      "title": "Nvidia keeps learning about chip diversion from journalists",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+      ],
+      "angle": "",
+      "added": "2026-12-08"
     }
   ],
   "covered": [
@@ -4332,6 +4381,7 @@
     "exchange-owa-zero-day-cve-2026-145693",
     "john-motson-ai-voice-ea-fc-27",
     "teamviewer-cvss-10-rce",
-    "huang-senate-hearing"
+    "huang-senate-hearing",
+    "australia-post-breach"
   ]
 }
