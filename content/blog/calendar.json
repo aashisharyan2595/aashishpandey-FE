@@ -345,9 +345,10 @@
       "title": "DoorDash breach: AI tools used to steal customer contacts, what to do",
       "kind": "news",
       "topic": "security",
-      "angle": "Breach 22 Oct to 25 Nov, names, emails, phones, delivery addresses exposed, no passwords or cards; attackers used automated AI tools. What customers and Dashers should check.",
+      "angle": "Breach 22 Oct to 25 Nov, names, emails, phones, delivery addresses exposed, no passwords or cards; attackers used automated AI tools. What customers and Dashers should check. Update 8 Dec: SecurityWeek reports 274M emails potentially impacted, with a 6.9M record sample published by a threat actor (allegedly).",
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
       ],
       "score": 9,
       "status": "planned"
@@ -4131,14 +4132,15 @@
     },
     {
       "key": "hashicorp-github-breach",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software: what to check",
+      "title": "HashiCorp urges users to pause Terraform and Vault upgrades after CI attack: what to check",
       "kind": "news",
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+        "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+        "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
       ],
-      "angle": "Supply chain; signing keys exposed; what developers should verify. Needs HashiCorp statement and a second outlet.",
+      "angle": "CI attack late last week; HashiCorp restricted releases and urges pausing automated Terraform and Vault upgrades; signing keys exposed. Needs HashiCorp statement.",
       "added": "2026-12-08"
     },
     {
@@ -4248,6 +4250,42 @@
         "https://cohere.com/blog/transcribe-2"
       ],
       "angle": "Open-weight speech-to-text from Cohere; what it does, licence, accuracy claims, who it suits",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "fortra-cobalt-strike-keys-revoked",
+      "title": "Fortra revokes all Cobalt Strike licence keys after cyberattack: what defenders should know",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+      ],
+      "angle": "Download server offline, all keys revoked after what Fortra calls an AI-driven cybersecurity event. Needs Fortra statement and a second outlet.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "whatsapp-scam-alert",
+      "title": "WhatsApp Scam Alert: on-device scam warnings with encryption intact",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+      ],
+      "angle": "Optional feature; how it works, what it flags, what it cannot see. Practical for India users. Needs WhatsApp/Meta post and a second outlet.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "allstate-intentional-outage",
+      "title": "Allstate CEO says widespread tech outage was intentional: what customers should know",
+      "kind": "news",
+      "topic": "finance",
+      "score": 7,
+      "urls": [
+        "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+      ],
+      "angle": "CEO says outage was necessary and deliberate; what we know and do not know; what policyholders should check. Needs a second outlet.",
       "added": "2026-12-08"
     }
   ],

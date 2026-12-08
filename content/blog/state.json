@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://research.google/blog/supercharging-transformer-residual-connections/": 1795844661360,
-    "https://github.com/convex/convex-backend-skill/issues/64": 1795844661360,
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html": 1795859068108,
     "https://unkernel.dev/": 1795859068108,
     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/": 1795884216563,
@@ -796,7 +794,18 @@
     "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/": 1796694252755,
     "https://matduggan.com/so-all-software-is-free-as-in-money-now/": 1796694252755,
     "https://cohere.com/blog/transcribe-2": 1796708640589,
-    "https://news.ycombinator.com/item?id=50796504": 1796708640589
+    "https://news.ycombinator.com/item?id=50796504": 1796708640589,
+    "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/": 1796723056005,
+    "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": 1796723056005,
+    "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": 1796723056005,
+    "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": 1796723056005,
+    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": 1796723056005,
+    "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": 1796723056005,
+    "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/": 1796723056005,
+    "https://huggingface.co/blog/ssh-post-quantum": 1796723056005,
+    "https://twitter.com/__alpoge__/status/2130080183470411888": 1796723056005,
+    "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/": 1796723056005,
+    "https://defyallchallenges.com/": 1796723056005
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
