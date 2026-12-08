@@ -4128,6 +4128,115 @@
       "urls": [],
       "angle": "What players object to and what Epic says",
       "added": "2026-12-07"
+    },
+    {
+      "key": "hashicorp-github-breach",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software: what to check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+      ],
+      "angle": "Supply chain; signing keys exposed; what developers should verify. Needs HashiCorp statement and a second outlet.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "apereo-cas-mfa-secrets",
+      "title": "AI-assisted hacker breaches Apereo CAS servers, steals about 9,000 MFA secrets",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+      ],
+      "angle": "Single sign-on servers at universities; MFA secrets stolen; what admins reset.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "lg-energy-cyberattack",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+      ],
+      "angle": "Battery maker outage; what is confirmed vs unknown.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "nhn-cloud-nvidia-driver-flaws",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+      ],
+      "angle": "GPU driver flaws as a cloud breach path; what cloud admins patch.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "fake-github-windows-apps-clickfix",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+      ],
+      "angle": "ClickFix scam explainer for ordinary users: how to spot fake installers.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "aarp-systems-offline-ai",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+      ],
+      "angle": "What AARP said, what is not known, what members should do.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "linux-tcp-port-hijack",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+      ],
+      "angle": "Trade-only; what admins check; needs patch status.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "ea-iron-man-genai",
+      "title": "EA says its Iron Man game may have used generative AI",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
+        "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-a"
+      ],
+      "angle": "Follows the Motson AI voice story; Steam AI disclosure vague; fan reaction.",
+      "added": "2026-12-08"
+    },
+    {
+      "key": "nvidia-beijing-regulator-deal",
+      "title": "Nvidia reportedly struck a secret deal with Beijing regulators that helped Chinese AI labs",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+      ],
+      "angle": "Export controls context; attribute claims.",
+      "added": "2026-12-08"
     }
   ],
   "covered": [
