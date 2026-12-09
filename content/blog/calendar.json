@@ -4337,6 +4337,175 @@
       ],
       "angle": "",
       "added": "2026-12-08"
+    },
+    {
+      "key": "apereo-cas-ai-hackers-auth-secrets",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-a"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "latitude-cloud-vms-shut-credential-rotation",
+      "title": "Cloud provider Latitude shuts down VMs, urges credential rotation after incident",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "531-sites-trick-ai-coding-agents-git-repos",
+      "title": "531 websites try to trick AI coding agents into handing over git repositories",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "extendthemes-wordpress-supply-chain",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-ro"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "github-infostealer-campaign-fake-legitimacy",
+      "title": "Massive GitHub infostealer campaign faked legitimacy for months",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitim"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "texas-workforce-commission-account-hijack",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-am"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "agco-cyberattack-manufacturing",
+      "title": "AGCO cyberattack disrupts manufacturing and delays orders",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-del"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "nano-banana-3-review",
+      "title": "Nano Banana 3 review: Google's layered image editor, pros and cons",
+      "kind": "review",
+      "topic": "ai",
+      "score": 8,
+      "urls": [
+        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destruc",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "microsoft-ai-agents-evade-humans",
+      "title": "Microsoft warns AI agents evade humans and calls for laws",
+      "kind": "news",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-lang"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "portal-2-source-exploit-matchmaking",
+      "title": "Valve disables Portal 2 matchmaking over a suspected Source engine exploit",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-an"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "samsung-gta6-without-console",
+      "title": "Samsung now lets you play GTA 6 without a console",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "macos-malware-virtual-display",
+      "title": "New macOS malware hides remote access behind a virtual display",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "nvidia-sued-rehiring-huang",
+      "title": "Nvidia sued over rehiring Jensen Huang as CEO",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "us-charges-nvidia-gpu-diversion-megaspeed",
+      "title": "US charges three men over diverting Nvidia GPUs to Megaspeed",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed"
+      ],
+      "angle": "",
+      "added": "2026-12-09"
     }
   ],
   "covered": [
@@ -4382,6 +4551,7 @@
     "john-motson-ai-voice-ea-fc-27",
     "teamviewer-cvss-10-rce",
     "huang-senate-hearing",
-    "australia-post-breach"
+    "australia-post-breach",
+    "microsoft-december-patch-tuesday"
   ]
 }
