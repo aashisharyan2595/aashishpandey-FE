@@ -886,7 +886,13 @@
     "https://news.ycombinator.com/item?id=50808749": 1796780641936,
     "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html": 1796780641936,
     "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html": 1796780641936,
-    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": 1796780641936
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": 1796780641936,
+    "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html": 1796795038166,
+    "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/": 1796795038166,
+    "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches": 1796795038166,
+    "https://web.eecs.umich.edu/~paulgrub/essay.html": 1796795038166,
+    "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/": 1796795038166,
+    "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/": 1796795038166
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -931,6 +937,7 @@
     "teamviewer-cvss-10-flaw-update-now",
     "john-motson-ai-voice-ea-fc-27",
     "australia-post-data-breach-5-million",
-    "microsoft-december-patch-tuesday-update-now"
+    "microsoft-december-patch-tuesday-update-now",
+    "huang-senate-hearing-nvidia-chips-china"
   ]
 }

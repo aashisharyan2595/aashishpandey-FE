@@ -3857,7 +3857,9 @@
         "https://openai.com/index/joint-statement-recent-advances-cryptography",
         "https://www.anthropic.com/news/joint-statement-cryptography",
         "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilit"
+        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilit",
+        "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+        "https://web.eecs.umich.edu/~paulgrub/essay.html"
       ],
       "angle": "Follow-up to the NSA post-quantum post; official statement says not an immediate threat.",
       "added": "2026-12-06"
@@ -4505,6 +4507,21 @@
         "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed"
       ],
       "angle": "",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "asia-financial-breaches-korea-singapore-hk",
+      "title": "South Korea, Singapore and Hong Kong financial breaches: what banks and customers should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+        "https://www.esecurityplanet.com/threats/news-apac-singapore-financial-sector-breaches/",
+        "https://www.esecurityplanet.com/threats/news-south-korea-financial-firms-data-breaches-apac/",
+        "https://www.scmp.com/week-asia/economics/article/3373363/south-korea-investigates-580-finance-firms-over-data-leaks-issues-warning"
+      ],
+      "angle": "Regulators in three Asian financial hubs urge banks and consumers to tighten security; verify dates and figures before writing",
       "added": "2026-12-09"
     }
   ],
