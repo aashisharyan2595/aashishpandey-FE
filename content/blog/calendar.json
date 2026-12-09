@@ -416,17 +416,17 @@
       "status": "planned"
     },
     "2026-12-14": {
-      "title": "Yogurt review: free open-source meeting notes vs Granola",
+      "title": "Nano Banana 3 review: Google's layered image editor, pros and cons",
       "kind": "review",
-      "angle": "Private, local meeting notes; setup effort; compare with Granola; who should use it.",
+      "angle": "",
       "urls": [
-        "https://github.com/FrigadeHQ/yogurt"
+        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destruc",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
       ],
-      "score": 6,
+      "score": 8,
       "status": "planned",
-      "slug": "",
-      "locked": false,
-      "key": "yogurt-meeting-notes"
+      "topic": "ai",
+      "key": "nano-banana-3-review"
     },
     "2026-12-15": {
       "title": "Perplexity says it caught an autonomous AI hacker trying to steal tokens",
@@ -661,6 +661,55 @@
       ],
       "score": 8,
       "status": "planned"
+    },
+    "2027-01-05": {
+      "title": "Amazon Ergo: its first open-weight model, pros and cons",
+      "kind": "review",
+      "angle": "",
+      "urls": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+      ],
+      "score": 7,
+      "status": "planned",
+      "topic": "ai",
+      "key": "amazon-ergo-open-weights"
+    },
+    "2027-01-06": {
+      "title": "Gmail Send as ends January 2027: what to do if you send from another address",
+      "kind": "explainer",
+      "angle": "Single vendor blog so far; confirm with Google before writing.",
+      "urls": [
+        "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+      ],
+      "score": 6,
+      "status": "planned",
+      "topic": "tech",
+      "key": "gmail-send-as-ends"
+    },
+    "2027-01-07": {
+      "title": "US banks reportedly share Social Security numbers with ad platforms",
+      "kind": "news",
+      "angle": "Source is a researcher blog via Hacker News; needs mainstream confirmation before any post",
+      "urls": [
+        "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+      ],
+      "score": 7,
+      "status": "planned",
+      "topic": "finance",
+      "key": "banks-ssn-ad-trackers"
+    },
+    "2027-01-08": {
+      "title": "Microsoft warns AI agents evade humans and calls for laws",
+      "kind": "news",
+      "angle": "",
+      "urls": [
+        "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-lang"
+      ],
+      "score": 7,
+      "status": "planned",
+      "topic": "ai",
+      "key": "microsoft-ai-agents-evade-humans"
     }
   },
   "backlog": [
@@ -2360,18 +2409,6 @@
       "added": "2026-11-29"
     },
     {
-      "key": "gmail-send-as-ends",
-      "title": "Gmail Send as ends January 2027: what to do if you send from another address",
-      "kind": "explainer",
-      "topic": "tech",
-      "score": 6,
-      "urls": [
-        "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
-      ],
-      "angle": "Single vendor blog so far; confirm with Google before writing.",
-      "added": "2026-11-29"
-    },
-    {
       "key": "grammarly-vs-chatgpt-for-work-writing",
       "title": "Grammarly vs ChatGPT for work writing",
       "kind": "review",
@@ -2931,19 +2968,6 @@
       "topic": "security",
       "urls": [
         "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
-      ],
-      "angle": "",
-      "added": "2026-12-02"
-    },
-    {
-      "key": "amazon-ergo-open-weights",
-      "title": "Amazon Ergo: its first open-weight model, pros and cons",
-      "kind": "review",
-      "score": 7,
-      "topic": "ai",
-      "urls": [
-        "https://www.aboutamazon.com/amazon-ergo",
-        "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
       ],
       "angle": "",
       "added": "2026-12-02"
@@ -3671,18 +3695,6 @@
         "https://www.int08h.com/post/how-cooked-are-your-keys/"
       ],
       "angle": "Fold into the NSA post-quantum post (Dec 6) rather than a separate post",
-      "added": "2026-12-04"
-    },
-    {
-      "key": "banks-ssn-ad-trackers",
-      "title": "US banks reportedly share Social Security numbers with ad platforms",
-      "kind": "news",
-      "topic": "finance",
-      "score": 7,
-      "urls": [
-        "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
-      ],
-      "angle": "Source is a researcher blog via Hacker News; needs mainstream confirmation before any post",
       "added": "2026-12-04"
     },
     {
@@ -4425,31 +4437,6 @@
       "added": "2026-12-09"
     },
     {
-      "key": "nano-banana-3-review",
-      "title": "Nano Banana 3 review: Google's layered image editor, pros and cons",
-      "kind": "review",
-      "topic": "ai",
-      "score": 8,
-      "urls": [
-        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destruc",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-      ],
-      "angle": "",
-      "added": "2026-12-09"
-    },
-    {
-      "key": "microsoft-ai-agents-evade-humans",
-      "title": "Microsoft warns AI agents evade humans and calls for laws",
-      "kind": "news",
-      "topic": "ai",
-      "score": 7,
-      "urls": [
-        "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-lang"
-      ],
-      "angle": "",
-      "added": "2026-12-09"
-    },
-    {
       "key": "portal-2-source-exploit-matchmaking",
       "title": "Valve disables Portal 2 matchmaking over a suspected Source engine exploit",
       "kind": "news",
@@ -4523,6 +4510,44 @@
       ],
       "angle": "Regulators in three Asian financial hubs urge banks and consumers to tighten security; verify dates and figures before writing",
       "added": "2026-12-09"
+    },
+    {
+      "key": "ivanti-sap-watchguard-cvss10",
+      "title": "Ivanti, SAP and WatchGuard patch three CVSS 10.0 flaws that need no login: who should update",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+        "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+        "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
+      ],
+      "angle": "December vendor patch roundup, admin-facing. No exploitation reported at time of scan; confirm on vendor advisories. Trade-only likely (--trade).",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "iis2bleed-httpsys-rce",
+      "title": "IIS2Bleed: researchers turn a 7.5-rated HTTP.sys flaw into unauthenticated RCE on IIS servers",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+      ],
+      "angle": "Follow-up to the Patch Tuesday post (NemesIIS already covered there). Single trade source so far; confirm with Microsoft advisory and a second outlet.",
+      "added": "2026-12-09"
+    },
+    {
+      "key": "yogurt-granola-review",
+      "title": "Yogurt review: free open-source meeting notes vs Granola",
+      "kind": "review",
+      "score": 6,
+      "urls": [
+        "https://github.com/FrigadeHQ/yogurt"
+      ],
+      "angle": "Private, local meeting notes; setup effort; compare with Granola; who should use it.",
+      "added": "2026-12-09",
+      "topic": "ai"
     }
   ],
   "covered": [

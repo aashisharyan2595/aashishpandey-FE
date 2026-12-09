@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/": 1795931067710,
-    "https://github.com/pocketbase/pocketbase/issues/7872": 1795931067710,
-    "https://blog.jsbarretto.com/post/understanding": 1795931067710,
     "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/": 1795945461036,
     "https://www.attentionshoppers.net/": 1795945461036,
     "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-1-60-journey-is-wonderful-but-itll-need-to-get-its-endgame-itemisation-right-to-be-completely-whole/": 1795970652702,
@@ -892,7 +889,16 @@
     "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches": 1796795038166,
     "https://web.eecs.umich.edu/~paulgrub/essay.html": 1796795038166,
     "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/": 1796795038166,
-    "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/": 1796795038166
+    "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/": 1796795038166,
+    "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/": 1796809454617,
+    "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/": 1796809454617,
+    "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/": 1796809454617,
+    "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": 1796809454617,
+    "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": 1796809454617,
+    "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": 1796809454617,
+    "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": 1796809454617,
+    "https://github.com/google/anneal": 1796809454617,
+    "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can": 1796809454617
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
