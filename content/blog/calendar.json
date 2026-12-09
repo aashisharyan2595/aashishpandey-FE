@@ -4276,7 +4276,8 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+        "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+        "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
       ],
       "angle": "Download server offline, all keys revoked after what Fortra calls an AI-driven cybersecurity event. Needs Fortra statement and a second outlet.",
       "added": "2026-12-08"
@@ -4522,9 +4523,11 @@
       "urls": [
         "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
         "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-        "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
+        "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+        "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+        "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
       ],
-      "angle": "December vendor patch roundup, admin-facing. No exploitation reported at time of scan; confirm on vendor advisories. Trade-only likely (--trade).",
+      "angle": "December vendor patch roundup, admin-facing. No exploitation reported at time of scan; confirm on vendor advisories. Trade-only likely (--trade). Update 16:40 UTC: attackers already targeting Ivanti ITSM a day after the max-severity RCE disclosure (SecurityWeek, BleepingComputer).",
       "added": "2026-12-09"
     },
     {
@@ -4550,6 +4553,79 @@
       "angle": "Private, local meeting notes; setup effort; compare with Granola; who should use it.",
       "added": "2026-12-09",
       "topic": "ai"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-09",
+      "key": "claude-cowork-linux-sandbox-escape",
+      "title": "Linux bug enables sandbox escape in Claude Cowork: what it means for AI agent users",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+        "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+      ],
+      "angle": "Trade-only likely (--trade). Pair with gVisor four-flaw container escape; confirm vendor statement and fix status before writing."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-09",
+      "key": "paradox-eu5-claude-ai-devs",
+      "title": "Paradox devs defend using Claude on Europa Universalis 5: what players are angry about",
+      "topic": "gaming",
+      "score": 8,
+      "urls": [
+        "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/"
+      ],
+      "angle": "Same lane as the FC 27 Motson AI voice post. Need a second outlet and the studio statement."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-09",
+      "key": "valve-antitrust-jury-trial",
+      "title": "Valve Steam antitrust lawsuit finally heads to a jury trial: what players and developers should know",
+      "topic": "gaming",
+      "score": 8,
+      "urls": [
+        "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
+      ],
+      "angle": "Need trial date and claims from court filings or a second outlet."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-09",
+      "key": "munich-re-cyberattacks",
+      "title": "Cyberattacks hit several Munich Re group companies: what is known",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
+      ],
+      "angle": "Early report; wait for scope."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-09",
+      "key": "amazon-pink-ai-device-listens",
+      "title": "Amazon pink wearable recorded four days of conversations, including bystanders: privacy takeaways",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+      ],
+      "angle": "Single outlet so far; check Amazon response."
+    },
+    {
+      "kind": "review",
+      "added": "2026-12-09",
+      "key": "gemini-minis-dots-muse",
+      "title": "Google Gemini minis review: Dots and Muse assistants for work, pros and cons",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+      ],
+      "angle": "Launched today; wait for hands-on tests."
     }
   ],
   "covered": [
