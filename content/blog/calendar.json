@@ -343,18 +343,6 @@
       "slug": "huang-senate-hearing-nvidia-chips-china"
     },
     "2026-12-10": {
-      "title": "DoorDash breach: AI tools used to steal customer contacts, what to do",
-      "kind": "news",
-      "topic": "security",
-      "angle": "Breach 22 Oct to 25 Nov, names, emails, phones, delivery addresses exposed, no passwords or cards; attackers used automated AI tools. What customers and Dashers should check. Update 8 Dec: SecurityWeek reports 274M emails potentially impacted, with a 6.9M record sample published by a threat actor (allegedly).",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-        "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
-      ],
-      "score": 9,
-      "status": "planned"
-    },
-    "2026-12-11": {
       "title": "The Riemann Hypothesis claims, explained: what an AI and a human each claimed, and what is unverified",
       "kind": "explainer",
       "angle": "Explainer, now with mainstream coverage (TechCrunch) and Terry Tao commentary; attribute every claim, say clearly nothing is verified, plain-English what the hypothesis is",
@@ -364,6 +352,20 @@
         "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
       ],
       "score": 8,
+      "status": "written",
+      "slug": "riemann-hypothesis-ai-proof-explained",
+      "topic": "explainer"
+    },
+    "2026-12-11": {
+      "title": "DoorDash breach: AI tools used to steal customer contacts, what to do",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Breach 22 Oct to 25 Nov, names, emails, phones, delivery addresses exposed, no passwords or cards; attackers used automated AI tools. What customers and Dashers should check. Update 8 Dec: SecurityWeek reports 274M emails potentially impacted, with a 6.9M record sample published by a threat actor (allegedly).",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
+      ],
+      "score": 9,
       "status": "planned"
     },
     "2026-12-12": {
@@ -4594,6 +4596,7 @@
     "teamviewer-cvss-10-rce",
     "huang-senate-hearing",
     "australia-post-breach",
-    "microsoft-december-patch-tuesday"
+    "microsoft-december-patch-tuesday",
+    "riemann-hypothesis-ai-proof"
   ]
 }

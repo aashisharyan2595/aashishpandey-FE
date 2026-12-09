@@ -1,0 +1,107 @@
+{
+  "title": "Did AI prove the Riemann hypothesis? What's checked so far",
+  "slug": "riemann-hypothesis-ai-proof-explained",
+  "excerpt": "A computer has checked an AI-assisted Riemann hypothesis proof. Humans can't read it yet. Here is what is verified and what is open.",
+  "body": "> **Quick answer.** A Claude-assisted proof of the Riemann hypothesis has been verified by computer in Lean, but no human fully understands it yet and the Clay Institute has not declared the problem solved.\n\n## So, is the Riemann hypothesis proven?\nA computer has checked it. No human fully understands it yet.\n\n## What is the Riemann hypothesis, in plain words?\nPrime numbers are the ones you can only divide by 1 and themselves: 2, 3, 5, 7 and so on. They look scattered at random. In 1859 Bernhard Riemann spotted that a special function, the zeta function, seems to hide their rhythm in the points where it equals zero. His hypothesis says [all of those points sit on one straight line](https://spectrum.ieee.org/riemann-ai-proof), which would mean the primes are spread as evenly as they can be.\n\nIt matters because other work leans on it. A maths professor quoted by [Al Jazeera](https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked) says hundreds of other results were proved by assuming it was true. There is a $1 million Millennium Prize attached to it. Computers have checked it holds for at least 10 trillion zeros, but checking trillions is not the same as proving all of them.\n\n## What actually happened in November?\nOn 20 November 2026, Levent Alpöge, a mathematician at Anthropic, posted a four-page note on his website. He wrote, \"I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis.\" He says it also covers the Generalized Riemann Hypothesis, a much wider version.\n\nThere was no paper to read. The proof came as [14 files holding 17.4 million lines of Lean](https://spectrum.ieee.org/riemann-ai-proof), a language that lets a computer check every logical step. Alpöge says a written version would run past 250,000 pages and called the text generated for it unreadable \"slop\", so he skipped it, [The Register](https://www.theregister.com/a/5311775) and [TNW](https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean) report.\n\n## Who has checked it, and how?\nFast, and mostly by machine. MIT's Andrew Sutherland unpacked the files and verified all 175,000 modules in parallel. That took about an hour on 1,000 to 1,500 processor cores, [IEEE Spectrum reports](https://spectrum.ieee.org/riemann-ai-proof). Others confirmed the code proves the standard statement of the hypothesis, not an easier cousin of it. All of it took under 48 hours.\n\nTwo groups, the Lean Focused Research Organization and the Mathlib Initiative, said they have full confidence the proof is correct. Anthropic's Luke Sernau then worked with Claude to shrink it to 112,827 lines and to produce a readable 477,124-line version. Both have been checked too.\n\n![Three rows: machine-checked in under 48 hours, understood by humans not yet, declared solved by Clay not yet](/assets/blog/riemann-hypothesis-ai-proof-explained-art-checked-vs-open-hd.jpg \"A computer verified the proof in under 48 hours, but human understanding and the Clay Institute verdict are still open.\")\n\n## What is not settled?\nThe part nobody has yet is understanding. Imperial College London's Kevin Buzzard told Al Jazeera, \"At the minute, we don't even know why the theorem is true\". Nobody yet knows how much of those lines is new mathematics and how much is standard material the machine had to rebuild. Terence Tao wrote that a first look suggests the argument uses [the full power of modern developments in the Langlands program and arithmetic geometry](https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/), and that digesting it will take time.\n\nOpinions differ on the word \"proven\". Buzzard says yes. Sutherland says we know the hypothesis is true, but a proof is also meant to be an argument people can follow, and by that standard we don't have one yet.\n\nThe prize is a separate question. [The Register](https://www.theregister.com/a/5311775) notes that the Clay Mathematics Institute has not declared it solved. Clay wants publication in a recognised journal, two years of scrutiny and broad acceptance first.\n\n## What about the rival human proof?\nHours after Alpöge's note, Ravi Vakil, president of the American Mathematical Society, posted a draft by Stanford's Alessandro Masullo. It is 940 pages (per IEEE Spectrum), [all human, with no AI](https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/), and Masullo says it took him 12 years. TNW reports that about eight hours after posting it, Vakil added that several people had reported problems in it, found with AI models. TechCrunch says it was not expressed in Lean, so it was too early to say whether it checks out. IEEE Spectrum says completing and verifying it could take years.\n\n## Are there reasons for caution?\nA few. Alpöge works at Anthropic, which makes Claude, and the claim landed one day after the company's record stock market debut. He wrote that the cynical reading of the timing is false. Stanford's Brian Conrad, according to TNW, called releasing a proof its author doesn't fully understand \"frankly completely outrageous\".\n\nAnthropic made an earlier, smaller claim in August: it said Claude raised the proven share of zeros on the line from 41.6% to 67.2%, and added that the approach would not lead to a full proof.\n\n## What should you do with this?\nRead headlines for the verb. Saying an AI solved it and saying a computer checked it are different claims. Watch for three things: a human-readable write-up that mathematicians accept, publication in a journal, and Clay's view. Buzzard notes that cryptographers had long assumed the hypothesis was true, so the practical picture has not obviously shifted.\n\n## Where the sources come from\nThis draws on the researchers' own posts, science and tech outlets, and Al Jazeera. I could not read the New York Times coverage that other outlets quote, so anything attributed to it comes second hand.\n\n## My take\nI'd call this verified but not yet understood. Formal checking is the strongest evidence a proof can have, and the speed of it is the real news. But maths exists to explain why, and that part is still open. I'd wait for the human write-ups over the coming weeks before calling it settled.\n\n## Frequently asked questions\n\n### Has the Riemann hypothesis been proven?\n\nA proof written in Lean, posted on 20 November 2026, has been checked by computer, and two Lean groups say it is correct. No human fully understands it yet, and the Clay Mathematics Institute has not declared the problem solved. Mathematicians disagree on whether to say proven now or after human understanding arrives.\n\n### Who found the proof?\n\nLevent Alpöge, a mathematician at Anthropic, says he found it working with the company's Claude model. He wrote that Claude did the final steps and that he is still learning the argument himself. A separate, all-human 940-page draft by Alessandro Masullo came out hours later and had problems reported.\n\n### Why is the proof written as code?\n\nLean lets a computer check every logical step, which made verification possible in under 48 hours. The written version would have run past 250,000 pages, which Alpöge called unreadable. Shorter versions of 112,827 and 477,124 lines now exist, and mathematicians are working on explaining the ideas in plain language.\n\n### Does this change anything for internet security?\n\nNothing has been announced. Kevin Buzzard told Al Jazeera that cryptographers had long worked on the assumption the hypothesis is true. He added that some algorithms are known to work if the generalised version holds, so a confirmed proof would back up what they already assumed.\n\n## Sources\n\n1. [AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too](https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/), TechCrunch\n2. [Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis](https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/), terrytao.wordpress.com\n3. [Inside the Riemann AI Proof Shaking Prime Number Theory](https://spectrum.ieee.org/riemann-ai-proof), spectrum.ieee.org\n4. [Riemann hypothesis: Has the world’s most famous maths problem been cracked? | Science and Technology News](https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked), aljazeera.com\n5. [No, AI didn’t just solve the thorniest problem in math](https://scientificamerican.com/article/no-ai-didnt-just-solve-the-thorniest-problem-in-math), scientificamerican.com\n6. [Anthropic mathematician says he and Claude proved the Riemann hypothesis](https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean), thenextweb.com\n7. [Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that ](https://www.anthropic.com/news/riemann-zeta), anthropic.com\n8. [Anthropic says Claude solved an age-old math problem, but the written proof is 250,000 pages of slop](https://www.theregister.com/a/5311775), The Register\n",
+  "cover": {
+    "src": "/assets/blog/riemann-hypothesis-ai-proof-explained-cover-hd.jpg",
+    "alt": "A code window with a check mark beside a black box with a question mark, headline \"Proof or black box?\""
+  },
+  "category": "Explainers",
+  "tags": [
+    "Riemann hypothesis",
+    "Claude",
+    "Anthropic",
+    "Lean",
+    "mathematics",
+    "AI proof"
+  ],
+  "publishAt": 1796873400000,
+  "updated": 1796818877288,
+  "words": 1217,
+  "mins": 6,
+  "seo": {
+    "title": "Riemann hypothesis AI proof: what is checked",
+    "description": "Riemann hypothesis AI proof explained: a computer has verified Claude-assisted code, but no human fully understands it. What is settled, what is not.",
+    "ogImage": "/assets/blog/riemann-hypothesis-ai-proof-explained-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "Has the Riemann hypothesis been proven?",
+        "a": "A proof written in Lean, posted on 20 November 2026, has been checked by computer, and two Lean groups say it is correct. No human fully understands it yet, and the Clay Mathematics Institute has not declared the problem solved. Mathematicians disagree on whether to say proven now or after human understanding arrives."
+      },
+      {
+        "q": "Who found the proof?",
+        "a": "Levent Alpöge, a mathematician at Anthropic, says he found it working with the company's Claude model. He wrote that Claude did the final steps and that he is still learning the argument himself. A separate, all-human 940-page draft by Alessandro Masullo came out hours later and had problems reported."
+      },
+      {
+        "q": "Why is the proof written as code?",
+        "a": "Lean lets a computer check every logical step, which made verification possible in under 48 hours. The written version would have run past 250,000 pages, which Alpöge called unreadable. Shorter versions of 112,827 and 477,124 lines now exist, and mathematicians are working on explaining the ideas in plain language."
+      },
+      {
+        "q": "Does this change anything for internet security?",
+        "a": "Nothing has been announced. Kevin Buzzard told Al Jazeera that cryptographers had long worked on the assumption the hypothesis is true. He added that some algorithms are known to work if the generalised version holds, so a confirmed proof would back up what they already assumed."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+        "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too | TechCrunch",
+        "outlet": "TechCrunch"
+      },
+      {
+        "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+        "title": "Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis | What's new",
+        "outlet": "terrytao.wordpress.com"
+      },
+      {
+        "url": "https://spectrum.ieee.org/riemann-ai-proof",
+        "title": "Inside the Riemann AI Proof Shaking Prime Number Theory - IEEE Spectrum",
+        "outlet": "spectrum.ieee.org"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/11/21/riemann-hypothesis-has-the-worlds-most-famous-maths-problem-been-cracked",
+        "title": "Riemann hypothesis: Has the world’s most famous maths problem been cracked? | Science and Technology News | Al Jazeera",
+        "outlet": "aljazeera.com"
+      },
+      {
+        "url": "https://scientificamerican.com/article/no-ai-didnt-just-solve-the-thorniest-problem-in-math",
+        "title": "No, AI didn’t just solve the thorniest problem in math | Scientific American",
+        "outlet": "scientificamerican.com"
+      },
+      {
+        "url": "https://thenextweb.com/news/anthropic-alpoge-claude-riemann-hypothesis-proof-lean",
+        "title": "Anthropic mathematician says he and Claude proved the Riemann hypothesis",
+        "outlet": "thenextweb.com"
+      },
+      {
+        "url": "https://www.anthropic.com/news/riemann-zeta",
+        "title": "Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis \\ Anthropic",
+        "outlet": "anthropic.com"
+      },
+      {
+        "url": "https://www.theregister.com/a/5311775",
+        "title": "Anthropic says Claude solved an age-old math problem, but the written proof is 250,000 pages of slop",
+        "outlet": "The Register"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Riemann hypothesis",
+      "Anthropic",
+      "Claude",
+      "Lean",
+      "Clay Mathematics Institute"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Proof or black box?",
+      "headline": "Checked. Not yet understood."
+    },
+    "art": {
+      "palette": "bold"
+    }
+  }
+}
