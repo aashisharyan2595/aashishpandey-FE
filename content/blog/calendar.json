@@ -4419,12 +4419,13 @@
     },
     {
       "key": "texas-workforce-commission-account-hijack",
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "title": "Texas and Maryland unemployment sites down after cyber incidents: what claimants should do",
       "kind": "news",
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-am"
+        "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-am",
+        "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
       ],
       "angle": "",
       "added": "2026-12-09"
@@ -4675,6 +4676,31 @@
         "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches"
       ],
       "angle": "Regulators urge banks to check; needs a second outlet.",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "cisco-esa-cve-2026-131530-exploited",
+      "title": "Cisco Secure Email Gateway root-access flaw exploited: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+        "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+      ],
+      "angle": "Second exploited Secure Email Gateway flaw; unauthenticated RCE as root. Held from breaking 2026-12-10 by the topic balance rule (security 6 of last 10).",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "f5-bigip-apm-exploited",
+      "title": "F5 BIG-IP APM critical RCE and a second flaw exploited: who needs to update",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+      ],
+      "angle": "F5 confirmed active exploitation of two flaws (BIG-IP APM, AI Guardrails, AI Red Team). Needs a second outlet before writing.",
       "added": "2026-12-10"
     }
   ],

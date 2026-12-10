@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://bannedfromgoogle.com/": 1796017480236,
-    "https://twitter.com/AndrewCurran_/status/2127127873802911864": 1796017480236,
-    "https://ailately.com/articles/chip-smuggling-route-to-china": 1796017480236,
-    "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/": 1796017480236,
     "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/": 1796031858735,
     "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html": 1796031858735,
     "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/": 1796031858735,
@@ -977,7 +973,17 @@
     "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/": 1796881442550,
     "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/": 1796881442550,
     "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/": 1796881442550,
-    "https://olo-desktop.com/": 1796881442550
+    "https://olo-desktop.com/": 1796881442550,
+    "https://huggingface.co/blog/qvac/transcribepsy2": 1796895856798,
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": 1796895856798,
+    "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/": 1796895856798,
+    "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/": 1796895856798,
+    "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": 1796895856798,
+    "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": 1796895856798,
+    "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": 1796895856798,
+    "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": 1796895856798,
+    "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": 1796895856798,
+    "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": 1796895856798
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
