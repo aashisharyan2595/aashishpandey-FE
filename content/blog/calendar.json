@@ -366,7 +366,8 @@
         "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
       ],
       "score": 9,
-      "status": "planned"
+      "status": "written",
+      "slug": "doordash-breach-ai-tools-what-to-do"
     },
     "2026-12-12": {
       "title": "Twitch CEO Dan Clancy steps down: what we know",
@@ -4750,6 +4751,7 @@
     "australia-post-breach",
     "microsoft-december-patch-tuesday",
     "riemann-hypothesis-ai-proof",
-    "nemesiis-iis-aspnet-rce"
+    "nemesiis-iis-aspnet-rce",
+    "doordash-breach-ai-tools"
   ]
 }
