@@ -7,7 +7,7 @@ const row = (y, label, val, fill, hero) => { const x = 420 + (val - 50) * 36; re
 module.exports = {
   slug: 'gpt-6-2-astra-sol-what-changed',
   palette: 'light',
-  cover: { alt: 'A tall dashed stack of coins beside a shorter orange stack with a minus 20 percent arrow, headline "20% cheaper. Smarter?"',
+  cover: { alt: 'GPT-6.2 Astra and Sol: coin stack beside a shorter one marked minus 20 percent, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`${stack(740, 470, 6, CREAM, true)}${stack(990, 470, 5, ORANGE, false)}
 <path d="M840 215 C870 205 890 215 902 240" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="round"/><path d="M886 232 L904 246 L918 226" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="990" y="582" text-anchor="middle" font-family="Instrument Serif" font-size="64" fill="${INK}">-20%</text>`)}

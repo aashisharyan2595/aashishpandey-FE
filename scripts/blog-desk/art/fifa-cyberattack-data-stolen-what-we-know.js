@@ -6,7 +6,7 @@ const stamp = `<g transform="translate(900,420) rotate(-10)"><rect x="-190" y="-
 module.exports = {
   slug: 'fifa-cyberattack-data-stolen-what-we-know',
   palette: 'light',
-  cover: { alt: 'A folder of documents stamped CLAIMED, headline "12 GB claimed."',
+  cover: { alt: 'FIFA cyberattack and stolen data: document folder stamped CLAIMED, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`${folder}${stamp}`)}
 ${head(`12 GB<br><i style="color:${TEAL}">claimed.</i>`, { c: INK, k: TEAL, kick: 'FIFA CYBERATTACK', t: 80, w: 540 })}${mk()}</div>` },
   art: [{ name: 'tiny-slice', alt: 'A long bar of all FIFA data with a thin sliver marked as the part a source says was affected, under 0.1%', caption: 'A source told Reuters the damage covers under 0.1% of FIFA\'s data. FIFA itself has not given a figure.', before: 'What we don',

@@ -5,7 +5,7 @@ const shield = (x, y, s, fill, op = 1) => `<g transform="translate(${x},${y}) sc
 module.exports = {
   slug: 'crowdstrike-buys-zscaler-43-9-billion-deal',
   palette: 'light',
-  cover: { alt: 'Two shields overlapping and merging into one, headline "$43.9B, all stock."',
+  cover: { alt: 'CrowdStrike buying Zscaler for $43.9 billion: two shields overlapping and merging into one, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`${shield(760, 320, 1.6, CREAM)}${shield(930, 320, 1.6, VIO, .88)}<path d="M900 250 v140 M830 320 h140" stroke="${INK}" stroke-width="0"/>`)}
 ${head(`$43.9B,<br><i style="color:${VIO}">all stock.</i>`, { c: INK, k: VIO, kick: 'CROWDSTRIKE + ZSCALER', t: 80, w: 540 })}${mk()}</div>` },
   art: [{ name: 'overlap', alt: 'Two overlapping circles: Zscaler with about 8,000 customers and over 2,000 shared with CrowdStrike', caption: 'Zscaler serves about 8,000 enterprise customers, and over 2,000 of them already use CrowdStrike too.', before: 'What we don',

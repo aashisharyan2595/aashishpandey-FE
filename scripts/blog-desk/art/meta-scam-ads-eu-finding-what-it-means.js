@@ -12,10 +12,10 @@ const row = (y, n, t) => `<rect x="520" y="${y}" width="660" height="104" rx="18
 module.exports = {
   slug: 'meta-scam-ads-eu-finding-what-it-means',
   palette: 'light',
-  cover: { alt: 'A phone showing a fake celebrity investment ad with a warning flag, headline "Who pays for scam ads?"',
+  cover: { alt: 'Meta scam ads and the EU finding: phone with a fake celebrity ad and warning flag, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${phone}${flag}${coin(560, 470)}${coin(1090, 480)}`)}
 ${head(`Who pays<br>for <i style="color:${AC}">scam ads?</i>`, { c: INK, k: AC, kick: 'EU VS META', t: 110, w: 520 })}${mk()}</div>` },
-  art: [{ name: 'four-asks', alt: 'The four things the EU Commission wants Meta to do about scam ads: verify advertisers, ease reporting, share signals with banks, train reviewers', caption: 'The Commission wants advertiser checks, easier reporting, shared signals with banks and better trained reviewers.', before: 'What does the Commission want Meta to do?',
+  art: [{ name: 'four-asks', alt: 'Four things the EU wants Meta to do about scam ads: verify advertisers, ease reports, share signals, train reviewers', caption: 'The Commission wants advertiser checks, easier reporting, shared signals with banks and better trained reviewers.', before: 'What does the Commission want Meta to do?',
     html: `<div id="g" style="background:${BG}">${svg(`${row(60, 1, 'Verify who is behind an ad')}${row(176, 2, 'Make bulk reporting easy')}${row(292, 3, 'Share signals with banks')}${row(408, 4, 'Train human reviewers')}`)}
 ${head(`Four<br>asks for <i style="color:${AC}">Meta.</i>`, { c: INK, k: AC, kick: 'THE COMMISSION SAYS', t: 110, w: 440, font: "400 96px/.92 'Instrument Serif'" })}${mk('right:auto;left:64px')}</div>` }],
 };

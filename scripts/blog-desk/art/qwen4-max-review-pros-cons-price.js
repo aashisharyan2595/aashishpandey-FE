@@ -6,7 +6,7 @@ const bar = (x, h, fill, label, val) => `<g transform="translate(${x},520)"><rec
 module.exports = {
   slug: 'qwen4-max-review-pros-cons-price',
   palette: 'light',
-  cover: { alt: 'A small green $4.50 price tag next to a larger $20 tag, headline "A quarter of the price"',
+  cover: { alt: 'Qwen4-Max review: small green $4.50 price tag beside a larger $20 tag, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`${tag(700, 380, 0.85, GREEN, 'QWEN4-MAX OUT', '$4.50')}${tag(990, 330, 1.1, CREAM, 'OPUS 5.5 OUT', '$20')}`)}
 ${head(`A quarter<br>of the price.<br><i style="color:${GREEN}">Rank 12.</i>`, { c: INK, k: GREEN, kick: 'QWEN4-MAX REVIEW', t: 70, w: 620 })}${mk()}</div>` },
   art: [{ name: 'index-scores', alt: 'Four bars of the Artificial Analysis index: Fable 5.2 at 65, Opus 5.5 at 59, Kimi K3.1 Pro at 46, Qwen4-Max at 43', caption: 'On the Artificial Analysis index, as the Super Intel newsletter reports it, Qwen4-Max scores 43 against 59 for Opus 5.5.', before: 'Pros',

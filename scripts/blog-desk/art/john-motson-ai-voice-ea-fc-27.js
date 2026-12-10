@@ -7,7 +7,7 @@ const row = (y, ok, t) => `<rect x="540" y="${y}" width="620" height="104" rx="1
 module.exports = {
   slug: 'john-motson-ai-voice-ea-fc-27',
   palette: 'bold',
-  cover: { alt: 'A broadcast microphone between solid sound bars and dashed ones, headline "Who can say yes?"',
+  cover: { alt: 'John Motson AI voice in EA Sports FC 27: microphone between solid and dashed sound bars, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${bars([590, 640, 690], false)}${mic}${bars([1010, 1060, 1110], true)}`)}
 ${head(`Who can<br>say <i style="color:${AC}">yes?</i>`, { c: INK, k: INK, kick: 'EA SPORTS FC 27', t: 110, w: 480 })}${mk()}</div>` },
   art: [{ name: 'who-said-what', alt: 'Who said what on the AI John Motson voice: family agreed and EA paid, a campaigner objects, terms not disclosed', caption: 'EA and the Motson family agreed and the voice is optional, a campaigner says only Motson could consent, and the terms are unpublished.', before: 'What don\'t we know yet?',

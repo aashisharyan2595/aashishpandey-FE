@@ -7,7 +7,7 @@ const opt = (y, n, t, f, c) => `<rect x="540" y="${y}" width="620" height="104" 
 module.exports = {
   slug: 'gemini-mac-computer-use-pros-cons',
   palette: 'light',
-  cover: { alt: 'A Mac window with an orange cursor working inside it and a second cursor waiting outside, headline "Who holds the mouse?"',
+  cover: { alt: 'Gemini computer use on Mac: Mac window with two cursors, one waiting outside, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${win}${cur(930, 340, AC, 1)}${cur(520, 400, '#fff', 1.1)}`)}
 ${head(`Who holds<br>the <i style="color:${AC}">mouse?</i>`, { c: INK, k: AC, kick: 'GEMINI ON MAC', t: 110, w: 480 })}${mk()}</div>` },
   art: [{ name: 'permission-choices', alt: 'The three choices Gemini gives for each new app: deny, allow once, allow on an ongoing basis', caption: 'Gemini asks before controlling a new app: deny it, allow it once, or allow it on an ongoing basis.', before: 'How does it work in practice?',

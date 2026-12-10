@@ -8,10 +8,10 @@ const step = (x, n, t, s, f, c) => `<g transform="translate(${x},445)"><rect x="
 module.exports = {
   slug: 'claude-ship-review-pros-cons',
   palette: 'light',
-  cover: { alt: 'A pull request card with a green APPROVED BY CLAUDE stamp and an empty dashed slot labelled human, headline "Who signs off?"',
+  cover: { alt: 'Claude Ship review: pull request card stamped APPROVED BY CLAUDE beside an empty human slot, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${pr}${stamp}`)}
 ${head(`Who signs<br><i style="color:${AC}">off?</i>`, { c: INK, k: AC, kick: 'CLAUDE SHIP REVIEW', t: 110, w: 480 })}${mk()}</div>` },
-  art: [{ name: 'observe-then-enforce', alt: 'Two steps for Claude Approvals: observe-only mode first, then enforce once its calls match your reviewers', caption: 'Anthropic suggests running Claude Approvals in observe-only mode first, so you can compare its decisions with your reviewers before it approves anything.', before: 'Who is Claude Ship for, and who should skip it?',
+  art: [{ name: 'observe-then-enforce', alt: 'Two steps for Claude Ship approvals: observe-only mode first, then enforce once its calls match your reviewers', caption: 'Anthropic suggests running Claude Approvals in observe-only mode first, so you can compare its decisions with your reviewers before it approves anything.', before: 'Who is Claude Ship for, and who should skip it?',
     html: `<div id="g" style="background:${BG}">${svg(`${step(330, '1', 'Observe', ['Claude says what', 'it would decide.', 'Nothing is approved.'], CARD, INK)}${step(870, '2', 'Enforce', ['Only after its calls', 'match your reviewers.', 'Humans keep the rest.'], INK, '#fff')}<path d="M575 445 H625" stroke="${AC}" stroke-width="10" stroke-linecap="round"/><path d="M606 421 L630 445 L606 469" fill="none" stroke="${AC}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`)}
 ${head(`Watch first,<br><i style="color:${AC}">then trust.</i>`, { c: INK, k: AC, kick: 'THE SAFE ORDER', t: 24, w: 900, font: "400 70px/.92 'Instrument Serif'" })}${mk()}</div>` }],
 };
