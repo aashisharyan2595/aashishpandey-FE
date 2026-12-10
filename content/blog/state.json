@@ -972,7 +972,12 @@
     "https://www.gamespot.com/articles/google-reveals-top-trending-games-of-2026-and-you-can-guess-what-was-no-1/": 1796867405237,
     "https://weightspacelabs.ai/theta/": 1796867405237,
     "https://news.ycombinator.com/item?id=50820868": 1796867405237,
-    "https://openai.com/index/how-much-water-and-electricity-does-ai-use": 1796867405237
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use": 1796867405237,
+    "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/": 1796881442550,
+    "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/": 1796881442550,
+    "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/": 1796881442550,
+    "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/": 1796881442550,
+    "https://olo-desktop.com/": 1796881442550
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -1019,6 +1024,7 @@
     "australia-post-data-breach-5-million",
     "microsoft-december-patch-tuesday-update-now",
     "huang-senate-hearing-nvidia-chips-china",
-    "nemesiis-iis-aspnet-rce-exploited-patch"
+    "nemesiis-iis-aspnet-rce-exploited-patch",
+    "riemann-hypothesis-ai-proof-explained"
   ]
 }
