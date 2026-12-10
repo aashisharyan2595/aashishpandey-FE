@@ -6,10 +6,10 @@ const pill = (x, y, t) => `<g transform="translate(${x},${y})"><rect x="-150" y=
 module.exports = {
   slug: 'ai-chip-export-rule-remote-access',
   palette: 'light',
-  cover: { alt: 'A server rack behind a locked padlock, headline "The rented-chip loophole, shut"',
+  cover: { alt: 'AI chip export rule on remote access: server rack behind a locked padlock, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`<g transform="translate(900,330)">${unit(0,-130,1)}${unit(0,-60,1)}${unit(0,10,0)}${unit(0,80,1)}${unit(0,150,0)}<g transform="translate(0,20)"><rect x="-70" y="-10" width="140" height="110" rx="18" fill="${BLUE}" stroke="${INK}" stroke-width="7"/><path d="M-38 -10 V-50 a38 38 0 0 1 76 0 V-10" fill="none" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><circle cx="0" cy="40" r="13" fill="${INK}"/></g></g>`)}
 ${head(`The rented-chip<br><i style="color:${BLUE}">loophole, shut.</i>`, { c: INK, k: BLUE, kick: 'US AI CHIP RULE', t: 80, w: 620 })}${mk()}</div>` },
-  art: [{ name: 'five-countries', alt: 'Five countries now needing chip licences: Indonesia, Malaysia, Singapore, Thailand, Brazil', caption: 'Indonesia, Malaysia, Singapore, Thailand and Brazil now need licences for advanced chip shipments.', before: 'Why now',
+  art: [{ name: 'five-countries', alt: 'Five countries now needing AI chip export licences: Indonesia, Malaysia, Singapore, Thailand and Brazil', caption: 'Indonesia, Malaysia, Singapore, Thailand and Brazil now need licences for advanced chip shipments.', before: 'Why now',
     html: `<div id="g" style="background:${PALE};color:${INK}">${svg(`${pill(260,380,'Indonesia')}${pill(600,380,'Malaysia')}${pill(940,380,'Singapore')}${pill(430,500,'Thailand')}${pill(770,500,'Brazil')}`)}
 ${head(`Five more places<br><i style="color:${BLUE}">need a licence.</i>`, { c: INK, k: BLUE, kick: 'CHIP SHIPMENTS', t: 40, w: 900, font: "400 92px/.92 'Instrument Serif'" })}${mk()}</div>` }],
 };

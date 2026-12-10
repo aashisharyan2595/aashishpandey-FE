@@ -8,7 +8,7 @@ const step = (x, n, t) => `<g transform="translate(${x},400)"><circle r="46" fil
 module.exports = {
   slug: 'rbi-debit-hold-rules-money-mule-accounts',
   palette: 'light',
-  cover: { alt: 'A bank card with a red padlock and a 7 days badge, headline "Frozen on suspicion? You get 7 days"',
+  cover: { alt: 'RBI\'s debit hold rules for mule accounts: bank card with a red padlock and a 7 days badge, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`${card}${lock}${badge}`)}
 ${head(`Frozen on<br>suspicion?<br><i style="color:${RED}">You get 7 days.</i>`, { c: INK, k: RED, kick: 'RBI DEBIT HOLD RULES', t: 70, w: 640 })}${mk()}</div>` },
   art: [{ name: 'hold-timeline', alt: 'Debit hold timeline: notice, 7 days to reply, 7 days for the bank, release on day 31', caption: 'The debit hold steps in the RBI directions that start on 1 July 2027.', before: 'How is this different',

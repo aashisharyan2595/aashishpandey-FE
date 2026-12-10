@@ -7,10 +7,10 @@ const row = (y, mark, col, t) => `<rect x="520" y="${y}" width="640" height="112
 module.exports = {
   slug: 'riemann-hypothesis-ai-proof-explained',
   palette: 'bold',
-  cover: { alt: 'A code window with a check mark beside a black box with a question mark, headline "Proof or black box?"',
+  cover: { alt: 'AI proof of the Riemann hypothesis: checked code window beside a black box, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(win + box)}
 ${head(`Proof or<br><i style="color:${AC}">black box?</i>`, { c: INK, k: AC, kick: 'RIEMANN HYPOTHESIS', t: 110, w: 480 })}${mk()}</div>` },
-  art: [{ name: 'checked-vs-open', alt: 'Three rows: machine-checked in under 48 hours, understood by humans not yet, declared solved by Clay not yet', caption: 'A computer verified the proof in under 48 hours, but human understanding and the Clay Institute verdict are still open.', before: 'What is not settled?',
+  art: [{ name: 'checked-vs-open', alt: 'Three rows on the AI Riemann hypothesis proof: machine-checked in 48 hours, human understanding and Clay verdict still open', caption: 'A computer verified the proof in under 48 hours, but human understanding and the Clay Institute verdict are still open.', before: 'What is not settled?',
     html: `<div id="g" style="background:${BG}">${svg(`${row(60, 'ok', AC, 'Machine-checked in under 48h')}${row(196, 'q', INK, 'Understood by humans: not yet')}${row(332, 'q', INK, 'Clay says solved: not yet')}`)}
 ${head(`Checked,<br>not yet <i style="color:${AC}">understood.</i>`, { c: INK, k: AC, kick: 'WHERE IT STANDS', t: 110, w: 480, font: "400 76px/.92 'Instrument Serif'" })}${mk('right:auto;left:64px')}</div>` }],
 };

@@ -11,7 +11,7 @@ const row = (y, n, t, s) => `<g transform="translate(0,${y})"><rect x="520" y="0
 module.exports = {
   slug: 'microsoft-december-patch-tuesday-update-now',
   palette: 'light',
-  cover: { alt: 'A grid of grey squares for the flaws, four of them lit blue, headline "Ignore the count. Fix these four."',
+  cover: { alt: 'Microsoft\'s December Patch Tuesday updates: grid of grey squares with four lit blue, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(grid)}
 ${head(`Ignore the count.<br><i style="color:${AC}">Fix these four.</i>`, { c: INK, k: AC, kick: 'DECEMBER PATCH TUESDAY', t: 90, w: 500 })}${mk()}</div>` },
   art: [{ name: 'four-jobs', alt: 'Four jobs after Microsoft December Patch Tuesday: Windows update, Azure secrets, Exchange mitigation, .NET on IIS', caption: 'The short list: the Windows update, Azure API Management secrets, the Exchange mitigation and .NET on IIS servers.', before: 'What is confirmed',

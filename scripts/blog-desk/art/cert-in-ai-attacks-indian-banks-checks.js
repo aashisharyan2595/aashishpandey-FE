@@ -7,7 +7,7 @@ const node = (x, y, t) => `<g transform="translate(${x},${y})"><rect x="-120" y=
 module.exports = {
   slug: 'cert-in-ai-attacks-indian-banks-checks',
   palette: 'light',
-  cover: { alt: 'A small one-rupee coin followed by a tall stack of banknotes, headline "The one-rupee test"',
+  cover: { alt: 'CERT-In AI attack warning for Indian banks: one-rupee coin and a tall stack of notes, Aashish Pandey blog',
     html: `<div id="g" style="background:${CREAM};color:${INK}">${svg(`${coin(700, 450, 62, '1', '#f3c96b')}<path d="M772 430 C 830 330, 880 300, 930 270" fill="none" stroke="${RED}" stroke-width="8" stroke-dasharray="4 18" stroke-linecap="round"/><path d="M930 270 l-34 4 M930 270 l-8 32" stroke="${RED}" stroke-width="8" stroke-linecap="round"/>${bill(1000, 470, -3)}${bill(1010, 400, 3)}${bill(1000, 330, -2)}${bill(1008, 260, 4)}${bill(1000, 190, -3)}`)}
 ${head(`The one-rupee<br><i style="color:${RED}">test.</i>`, { c: INK, k: RED, kick: 'CERT-IN WARNS ON AI ATTACKS', t: 80, w: 560 })}${mk()}</div>` },
   art: [{ name: 'money-path', alt: 'Four steps: exposed server, payout system, mule accounts, IMPS and NEFT withdrawal', caption: 'How the money leaves, as I4C describes it.', before: 'How do the attackers',

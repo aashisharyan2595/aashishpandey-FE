@@ -11,7 +11,7 @@ const key = `<g transform="translate(850,350) rotate(-16) scale(.82)">
 module.exports = {
   slug: 'banks-ai-agents-customer-liability',
   palette: 'light',
-  cover: { alt: 'A yellow key with a teal tag reading YOU PAY, headline "Your AI agent, your loss"',
+  cover: { alt: 'AI agent liability in bank terms: yellow key with a tag reading YOU PAY, Aashish Pandey blog',
     html: `<div id="g" style="background:${CREAM};color:${INK}">${svg(key)}
 ${head(`Your AI agent,<br><i style="color:${TEAL}">your loss.</i>`, { c: INK, k: TEAL, kick: "CITI'S NEW TERMS SAY", t: 80, w: 560 })}${mk()}</div>` },
   art: [{ name: 'who-pays', alt: 'Your login goes to an AI agent that reaches your account; under Citi\'s terms the loss comes back to you', caption: "Where the loss lands under Citi's new terms.", before: 'Why are the banks',

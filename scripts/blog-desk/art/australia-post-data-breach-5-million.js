@@ -7,10 +7,10 @@ const card = (y, big, title, items, col) => `<rect x="540" y="${y}" width="620" 
 module.exports = {
   slug: 'australia-post-data-breach-5-million',
   palette: 'light',
-  cover: { alt: 'A parcel with a shipping label showing sender and receiver lines, headline "Sender. Receiver. Exposed."',
+  cover: { alt: 'Australia Post data breach: parcel with a shipping label showing sender and receiver lines, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${box}${label}`)}
 ${head(`Sender.<br>Receiver.<br><i style="color:${AC}">Exposed.</i>`, { c: INK, k: AC, kick: 'AUSTRALIA POST BREACH', t: 90, w: 520 })}${mk()}</div>` },
-  art: [{ name: 'customers-vs-staff', alt: 'Australia Post breach: customer data limited to name, address and email, staff data also covers phone, birth date and pay details', caption: 'Australia Post says customer data was limited to name, address and email, while staff records can include more.', before: 'What was taken, and what was not',
+  art: [{ name: 'customers-vs-staff', alt: 'Australia Post breach data: customers lost name, address and email, staff also phone, birth date and pay details', caption: 'Australia Post says customer data was limited to name, address and email, while staff records can include more.', before: 'What was taken, and what was not',
     html: `<div id="g" style="background:${BG}">${svg(`${card(70, '5 million', 'Customers', 'Name, address, email', AC)}${card(290, '335,000', 'Current and former staff', 'Plus phone, birth date, pay', INK)}`)}
 ${head(`Who is<br><i style="color:${AC}">affected.</i>`, { c: INK, k: AC, kick: 'WHAT AUSTRALIA POST SAYS', t: 110, w: 480, font: "400 96px/.92 'Instrument Serif'" })}${mk('right:auto;left:64px')}</div>` }],
 };

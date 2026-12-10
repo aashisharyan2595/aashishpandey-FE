@@ -1,7 +1,7 @@
 // Single-idea blog images (cover-v2 and in-post art), the style Aashish picked on 2026-11-23. Hand-drawn SVG + HTML, rendered with Playwright, no services or keys.
 //   node scripts/blog-desk/art.js scripts/blog-desk/art/<slug>.js --stills   render PNGs to /tmp/art-<slug>/ to look at first
 //   node scripts/blog-desk/art.js scripts/blog-desk/art/<slug>.js            write the JPGs (cover 3600 wide + 1200 copy, in-post 2400 wide) (with metadata), set the cover, insert the in-post images, bump `updated` on a live post
-// A concept file exports { slug, palette ('light' | 'dark' | 'bold', the cover's ground), cover: { html, alt }, art: [{ name, html, alt, caption, before? }] }. Build `html` with the helpers below (see art/jensen-huang-resigns-nvidia-ceo.js).
+// A concept file exports { slug, palette ('light' | 'dark' | 'bold', the cover's ground), cover: { html, alt }, art: [{ name, html, alt, caption, before? }] }. Build `html` with the helpers below (see art/jensen-huang-resigns-nvidia-ceo.js). Alt text follows the runbook rule "Image alt text".
 // Old <slug>-cover.jpg / -thumb.jpg files are never touched or deleted (they rank in image search); seo.ogImage is set to the new -cover-v2.jpg so share previews match the page (the old cover is still listed in the image sitemap).
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..'), F = ROOT + '/assets/vendor/fonts/', { embed } = require('./imgmeta.js');

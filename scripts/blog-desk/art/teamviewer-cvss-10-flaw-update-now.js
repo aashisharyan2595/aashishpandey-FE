@@ -6,10 +6,10 @@ const row = (y, ok, t) => `<rect x="540" y="${y}" width="620" height="104" rx="1
 module.exports = {
   slug: 'teamviewer-cvss-10-flaw-update-now',
   palette: 'light',
-  cover: { alt: 'A computer monitor with a cursor and a 10.0 severity badge, headline "Score: 10.0"',
+  cover: { alt: 'TeamViewer CVSS 10 flaw: monitor with a cursor and a 10.0 severity badge, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(mon)}
 ${head(`Score:<br><i style="color:${AC}">10.0.</i>`, { c: INK, k: AC, kick: 'TEAMVIEWER FLAW', t: 110, w: 480 })}${mk()}</div>` },
-  art: [{ name: 'fixed-builds', alt: 'The TeamViewer builds that fix CVE-2026-125690: 15.84.7 on desktop, 15.64.12 on Windows 7 and 8, 14.7.48883 on version 14.7, and mobile app updates', caption: 'TeamViewer lists a fixed build for every supported line, and the oldest ones update only from inside the app.', before: 'What should you do today?',
+  art: [{ name: 'fixed-builds', alt: 'TeamViewer builds that fix CVE-2026-125690: 15.84.7 on desktop, 15.64.12 on Windows 7 and 8, 14.7.48883', caption: 'TeamViewer lists a fixed build for every supported line, and the oldest ones update only from inside the app.', before: 'What should you do today?',
     html: `<div id="g" style="background:${BG}">${svg(`${row(60, true, 'Desktop: 15.84.7')}${row(176, true, 'Windows 7 and 8: 15.64.12')}${row(292, true, 'Version 14.7: 14.7.48883')}${row(408, true, 'Mobile: update in the app store')}`)}
 ${head(`Which build<br>is <i style="color:${AC}">fixed.</i>`, { c: INK, k: AC, kick: 'FIXED VERSIONS', t: 110, w: 480, font: "400 84px/.92 'Instrument Serif'" })}${mk('right:auto;left:64px')}</div>` }],
 };

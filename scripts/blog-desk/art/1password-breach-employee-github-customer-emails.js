@@ -7,7 +7,7 @@ const hook = `<g transform="translate(850,0)"><path d="M0 0 V190" stroke="${INK}
 module.exports = {
   slug: '1password-breach-employee-github-customer-emails',
   palette: 'light',
-  cover: { alt: 'A closed vault door with an envelope slipping out from behind it, headline "Vaults safe. Emails not."',
+  cover: { alt: '1Password breach: closed vault door with an envelope slipping out behind it, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`${vault}${envelope(1000, 500, 10, .8)}`)}
 ${head(`Vaults safe.<br><i style="color:${RED}">Emails not.</i>`, { c: INK, k: RED, kick: '1PASSWORD BREACH, NOV 2026', t: 80, w: 540 })}${mk()}</div>` },
   art: [{ name: 'real-bait', alt: 'An envelope hanging from a fishing hook, showing why leaked names and emails make phishing believable', caption: '1Password tells customers to treat any surprise email, text or call about their account as suspect.', before: 'Why phishing',

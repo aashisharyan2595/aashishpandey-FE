@@ -7,7 +7,7 @@ const node = (x, y, t) => `<g transform="translate(${x},${y})"><rect x="-120" y=
 module.exports = {
   slug: 'rbi-cash-transfer-limits-2026-explained',
   palette: 'light',
-  cover: { alt: 'A stack of banknotes stamped UNCHANGED, headline "The cash cap that stayed"',
+  cover: { alt: 'RBI cash transfer limits for 2026: stack of banknotes stamped UNCHANGED, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`${note(930, 470, -3, '')}${note(940, 400, 3, '')}${note(930, 330, -2, '')}${note(938, 260, 4, '₹50,000')}${stamp}`)}
 ${head(`The cash cap<br><i style="color:${GREEN}">that stayed.</i>`, { c: INK, k: GREEN, kick: 'RBI TRANSFER RULES, NOV 2026', t: 80, w: 560 })}${mk()}</div>` },
   art: [{ name: 'four-limits', alt: 'Four RBI cash limits: 50,000 at a branch, 5,000 per agent transfer, 25,000 a month, 10,000 per payout', caption: 'The four limits the RBI kept in its November 2026 directions.', before: 'What checks will senders',

@@ -6,10 +6,10 @@ const row = (y, ok, t) => `<rect x="540" y="${y}" width="620" height="104" rx="1
 module.exports = {
   slug: 'exchange-owa-zero-day-no-patch-mitigation',
   palette: 'light',
-  cover: { alt: 'A webmail envelope with a warning mark, headline "Patch? Not yet."',
+  cover: { alt: 'Exchange OWA zero-day with no patch: webmail envelope with a warning mark, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(env)}
 ${head(`Patch?<br>Not <i style="color:${AC}">yet.</i>`, { c: INK, k: AC, kick: 'EXCHANGE ZERO-DAY', t: 110, w: 480 })}${mk()}</div>` },
-  art: [{ name: 'who-is-hit', alt: 'Which Exchange versions the new Outlook Web Access flaw affects: Subscription Edition and old 2016 and 2019 yes, Exchange Online no', caption: 'Microsoft says Exchange SE is affected, 2016 and 2019 are permanently vulnerable, and Exchange Online is not.', before: 'What is confirmed, and what is not',
+  art: [{ name: 'who-is-hit', alt: 'Exchange OWA zero-day: Subscription Edition, 2016 and 2019 are hit, Exchange Online is not', caption: 'Microsoft says Exchange SE is affected, 2016 and 2019 are permanently vulnerable, and Exchange Online is not.', before: 'What is confirmed, and what is not',
     html: `<div id="g" style="background:${BG}">${svg(`${row(60, false, 'Exchange SE, any update')}${row(176, false, 'Exchange 2016 / 2019, no fix')}${row(292, true, 'Exchange Online (cloud)')}${row(408, false, 'Mitigation is a stopgap only')}`)}
 ${head(`Who is<br>at <i style="color:${AC}">risk.</i>`, { c: INK, k: AC, kick: 'WHAT MICROSOFT SAYS', t: 110, w: 480, font: "400 96px/.92 'Instrument Serif'" })}${mk('right:auto;left:64px')}</div>` }],
 };

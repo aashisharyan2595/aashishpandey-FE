@@ -7,7 +7,7 @@ const row = (y, ok, t) => `<rect x="540" y="${y}" width="620" height="104" rx="1
 module.exports = {
   slug: 'woolworths-data-breach-14-million-what-to-do',
   palette: 'light',
-  cover: { alt: 'A shopping trolley with loyalty cards spilling out, headline "Your rewards card?"',
+  cover: { alt: 'Woolworths data breach: shopping trolley with loyalty cards spilling out, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${trolley}${card(700, 130, -12, AC)}${card(860, 110, 8, '#fff')}${card(1000, 150, 20, '#fff')}`)}
 ${head(`Your<br>rewards <i style="color:${AC}">card?</i>`, { c: INK, k: AC, kick: 'WOOLWORTHS DATA BREACH', t: 110, w: 480 })}${mk()}</div>` },
   art: [{ name: 'taken-vs-safe', alt: 'What the Woolworths attackers reached, such as name and phone, versus card details and passwords that were not affected', caption: 'Woolworths says names, contact details and card numbers were accessed, while payment details and passwords were not.', before: 'What was taken, and what was not',

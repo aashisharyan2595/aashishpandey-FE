@@ -7,7 +7,7 @@ const bar = (x, h, c, t, s) => `<rect x="${x}" y="${470 - h}" width="150" height
 module.exports = {
   slug: 'nvidia-reinstates-jensen-huang-ceo',
   palette: 'light',
-  cover: { alt: 'Eleven circles in a row, the first crossed out and the last ticked, headline "11 days. Then back."',
+  cover: { alt: 'Nvidia reinstating Jensen Huang as CEO: eleven circles, first crossed out and last ticked, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${days}<path d="M560 330 Q830 220 1100 330" fill="none" stroke="${OR}" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round"/>`)}
 ${head(`11 days.<br><i style="color:${OR}">Then back.</i>`, { c: INK, k: OR, kick: 'NVIDIA REINSTATES ITS CEO', t: 120, w: 500 })}${mk()}</div>` },
   art: [{ name: 'share-move', alt: 'Two bars: Nvidia shares down more than 16% since early November, then up 27% on reinstatement day', caption: 'Nvidia shares: down more than 16% since early November (NPR, 17 Nov), then up 27% by 9:51 am ET on 23 Nov (TechCrunch).', before: 'What the market did',

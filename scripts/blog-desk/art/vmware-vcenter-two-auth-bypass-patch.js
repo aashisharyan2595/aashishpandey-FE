@@ -7,7 +7,7 @@ const chip = (y, n, t) => `<rect x="540" y="${y}" width="620" height="104" rx="1
 module.exports = {
   slug: 'vmware-vcenter-two-auth-bypass-patch',
   palette: 'light',
-  cover: { alt: 'Two open padlocks, one tagged exploited and one tagged public exploit, headline "Did you patch both?"',
+  cover: { alt: 'Two critical VMware vCenter flaws: two open padlocks tagged exploited and public exploit, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${lock(560, 130, true, AC)}${lock(850, 130, true, '#fff')}${tag(545, 400, 'EXPLOITED', AC, '#fff')}${tag(850, 400, 'PUBLIC PoC', '#fff', INK)}`)}
 ${head(`Did you<br>patch <i style="color:${AC}">both?</i>`, { c: INK, k: AC, kick: 'VMWARE VCENTER FLAWS', t: 110, w: 480 })}${mk()}</div>` },
   art: [{ name: 'fixing-build', alt: 'Which vCenter build fixes both authentication bypass flaws, for each product branch', caption: 'The vCenter build that fixes both flaws: 8.0 U3m, 9.1.2, 9.0.2.0300, or 5.2.5 on Cloud Foundation 5.x.', before: 'Which versions fix which flaw',
