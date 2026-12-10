@@ -4152,12 +4152,14 @@
       "title": "HashiCorp urges users to pause Terraform and Vault upgrades after CI attack: what to check",
       "kind": "news",
       "topic": "security",
-      "score": 8,
+      "score": 10,
       "urls": [
         "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-        "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+        "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+        "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
       ],
-      "angle": "CI attack late last week; HashiCorp restricted releases and urges pausing automated Terraform and Vault upgrades; signing keys exposed. Needs HashiCorp statement.",
+      "angle": "HCP Terraform cloud services suspended after unauthorized access (HCSEC-2026-64 update Dec 9); earlier CI attack, signing keys exposed. Needs HashiCorp statement.",
       "added": "2026-12-08"
     },
     {
@@ -4626,6 +4628,54 @@
         "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
       ],
       "angle": "Launched today; wait for hands-on tests."
+    },
+    {
+      "key": "latitude-sh-breach",
+      "title": "Latitude.sh breach led to customer server hacks: what customers should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+      ],
+      "angle": "Bare metal host hit by cyberattack, customer servers hacked. Needs company statement.",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "munich-re-cyberattack",
+      "title": "Munich Re takes systems offline worldwide after cyberattacks",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
+      ],
+      "angle": "Reinsurer took internet-facing systems offline; checking customer data.",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "ivanti-itsm-cvss10",
+      "title": "Ivanti ITSM max-severity flaw: exploit attempt seen a day after disclosure",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
+      ],
+      "angle": "CVSS 10 RCE in ITSM; honeypot caught attempt (SecurityWeek). Needs Ivanti advisory.",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "asia-financial-breaches-dec",
+      "title": "South Korea, Singapore and Hong Kong financial breaches within days",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches"
+      ],
+      "angle": "Regulators urge banks to check; needs a second outlet.",
+      "added": "2026-12-10"
     }
   ],
   "covered": [
@@ -4673,6 +4723,7 @@
     "huang-senate-hearing",
     "australia-post-breach",
     "microsoft-december-patch-tuesday",
-    "riemann-hypothesis-ai-proof"
+    "riemann-hypothesis-ai-proof",
+    "nemesiis-iis-aspnet-rce"
   ]
 }
