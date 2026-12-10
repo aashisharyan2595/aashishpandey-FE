@@ -370,15 +370,17 @@
       "slug": "doordash-breach-ai-tools-what-to-do"
     },
     "2026-12-12": {
-      "title": "Twitch CEO Dan Clancy steps down: what we know",
+      "title": "Nestlé confirms hackers accessed employee and consumer data: what is known",
       "kind": "news",
-      "topic": "gaming",
-      "angle": "Facts and stated reasons only; what it means for streamers",
+      "topic": "security",
+      "angle": "Nestlé has now confirmed (BleepingComputer, SecurityWeek 10 Dec); earlier claim was 987,000 employee and partner records. Verify scope from Nestlé statement.",
       "urls": [
-        "https://www.gamespot.com/articles/twitch-ceo-dan-clancy-announces-shock-departure/",
-        "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/"
+        "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+        "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+        "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+        "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
       ],
-      "score": 7,
+      "score": 9,
       "status": "planned"
     },
     "2026-11-12": {
@@ -4310,19 +4312,6 @@
       "added": "2026-12-08"
     },
     {
-      "key": "nestle-cyberattack-claimed",
-      "title": "Nestlé investigates cyberattack as two groups claim theft of 987,000 employee and partner records: what is known",
-      "kind": "news",
-      "topic": "security",
-      "score": 8,
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-        "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
-      ],
-      "angle": "Claims only so far; company investigating. Needs Nestlé statement.",
-      "added": "2026-12-08"
-    },
-    {
       "key": "nyt-sues-spacexai-grok",
       "title": "New York Times sues SpaceXAI over Grok training on its articles: what it means",
       "kind": "news",
@@ -4423,12 +4412,13 @@
       "title": "Texas and Maryland unemployment sites down after cyber incidents: what claimants should do",
       "kind": "news",
       "topic": "security",
-      "score": 8,
+      "score": 9,
       "urls": [
         "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-am",
-        "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+        "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+        "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
       ],
-      "angle": "",
+      "angle": "AP source (via SecurityWeek 10 Dec): AI-driven attacks hit at least 17 states, 7 portals offline. Single-source so far, need a second outlet.",
       "added": "2026-12-09"
     },
     {
@@ -4702,6 +4692,68 @@
         "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
       ],
       "angle": "F5 confirmed active exploitation of two flaws (BIG-IP APM, AI Guardrails, AI Red Team). Needs a second outlet before writing.",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "gta6-60m-copies-21-days",
+      "title": "GTA 6 passes 60 million copies in 21 days, report says: what the number means",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 8,
+      "urls": [
+        "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-of-all-time/",
+        "https://www.pcguide.com/news/gta-6-has-reportedly-surpassed-60-million-copies-sold-more-than-75-of-them-for-playstation-5/"
+      ],
+      "angle": "Follow-up to the launch numbers post; report-based, not a Take-Two statement.",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "fortimanager-exploited-dec",
+      "title": "Fortinet warns of exploited FortiManager flaw: who needs to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+      ],
+      "angle": "Needs official Fortinet advisory and a second outlet.",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "opencode-fake-captcha",
+      "title": "Hackers turn OpenCode AI coding agent into an attack tool with fake CAPTCHAs",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+      ],
+      "angle": "Needs a second outlet.",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "glucose-monitor-bugs",
+      "title": "Glucose monitor bugs could allow fatal overdoses: what users should know",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses"
+      ],
+      "angle": "Needs CISA or vendor advisory; careful medical wording.",
+      "added": "2026-12-10"
+    },
+    {
+      "key": "twitch-ceo-clancy-steps-down",
+      "title": "Twitch CEO Dan Clancy steps down: what we know",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.gamespot.com/articles/twitch-ceo-dan-clancy-announces-shock-departure/",
+        "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/"
+      ],
+      "angle": "Facts and stated reasons only; what it means for streamers",
       "added": "2026-12-10"
     }
   ],
