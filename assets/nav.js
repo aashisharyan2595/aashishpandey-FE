@@ -50,10 +50,10 @@
       var feat = dd.querySelector('.ap-mega__feat');
       if (feat) add({ t: txt(feat.querySelector('.ap-mega__ft')).replace(/Interactive$/, '').trim(), href: feat.getAttribute('href'), d: txt(feat.querySelector('.ap-mega__fd')), g: menu });
       dd.querySelectorAll('.ap-mega__g').forEach(function (g) {
-        var h = txt(g.querySelector('.ap-mega__h'));
+        var h = txt(g.querySelector('.ap-mega__h, .ap-tg__h span'));
         g.querySelectorAll('.ap-mega__it').forEach(function (a) {
           var t = a.querySelector('.ap-mega__t').cloneNode(true), b = t.querySelector('.ap-mega__b'); if (b) b.remove();
-          add({ t: txt(t), href: a.getAttribute('href'), d: txt(a.querySelector('.ap-mega__d')), g: menu, k: h, x: a.target === '_blank', dl: a.hasAttribute('download'), a: a.getAttribute('data-k') || '' });
+          add({ t: txt(t), href: a.getAttribute('href'), d: txt(a.querySelector('.ap-mega__d')), g: menu, k: h, x: a.target === '_blank', dl: a.hasAttribute('download'), a: a.getAttribute('data-sk') || '' });
         });
       });
     });
@@ -82,7 +82,7 @@
     list.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('.ap-pal__it'); if (!a) return; e.preventDefault(); go(+a.getAttribute('data-i')); });
   }
   /* ---------- matching ----------
-     A tool is found by its name, by the other names listed for it in scripts/tool-search.json (they arrive here as data-k on its menu link),
+     A tool is found by its name, by the other names listed for it in scripts/tool-search.json (they arrive here as data-sk on its menu link),
      or by its short description, in that order of weight. Typos are forgiven (one slip in a short word, two in a long one), a run-together word
      such as "timezone" matches "time zone", and every word typed has to match something. Used by this search box and by the /tools page. */
   var norm = function (v) { return String(v || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); };
@@ -273,12 +273,17 @@
     function preload(e) {
       var dd = e.target.closest && e.target.closest('.ap-dd--mega'); if (!dd || done[dd.querySelector('.ap-dd__btn').textContent]) return;
       done[dd.querySelector('.ap-dd__btn').textContent] = 1;
-      dd.querySelectorAll('.ap-mega__it[data-pi]').forEach(function (a) { new Image().src = a.getAttribute('data-pi'); });
+      dd.querySelectorAll('.ap-mega--promo .ap-mega__it[data-pi]').forEach(function (a) { new Image().src = a.getAttribute('data-pi'); });
     }
     d.addEventListener('mouseover', function (e) { preload(e); card(e); }, true);
     d.addEventListener('focusin', card, true);
     d.addEventListener('mouseout', reset, true);
   })();
+  // Tools menu: hover or focus picks a group in CSS; a tap (touch, and Safari buttons that never take focus) picks it here
+  d.addEventListener('click', function (e) {
+    var h = e.target.closest && e.target.closest('.ap-tg__h'); if (!h) return;
+    [].forEach.call(h.closest('.ap-mega__rail').children, function (g) { g.classList.toggle('is-on', g === h.parentNode); });
+  });
   // phone menu: opening one group closes the others and brings it into view
   d.addEventListener('toggle', function (e) {
     var g = e.target; if (!g.matches || !g.matches('.ap-ms__grp') || !g.open) return;

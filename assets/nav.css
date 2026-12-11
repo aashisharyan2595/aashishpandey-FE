@@ -451,3 +451,18 @@ section[aria-label="Key numbers"]>div>div>span:last-child{text-align:right;max-w
 .ap-mega--tools .ap-mega__pimg{aspect-ratio:2/1}
 @media(min-width:1180px){.ap-mega--tools.ap-mega--promo .ap-mega__main{grid-template-columns:minmax(0,1fr) 230px}}
 @media(min-width:1180px){.ap-mega--tools.ap-mega--promo{width:min(1360px,calc(100vw - 32px))}}
+
+/* v18: Tools menu is two panes. Groups in a list on the left; hover, focus or a tap shows that group's tools on the right (first group until then).
+   The groups are display:contents so each group's tools can sit in the right-hand column and :hover still follows the pointer into them. */
+.ap-mega--tools{width:min(960px,calc(100vw - 32px))}
+.ap-mega__rail{display:grid;grid-template-columns:230px minmax(0,1fr);grid-auto-rows:min-content;padding:4px 6px 6px}
+.ap-tg{display:contents}
+.ap-tg__h{grid-column:1;display:flex;align-items:center;gap:8px;width:100%;box-sizing:border-box;height:38px;padding:0 14px;border:0;border-radius:11px;background:none;color:#cfc9d8;font:500 14px 'Geist',system-ui,sans-serif;text-align:left;cursor:pointer}
+.ap-tg__h span:first-child{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ap-tg__n{font:500 11px/1 'Geist Mono',monospace;color:#8e89a0}
+.ap-tg__p{grid-column:2;grid-row:1/span 12;display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 6px;align-content:start;padding-left:14px;border-left:1px solid rgba(244,239,230,.08)}
+.ap-tg:hover>.ap-tg__p,.ap-tg:focus-within>.ap-tg__p,.ap-tg.is-on>.ap-tg__p,.ap-mega__rail:not(:has(.ap-tg:hover,.ap-tg:focus-within,.ap-tg.is-on))>.ap-tg:first-child>.ap-tg__p{display:grid}
+.ap-tg:hover>.ap-tg__h,.ap-tg:focus-within>.ap-tg__h,.ap-tg.is-on>.ap-tg__h,.ap-mega__rail:not(:has(.ap-tg:hover,.ap-tg:focus-within,.ap-tg.is-on))>.ap-tg:first-child>.ap-tg__h{background:rgba(245,184,103,.12);color:#f5b867}
+.ap-tg__h:focus-visible{outline:2px solid #7ff3e1;outline-offset:-2px}
+@media (max-height:820px){.ap-mega--tools .ap-mega__pop{display:none}}
+@media (max-width:1000px){.ap-mega__rail{grid-template-columns:190px minmax(0,1fr)}.ap-tg__p{grid-template-columns:minmax(0,1fr)}}
