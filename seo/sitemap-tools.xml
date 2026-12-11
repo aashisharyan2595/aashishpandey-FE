@@ -79,58 +79,139 @@
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://aashishpandey.com/tools/morse-code-translator</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-morse.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aashishpandey.com/tools/dice-roller</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-dice.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aashishpandey.com/tools/time-card-calculator</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-time-card.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aashishpandey.com/tools/text-compare</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-text-compare.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aashishpandey.com/tools/random-word-generator</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-random-word.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aashishpandey.com/tools/image-flip-invert-pixelate</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-image-fx.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aashishpandey.com/tools/favicon-generator</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-favicon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aashishpandey.com/tools/secret-santa-generator</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-secret-santa.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aashishpandey.com/tools/image-converter-webp-png-jpg</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-image-convert.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://aashishpandey.com/tools/bingo-card-generator</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-bingo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-age-date.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://aashishpandey.com/tools/kruti-dev-to-unicode-converter</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-kruti-dev.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/stylish-name-generator</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-stylish-name.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/signature-maker</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-signature.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/click-speed-test</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-click-speed.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/mic-webcam-keyboard-test</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-device-test.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/audio-trimmer</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-audio-trimmer.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/image-color-picker</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-color-picker.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/barcode-generator</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-barcode.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/text-to-handwriting-converter</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-handwriting.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/cgpa-to-percentage-calculator</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-cgpa.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://aashishpandey.com/tools/character-counter</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://aashishpandey.com/assets/og/og-tool-char-count.jpg</image:loc></image:image>
     <image:image><image:loc>https://aashishpandey.com/assets/aashish-pandey-project-manager-bangalore.webp</image:loc></image:image>
   </url>
   <url>

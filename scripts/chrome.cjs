@@ -94,9 +94,15 @@ const MENUS = {
         { href: '/tools/invoice-generator', t: 'Invoice Generator', d: 'GST, VAT, discount and logo' },
         { href: '/tools/project-estimate-calculator', t: 'Project Estimate', d: 'Best, likely and worst case', f: 'Project Estimate Calculator' },
         { href: '/tools/time-zone-meeting-planner', t: 'Time Zone Planner', d: 'Convert a time across cities', f: 'Time Zone Planner' },
+        { href: '/tools/time-card-calculator', t: 'Time Card Calculator', d: 'Hours, breaks and overtime', b: 'New' },
       ] }, { h: 'Everyday', items: [
         { href: '/tools/age-and-date-calculator', t: 'Age & Date Calculator', d: 'Age and days between dates', b: 'New' },
         { href: '/tools/online-timer', t: 'Online Timers', d: 'Pomodoro, countdown, stopwatch', b: 'New' },
+        { href: '/tools/morse-code-translator', t: 'Morse Code Translator', d: 'Text, sound and light', b: 'New' },
+        { href: '/tools/dice-roller', t: 'Dice Roller', d: 'd20, advantage, coin flip', b: 'New' },
+        { href: '/tools/random-word-generator', t: 'Random Word Generator', d: 'Charades, pictionary, names', b: 'New' },
+        { href: '/tools/secret-santa-generator', t: 'Secret Santa Generator', d: 'Private links, no emails', b: 'New' },
+        { href: '/tools/bingo-card-generator', t: 'Bingo Card Generator', d: 'Printable cards, any words', b: 'New' },
       ] }],
       [{ h: 'Images & files', items: [
         { href: '/tools/image-resizer', t: 'Image Resizer', d: 'WebP, AVIF, JPEG and PNG' },
@@ -106,6 +112,9 @@ const MENUS = {
         { href: '/tools/pdf-to-jpg', t: 'PDF to JPG', d: 'Pages to images, on-device', b: 'New' },
         { href: '/tools/background-remover', t: 'Background Remover', d: 'Transparent PNG, no upload', b: 'New' },
         { href: '/tools/exif-editor', t: 'Photo Metadata Editor', d: 'Edit GPS, date, copyright, keywords', b: 'New' },
+        { href: '/tools/image-flip-invert-pixelate', t: 'Image Flip & Effects', d: 'Flip, invert, pixelate, circle', b: 'New' },
+        { href: '/tools/image-converter-webp-png-jpg', t: 'Image Converter', d: 'WebP, PNG and JPG', b: 'New' },
+        { href: '/tools/favicon-generator', t: 'Favicon Generator', d: 'ICO and PNG icons, one ZIP', b: 'New' },
         { href: '/tools/signature-maker', t: 'Signature Maker', d: 'Draw or type, get a transparent PNG', b: 'New' },
         { href: '/tools/image-color-picker', t: 'Image Color Picker', d: 'HEX, RGB, HSL from a photo', b: 'New' },
         { href: '/tools/barcode-generator', t: 'Barcode Generator', d: 'Code 128, EAN-13, UPC-A, PNG or SVG', b: 'New' },
@@ -122,6 +131,7 @@ const MENUS = {
         { href: '/tools/raci-matrix-builder', t: 'RACI Matrix Builder', d: 'Who does what, exportable', b: 'New' },
         { href: '/tools/pad', t: 'Online Notepad', d: 'Markdown, autosave, share' },
         { href: '/tools/website-launch-checklist', t: 'Launch Checklist', d: 'Go-live templates' },
+        { href: '/tools/text-compare', t: 'Text Compare', d: 'Diff two texts side by side', b: 'New' },
       ] }, { h: 'Device & audio tests', items: [
         { href: '/tools/click-speed-test', t: 'Click Speed Test (CPS Test)', d: 'Clicks per second, 1 to 60 seconds', b: 'New' },
         { href: '/tools/mic-webcam-keyboard-test', t: 'Mic, Webcam and Keyboard Test', d: 'Check mic, camera, keys, gamepad, speakers', b: 'New' },
@@ -255,7 +265,7 @@ const FOOT_TOOLS = [
   ['/tools/time-zone-meeting-planner', 'Time zone planner'], ['/tools/file-hash-checker', 'File hash checker'], ['/tools/exif-remover', 'Photo metadata remover'],
   ['/tools/project-estimate-calculator', 'Project estimate calculator'], ['/tools/project-management-tool', 'Project management tool'], ['/tools/online-whiteboard', 'Online whiteboard'], ['/tools/raci-matrix-builder', 'RACI matrix builder'],
   ['/tools/pdf-merge-split-sign', 'PDF merge, split and sign'], ['/tools/qr-code-checker', 'QR code checker'], ['/tools/llms-txt-generator', 'llms.txt generator'], ['/tools/website-launch-checklist', 'Website launch checklist'],
-  ['/tools/age-and-date-calculator', 'Age & Date Calculator'], ['/tools/online-timer', 'Online Timers'], ['/tools/compress-pdf-to-size', 'Compress PDF to Size'], ['/tools/image-to-pdf', 'Image to PDF'], ['/tools/pdf-to-jpg', 'PDF to JPG'], ['/tools/background-remover', 'Background Remover'], ['/tools/exif-editor', 'Photo metadata editor'],
+  ['/tools/age-and-date-calculator', 'Age & Date Calculator'], ['/tools/online-timer', 'Online Timers'], ['/tools/compress-pdf-to-size', 'Compress PDF to Size'], ['/tools/image-to-pdf', 'Image to PDF'], ['/tools/pdf-to-jpg', 'PDF to JPG'], ['/tools/background-remover', 'Background Remover'], ['/tools/exif-editor', 'Photo metadata editor'], ['/tools/time-card-calculator', 'Time card calculator'], ['/tools/text-compare', 'Text compare'], ['/tools/morse-code-translator', 'Morse code translator'], ['/tools/dice-roller', 'Dice roller'], ['/tools/random-word-generator', 'Random word generator'], ['/tools/secret-santa-generator', 'Secret Santa generator'], ['/tools/bingo-card-generator', 'Bingo card generator'], ['/tools/image-flip-invert-pixelate', 'Image flip and effects'], ['/tools/image-converter-webp-png-jpg', 'Image converter'], ['/tools/favicon-generator', 'Favicon generator'],
   ['/tools/kruti-dev-to-unicode-converter', 'Kruti Dev to Unicode Converter'], ['/tools/stylish-name-generator', 'Stylish Name Generator'], ['/tools/signature-maker', 'Signature Maker'], ['/tools/click-speed-test', 'Click Speed Test (CPS Test)'], ['/tools/mic-webcam-keyboard-test', 'Mic, Webcam and Keyboard Test'], ['/tools/audio-trimmer', 'Audio Trimmer'], ['/tools/image-color-picker', 'Image Color Picker'], ['/tools/barcode-generator', 'Barcode Generator'], ['/tools/text-to-handwriting-converter', 'Text to Handwriting Converter'], ['/tools/cgpa-to-percentage-calculator', 'CGPA to Percentage Calculator'], ['/tools/character-counter', 'Character Counter'],
 ];
 const HEART = '<svg class="ap-foot__heart" aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.3 4.5c2.1 0 3.8 1.2 5.7 3.3 1.9-2.1 3.6-3.3 5.7-3.3 3.6 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"></path></svg>';
