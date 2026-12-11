@@ -1350,14 +1350,16 @@
     },
     {
       "key": "fbi-justice-database-hack",
-      "title": "FBI investigates apparent hack of its criminal justice database",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
       "kind": "news",
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.securityweek.com"
+        "https://www.securityweek.com",
+        "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+        "https://www.malwarebytes.com/blog/news/2026/09/shinyhunters-claims-fbi-breach-was-revenge-for-false-report"
       ],
-      "angle": "AP-sourced report; confirm with 2+ outlets before writing.",
+      "angle": "Breach claimed in September; new count of 100,000+ people. Check what is new vs September before writing.",
       "added": "2026-11-23"
     },
     {
@@ -3781,15 +3783,19 @@
     },
     {
       "key": "game-awards-2026-tech",
-      "title": "The Game Awards 2026: what Geoff Keighley says will be revealed",
+      "title": "The Game Awards 2026: GTA 6 spoiler, BioShock returns, Witcher 3 wins",
       "kind": "news",
-      "score": 6,
+      "score": 8,
       "topic": "gaming",
       "urls": [
         "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-        "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/"
+        "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
+        "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
+        "https://www.gamespot.com/articles/the-game-awards-2026-kicked-off-with-a-gta-6-spoiler-and-i-demand-an-explanation/",
+        "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original",
+        "https://www.pcgamer.com/games/the-witcher/the-witcher-3-just-won-its-first-game-award-in-over-a-decade/"
       ],
-      "angle": "Preview piece; time before the show.",
+      "angle": "Show happened 10 Dec; recap of reveals and the GTA 6 moment. Goes stale fast, use soon.",
       "added": "2026-12-05"
     },
     {
@@ -4709,14 +4715,17 @@
     },
     {
       "key": "fortimanager-exploited-dec",
-      "title": "Fortinet warns of exploited FortiManager flaw: who needs to patch",
+      "title": "Fortinet warns of exploited FortiManager flaw, and 238 hacked FortiGates seen on a ransomware server: who needs to patch",
       "kind": "news",
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+        "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+        "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+        "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+        "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
       ],
-      "angle": "Needs official Fortinet advisory and a second outlet.",
+      "angle": "Need official Fortinet advisory; two outlets now cover it. Admin patch checklist.",
       "added": "2026-12-10"
     },
     {
@@ -4755,6 +4764,67 @@
       ],
       "angle": "Facts and stated reasons only; what it means for streamers",
       "added": "2026-12-10"
+    },
+    {
+      "key": "pan-os-saml-exploited-dec",
+      "title": "Palo Alto PAN-OS SAML flaw actively exploited and can disrupt firewalls: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+        "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+      ],
+      "angle": "Two outlets; need the Palo Alto advisory. Separate from the Fragnesia item.",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "python-lib-238m-unpatched",
+      "title": "Python library with 238 million monthly downloads has unpatched code execution flaws",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+      ],
+      "angle": "Single outlet so far; confirm library name, maintainer response and a second outlet.",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "turntag-ics-water-utilities",
+      "title": "TurnTag ICS malware changed settings in attacks on water utilities",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+      ],
+      "angle": "Single outlet so far; need a second and the researcher report.",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "gemini-chrome-saved-skills",
+      "title": "Gemini in Chrome can now apply saved AI skills automatically",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      ],
+      "angle": "Product update; pros and cons angle for everyday Chrome users.",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "layton-level5-content-rules",
+      "title": "Level-5 content rules for Professor Layton fans spark backlash",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.gamespot.com/articles/level-5s-harsh-professor-layton-content-rules-are-causing-consternation-for-fans/"
+      ],
+      "angle": "Fan controversy; single outlet so far.",
+      "added": "2026-12-11"
     }
   ],
   "covered": [
