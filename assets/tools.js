@@ -196,17 +196,8 @@
     var force = /[?&]nl=show\b/.test(location.search);   // ?nl=show clears this browser's memory and shows the offer after a moment
     if (force) { try { localStorage.removeItem('apNlX'); localStorage.removeItem('apNlDone'); } catch (e) {} }
     var done = store.get('apNlDone') === '1';
-    var seen = {}, cards = [].slice.call(about.querySelectorAll('a[href^="/tools/"]')).filter(function (a) {
-      var h = a.getAttribute('href'); if (!/^\/tools\/[^/?#]+$/.test(h) || h === path || seen[h] || a.closest('.ap-close, .ap-foot, .ap-nav') || !a.querySelector('span')) return false;
-      return (seen[h] = 1);
-    }).slice(0, 3).map(function (a) {
-      var sp = a.querySelectorAll('span'); return { href: a.getAttribute('href'), t: (sp[0] && sp[0].textContent || '').trim(), d: (sp[1] && sp[1].textContent || '').trim() };
-    }).filter(function (c) { return c.href && c.t && c.t.indexOf('{{') < 0; });
-    var sec = doc.createElement('section'); sec.className = 'tl-next'; sec.setAttribute('aria-label', 'Related tools');
-    var h = '';
-    if (cards.length) h += '<h2 class="tl-next__h">Try next</h2><div class="tl-next__row">' + cards.map(function (c) { return '<a class="tl-next__a" href="' + c.href + '"><b>' + c.t + '</b>' + (c.d ? '<span>' + c.d + '</span>' : '') + '</a>'; }).join('') + '</div>';
-    h += '<div class="tl-next__nl" data-nl>' + nlForm(done) + '</div>';
-    sec.innerHTML = h; about.parentNode.insertBefore(sec, about);
+    var sec = doc.createElement('section'); sec.className = 'tl-next'; sec.setAttribute('aria-label', 'Email sign-up');
+    sec.innerHTML = '<div class="tl-next__nl" data-nl>' + nlForm(done) + '</div>'; about.parentNode.insertBefore(sec, about);
 
     function nlForm(sub) {
       if (sub) return '<p class="tl-next__ok">You are on the list. New tools will reach you by email.</p>';
