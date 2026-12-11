@@ -128,6 +128,46 @@
     "aka": ["remove bg", "remove background from image", "transparent background maker", "photo cutout", "background eraser"],
     "k": "background remover, remove background from image, remove bg, transparent background maker, make background transparent, remove background free, photo background remover, cut out image, png transparent, remove background without uploading, remove white background"
   },
+  "/tools/morse-code-translator": {
+    "aka": ["morse code","morse code converter","text to morse code","morse to text","morse code generator"],
+    "k": "morse code, morse, text to morse, morse to text, morse translator, sos, dots and dashes"
+  },
+  "/tools/dice-roller": {
+    "aka": ["dice roller","roll dice online","d20 roller","dnd dice roller","coin flip","random name picker"],
+    "k": "dice, roll dice, d20, d6, dnd dice, coin flip, flip a coin, random picker, name picker, advantage"
+  },
+  "/tools/time-card-calculator": {
+    "aka": ["timecard calculator","timesheet calculator","hours calculator","work hours calculator","overtime calculator"],
+    "k": "time card, timecard, timesheet, hours worked, work hours, overtime, clock in, payroll hours"
+  },
+  "/tools/text-compare": {
+    "aka": ["diff checker","compare two texts","text diff","difference checker","compare text online"],
+    "k": "diff, diff checker, compare text, compare two texts, difference, text difference"
+  },
+  "/tools/random-word-generator": {
+    "aka": ["random word generator","charades generator","pictionary word generator","random name generator","fantasy name generator"],
+    "k": "random word, charades, pictionary, name generator, fantasy name, writing prompt, party game"
+  },
+  "/tools/image-flip-invert-pixelate": {
+    "aka": ["flip image","mirror image","invert image colors","pixelate image","circle crop","image color changer","image splitter"],
+    "k": "flip image, mirror image, invert colors, pixelate, circle crop, black and white, change color, split image, rotate image"
+  },
+  "/tools/favicon-generator": {
+    "aka": ["favicon maker","favicon creator","favicon.ico generator","png to ico","apple touch icon generator"],
+    "k": "favicon, favicon.ico, ico, apple touch icon, site icon, tab icon, png to ico"
+  },
+  "/tools/secret-santa-generator": {
+    "aka": ["secret santa","secret santa draw","draw names","gift exchange generator","kris kringle generator"],
+    "k": "secret santa, draw names, gift exchange, kris kringle, white elephant, christmas"
+  },
+  "/tools/image-converter-webp-png-jpg": {
+    "aka": ["webp to png","webp to jpg","png to webp","jpg to png","png to jpg","image format converter"],
+    "k": "webp to png, webp to jpg, png to webp, jpg to png, png to jpg, convert image, image format"
+  },
+  "/tools/bingo-card-generator": {
+    "aka": ["bingo maker","bingo card maker","printable bingo cards","custom bingo cards","bingo caller"],
+    "k": "bingo, bingo card, bingo maker, printable bingo, bingo caller"
+  },
   "/tools/exif-editor": {
     "aka": ["EXIF editor", "photo metadata editor", "EXIF data editor", "GPS location editor", "IPTC and XMP editor"],
     "k": "exif editor, edit exif, exif data editor, edit photo metadata, change photo date, edit gps, change location of photo, add copyright to photo, add keywords to photo, iptc, xmp, image metadata editor, edit image properties, batch exif"

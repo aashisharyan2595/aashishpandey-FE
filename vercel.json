@@ -511,6 +511,46 @@
       "destination": "/pages/tools/Tools-ExifEditor.dc.html"
     },
     {
+      "source": "/tools/morse-code-translator",
+      "destination": "/pages/tools/Tools-Morse.dc.html"
+    },
+    {
+      "source": "/tools/dice-roller",
+      "destination": "/pages/tools/Tools-Dice.dc.html"
+    },
+    {
+      "source": "/tools/time-card-calculator",
+      "destination": "/pages/tools/Tools-TimeCard.dc.html"
+    },
+    {
+      "source": "/tools/text-compare",
+      "destination": "/pages/tools/Tools-TextCompare.dc.html"
+    },
+    {
+      "source": "/tools/random-word-generator",
+      "destination": "/pages/tools/Tools-RandomWord.dc.html"
+    },
+    {
+      "source": "/tools/image-flip-invert-pixelate",
+      "destination": "/pages/tools/Tools-ImageFx.dc.html"
+    },
+    {
+      "source": "/tools/favicon-generator",
+      "destination": "/pages/tools/Tools-Favicon.dc.html"
+    },
+    {
+      "source": "/tools/secret-santa-generator",
+      "destination": "/pages/tools/Tools-SecretSanta.dc.html"
+    },
+    {
+      "source": "/tools/image-converter-webp-png-jpg",
+      "destination": "/pages/tools/Tools-ImageConvert.dc.html"
+    },
+    {
+      "source": "/tools/bingo-card-generator",
+      "destination": "/pages/tools/Tools-Bingo.dc.html"
+    },
+    {
       "source": "/tools/file-hash-checker",
       "destination": "/pages/tools/Tools-Hash.dc.html"
     },

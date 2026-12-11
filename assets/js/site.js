@@ -32,6 +32,16 @@
     '/tools/website-launch-checklist': '/pages/tools/Tools-Checklist.dc.html',
     '/tools/exif-remover': '/pages/tools/Tools-Exif.dc.html',
     '/tools/exif-editor': '/pages/tools/Tools-ExifEditor.dc.html',
+    '/tools/morse-code-translator': '/pages/tools/Tools-Morse.dc.html',
+    '/tools/dice-roller': '/pages/tools/Tools-Dice.dc.html',
+    '/tools/time-card-calculator': '/pages/tools/Tools-TimeCard.dc.html',
+    '/tools/text-compare': '/pages/tools/Tools-TextCompare.dc.html',
+    '/tools/random-word-generator': '/pages/tools/Tools-RandomWord.dc.html',
+    '/tools/image-flip-invert-pixelate': '/pages/tools/Tools-ImageFx.dc.html',
+    '/tools/favicon-generator': '/pages/tools/Tools-Favicon.dc.html',
+    '/tools/secret-santa-generator': '/pages/tools/Tools-SecretSanta.dc.html',
+    '/tools/image-converter-webp-png-jpg': '/pages/tools/Tools-ImageConvert.dc.html',
+    '/tools/bingo-card-generator': '/pages/tools/Tools-Bingo.dc.html',
     '/tools/file-hash-checker': '/pages/tools/Tools-Hash.dc.html',
     '/tools/pdf-merge-split-sign': '/pages/tools/Tools-PDF.dc.html',
     '/tools/age-and-date-calculator': '/pages/tools/Tools-AgeDate.dc.html',
@@ -77,7 +87,7 @@
   // Microsoft Clarity (session replay and heatmaps). Production only, loaded when idle, and not on the pages where visitors type their own
   // text or personal details (notepad, resume and SOP builders, invoice, file sharing), because those pages promise the data stays on the device.
   var CLARITY_ID = 'yr4j64clj0';
-  var NO_CLARITY = /^\/tools\/(pad|invoice-generator|resume-maker\/build|sop-maker\/build|password-generator|exif-remover|exif-editor|file-hash-checker|pdf-merge-split-sign|compress-pdf-to-size|image-to-pdf|pdf-to-jpg|background-remover|exam-photo-resizer|resume-keyword-matcher|llm-token-counter|p2p-file-sharing|estimate|project-estimate-calculator|project-management-tool|online-whiteboard)/;
+  var NO_CLARITY = /^\/tools\/(pad|invoice-generator|resume-maker\/build|sop-maker\/build|password-generator|exif-remover|exif-editor|text-compare|image-flip-invert-pixelate|image-converter-webp-png-jpg|favicon-generator|secret-santa-generator|time-card-calculator|file-hash-checker|pdf-merge-split-sign|compress-pdf-to-size|image-to-pdf|pdf-to-jpg|background-remover|exam-photo-resizer|resume-keyword-matcher|llm-token-counter|p2p-file-sharing|estimate|project-estimate-calculator|project-management-tool|online-whiteboard)/;
 
   var dev = /\.dc\.html$/.test(location.pathname);
   window.__apRoute = function (p) {
