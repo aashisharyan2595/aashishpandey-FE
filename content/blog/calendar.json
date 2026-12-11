@@ -370,18 +370,18 @@
       "slug": "doordash-breach-ai-tools-what-to-do"
     },
     "2026-12-12": {
-      "title": "Nestlé confirms hackers accessed employee and consumer data: what is known",
-      "kind": "news",
-      "topic": "security",
-      "angle": "Nestlé has now confirmed (BleepingComputer, SecurityWeek 10 Dec); earlier claim was 987,000 employee and partner records. Verify scope from Nestlé statement.",
+      "title": "Nano Banana 3 review: Google's layered image editor, pros and cons",
+      "kind": "review",
+      "topic": "ai",
+      "angle": "",
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-        "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-        "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-        "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
+        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destruc",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
       ],
-      "score": 9,
-      "status": "planned"
+      "score": 8,
+      "status": "written",
+      "slug": "nano-banana-3-review-layers-pros-cons",
+      "key": "nano-banana-3-review"
     },
     "2026-11-12": {
       "title": "Jensen Huang resigns as Nvidia CEO: what we know",
@@ -421,17 +421,18 @@
       "status": "planned"
     },
     "2026-12-14": {
-      "title": "Nano Banana 3 review: Google's layered image editor, pros and cons",
-      "kind": "review",
-      "angle": "",
+      "title": "Nestlé confirms hackers accessed employee and consumer data: what is known",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Nestlé has now confirmed (BleepingComputer, SecurityWeek 10 Dec); earlier claim was 987,000 employee and partner records. Verify scope from Nestlé statement.",
       "urls": [
-        "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destruc",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+        "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+        "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+        "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
       ],
-      "score": 8,
-      "status": "planned",
-      "topic": "ai",
-      "key": "nano-banana-3-review"
+      "score": 9,
+      "status": "planned"
     },
     "2026-12-15": {
       "title": "Perplexity says it caught an autonomous AI hacker trying to steal tokens",
@@ -4974,6 +4975,7 @@
     "riemann-hypothesis-ai-proof",
     "nemesiis-iis-aspnet-rce",
     "doordash-breach-ai-tools",
-    "f5-bigip-apm-exploited"
+    "f5-bigip-apm-exploited",
+    "nano-banana-3-review"
   ]
 }

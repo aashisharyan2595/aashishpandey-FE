@@ -1,0 +1,109 @@
+{
+  "title": "Nano Banana 3: is Google's layered editor worth it?",
+  "slug": "nano-banana-3-review-layers-pros-cons",
+  "excerpt": "Google's Nano Banana 3 edits one object, splits images into layers and makes transparent PNGs. Here are the pros, cons and who should skip it.",
+  "body": "> **Quick answer.** Nano Banana 3 is Google's new image model that edits one object at a time, splits a picture into layers and makes transparent PNGs. It looks useful for quick design work, but the only head-to-head score is Google's own.\n\n## What is Nano Banana 3?\n\n![Pros and cons of Nano Banana 3 at a glance](/assets/blog/nano-banana-3-review-layers-pros-cons-proscons.jpg \"Pros and cons at a glance\")\n\nIt's Google's newest image model, and Google calls it its best and most precise one yet. [Google announced it on December 8, 2026](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) in a post titled \"Nano Banana 3 brings precise creative control to your images\". The pitch is simple. Older image generators made you reroll the whole picture to fix one flaw. This one is built so you can fix the flaw and leave the rest alone.\n\n[Digital Trends](https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/) puts it as \"a few Photoshop tricks\" picked up by the model behind Gemini's images. Fair enough, though the cons have a caveat.\n\nI haven't used it myself. Everything here comes from Google's announcement and early coverage, and I haven't found independent hands-on tests yet.\n\n## What's new this time?\n\nGoogle's post lists a handful of headline features. In plain words:\n\n- Pick one object and edit only that. According to Google, you tap, doodle on or describe an object, and the model finds its pixel boundaries. You then change that one thing while the rest of the scene stays untouched.\n- Split a flat image into layers. You can ask for the background, the objects and the text as separate layers. [9to5Google](https://9to5google.com/2026/12/08/nano-banana-3-launch/) adds that the model paints in whatever sat behind each piece, so a change to one layer leaves the others alone.\n- Exact colors and fonts. Give it a hex code to recolor an object, or name a font to restyle the words in a picture.\n- Transparent backgrounds. [TechSpot](https://www.techspot.com/news/114883-google-launches-nano-banana-3-layers-transparent-png.html) reports that every earlier Google image model had to output a picture with a background. This one returns a PNG with a transparent background when you ask, which suits stickers, logos and icons.\n- Editable vector output. Developers can request SVG files in the Gemini API or Google Flow. Google says the text in them can be rewritten and shadows shift when you move things.\n- Upscaling. Native output is 1K and 2K, with optional upscaling to 4K and 8K on supported surfaces, per Digital Trends.\n\nThe model also brings smaller upgrades Google had been asked for: steadier results over many edits in a row, characters and products that stay recognizable from scene to scene, and crisper text, including translating copy inside an existing picture.\n\n## How does it work inside the Gemini app?\n\nMost people will meet it in the Gemini app, which got a redesigned image experience. 9to5Google describes a new gallery of templates and styles, plus an editor with a side panel. The tools there are Restyle, Select, Resize and Erase. Resize covers 16:9, 4:3, 1:1, 3:4 and 9:16.\n\nYou can also save a look as a custom style. Upload a few reference images or save your favorite colors and fonts, then call the style up later with an @mention instead of describing it again. [Gizbot](https://www.gizbot.com/artificial-intelligence/google-launches-nano-banana-3-and-it-can-change-the-way-you-edit-images-130169.html) says these tools are meant to help keep a consistent look across content.\n\nThe app now makes up to four images at once so you can compare layouts, angles and directions. [TechSpot](https://www.techspot.com/news/114883-google-launches-nano-banana-3-layers-transparent-png.html) says Free and Plus users get four per turn, while Pro and Ultra subscribers get up to 10.\n\n## Is it any good? What the numbers say\n\nGoogle's own comparison is the only score I can point to. According to Digital Trends, Google's test for precise edits gave Nano Banana 3 a 0.824, against 0.794 for OpenAI's GPT-Image-2.5. [Unite.AI](https://unite.ai/google-launches-nano-banana-3-with-layered-image-editing) reports the same figures and names the variants: Nano Banana 3 Thinking against GPT-Image-2.5 Sunburst. It adds 0.701 for Nano Banana 2.1 Thinking, so the jump over the last version is the bigger story. Digital Trends adds the obvious point that these are Google's own numbers.\n\nA gap of 0.03 on a vendor's own test is a reason to try the tool, not a reason to believe it's better. I'd wait for outside testers before treating it as settled.\n\n![Nano Banana 3 precise-edit scores in Google tests: 0.824 against 0.794 for GPT-Image-2.5 and 0.701 for Nano Banana 2.1](/assets/blog/nano-banana-3-review-layers-pros-cons-art-edit-scores-hd.jpg \"On Google's own precise-edit test, Nano Banana 3 Thinking scored 0.824, GPT-Image-2.5 Sunburst 0.794 and Nano Banana 2.1 Thinking 0.701.\")\n\n## What are the pros?\n\n- It edits instead of rerolling. Changing one object while the rest of the scene stays put is the feature that saves real time.\n- Layers make images reusable. A background, an object and a text layer you can handle separately is closer to how designers already work.\n- Transparent PNGs are a practical win. Stickers, logos and icons no longer need a separate background-removal step.\n- Exact brand control. Hex colors, named fonts and saved custom styles help anyone keeping a consistent look across posts or ads.\n- It sits where people already work. Google says it's rolling out in the Gemini app, Search, Google Flow and AI Studio, plus Adobe, Figma Weave and Comfy.\n- Provenance is built in. Every image carries a SynthID watermark and C2PA Content Credentials, so you can check where it came from and how it was edited.\n\n## What are the cons?\n\n- The proof is thin so far. The only head-to-head number comes from Google's own test.\n- Small text can still look blurry. [Beebom](https://gadgets.beebom.com/news/google-nano-banana-3-launched-features) points out that Google's own model card admits this at 1K resolution, and says the model isn't perfect yet.\n- Some features are paid or partial. Google says availability and specific features vary by product. The developer route needs the paid Gemini API tier, and Pro and Ultra subscribers get the extra Google Docs, Slides, Drive and Pics access.\n- Limits still apply. Beebom says every Gemini user aged 18 or over can use it, within limits that depend on the plan. TechSpot adds that each extra image in a batch draws on your compute allotment.\n- It's unclear where it sits in Google's lineup. TechSpot reports that Google won't say if it belongs to the Gemini 4 family and describes it only as built on Gemini's core intelligence.\n- Layer export is vague. Beebom and Unite.AI mention exporting layers, and Google describes layered SVG files through the API and Flow. None of them says layers export as a Photoshop file, so check the format before you rely on it.\n\n## Who is it for, and who should skip it?\n\nIt's a good fit for small business owners, marketers and creators who make a lot of posters, social graphics, product shots and stickers. If your usual thought is that a picture is nearly right and only needs one change, that's the job this model is built for.\n\nI'd skip it if you need print-ready files, strict color management or a Photoshop-style layered file for a design team. Nothing in the coverage confirms those. I'd also hold back if your work depends on small, sharp text at low resolution, given the blurriness note above.\n\nA quick test costs little. Take an image you already use, ask for one change, and see whether the rest stays the same. That's the claim Google is making, so it's the first thing to check.\n\n## What does it cost, and where can you get it?\n\nGoogle says it's rolling out globally starting today. [Google's post](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) lists it for everyone in the Gemini app, Google Search and Gemini Notebook. Digital Trends quotes Google's Gemini account saying it is rolling out free of charge for all users globally. Paying AI Pro, Ultra or AI Pro for Education subscribers get it inside Google Pics, Docs, Slides and Drive as well.\n\nFor builders, the API price didn't move, TechSpot says: $1.50 per million input tokens and $30 per million image output tokens. Access is through Google AI Studio and the paid Gemini API tier.\n\n## My take\n\nFor anyone who edits images a few times a week, I'd try it this week on a real task, not a demo prompt. The ideas that matter are object-level edits and transparent backgrounds, and object-level edits are easy to test in the Gemini app, which Digital Trends says is free. Check whether transparent output is open on your plan.\n\nI wouldn't switch an existing design workflow on Google's launch claims alone. Until independent testers publish side-by-side results and the small-text issue is checked, I'd keep Photoshop, Figma or Canva as the final step and use Nano Banana 3 as the fast first draft.\n\nThe sources for this post are Google's own announcement and tech press coverage.\n\n## Frequently asked questions\n\n### What is Nano Banana 3?\n\nIt's Google's newest AI image model, announced on December 8, 2026. Google calls it its most precise image model yet. It can isolate one object, split a flat image into layers, create transparent backgrounds and keep other details steady across many edits in a row.\n\n### Is Nano Banana 3 free?\n\nGoogle says it's rolling out globally in the Gemini app, Google Search and Gemini Notebook for everyone, and Digital Trends quotes Google's Gemini account calling it free of charge. Usage limits depend on your plan, and Pro and Ultra subscribers get extra access in Docs, Slides, Drive and Pics.\n\n### Can Nano Banana 3 make transparent PNGs?\n\nYes. TechSpot reports it returns a PNG with a transparent background on request, which Google's earlier image models could not do. Stickers, logos and icons are the obvious uses, and it can pull a subject out of a photo you already have.\n\n### Is Nano Banana 3 better than GPT-Image-2.5?\n\nOnly Google's own test says so. On DeepMind's precise-edit evaluation it scored 0.824 against 0.794 for GPT-Image-2.5, according to Digital Trends and Unite.AI. A vendor's own benchmark is a hint, not proof, so wait for independent side-by-side tests.\n\n### What does Nano Banana 3 cost for developers?\n\nTechSpot reports the API price is unchanged: $1.50 per million input tokens and $30 per million image output tokens. Google says developers can use it in Google AI Studio with a paid API key or a Pro or Ultra subscription, and in the paid Gemini API tier.\n\n## Sources\n\n1. [Introducing Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/), blog.google\n2. [Google launches Nano Banana 3 with layers, transparent PNG output and SVG support for developers](https://www.techspot.com/news/114883-google-launches-nano-banana-3-layers-transparent-png.html), techspot.com\n3. [Gemini's Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds](https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/), digitaltrends.com\n4. [Google rolling out Nano Banana 3, new Gemini app image editor](https://9to5google.com/2026/12/08/nano-banana-3-launch/), 9to5google.com\n5. [Google's Nano Banana 3 can split any image into editable layers, just like Photoshop](https://www.tweaktown.com/news/115183/googles-nano-banana-3-can-split-any-image-into-editable-layers-just-like-photoshop/index.html), tweaktown.com\n6. [Google Launches Nano Banana 3 With Layered Image Editing](https://unite.ai/google-launches-nano-banana-3-with-layered-image-editing), unite.ai\n7. [Google Launches Nano Banana 3 And It Can Change The Way You Edit Images](https://www.gizbot.com/artificial-intelligence/google-launches-nano-banana-3-and-it-can-change-the-way-you-edit-images-130169.html), gizbot.com\n8. [Google&#x27;s Nano Banana 3 Is Here and It Splits AI Images into Editable Layers](https://gadgets.beebom.com/news/google-nano-banana-3-launched-features), gadgets.beebom.com\n",
+  "cover": {
+    "src": "/assets/blog/nano-banana-3-review-layers-pros-cons-cover-hd.jpg",
+    "alt": "Nano Banana 3 review: three stacked image layers with one layer lifted out for editing, Aashish Pandey blog"
+  },
+  "category": "AI tools",
+  "tags": [
+    "Nano Banana 3",
+    "Google Gemini",
+    "AI image editor",
+    "image layers",
+    "transparent PNG"
+  ],
+  "publishAt": 1797046200000,
+  "updated": 1796991686649,
+  "words": 1685,
+  "mins": 8,
+  "seo": {
+    "title": "Nano Banana 3 review: pros, cons and price",
+    "description": "Nano Banana 3 lets Google's image model edit one object, split layers and export transparent PNGs. See the pros, cons, price and who should skip it.",
+    "ogImage": "/assets/blog/nano-banana-3-review-layers-pros-cons-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "ai",
+    "faq": [
+      {
+        "q": "What is Nano Banana 3?",
+        "a": "It's Google's newest AI image model, announced on December 8, 2026. Google calls it its most precise image model yet. It can isolate one object, split a flat image into layers, create transparent backgrounds and keep other details steady across many edits in a row."
+      },
+      {
+        "q": "Is Nano Banana 3 free?",
+        "a": "Google says it's rolling out globally in the Gemini app, Google Search and Gemini Notebook for everyone, and Digital Trends quotes Google's Gemini account calling it free of charge. Usage limits depend on your plan, and Pro and Ultra subscribers get extra access in Docs, Slides, Drive and Pics."
+      },
+      {
+        "q": "Can Nano Banana 3 make transparent PNGs?",
+        "a": "Yes. TechSpot reports it returns a PNG with a transparent background on request, which Google's earlier image models could not do. Stickers, logos and icons are the obvious uses, and it can pull a subject out of a photo you already have."
+      },
+      {
+        "q": "Is Nano Banana 3 better than GPT-Image-2.5?",
+        "a": "Only Google's own test says so. On DeepMind's precise-edit evaluation it scored 0.824 against 0.794 for GPT-Image-2.5, according to Digital Trends and Unite.AI. A vendor's own benchmark is a hint, not proof, so wait for independent side-by-side tests."
+      },
+      {
+        "q": "What does Nano Banana 3 cost for developers?",
+        "a": "TechSpot reports the API price is unchanged: $1.50 per million input tokens and $30 per million image output tokens. Google says developers can use it in Google AI Studio with a paid API key or a Pro or Ultra subscription, and in the paid Gemini API tier."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "title": "Introducing Nano Banana 3",
+        "outlet": "blog.google"
+      },
+      {
+        "url": "https://www.techspot.com/news/114883-google-launches-nano-banana-3-layers-transparent-png.html",
+        "title": "Google launches Nano Banana 3 with layers, transparent PNG output and SVG support for developers - TechSpot",
+        "outlet": "techspot.com"
+      },
+      {
+        "url": "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/",
+        "title": "Gemini's Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds - Digital Trends",
+        "outlet": "digitaltrends.com"
+      },
+      {
+        "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+        "title": "Google rolling out Nano Banana 3, new Gemini app image editor",
+        "outlet": "9to5google.com"
+      },
+      {
+        "url": "https://www.tweaktown.com/news/115183/googles-nano-banana-3-can-split-any-image-into-editable-layers-just-like-photoshop/index.html",
+        "title": "Google's Nano Banana 3 can split any image into editable layers, just like Photoshop",
+        "outlet": "tweaktown.com"
+      },
+      {
+        "url": "https://unite.ai/google-launches-nano-banana-3-with-layered-image-editing",
+        "title": "Google Launches Nano Banana 3 With Layered Image Editing – Unite.AI",
+        "outlet": "unite.ai"
+      },
+      {
+        "url": "https://www.gizbot.com/artificial-intelligence/google-launches-nano-banana-3-and-it-can-change-the-way-you-edit-images-130169.html",
+        "title": "Google Launches Nano Banana 3 And It Can Change The Way You Edit Images - Gizbot News",
+        "outlet": "gizbot.com"
+      },
+      {
+        "url": "https://gadgets.beebom.com/news/google-nano-banana-3-launched-features",
+        "title": "Google&#x27;s Nano Banana 3 Is Here and It Splits AI Images into Editable Layers | Beebom Gadgets",
+        "outlet": "gadgets.beebom.com"
+      }
+    ],
+    "kind": "review",
+    "about": [
+      "Nano Banana 3",
+      "Google Gemini",
+      "GPT-Image-2.5",
+      "SynthID"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Edit one thing only",
+      "headline": "Edit one thing, keep the rest"
+    },
+    "art": {
+      "palette": "dark"
+    }
+  }
+}
