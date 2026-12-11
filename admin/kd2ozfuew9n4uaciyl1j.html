@@ -3314,7 +3314,7 @@ function ppPrev(){var p=ppCur();if(!p||!window.apPopRender||!PP.meta)return;var 
   var old=st.querySelector('.aprw-pv');if(old)old.remove();
   var c=JSON.parse(JSON.stringify(p));c.id='pv';c.style=ppStyle(p.look);
   var r=window.apPopRender.build(c,{preview:true,phone:phone});st.appendChild(r.root);r.card.classList.add('is-on');if(r.bd)r.bd.classList.add('is-on');
-  var a=$('ppTry');if(p.id){a.href='/about?nl='+p.id;a.classList.remove('hide');$('ppTryNote').textContent='Opens the live site and shows this pop-up (even if the page rules would not).'}else{a.removeAttribute('href');$('ppTryNote').textContent='Save first, then you can try it on the live site.'}}
+  var a=$('ppTry');if(p.id){a.href='/portfolio?nl='+p.id;a.classList.remove('hide');$('ppTryNote').textContent='Opens the live site and shows this pop-up (even if the page rules would not).'}else{a.removeAttribute('href');$('ppTryNote').textContent='Save first, then you can try it on the live site.'}}
 function ppSave(){$('ppSave').disabled=true;
   post('popups_save',PP.cfg).then(function(x){$('ppSave').disabled=false;
     if(!x.ok){say('ppMsg',x.j.error||'Could not save.',false);return}
