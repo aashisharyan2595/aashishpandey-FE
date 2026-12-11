@@ -63,7 +63,15 @@
 .dr-coin.flip{animation:drc .6s}
 @keyframes drc{0%{transform:rotateY(0)}100%{transform:rotateY(1080deg)}}
 .dr-pane[hidden]{display:none}
-@media(prefers-reduced-motion:reduce){.dr-big.roll,.dr-coin.flip{animation:none}}
+.dr-tray{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:0 0 14px;perspective:700px}
+.dr-tray:empty{display:none}
+.dr-die{width:64px;height:64px;border-radius:14px;background:linear-gradient(145deg,#fff,#e6dcc7);color:#15131c;display:flex;align-items:center;justify-content:center;font:700 22px 'Geist Mono',ui-monospace,monospace;box-shadow:0 6px 0 #b3a78f,0 14px 18px rgba(0,0,0,.45)}
+.dr-die.pips{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);padding:11px}
+.dr-die.pips i{width:11px;height:11px;border-radius:50%;background:#15131c;place-self:center}
+.dr-die.hi{box-shadow:0 6px 0 #b8651b,0 0 26px rgba(245,184,103,.75)}
+.dr-die.tumble{animation:drt .95s cubic-bezier(.3,.7,.4,1) both}
+@keyframes drt{0%{transform:translateY(-110px) rotate3d(1,1,0,0deg) rotate(0)}34%{transform:translateY(0) rotate3d(1,1,0,360deg) rotate(120deg)}50%{transform:translateY(-36px) rotate3d(1,1,0,540deg) rotate(210deg)}68%{transform:translateY(0) rotate3d(1,1,0,720deg) rotate(300deg)}80%{transform:translateY(-10px) rotate(340deg)}100%{transform:translateY(0) rotate3d(1,1,0,720deg) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.dr-big.roll,.dr-coin.flip,.dr-die.tumble{animation:none}}
 </style>
 <!-- ap-head:start -->
 <meta http-equiv="content-language" content="en">
@@ -86,6 +94,7 @@
       <div class="tl-bench__in">
         <div class="tl-row"><span class="tl-seg" role="group" aria-label="Tool">
           <button type="button" data-tab="dice" aria-pressed="true">Dice</button><button type="button" data-tab="coin" aria-pressed="false">Coin</button><button type="button" data-tab="pick" aria-pressed="false">Picker</button></span></div>
+        <label class="tl-check"><input id="drSnd" type="checkbox" checked> Sound effects</label>
         <div class="dr-pane" data-pane="dice">
           <div class="tl-field"><span class="tl-label">Die</span><div class="dr-dice" id="drDice" role="group" aria-label="Die type"></div></div>
           <div class="dr-two">
@@ -108,6 +117,7 @@
       </div>
       <div class="tl-bench__out">
         <h2 class="tl-out-h">Result</h2>
+        <div class="dr-tray" id="drTray" aria-hidden="true"></div>
         <div id="drOut" aria-live="polite"><p class="dr-big" id="drBig">?</p><p class="tl-small tl-muted" id="drSub">Press Roll to start.</p><div class="dr-chips" id="drChips"></div></div>
         <ol class="dr-hist" id="drHist" aria-label="Roll history"></ol>
       </div>
@@ -145,25 +155,46 @@ function show(text, line) { big.textContent = text; sub.textContent = line || ''
 function addHist(s) { hist.unshift(s); hist = hist.slice(0, 10); hl.textContent = ''; hist.forEach(function (h) { var li = document.createElement('li'); li.textContent = h; hl.appendChild(li); }); }
 function set(n) { var a = []; for (var i = 0; i < n; i++) a.push(rnd(sides) + 1); return a; }
 function sum(a) { return a.reduce(function (x, y) { return x + y; }, 0); }
+var ac = null, rolling = false;
+function audio() { var AC = window.AudioContext || window.webkitAudioContext; if (!AC || !$('#drSnd').checked) return null; if (!ac) ac = new AC(); if (ac.state === 'suspended') ac.resume(); return ac; }
+function burst(t, f, g) { var len = Math.floor(ac.sampleRate * 0.03), b = ac.createBuffer(1, len, ac.sampleRate), d = b.getChannelData(0); for (var i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len); var s = ac.createBufferSource(), fl = ac.createBiquadFilter(), gn = ac.createGain(); s.buffer = b; fl.type = 'bandpass'; fl.frequency.value = f; fl.Q.value = 1.2; gn.gain.value = g; s.connect(fl); fl.connect(gn); gn.connect(ac.destination); s.start(t); }
+function thud(t, f) { var o = ac.createOscillator(), g = ac.createGain(); o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f / 2.2, t + 0.09); g.gain.setValueAtTime(0.35, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.1); o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + 0.12); }
+function rattle(n) { if (!audio()) return; var t = ac.currentTime + 0.02, k; for (k = 0; k < 16 + n * 2; k++) burst(t + k * 0.048 + Math.random() * 0.02, 1600 + Math.random() * 2400, 0.22 * (1 - k / 40)); [0.32, 0.55, 0.8].forEach(function (d, i) { thud(t + d, 130 - i * 15); }); }
+function ping() { if (!audio()) return; var t = ac.currentTime + 0.5; [2100, 3150].forEach(function (f, i) { var o = ac.createOscillator(), g = ac.createGain(); o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(0.18 / (i + 1), t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.7); o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + 0.75); }); }
+var PIPS = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] };
+function face(d, v) { d.textContent = ''; if (sides === 6) { d.classList.add('pips'); for (var c = 1; c <= 9; c++) { var i = document.createElement('i'); if (PIPS[v].indexOf(c) < 0) i.style.visibility = 'hidden'; d.appendChild(i); } } else d.textContent = v; }
+function tumble(vals, done) {
+  var tray = $('#drTray'); tray.textContent = '';
+  if (reduce) { done(); return; }
+  rolling = true; $('#drRoll').disabled = true;
+  var shown = vals.slice(0, 12), dice = shown.map(function (v) { var d = document.createElement('div'); d.className = 'dr-die tumble'; d.style.animationDelay = (Math.random() * 0.12) + 's'; face(d, rnd(sides) + 1); tray.appendChild(d); return d; });
+  rattle(shown.length);
+  var iv = setInterval(function () { dice.forEach(function (d) { face(d, rnd(sides) + 1); }); }, 70);
+  setTimeout(function () { clearInterval(iv); dice.forEach(function (d, i) { d.classList.remove('tumble'); face(d, shown[i]); if (shown[i] === sides) d.classList.add('hi'); }); rolling = false; $('#drRoll').disabled = false; done(); }, 1000);
+}
 function chip(v, cls) { var s = document.createElement('span'); s.textContent = v; if (cls) s.className = cls; chips.appendChild(s); }
 $('#drRoll').addEventListener('click', function () {
   var n = Math.max(1, Math.min(50, parseInt($('#drN').value, 10) || 1)), mod = parseInt($('#drMod').value, 10) || 0;
   var A = set(n), B = mode === 'n' ? null : set(n), pick = A, other = null;
   if (B) { var a = sum(A), b = sum(B), keepA = mode === 'a' ? a >= b : a <= b; pick = keepA ? A : B; other = keepA ? B : A; }
-  var total = sum(pick) + mod; chips.textContent = '';
+  var total = sum(pick) + mod;
+  var go = function () { chips.textContent = '';
   pick.forEach(function (v) { chip(v, (v === sides) ? 'hi' : ''); });
   if (other) { var sep = document.createElement('span'); sep.textContent = 'dropped'; sep.style.opacity = '.5'; sep.style.border = '0'; chips.appendChild(sep); other.forEach(function (v) { chip(v, 'lo'); }); }
   var label = n + 'd' + sides + (mod ? (mod > 0 ? '+' : '') + mod : '') + (mode === 'a' ? ' (advantage)' : mode === 'd' ? ' (disadvantage)' : '');
   show(total, label + (pick.length > 1 || mod ? ': ' + pick.join(' + ') + (mod ? (mod > 0 ? ' + ' : ' - ') + Math.abs(mod) : '') : ''));
   addHist(label + ' = ' + total);
+  };
+  big.textContent = '…'; sub.textContent = 'Rolling…'; tumble(pick, go);
 });
 $('#drClear').addEventListener('click', function () { hist = []; hl.textContent = ''; });
 var coin = null;
 $('#drFlip').addEventListener('click', function () {
-  var heads = rnd(2) === 0; tally[heads ? 0 : 1]++; chips.textContent = '';
+  var heads = rnd(2) === 0; tally[heads ? 0 : 1]++; chips.textContent = ''; $('#drTray').textContent = ''; ping();
   var c = document.createElement('div'); c.className = 'dr-coin' + (reduce ? '' : ' flip'); c.textContent = heads ? 'Heads' : 'Tails'; chips.appendChild(c);
   show(heads ? 'Heads' : 'Tails', 'Heads ' + tally[0] + ' · Tails ' + tally[1]); addHist('Coin: ' + (heads ? 'Heads' : 'Tails'));
 });
+$('#drPick').addEventListener('click', function () { $('#drTray').textContent = ''; });
 $('#drFlipClear').addEventListener('click', function () { tally = [0, 0]; show('?', 'Tally reset.'); chips.textContent = ''; });
 $('#drPick').addEventListener('click', function () {
   var items = $('#drList').value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
