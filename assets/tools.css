@@ -114,7 +114,8 @@ input[type=range]{accent-color:#f5b867}
 @media(max-width:600px){
   .tl-hero{gap:12px!important}
   .tl-hero h1{font-size:clamp(28px,7.8vw,34px)!important;line-height:1.02!important}
-  .tl-hero>p{font-size:15px!important;line-height:1.5!important}
+  .tl-hero>p{font-size:15px!important;line-height:1.5!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .tl-hero>.tl-aka{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .tl-trust{font-size:13.5px;gap:6px 14px}
   .tl-panel{border-radius:20px;padding:16px}
   .tl-actions .tl-btn{flex:1 1 auto}
@@ -191,3 +192,9 @@ main:has(>.tl-hero){padding-top:clamp(22px,3.4vw,48px)!important;gap:clamp(22px,
 .tl-nl__x{width:44px;height:44px;top:2px;right:2px}
 @media(prefers-reduced-motion:reduce){.tl-nl{transition:none}.tl-next__a{transition:none}.tl-win{transition:none;transform:none}}
 @media print{.tl-next,.tl-nl,.tl-win{display:none!important}}
+
+/* touch: small remove buttons and breadcrumb links get a full-size tap area */
+@media(pointer:coarse){
+  .tz-mini{min-width:44px;min-height:44px}
+  .tl-hero nav[aria-label=Breadcrumb] a{display:inline-block;padding:12px 2px;margin:-12px -2px}
+}
