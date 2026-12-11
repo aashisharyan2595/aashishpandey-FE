@@ -345,11 +345,13 @@
             <div class="tl-field"><label for="f-ft">Tax ID (GSTIN, VAT, EIN)</label><input id="f-ft" class="tl-input" data-k="from.tax" maxlength="60"></div>
           </div><div class="tl-field"><label for="f-fa">Address</label><textarea id="f-fa" class="tl-textarea" style="font-family:'Geist',system-ui,sans-serif;min-height:70px" data-k="from.addr" maxlength="300"></textarea></div>
           <div class="tl-field"><span class="tl-label">Logo</span><div class="tl-actions"><label class="tl-btn" style="cursor:pointer">Choose a logo<input id="logoIn" type="file" accept="image/*" hidden></label><button id="logoRm" class="tl-btn" type="button" hidden>Remove logo</button></div><div class="tl-field" style="max-width:200px"><label for="logoSize">Logo size</label><select id="logoSize" class="tl-select"><option value="s">Small</option><option value="m">Medium</option><option value="l">Large</option></select></div><div id="logoPrev" hidden><img id="logoImg" alt="Your logo" style="max-height:56px;max-width:200px;background:#fff;border-radius:6px;padding:4px"></div><span class="tl-muted tl-small">The logo is shrunk and kept in this browser only.</span></div></div>
-          <div class="inv-card"><h2>Bill to (your client)</h2><div class="inv-f">
+          <div class="inv-card"><h2>Bill to (your client)</h2>
+          <div class="tl-field" id="cliWrap" hidden><label for="cliSel">Saved clients</label><div class="tl-actions"><select id="cliSel" class="tl-select" style="max-width:260px"></select><button id="cliUse" class="tl-btn" type="button">Use</button><button id="cliDel" class="tl-btn" type="button">Remove</button></div></div>
+          <div class="inv-f">
             <div class="tl-field"><label for="f-tn">Client name</label><input id="f-tn" class="tl-input" data-k="to.name" maxlength="120"></div>
             <div class="tl-field"><label for="f-te">Email</label><input id="f-te" class="tl-input" type="email" data-k="to.email" maxlength="120"></div>
             <div class="tl-field"><label for="f-tt">Tax ID</label><input id="f-tt" class="tl-input" data-k="to.tax" maxlength="60"></div>
-          </div><div class="tl-field"><label for="f-ta">Address</label><textarea id="f-ta" class="tl-textarea" style="font-family:'Geist',system-ui,sans-serif;min-height:70px" data-k="to.addr" maxlength="300"></textarea></div></div>
+          </div><div class="tl-field"><label for="f-ta">Address</label><textarea id="f-ta" class="tl-textarea" style="font-family:'Geist',system-ui,sans-serif;min-height:70px" data-k="to.addr" maxlength="300"></textarea></div><div class="tl-actions"><button id="cliSave" class="tl-btn" type="button">Save this client for next time</button><span id="cliMsg" class="tl-note" role="status"></span></div></div>
 </section>
 <section class="rb-step" data-step="3" hidden><header class="rb-sh"><h2>Invoice details</h2><p>Number, dates, terms and currency.</p></header>
           <div class="inv-card"><h2>Invoice</h2><div class="inv-f">
@@ -696,6 +698,30 @@ function setMode(m) {
   drawTax(); drawItems(); update();
 }
 var taxBody = $('#taxBody');
+/* ---- saved clients (this browser only) ---- */
+var CLI_KEY = 'apInvoiceClients';
+function cliLoad() { try { var a = JSON.parse(localStorage.getItem(CLI_KEY) || '[]'); return Array.isArray(a) ? a.filter(function (c) { return c && typeof c.name === 'string' && c.name; }).slice(0, 30) : []; } catch (e) { return []; } }
+function cliDraw() {
+  var a = cliLoad(), sel = $('#cliSel'); $('#cliWrap').hidden = !a.length;
+  sel.textContent = ''; a.forEach(function (c, i) { var o = document.createElement('option'); o.value = i; o.textContent = c.name; sel.appendChild(o); });
+}
+function cliMsg(t) { var m = $('#cliMsg'); m.textContent = t; clearTimeout(cliMsg.t); cliMsg.t = setTimeout(function () { m.textContent = ''; }, 2500); }
+$('#cliSave').addEventListener('click', function () {
+  var t = st.to; if (!t.name.trim()) { cliMsg('Type a client name first.'); return; }
+  var a = cliLoad().filter(function (c) { return c.name.toLowerCase() !== t.name.trim().toLowerCase(); });
+  a.unshift({ name: t.name.trim(), addr: t.addr, email: t.email, tax: t.tax }); a = a.slice(0, 30);
+  try { localStorage.setItem(CLI_KEY, JSON.stringify(a)); cliMsg('Saved on this device.'); } catch (e) { cliMsg('Could not save here.'); }
+  cliDraw();
+});
+$('#cliUse').addEventListener('click', function () {
+  var c = cliLoad()[parseInt($('#cliSel').value, 10)]; if (!c) return;
+  st.to = { name: c.name, addr: c.addr || '', email: c.email || '', tax: c.tax || '' }; syncForm(); update();
+});
+$('#cliDel').addEventListener('click', function () {
+  var a = cliLoad(), i = parseInt($('#cliSel').value, 10); if (!a[i]) return; a.splice(i, 1);
+  try { localStorage.setItem(CLI_KEY, JSON.stringify(a)); } catch (e) {} cliDraw();
+});
+cliDraw();
 $('#noteChips').addEventListener('click', function (e) { var b = e.target.closest('[data-add]'); if (!b) return; var n = $('#f-notes'); if (n.value.indexOf(b.dataset.add) < 0) { n.value = (n.value ? n.value.replace(/\s+$/, '') + '\n' : '') + b.dataset.add; n.dispatchEvent(new Event('input', { bubbles: true })); } });
 function drawTax() {
   taxBody.textContent = '';
@@ -852,7 +878,7 @@ $('#openFile').addEventListener('change', function (e) {
   var f = e.target.files[0]; e.target.value = ''; if (!f || f.size > 1500000) return;
   var r = new FileReader(); r.onload = function () { try { st = clean(JSON.parse(r.result)); syncForm(); update(); } catch (er) { window.alert('That file is not a saved invoice.'); } }; r.readAsText(f);
 });
-$('#clearAll').addEventListener('click', function () { if (!window.confirm('Remove everything saved in this browser, including your business details and logo?')) return; try { localStorage.removeItem('apInvoice'); } catch (e) {} st = blank(); syncForm(); update(); });
+$('#clearAll').addEventListener('click', function () { if (!window.confirm('Remove everything saved in this browser, including your business details, logo and saved clients?')) return; try { localStorage.removeItem('apInvoice'); localStorage.removeItem(CLI_KEY); } catch (e) {} st = blank(); syncForm(); update(); cliDraw(); });
 
 /* example invoice: shown on request, never saved until the visitor edits it */
 var exMode = false;
