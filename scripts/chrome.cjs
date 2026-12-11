@@ -22,7 +22,7 @@ const ICONS = JSON.parse(fs.readFileSync(path.join(__dirname, 'chrome-icons.json
 const CHECK = process.argv.includes('--check');
 const YEAR = 2026;
 const NAV_CSS = 46; // bump when assets/nav.css changes: assets are cached for 30 days
-const NAV_JS = 10;  // same for assets/nav.js (search, menu images, footer on phones)
+const NAV_JS = 11;  // same for assets/nav.js (search, menu images, footer on phones)
 // Other names people use for each tool (scripts/tool-search.json): menu search terms (data-sk), the "Also called" line
 // on each tool page (<!-- ap-aka:start --> ... <!-- ap-aka:end -->) and alternateName/keywords in its SoftwareApplication schema.
 const SEARCH = JSON.parse(fs.readFileSync(path.join(__dirname, 'tool-search.json'), 'utf8')); delete SEARCH._about;
