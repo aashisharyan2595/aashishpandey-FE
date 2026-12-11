@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/": 1796118260995,
-    "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": 1796118260995,
-    "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": 1796118260995,
-    "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": 1796118260995,
-    "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/": 1796118260995,
-    "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": 1796118260995,
-    "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack": 1796118260995,
-    "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": 1796118260995,
-    "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": 1796118260995,
-    "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents": 1796118260995,
-    "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf": 1796118260995,
-    "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/": 1796118260995,
-    "https://usb2shell.com/": 1796118260995,
-    "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses": 1796118260995,
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": 1796127511250,
     "https://www.pcgamer.com/games/world-of-warcraft/former-wow-lead-who-pulled-the-mmo-out-of-its-dark-age-now-in-charge-of-a-dedicated-team-for-blizzards-legacy-games/": 1796127511250,
     "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": 1796127511250,
@@ -1039,7 +1025,24 @@
     "https://www.gamespot.com/articles/bioshock-remake-announced-launching-in-2028/": 1796967963916,
     "https://www.gamespot.com/articles/the-witcher-4-trailer-reveals-a-bloody-lady-gaga-and-ciris-new-bff/": 1796967963916,
     "https://jetgirl.art/bring-back-netbooks-please/": 1796967963916,
-    "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf": 1796967963916
+    "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf": 1796967963916,
+    "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects": 1796982354631,
+    "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": 1796982354631,
+    "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/": 1796982354631,
+    "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/": 1796982354631,
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/": 1796982354631,
+    "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/": 1796982354631,
+    "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html": 1796982354631,
+    "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/": 1796982354631,
+    "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html": 1796982354631,
+    "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html": 1796982354631,
+    "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/": 1796982354631,
+    "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html": 1796982354631,
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/": 1796982354631,
+    "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": 1796982354631,
+    "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot": 1796982354631,
+    "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/": 1796982354631,
+    "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/": 1796982354631
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -1088,6 +1091,7 @@
     "huang-senate-hearing-nvidia-chips-china",
     "nemesiis-iis-aspnet-rce-exploited-patch",
     "riemann-hypothesis-ai-proof-explained",
-    "doordash-breach-ai-tools-what-to-do"
+    "doordash-breach-ai-tools-what-to-do",
+    "f5-big-ip-apm-zero-day-exploited-patch"
   ]
 }

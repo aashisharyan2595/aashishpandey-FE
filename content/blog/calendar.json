@@ -1353,7 +1353,7 @@
       "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
       "kind": "news",
       "topic": "security",
-      "score": 8,
+      "score": 9,
       "urls": [
         "https://www.securityweek.com",
         "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
@@ -4691,18 +4691,6 @@
       "added": "2026-12-10"
     },
     {
-      "key": "f5-bigip-apm-exploited",
-      "title": "F5 BIG-IP APM critical RCE and a second flaw exploited: who needs to update",
-      "kind": "news",
-      "topic": "security",
-      "score": 9,
-      "urls": [
-        "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-      ],
-      "angle": "F5 confirmed active exploitation of two flaws (BIG-IP APM, AI Guardrails, AI Red Team). Needs a second outlet before writing.",
-      "added": "2026-12-10"
-    },
-    {
       "key": "gta6-60m-copies-21-days",
       "title": "GTA 6 passes 60 million copies in 21 days, report says: what the number means",
       "kind": "news",
@@ -4840,6 +4828,102 @@
       ],
       "angle": "Facts only: what was said on stage, Microsoft/Xbox response if any; no political side; check full URL before use",
       "added": "2026-12-11"
+    },
+    {
+      "key": "uscybercom-breach-reported",
+      "title": "Hackers reportedly breach US Cyber Command",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+      ],
+      "angle": "Reported, not confirmed; needs a second outlet and an official statement before writing",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "citrix-netscaler-six-critical-dec2026",
+      "title": "Citrix patches six critical NetScaler flaws that allow RCE and auth bypass",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+      ],
+      "angle": "Who needs to patch; check for exploitation before saying so",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "chrome-extension-bank-transfer-fraud",
+      "title": "Malicious Chrome extension hijacks bank transfers and hides payment fraud",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+      ],
+      "angle": "Cleafy report; what online-banking users should check",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "gitlab-hidden-ai-agent-instructions",
+      "title": "GitLab shipped hidden instructions for AI coding agents",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+      ],
+      "angle": "Needs GitLab statement",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "paragon-spyware-thai-opposition-leader",
+      "title": "Citizen Lab: Paragon spyware hit Thai opposition leader iPhone five times",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+      ],
+      "angle": "Facts only from Citizen Lab; no speculation on who ordered it",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "intel-etherscape-vm-escape",
+      "title": "Intel INT31 Etherscape: network cards as a VM escape route",
+      "kind": "news",
+      "topic": "security",
+      "score": 5,
+      "urls": [
+        "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"
+      ],
+      "angle": "Niche",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "iis-second-exploited-out-of-band-fix",
+      "title": "Microsoft ships out-of-band fix for another exploited IIS flaw",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+      ],
+      "angle": "Follow-up to the NemesIIS post; update that post or write short follow-up",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "australia-social-media-ban-year-one",
+      "title": "Australia under-16 social media ban one year on: modest effects",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects"
+      ],
+      "angle": "Explainer angle for parents and policy",
+      "added": "2026-12-11"
     }
   ],
   "covered": [
@@ -4889,6 +4973,7 @@
     "microsoft-december-patch-tuesday",
     "riemann-hypothesis-ai-proof",
     "nemesiis-iis-aspnet-rce",
-    "doordash-breach-ai-tools"
+    "doordash-breach-ai-tools",
+    "f5-bigip-apm-exploited"
   ]
 }
