@@ -295,8 +295,8 @@
     "k": "random word, charades, pictionary, name generator, fantasy name, writing prompt, party game"
   },
   "/tools/image-flip-invert-pixelate": {
-    "aka": ["flip image","mirror image","invert image colors","pixelate image","circle crop","image color changer","image splitter"],
-    "k": "flip image, mirror image, invert colors, pixelate, circle crop, black and white, change color, split image, rotate image"
+    "aka": ["online photo editor","image editor","crop photo","flip image","blur face","circle crop","image splitter"],
+    "k": "photo editor, image editor, crop, rotate, flip, mirror, filters, brightness, contrast, add text, blur face, pixelate, resize, invert colors, circle crop, black and white, split image"
   },
   "/tools/favicon-generator": {
     "aka": ["favicon maker","favicon creator","favicon.ico generator","png to ico","apple touch icon generator"],

@@ -383,6 +383,65 @@ function drawStart() {
 }
 function afterReplace() { drawStart(); drawContact(); drawSections(); drawDesign(); render(); drawAts(); save(); }
 
+
+/* ---- import: paste the text of a LinkedIn profile PDF or an old resume, get a first draft to correct ---- */
+var IMP_HEAD = { summary: /^(summary|about|profile|professional summary|objective)$/i, experience: /^(experience|work experience|professional experience|employment( history)?|work history)$/i, education: /^education$/i, skills: /^(top skills|skills|key skills|core skills|technical skills)$/i, certs: /^(certifications|licenses (&|and) certifications|licen[cs]es|certificates)$/i, projects: /^projects$/i, langs: /^languages$/i, awards: /^(honors(-| (&|and) )awards|awards|honors|achievements)$/i, contact: /^contact$/i };
+var IMP_DATE = /((?:[A-Za-z]{3,9}\.? )?\d{4})\s*(?:-|–|—|to)\s*(present|current|now|(?:[A-Za-z]{3,9}\.? )?\d{4})/i;
+function impHeadOf(line) { for (var k in IMP_HEAD) if (IMP_HEAD[k].test(line.replace(/:$/, ''))) return k; return ''; }
+function parseImport(text) {
+  var lines = String(text || '').split(/\r?\n/).map(function (l) { return l.replace(/\s+/g, ' ').trim(); }).filter(function (l) { return l && !/^page \d+ of \d+$/i.test(l); });
+  var p = { name: '', title: '', email: '', phone: '', loc: '', links: [] }, secs = {}, order = [], cur = '', pre = [];
+  var firstMain = 0; for (var i = 0; i < lines.length; i++) { var hk = impHeadOf(lines[i]); if (hk === 'summary' || hk === 'experience' || hk === 'education') { firstMain = i; break; } }
+  var liStyle = lines[0] && /^contact$/i.test(lines[0]);
+  lines.forEach(function (l, n) { if (liStyle && firstMain >= 3 && n >= firstMain - 3 && n < firstMain) return; var k = impHeadOf(l); if (k) { cur = k; if (!secs[k]) { secs[k] = []; order.push(k); } } else if (cur) secs[cur].push(l); else pre.push(l); });
+  var all = lines.join('\n'), em = all.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/), ph = all.match(/(\+?\(?\d[\d ()-]{8,16}\d)/), li = all.match(/(?:https?:\/\/)?(?:[a-z]+\.)?linkedin\.com\/in\/[\w%-]+/i);
+  if (em) p.email = em[0]; if (ph) { var pd = ph[0].replace(/\D/g, ''); if (pd.length >= 9 && pd.length <= 15 && !/\d{4}\s*[-–]\s*\d{4}/.test(ph[0])) p.phone = ph[0].trim(); } if (li) p.links.push({ id: nid(), t: 'LinkedIn', u: li[0].replace(/^https?:\/\//, '') });
+  var contactLines = (secs.contact || []);
+  if (liStyle && firstMain >= 3) { p.name = lines[firstMain - 3]; p.title = lines[firstMain - 2]; p.loc = lines[firstMain - 1]; if (secs.contact) secs.contact = []; delete secs.contact; }
+  else { var nm = pre.filter(function (l) { return !/@|linkedin\.com|^\+?\d/.test(l); }); p.name = nm[0] || ''; if (nm[1] && nm[1].length < 90) p.title = nm[1]; }
+  if (!p.loc) pre.some(function (l) { return l.split(/\s*[|·•]\s*/).some(function (x) { if (x.length < 50 && /^[A-Za-z .'-]+,\s*[A-Za-z .'-]+$/.test(x) && !/@/.test(x)) { p.loc = x; return true; } return false; }); });
+  if (p.name.length > 60) p.name = p.name.slice(0, 60);
+  var out = [], dates = function (l) { var m = l.match(IMP_DATE); return m ? { start: m[1], end: /present|current|now/i.test(m[2]) ? 'Present' : m[2], text: l.replace(IMP_DATE, '').replace(/\(.*?\)/g, '').replace(/[·|,–—-]\s*$/, '').trim() } : null; };
+  var bullet = function (l) { return l.replace(/^[•▪◦·*-]\s*/, ''); };
+  if (secs.summary && secs.summary.length) out.push(S('summary', 'Summary', { text: secs.summary.join(' ').slice(0, 1200) }));
+  if (secs.experience && secs.experience.length) {
+    var L = secs.experience, idx = []; L.forEach(function (l, i) { if (dates(l)) idx.push(i); });
+    var items = idx.slice(0, 12).map(function (d, n) {
+      var dt = dates(L[d]), role = '', org = '', start = d + 1;
+      if (dt.text.length > 3) { var pr = dt.text.split(/\s+(?:at|@)\s+|\s+[|·]\s+|,\s+/); role = pr[0]; org = pr[1] || ''; }
+      else { role = L[d - 1] || ''; org = L[d - 2] || ''; }
+      var end = n + 1 < idx.length ? idx[n + 1] - (dates(L[idx[n + 1]]).text.length > 3 ? 0 : 2) : L.length, body = L.slice(start, Math.max(start, end)), loc = '';
+      if (body.length && body[0].length < 45 && !/[.;]$/.test(body[0]) && body[0].split(' ').length <= 5 && !/^[•▪◦·*-]/.test(body[0])) loc = body.shift();
+      return { id: nid(), role: role.slice(0, 100), org: org.slice(0, 100), loc: loc, start: dt.start, end: dt.end, bullets: body.map(bullet).join('\n').slice(0, 2400) };
+    });
+    if (items.length) out.push(S('experience', 'Work experience', { items: items }));
+  }
+  if (secs.education && secs.education.length) {
+    var E = secs.education, ei = [];
+    for (var j = 0; j < E.length && ei.length < 6; j++) { var d2 = dates(E[j]) || E[j].match(/\(?(\d{4})\)?\s*[-–]\s*\(?(\d{4})\)?/); if (d2 && j > 0 && !dates(E[j - 1])) { var y = E[j].match(/(\d{4})\s*[-–]\s*(\d{4})/); ei.push({ id: nid(), degree: E[j].replace(/\(?\d{4}\s*[-–]\s*\d{4}\)?/, '').replace(/[·,]\s*$/, '').trim().slice(0, 120), school: E[j - 1].slice(0, 120), loc: '', start: y ? y[1] : '', end: y ? y[2] : '', note: '' }); } }
+    if (!ei.length) E.slice(0, 4).forEach(function (l) { var y = l.match(/(\d{4})\s*[-–]\s*(\d{4})/), t = l.replace(/\(?\d{4}\s*[-–]\s*\d{4}\)?/, '').replace(/[·,\s]+$/, ''), c = t.indexOf(', '); ei.push({ id: nid(), degree: (c > 0 ? t.slice(0, c) : t).slice(0, 120), school: c > 0 ? t.slice(c + 2, c + 122) : '', loc: '', start: y ? y[1] : '', end: y ? y[2] : '', note: '' }); });
+    out.push(S('education', 'Education', { items: ei }));
+  }
+  if (secs.skills && secs.skills.length) out.push(S('skills', 'Skills', { items: [{ id: nid(), label: 'Skills', items: secs.skills.join(', ').slice(0, 600) }] }));
+  if (secs.certs && secs.certs.length) out.push(S('certs', 'Certifications', { items: secs.certs.filter(function (l) { return !/^(issued|credential)/i.test(l); }).slice(0, 8).map(function (l) { return { id: nid(), name: l.slice(0, 120), org: '', date: '' }; }) }));
+  if (secs.projects && secs.projects.length) out.push(S('bullets', 'Projects', { text: secs.projects.map(bullet).join('\n').slice(0, 1500) }));
+  if (secs.langs && secs.langs.length) out.push(S('inline', 'Languages', { text: secs.langs.map(function (l) { return l.replace(/\(.*?\)/g, '').trim(); }).join(', ') }));
+  if (secs.awards && secs.awards.length) out.push(S('bullets', 'Awards and achievements', { text: secs.awards.map(bullet).join('\n').slice(0, 1200) }));
+  return { p: p, sections: out };
+}
+function drawImport(b) {
+  var ta = h('textarea', { class: 'tl-textarea', rows: '7', id: 'impText', 'aria-label': 'Pasted profile or resume text', placeholder: 'Paste the text here' }), msg = h('p', { class: 'tl-muted tl-small', id: 'impMsg', 'aria-live': 'polite' });
+  var go = h('button', { type: 'button', class: 'tl-btn', onclick: function () {
+    var r = parseImport(ta.value);
+    if (!r.sections.length && !r.p.name) { msg.textContent = 'I could not find a name or any sections in that text. Paste the full text, with headings like Experience and Education.'; return; }
+    if (st.dirty && !window.confirm('This replaces the details and sections you have typed. Continue?')) return;
+    st.p = r.p; if (r.sections.length) st.sections = r.sections; st.dirty = true; afterReplace();
+    var done = $('#impMsg'); if (done) done.textContent = 'Filled ' + r.sections.length + ' sections. Check every line, since pasted text can lose its structure.';
+  } }, 'Fill my resume from this text');
+  b.appendChild(h('details', { class: 'tl-details' }, h('summary', {}, 'Import from LinkedIn or an old resume'),
+    h('div', { style: 'display:flex;flex-direction:column;gap:10px;padding-top:10px' },
+      h('p', { class: 'tl-muted tl-small', text: 'On LinkedIn, open your profile, choose More, then Save to PDF. Open that PDF and copy all the text, or copy the text of an old resume. Paste it here. It is read in your browser and never uploaded.' }), ta, h('div', { class: 'tl-actions' }, go), msg)));
+}
 function drawContact() {
   var b = $('#contactBody'), p = st.p; b.textContent = '';
   b.appendChild(h('div', { class: 'rs-f2' }, inputFor(p, 'name', 'Full name'), inputFor(p, 'title', 'Job title'), inputFor(p, 'email', 'Email'), inputFor(p, 'phone', 'Phone'), inputFor(p, 'loc', 'City and country')));
@@ -390,6 +449,7 @@ function drawContact() {
   p.links.forEach(function (l, i) { box.appendChild(h('div', { class: 'rs-link' }, inputFor(l, 't', 'Link name'), inputFor(l, 'u', 'Address, such as linkedin.com/in/you'), mini('Remove link', '×', function () { p.links.splice(i, 1); drawContact(); bump(); }))); });
   b.appendChild(box);
   if (p.links.length < 6) b.appendChild(h('div', { class: 'tl-actions' }, h('button', { type: 'button', class: 'tl-btn', onclick: function () { p.links.push({ id: nid(), t: 'LinkedIn', u: '' }); drawContact(); bump(); } }, 'Add a link')));
+  drawImport(b);
   b.appendChild(h('p', { class: 'tl-muted tl-small', text: 'No photo, date of birth or home address is needed. Employers in most countries do not want them, and a photo can confuse a parser.' }));
 }
 function drawSections() {
