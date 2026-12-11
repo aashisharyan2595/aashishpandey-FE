@@ -86,7 +86,7 @@
      or by its short description, in that order of weight. Typos are forgiven (one slip in a short word, two in a long one), a run-together word
      such as "timezone" matches "time zone", and every word typed has to match something. Used by this search box and by the /tools page. */
   var norm = function (v) { return String(v || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); };
-  var STOP = ' a an the my me i we to for of and or in on with how do can what is online free tool tools make create get best ';
+  var STOP = ' a an the my me i we to for of and or in on with how do can what is online free tool tools make create get best want need would like please way some into from that this just quickly easily make ';
   var words = function (v) { // typed text as words, without filler such as "free" or "my" (unless that leaves nothing)
     var all = norm(v).split(' ').filter(Boolean), keep = all.filter(function (w) { return STOP.indexOf(' ' + w + ' ') < 0; });
     return keep.length ? keep : all;
@@ -133,9 +133,31 @@
     }
     return best;
   }
+  // Nearby words. A typed word also tries its stem ("resizing" -> "resiz") and the words people use for the same job, a little weaker than an exact hit.
+  var SYN = {};
+  [['shrink','compress','reduce','smaller','minimize','optimize','lighten','squeeze','downsize','resize'], ['photo','picture','pic','pics','image','photograph','jpg','jpeg','png','webp'],
+   ['remove','delete','erase','strip','clear','wipe','clean','cutout'], ['convert','change','turn','transform','switch','export'], ['merge','combine','join','append'], ['split','separate','extract','divide'],
+   ['sign','signature','esign','autograph'], ['resume','cv','biodata'], ['invoice','bill','receipt'], ['password','passcode'], ['qr','qrcode'], ['timer','countdown','stopwatch','pomodoro','alarm'],
+   ['calculator','calculate','compute'], ['compare','diff','difference','changes'], ['draw','sketch','doodle'], ['mic','microphone','audio','sound','voice','recording'], ['webcam','camera','cam'],
+   ['random','pick','shuffle'], ['game','play','fun','party'], ['count','counter','length','limit','characters'], ['hash','checksum','verify','integrity'],
+   ['gps','location','metadata','exif','geotag'], ['send','share','transfer'], ['link','url','shorten','short'], ['meeting','timezone'], ['hours','timesheet','payroll','overtime','shift'],
+   ['kanban','board','tracker'], ['handwriting','handwritten','cursive'], ['age','birthday','dob','birthdate'], ['grade','gpa','cgpa','sgpa','percentage','marks'],
+   ['background','bg','transparent'], ['hindi','unicode','kruti','devlys','mangal'], ['name','nickname','username','gamertag'], ['favicon','icon','ico'], ['barcode','ean','upc','isbn'],
+   ['dice','roll','d20','dnd','rpg'], ['click','cps','clicker'], ['bingo','housie','tambola'], ['robots','crawler','sitemap','googlebot'], ['llm','gpt','chatgpt','claude','tokens','token'],
+   ['schema','jsonld'], ['whiteboard','diagram','flowchart','brainstorm'], ['notes','notepad','memo','scratchpad'], ['estimate','quote','budget','cost','price'], ['exam','passport','visa']
+  ].forEach(function (g) { g.forEach(function (w) { (SYN[w] = SYN[w] || []).push.apply(SYN[w], g.filter(function (x) { return x !== w; })); }); });
+  var stem = function (w) { return w.length > 5 ? w.replace(/(ing|ers|er|ed|es|s)$/, '') : w.length > 3 ? w.replace(/s$/, '') : w; };
+  function bestScore(P, w, fuzz) {
+    var best = wordScore(P, w, fuzz), st = stem(w), v, c, i;
+    if (best >= 90) return best;
+    if (st !== w) { v = wordScore(P, st, fuzz) * 0.9; if (v > best) best = v; }
+    c = (SYN[w] || []).concat(st !== w ? SYN[st] || [] : []);
+    for (i = 0; i < c.length; i++) { v = wordScore(P, c[i], false) * 0.8; if (v > best) best = v; }
+    return best;
+  }
   function score(it, q, any) { // q = words; every word must match unless any is set (closest-tools list)
     var P = prep(it), s = 0, hit = 0, i, v;
-    for (i = 0; i < q.length; i++) { v = wordScore(P, q[i], any); if (v) { s += v; hit++; } else if (!any) return -1; }
+    for (i = 0; i < q.length; i++) { v = bestScore(P, q[i], any); if (v) { s += v; hit++; } else if (!any) return -1; }
     if (!hit) return -1;
     var whole = q.join(' ');
     if (P.nm === whole) s += 60; else if (P.nm.indexOf(whole) === 0) s += 25;
@@ -147,10 +169,24 @@
       .sort(function (a, b) { return b.s - a.s || a.n - b.n; });
   }
   // for the /tools page: tool links in best-first order for what was typed ([] when nothing matches)
+  // tool links, best first. Tools that match every word come first; when that is a short list, tools that match some of the words follow (the .strict count says where they start)
   window.apToolMatch = function (text) {
     var q = words(text); if (!q.length) return null;
-    return rank(q).filter(function (r) { return /^\/tools\/[^?#]/.test(r.it.href) || r.it.href === '/tools/pad'; }).map(function (r) { return r.it.href; });
+    var isTool = function (r) { return /^\/tools\/[^?#]/.test(r.it.href) || r.it.href === '/tools/pad'; };
+    var strict = rank(q).filter(isTool).map(function (r) { return r.it.href; }), out = strict.slice();
+    if (strict.length < 6 && q.length > 1) rank(q, true).forEach(function (r) { if (r.s >= 45 && isTool(r) && out.indexOf(r.it.href) < 0) out.push(r.it.href); });
+    out.strict = strict.length; return out;
   };
+  // The phrases people type for a job ("shrink pdf for email") live in assets/tool-intents.json, fetched on first use so every page stays light.
+  var intents = null;
+  window.apToolsLoad = function () {
+    if (intents) return; intents = {};
+    fetch('/assets/tool-intents.json?v=1').then(function (r) { return r.json(); }).then(function (j) {
+      intents = j; getIndex().forEach(function (it) { if (j[it.href]) { it.a = (it.a ? it.a + ',' : '') + j[it.href].join(','); it.P = null; } });
+      d.dispatchEvent(new Event('ap-intents'));
+    }).catch(function () { /* the other names still work */ });
+  };
+  ['focusin', 'pointerdown', 'keydown'].forEach(function (ev) { d.addEventListener(ev, function () { window.apToolsLoad(); }, { once: true, passive: true }); });
   window.apToolNear = function (text, n) { // nearest tools when nothing matches: [{href, t}]
     var q = words(text), out = [];
     rank(q, true).forEach(function (r) { if (r.s >= 30 && out.length < (n || 4) && /^\/tools\//.test(r.it.href)) out.push({ href: r.it.href, t: r.it.t }); });
