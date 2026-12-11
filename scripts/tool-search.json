@@ -1,135 +1,385 @@
 {
   "_about": "One list of the other names people use for each tool. scripts/chrome.cjs reads it: `k` and `aka` go into the menu (data-k), where assets/nav.js turns them into site search and /tools search; `aka` is also shown on the tool page (ap-aka region) and written into its SoftwareApplication schema as alternateName and keywords. Only names that really describe the tool: no brands we are not, no tools we do not have. A new tool in the menu needs an entry here or the build check fails.",
   "/tools/resume-maker": {
-    "aka": ["resume builder", "CV maker", "CV builder"],
+    "aka": [
+      "resume builder",
+      "CV maker",
+      "CV builder"
+    ],
     "k": "resume, cv, curriculum vitae, biodata, bio data, ats resume, resume template, resume format, fresher resume, job application, pdf, word, docx, resme, reume, rsume"
   },
   "/tools/resume-keyword-matcher": {
-    "aka": ["ATS resume checker", "resume scanner", "job description matcher"],
+    "aka": [
+      "ATS resume checker",
+      "resume scanner",
+      "job description matcher"
+    ],
     "k": "ats, ats score, resume score, resume checker, cv checker, keywords, job description, jd, compare resume, match, missing keywords, tailor resume, optimize resume"
   },
   "/tools/sop-maker": {
-    "aka": ["SOP template generator", "standard operating procedure builder", "process document maker"],
+    "aka": [
+      "SOP template generator",
+      "standard operating procedure builder",
+      "process document maker"
+    ],
     "k": "sop, standard operating procedure, process, procedure, policy, work instruction, workflow, runbook, playbook, manual, hr, operations, template, pdf, word, docx, markdown"
   },
   "/tools/qr-code-generator": {
-    "aka": ["QR code maker", "Wi-Fi QR code generator", "UPI QR code generator"],
+    "aka": [
+      "QR code maker",
+      "Wi-Fi QR code generator",
+      "UPI QR code generator"
+    ],
     "k": "qr, qrcode, qr code, barcode, wifi, wi-fi, upi, payment, vcard, contact card, link, url, svg, png, logo, static, no expiry, kr code, qr maker"
   },
   "/tools/qr-code-checker": {
-    "aka": ["QR code scanner", "QR code reader", "dynamic QR code checker"],
+    "aka": [
+      "QR code scanner",
+      "QR code reader",
+      "dynamic QR code checker"
+    ],
     "k": "qr, scan, scanner, decode, read qr, qr image, safe, redirect, dynamic, static, expired qr, autopsy"
   },
   "/tools/url-shortener": {
-    "aka": ["link shortener", "short link generator", "custom short URL maker"],
+    "aka": [
+      "link shortener",
+      "short link generator",
+      "custom short URL maker"
+    ],
     "k": "short url, shorten, shorten link, tiny url, tinyurl, bitly alternative, alias, expiry, redirect, link"
   },
   "/tools/invoice-generator": {
-    "aka": ["invoice maker", "bill generator", "GST invoice generator", "receipt maker"],
+    "aka": [
+      "invoice maker",
+      "bill generator",
+      "GST invoice generator",
+      "receipt maker"
+    ],
     "k": "invoice, bill, billing, receipt, tax invoice, gst, vat, tax, pdf, freelance, client, payment, invoce, invioce"
   },
   "/tools/project-estimate-calculator": {
-    "aka": ["project cost calculator", "quote calculator", "PERT estimate calculator"],
+    "aka": [
+      "project cost calculator",
+      "quote calculator",
+      "PERT estimate calculator"
+    ],
     "k": "estimate, estimation, cost, budget, quote, quotation, pricing, price, hours, rate, timeline, pert, three point, freelance quote"
   },
   "/tools/time-zone-meeting-planner": {
-    "aka": ["time zone converter", "world clock", "meeting time finder"],
+    "aka": [
+      "time zone converter",
+      "world clock",
+      "meeting time finder"
+    ],
     "k": "timezone, timezones, tz, time zone, convert time, time converter, world time, utc, gmt, ist, est, pst, cet, meeting, scheduler, schedule, planner, city time, daylight saving, dst, timzone, timezon"
   },
   "/tools/exam-photo-resizer": {
-    "aka": ["passport photo resizer", "signature resizer", "exam form photo resizer"],
+    "aka": [
+      "passport photo resizer",
+      "signature resizer",
+      "exam form photo resizer"
+    ],
     "k": "exam, form, photo, signature, passport size, passport photo, 10kb, 20kb, 50kb, 100kb, kb, pixels, mm, resize, compress, jpg, ssc, upsc, ibps, neet, jee, gate, railway, government job, application"
   },
   "/tools/image-resizer": {
-    "aka": ["image compressor", "image converter", "photo resizer", "WebP converter"],
+    "aka": [
+      "image compressor",
+      "image converter",
+      "photo resizer",
+      "WebP converter"
+    ],
     "k": "image, photo, picture, pic, resize, compress, reduce size, shrink, convert, webp, avif, jpeg, jpg, png, batch, bulk, optimize, img"
   },
   "/tools/p2p-file-sharing": {
-    "aka": ["peer-to-peer file transfer", "large file sender", "device-to-device file sharing"],
+    "aka": [
+      "peer-to-peer file transfer",
+      "large file sender",
+      "device-to-device file sharing"
+    ],
     "k": "p2p, peer to peer, send files, share files, transfer, file transfer, large files, big files, video, photos, phone to laptop, airdrop, wetransfer alternative, webrtc, direct"
   },
   "/tools/password-generator": {
-    "aka": ["random password generator", "passphrase generator", "strong password maker"],
+    "aka": [
+      "random password generator",
+      "passphrase generator",
+      "strong password maker"
+    ],
     "k": "password, passwords, passwd, pwd, pass word, random, strong, secure, passphrase, diceware, generate password, pasword, passwrd"
   },
   "/tools/pdf-merge-split-sign": {
-    "aka": ["PDF merger", "PDF splitter", "PDF signer", "combine PDF files"],
+    "aka": [
+      "PDF merger",
+      "PDF splitter",
+      "PDF signer",
+      "combine PDF files"
+    ],
     "k": "pdf, merge pdf, combine pdf, join pdf, split pdf, extract pages, remove pages, delete pages, rotate pdf, sign pdf, signature, esign, e-sign, initials, jpg to pdf, image to pdf, organize pdf, pdf organizer, no upload, offline"
   },
   "/tools/file-hash-checker": {
-    "aka": ["checksum calculator", "SHA-256 checker", "MD5 checker", "hash identifier"],
+    "aka": [
+      "checksum calculator",
+      "SHA-256 checker",
+      "MD5 checker",
+      "hash identifier"
+    ],
     "k": "hash, checksum, md5, sha, sha1, sha-1, sha256, sha-256, sha512, sha-512, verify, integrity, download, identify hash"
   },
   "/tools/exif-remover": {
-    "aka": ["EXIF remover", "photo metadata viewer", "GPS location remover"],
+    "aka": [
+      "EXIF remover",
+      "photo metadata viewer",
+      "GPS location remover"
+    ],
     "k": "exif, metadata, meta data, gps, location, geotag, strip, remove, clean photo, privacy, camera data"
   },
   "/tools/project-management-tool": {
-    "aka": ["Kanban board", "Gantt chart maker", "task tracker", "project planner"],
+    "aka": [
+      "Kanban board",
+      "Gantt chart maker",
+      "task tracker",
+      "project planner"
+    ],
     "k": "project management, pm, kanban, board, gantt, gantt chart, timeline, calendar, task, tasks, todo, to do list, sprint, scrum, agile, planner, trello alternative, asana alternative, jira alternative, team"
   },
   "/tools/raci-matrix-builder": {
-    "aka": ["RACI chart maker", "RACI matrix generator", "RACI template"],
+    "aka": [
+      "RACI chart maker",
+      "RACI matrix generator",
+      "RACI template"
+    ],
     "k": "raci, raci matrix, raci chart, responsibility matrix, responsibility assignment, rasci, daci, roles and responsibilities, who does what, accountable, responsible, consulted, informed, stakeholder, ownership, project roles, template"
   },
   "/tools/online-whiteboard": {
-    "aka": ["virtual whiteboard", "mind map maker", "flowchart maker", "diagram tool"],
+    "aka": [
+      "virtual whiteboard",
+      "mind map maker",
+      "flowchart maker",
+      "diagram tool"
+    ],
     "k": "whiteboard, white board, draw, drawing, sketch, brainstorm, sticky notes, diagram, flowchart, flow chart, mind map, mindmap, canvas, miro alternative, figjam alternative"
   },
   "/tools/pad": {
-    "aka": ["Markdown editor", "online notes", "text pad"],
+    "aka": [
+      "Markdown editor",
+      "online notes",
+      "text pad"
+    ],
     "k": "notepad, note, notes, pad, text editor, markdown, md, scratchpad, write, share note, autosave, txt"
   },
   "/tools/website-launch-checklist": {
-    "aka": ["website go-live checklist", "site launch checklist", "handover checklist"],
+    "aka": [
+      "website go-live checklist",
+      "site launch checklist",
+      "handover checklist"
+    ],
     "k": "checklist, launch, go live, golive, website, seo checklist, migration, handover, campaign, product launch, event, pre launch"
   },
   "/tools/robots-txt-generator": {
-    "aka": ["robots.txt maker", "robots.txt tester", "AI crawler blocker"],
+    "aka": [
+      "robots.txt maker",
+      "robots.txt tester",
+      "AI crawler blocker"
+    ],
     "k": "robots, robot, robots.txt, robotstxt, crawler, bots, block ai, gptbot, claudebot, ccbot, disallow, sitemap"
   },
   "/tools/llms-txt-generator": {
-    "aka": ["llms.txt maker", "llms.txt file creator"],
+    "aka": [
+      "llms.txt maker",
+      "llms.txt file creator"
+    ],
     "k": "llms, llms.txt, llmstxt, llm txt, ai assistant, chatgpt, claude, perplexity, site summary, geo, aeo"
   },
   "/tools/json-ld-schema-generator": {
-    "aka": ["schema markup generator", "structured data generator", "FAQ schema generator"],
+    "aka": [
+      "schema markup generator",
+      "structured data generator",
+      "FAQ schema generator"
+    ],
     "k": "schema, json ld, jsonld, json-ld, structured data, rich results, rich snippet, faq, product, article, local business, event, breadcrumb, seo markup"
   },
   "/tools/llm-token-counter": {
-    "aka": ["token counter", "AI API cost calculator", "GPT token calculator"],
+    "aka": [
+      "token counter",
+      "AI API cost calculator",
+      "GPT token calculator"
+    ],
     "k": "token, tokens, tokenizer, llm, gpt, chatgpt, claude, gemini, openai, prompt, context window, cost, price, api"
   },
   "/tools/lorem-ipsum-generator": {
-    "aka": ["dummy text generator", "placeholder text generator", "filler text generator"],
+    "aka": [
+      "dummy text generator",
+      "placeholder text generator",
+      "filler text generator"
+    ],
     "k": "lorem, ipsum, lorem ipsum, lipsum, dummy, placeholder, filler, sample text, paragraphs"
   },
   "/tools/age-and-date-calculator": {
-    "aka": ["age calculator", "age as on date calculator", "date difference calculator", "days between dates calculator", "date add subtract calculator"],
+    "aka": [
+      "age calculator",
+      "age as on date calculator",
+      "date difference calculator",
+      "days between dates calculator",
+      "date add subtract calculator"
+    ],
     "k": "age calculator, age as on date, calculate age as on date, age calculator for exam, days between dates, date difference calculator, add days to date, date calculator, working days between dates, 90 days from today, how old am i"
   },
   "/tools/online-timer": {
-    "aka": ["pomodoro timer", "countdown timer", "online stopwatch", "exam timer", "study timer", "focus timer"],
+    "aka": [
+      "pomodoro timer",
+      "countdown timer",
+      "online stopwatch",
+      "exam timer",
+      "study timer",
+      "focus timer"
+    ],
     "k": "online timer, pomodoro timer, countdown timer, online stopwatch, exam timer, study timer, timer with alarm, full screen timer, lap timer, focus timer, classroom timer, section timer, 25 minute timer"
   },
   "/tools/compress-pdf-to-size": {
-    "aka": ["pdf compressor", "reduce pdf size", "compress pdf to 100kb", "compress pdf to 200kb", "shrink pdf"],
+    "aka": [
+      "pdf compressor",
+      "reduce pdf size",
+      "compress pdf to 100kb",
+      "compress pdf to 200kb",
+      "shrink pdf"
+    ],
     "k": "compress pdf to 100kb, compress pdf to 200kb, compress pdf to 300kb, reduce pdf size, pdf compressor, compress pdf to specific size, reduce pdf file size online, shrink pdf, pdf under 1mb, compress pdf without uploading"
   },
   "/tools/image-to-pdf": {
-    "aka": ["jpg to pdf", "png to pdf", "photo to pdf", "images to pdf", "scan to pdf"],
+    "aka": [
+      "jpg to pdf",
+      "png to pdf",
+      "photo to pdf",
+      "images to pdf",
+      "scan to pdf"
+    ],
     "k": "image to pdf, jpg to pdf, png to pdf, photo to pdf, convert images to pdf, combine images into one pdf, jpeg to pdf, scan to pdf, pictures to pdf, multiple images to single pdf, jpg to pdf under 200kb"
   },
   "/tools/pdf-to-jpg": {
-    "aka": ["pdf to jpeg", "pdf to png", "pdf to image", "convert pdf to jpg", "pdf page to image"],
+    "aka": [
+      "pdf to jpeg",
+      "pdf to png",
+      "pdf to image",
+      "convert pdf to jpg",
+      "pdf page to image"
+    ],
     "k": "pdf to jpg, pdf to jpeg, pdf to png, convert pdf to image, pdf page to jpg, pdf to image converter, extract images from pdf, save pdf as jpg, pdf to jpg high quality, pdf to jpg 300 dpi, pdf to webp"
   },
   "/tools/background-remover": {
-    "aka": ["remove bg", "remove background from image", "transparent background maker", "photo cutout", "background eraser"],
+    "aka": [
+      "remove bg",
+      "remove background from image",
+      "transparent background maker",
+      "photo cutout",
+      "background eraser"
+    ],
     "k": "background remover, remove background from image, remove bg, transparent background maker, make background transparent, remove background free, photo background remover, cut out image, png transparent, remove background without uploading, remove white background"
   },
   "/tools/exif-editor": {
-    "aka": ["EXIF editor", "photo metadata editor", "EXIF data editor", "GPS location editor", "IPTC and XMP editor"],
+    "aka": [
+      "EXIF editor",
+      "photo metadata editor",
+      "EXIF data editor",
+      "GPS location editor",
+      "IPTC and XMP editor"
+    ],
     "k": "exif editor, edit exif, exif data editor, edit photo metadata, change photo date, edit gps, change location of photo, add copyright to photo, add keywords to photo, iptc, xmp, image metadata editor, edit image properties, batch exif"
+  },
+  "/tools/kruti-dev-to-unicode-converter": {
+    "aka": [
+      "Kruti Dev to Unicode",
+      "Unicode to Kruti Dev converter",
+      "Mangal to Kruti Dev converter",
+      "Hindi font converter"
+    ],
+    "k": "kruti dev, krutidev, kruti dev 010, unicode, mangal, mangal to kruti, devlys, hindi, hindi font, font converter, hindi typing, krutidev unicode, kruti to unicode, hindi converter, legacy font"
+  },
+  "/tools/stylish-name-generator": {
+    "aka": [
+      "Free Fire name generator",
+      "BGMI stylish name maker",
+      "Nickname generator",
+      "Fancy text generator",
+      "Cool fonts copy and paste"
+    ],
+    "k": "stylish name, free fire name, free fire nickname, bgmi name, pubg name, nickname, nick name, fancy text, cool text, font generator, instagram fonts, instagram bio font, cool fonts, symbols, name style, gaming name, ff name, stylish text"
+  },
+  "/tools/signature-maker": {
+    "aka": [
+      "Signature generator",
+      "Online signature creator",
+      "Draw your signature",
+      "Handwritten signature maker"
+    ],
+    "k": "signature, sign, signature generator, signature creator, draw signature, handwriting, transparent png, esign, e-sign, autograph, signature image, name signature, digital signature, sign pdf, sign document"
+  },
+  "/tools/click-speed-test": {
+    "aka": [
+      "CPS test",
+      "Clicks per second test",
+      "Mouse click speed test"
+    ],
+    "k": "cps, cps test, click speed, click test, clicks per second, click counter, mouse speed, clicker, spacebar test, jitter click, butterfly click, kohi click"
+  },
+  "/tools/mic-webcam-keyboard-test": {
+    "aka": [
+      "Mic test",
+      "Webcam test",
+      "Keyboard tester",
+      "Gamepad tester",
+      "Speaker test"
+    ],
+    "k": "mic test, microphone test, webcam test, camera test, keyboard test, keyboard tester, key tester, gamepad tester, controller test, joystick test, speaker test, left right test, headphone test, sound test, audio test, check mic, check camera"
+  },
+  "/tools/audio-trimmer": {
+    "aka": [
+      "MP3 cutter",
+      "Audio cutter",
+      "Ringtone maker",
+      "Sound trimmer"
+    ],
+    "k": "audio trimmer, audio cutter, mp3 cutter, mp3 trimmer, cut audio, trim audio, ringtone, ringtone maker, cut song, sound cutter, voice trimmer, wav, m4a, music cutter, audio clip"
+  },
+  "/tools/image-color-picker": {
+    "aka": [
+      "Color picker from image",
+      "HEX color finder",
+      "Photo color palette",
+      "Eyedropper tool"
+    ],
+    "k": "color picker, colour picker, color finder, hex code, hex color, rgb, hsl, eyedropper, palette, image palette, get color from image, pick color from photo, dominant colors, color code"
+  },
+  "/tools/barcode-generator": {
+    "aka": [
+      "Online barcode maker",
+      "Code 128 generator",
+      "EAN-13 barcode generator",
+      "UPC barcode generator"
+    ],
+    "k": "barcode, bar code, barcode maker, barcode creator, code 128, code128, ean 13, ean13, upc, upc a, product barcode, retail barcode, inventory barcode, sku barcode, label, svg, png"
+  },
+  "/tools/text-to-handwriting-converter": {
+    "aka": [
+      "Text to handwriting",
+      "Handwriting generator",
+      "Handwritten notes maker"
+    ],
+    "k": "handwriting, handwritten, text to handwriting, assignment, notes, notebook, lined paper, pen, cursive, handwriting generator, handwriting converter, write like me, practical file, homework"
+  },
+  "/tools/cgpa-to-percentage-calculator": {
+    "aka": [
+      "CGPA to percentage",
+      "Percentage to CGPA",
+      "SGPA to CGPA calculator"
+    ],
+    "k": "cgpa, sgpa, gpa, percentage, percent, cgpa to percentage, percentage to cgpa, cbse, vtu, grade, marks, 9.5, college, university, semester, credits, convert marks"
+  },
+  "/tools/character-counter": {
+    "aka": [
+      "Character count",
+      "Word counter",
+      "Letter counter",
+      "Text length checker"
+    ],
+    "k": "character counter, character count, char count, word counter, word count, letter count, text length, sentence counter, reading time, twitter limit, x limit, instagram bio limit, sms length, meta title length, meta description length"
   }
 }
