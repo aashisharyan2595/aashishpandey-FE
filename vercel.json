@@ -467,6 +467,50 @@
       "destination": "/pages/tools/Tools-Lorem.dc.html"
     },
     {
+      "source": "/tools/kruti-dev-to-unicode-converter",
+      "destination": "/pages/tools/Tools-KrutiDev.dc.html"
+    },
+    {
+      "source": "/tools/stylish-name-generator",
+      "destination": "/pages/tools/Tools-StylishName.dc.html"
+    },
+    {
+      "source": "/tools/signature-maker",
+      "destination": "/pages/tools/Tools-Signature.dc.html"
+    },
+    {
+      "source": "/tools/click-speed-test",
+      "destination": "/pages/tools/Tools-ClickSpeed.dc.html"
+    },
+    {
+      "source": "/tools/mic-webcam-keyboard-test",
+      "destination": "/pages/tools/Tools-DeviceTest.dc.html"
+    },
+    {
+      "source": "/tools/audio-trimmer",
+      "destination": "/pages/tools/Tools-AudioTrimmer.dc.html"
+    },
+    {
+      "source": "/tools/image-color-picker",
+      "destination": "/pages/tools/Tools-ColorPicker.dc.html"
+    },
+    {
+      "source": "/tools/barcode-generator",
+      "destination": "/pages/tools/Tools-Barcode.dc.html"
+    },
+    {
+      "source": "/tools/text-to-handwriting-converter",
+      "destination": "/pages/tools/Tools-Handwriting.dc.html"
+    },
+    {
+      "source": "/tools/cgpa-to-percentage-calculator",
+      "destination": "/pages/tools/Tools-CGPA.dc.html"
+    },
+    {
+      "source": "/tools/character-counter",
+      "destination": "/pages/tools/Tools-CharCount.dc.html"
+    },
+    {
       "source": "/tools/age-and-date-calculator",
       "destination": "/pages/tools/Tools-AgeDate.dc.html"
     },

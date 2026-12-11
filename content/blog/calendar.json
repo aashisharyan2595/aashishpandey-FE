@@ -3793,7 +3793,9 @@
         "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
         "https://www.gamespot.com/articles/the-game-awards-2026-kicked-off-with-a-gta-6-spoiler-and-i-demand-an-explanation/",
         "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original",
-        "https://www.pcgamer.com/games/the-witcher/the-witcher-3-just-won-its-first-game-award-in-over-a-decade/"
+        "https://www.pcgamer.com/games/the-witcher/the-witcher-3-just-won-its-first-game-award-in-over-a-decade/",
+        "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+        "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/"
       ],
       "angle": "Show happened 10 Dec; recap of reveals and the GTA 6 moment. Goes stale fast, use soon.",
       "added": "2026-12-05"
@@ -4824,6 +4826,19 @@
         "https://www.gamespot.com/articles/level-5s-harsh-professor-layton-content-rules-are-causing-consternation-for-fans/"
       ],
       "angle": "Fan controversy; single outlet so far.",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "big-walk-boycott-xbox-tga",
+      "title": "Big Walk developers ask fans to boycott Xbox after Game Awards win: what happened",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.gamespot.com/articles/big-walk-devs-ask-you-to-boycott-xbox-after-the-game-awards-win/",
+        "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-pa"
+      ],
+      "angle": "Facts only: what was said on stage, Microsoft/Xbox response if any; no political side; check full URL before use",
       "added": "2026-12-11"
     }
   ],
