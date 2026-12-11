@@ -4925,6 +4925,56 @@
       ],
       "angle": "Explainer angle for parents and policy",
       "added": "2026-12-11"
+    },
+    {
+      "key": "github-4300-repos-breach",
+      "title": "GitHub confirms 4,300 internal repos breached in May and enterprise customer data exposed: what customers should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+        "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+        "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+      ],
+      "angle": "Seven months after the May incident; what was taken, what customers are told to do; facts from company statement only",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "sharepoint-zero-day-netscaler-bootkit",
+      "title": "SharePoint 0-day exploited two months before patch; NetScaler hit by firmware-resistant bootkit: what admins check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+      ],
+      "angle": "Trade-only likely (--trade); need official advisory plus 3 outlets",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "avant-breach-11m",
+      "title": "Avant data breach affects close to 11 million people: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
+      ],
+      "angle": "Consumer lender breach; steps for affected people; need second outlet",
+      "added": "2026-12-11"
+    },
+    {
+      "key": "deepseek-250b-ipo",
+      "title": "DeepSeek weighs a $250B IPO with a filing by February: what it means",
+      "kind": "news",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-fi"
+      ],
+      "angle": "Reported by Reuters; need second outlet; attribute as reports",
+      "added": "2026-12-11"
     }
   ],
   "covered": [
