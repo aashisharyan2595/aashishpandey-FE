@@ -284,7 +284,7 @@
   },
   "/tools/time-card-calculator": {
     "aka": ["timecard calculator","timesheet calculator","hours calculator","work hours calculator","overtime calculator"],
-    "k": "time card, timecard, timesheet, hours worked, work hours, overtime, clock in, payroll hours"
+    "k": "time card, timecard, timesheet, hours worked, work hours, overtime, clock in, payroll hours, round to 15 minutes, round time card, night shift hours"
   },
   "/tools/text-compare": {
     "aka": ["diff checker","compare two texts","text diff","difference checker","compare text online"],
@@ -420,6 +420,6 @@
       "Letter counter",
       "Text length checker"
     ],
-    "k": "character counter, character count, char count, word counter, word count, letter count, text length, sentence counter, reading time, twitter limit, x limit, instagram bio limit, sms length, meta title length, meta description length"
+    "k": "character counter, character count, char count, word counter, word count, letter count, text length, sentence counter, reading time, twitter limit, x limit, instagram bio limit, sms length, meta title length, meta description length, change case, uppercase, lowercase, title case, sentence case, remove extra spaces, remove line breaks, keyword density, most used words, speaking time"
   }
 }
