@@ -384,7 +384,7 @@
             <div class="inv-f"><div class="tl-field"><label for="signLabel">Label under the line</label><input id="signLabel" class="tl-input" maxlength="60"></div><div class="tl-field"><label for="signName">Name and title (optional)</label><input id="signName" class="tl-input" maxlength="80" placeholder="Aashish Pandey, Director"></div></div></div>
           <div class="inv-card"><h2>Payment details and notes</h2>
             <div class="tl-field"><label for="f-pay">How to pay (bank, UPI, PayPal)</label><textarea id="f-pay" class="tl-textarea" style="font-family:'Geist',system-ui,sans-serif" data-k="pay" maxlength="1500" placeholder="Account name, number, IFSC or SWIFT, UPI ID"></textarea></div>
-            <div class="tl-field"><label for="f-notes">Notes or terms</label><textarea id="f-notes" class="tl-textarea" style="font-family:'Geist',system-ui,sans-serif" data-k="notes" maxlength="1500"></textarea></div>
+            <div class="tl-field"><label for="f-notes">Notes or terms</label><textarea id="f-notes" class="tl-textarea" style="font-family:'Geist',system-ui,sans-serif" data-k="notes" maxlength="1500"></textarea><div class="tl-actions" id="noteChips" role="group" aria-label="Add a common line to the notes"><button type="button" class="tl-copy" data-add="A late fee of 1.5% per month applies to any balance unpaid after the due date.">Add late-fee line</button><button type="button" class="tl-copy" data-add="Pay within 10 days and take 2% off the total.">Add early-payment discount</button><button type="button" class="tl-copy" data-add="Thank you for your business.">Add thank-you line</button></div></div>
             <label class="tl-check"><input type="checkbox" data-k="words"> Show the amount in words</label>
             <label class="tl-check"><input type="checkbox" data-k="footer"> Add a small “made with” footer</label></div>
 </section>
@@ -443,6 +443,7 @@ var LAKH = ['INR', 'PKR', 'BDT', 'LKR', 'NPR'];
 var NUMFMT = { 'en-IN': 'Indian', 'en-US': 'International', 'de-DE': 'European', 'fr-FR': 'Space and comma' };
 function R(id, n, cur, label, rates, def, combos, extra) { var r = { id: id, n: n, cur: cur, label: label, rates: rates, def: def, combos: combos }; if (extra) for (var k in extra) r[k] = extra[k]; return r; }
 function one(name, rate) { return [name + ' ' + rate + '%', [[name, rate]]]; }
+var US_STATES = [['AL', 'Alabama', 4], ['AK', 'Alaska', 0], ['AZ', 'Arizona', 5.6], ['AR', 'Arkansas', 6.5], ['CA', 'California', 7.25], ['CO', 'Colorado', 2.9], ['CT', 'Connecticut', 6.35], ['DE', 'Delaware', 0], ['DC', 'District of Columbia', 6], ['FL', 'Florida', 6], ['GA', 'Georgia', 4], ['HI', 'Hawaii', 4], ['ID', 'Idaho', 6], ['IL', 'Illinois', 6.25], ['IN', 'Indiana', 7], ['IA', 'Iowa', 6], ['KS', 'Kansas', 6.5], ['KY', 'Kentucky', 6], ['LA', 'Louisiana', 5], ['ME', 'Maine', 5.5], ['MD', 'Maryland', 6], ['MA', 'Massachusetts', 6.25], ['MI', 'Michigan', 6], ['MN', 'Minnesota', 6.875], ['MS', 'Mississippi', 7], ['MO', 'Missouri', 4.225], ['MT', 'Montana', 0], ['NE', 'Nebraska', 5.5], ['NV', 'Nevada', 6.85], ['NH', 'New Hampshire', 0], ['NJ', 'New Jersey', 6.625], ['NM', 'New Mexico', 4.875], ['NY', 'New York', 4], ['NC', 'North Carolina', 4.75], ['ND', 'North Dakota', 5], ['OH', 'Ohio', 5.75], ['OK', 'Oklahoma', 4.5], ['OR', 'Oregon', 0], ['PA', 'Pennsylvania', 6], ['RI', 'Rhode Island', 7], ['SC', 'South Carolina', 6], ['SD', 'South Dakota', 4.2], ['TN', 'Tennessee', 7], ['TX', 'Texas', 6.25], ['UT', 'Utah', 6.1], ['VT', 'Vermont', 6], ['VA', 'Virginia', 5.3], ['WA', 'Washington', 6.5], ['WV', 'West Virginia', 6], ['WI', 'Wisconsin', 5], ['WY', 'Wyoming', 4]]; // state-level base rates, Tax Foundation, July 2026
 var REGIONS = [
   R('in', 'India, GST', 'INR', 'GST', [0, 5, 12, 18, 28], 18, [one('GST', 18), one('GST', 12), one('GST', 5), ['CGST 9% + SGST 9%', [['CGST', 9], ['SGST', 9]]], ['CGST 6% + SGST 6%', [['CGST', 6], ['SGST', 6]]], one('IGST', 18)], { split: true }),
   R('uk', 'United Kingdom, VAT', 'GBP', 'VAT', [20, 5, 0], 20, [one('VAT', 20), one('VAT', 5), one('VAT', 0)]),
@@ -475,7 +476,7 @@ var TERMS = [[0, 'Due on receipt'], [7, 'Net 7 days'], [14, 'Net 14 days'], [30,
 
 function today() { var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
 function addDays(iso, n) { var p = iso.split('-').map(Number), d = new Date(p[0], p[1] - 1, p[2] + n); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
-function loc() { return st.numFmt !== 'auto' ? st.numFmt : (st.cur === 'INR' ? 'en-IN' : undefined); }
+function loc() { return st.numFmt !== 'auto' ? st.numFmt : (st.cur === 'INR' ? 'en-IN' : (st.region === 'us' ? 'en-US' : undefined)); }
 function fmtDate(iso) { if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return ''; var p = iso.split('-').map(Number); try { return new Intl.DateTimeFormat(loc(), { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(p[0], p[1] - 1, p[2])); } catch (e) { return iso; } }
 function nextNo(no) { var m = String(no).match(/^(.*?)(\d+)(\D*)$/); if (!m) return no + '-2'; var n = String(+m[2] + 1); while (n.length < m[2].length) n = '0' + n; return m[1] + n + m[3]; }
 
@@ -695,6 +696,7 @@ function setMode(m) {
   drawTax(); drawItems(); update();
 }
 var taxBody = $('#taxBody');
+$('#noteChips').addEventListener('click', function (e) { var b = e.target.closest('[data-add]'); if (!b) return; var n = $('#f-notes'); if (n.value.indexOf(b.dataset.add) < 0) { n.value = (n.value ? n.value.replace(/\s+$/, '') + '\n' : '') + b.dataset.add; n.dispatchEvent(new Event('input', { bubbles: true })); } });
 function drawTax() {
   taxBody.textContent = '';
   var seg = h('div', { class: 'tl-seg', role: 'group', 'aria-label': 'Tax type', style: 'align-self:flex-start;flex-wrap:wrap' });
@@ -705,6 +707,13 @@ function drawTax() {
   REGIONS.forEach(function (r) { rsel.appendChild(h('option', { value: r.id, text: r.n + ' (' + r.cur + ')' })); }); rsel.value = st.region;
   rsel.addEventListener('change', function () { if (rsel.value === 'custom') st.region = 'custom'; else applyRegion(region(rsel.value), false); $('#f-cur').value = st.cur; $('#curNote').textContent = curName(st.cur); drawTax(); drawItems(); update(); });
   taxBody.appendChild(h('div', { class: 'tl-field', style: 'max-width:360px' }, h('label', { for: 'regionSel', text: 'Tax set-up for' }), rsel, h('span', { class: 'tl-muted tl-small', text: 'Picking a region also sets the currency and fills in its usual tax names and rates. You can edit them.' })));
+  if (st.region === 'us') {
+    var ssel = h('select', { class: 'tl-select', id: 'usState', 'aria-label': 'US state' }); ssel.appendChild(h('option', { value: '', text: 'Pick your state' }));
+    US_STATES.forEach(function (x) { ssel.appendChild(h('option', { value: x[0], text: x[1] + ' (' + x[2] + '%)' })); });
+    ssel.value = st.usState || '';
+    ssel.addEventListener('change', function () { var x = US_STATES.filter(function (y) { return y[0] === ssel.value; })[0]; if (!x) { st.usState = ''; return; } st.usState = x[0]; st.defTax = x[2]; st.taxName = 'Sales tax'; if (st.taxMode === 'lines') st.items.forEach(function (i) { i.t = x[2]; }); else st.comps = [{ id: nid(), name: 'Sales tax', rate: x[2] }]; drawTax(); drawItems(); update(); });
+    taxBody.appendChild(h('div', { class: 'tl-field', style: 'max-width:360px' }, h('label', { for: 'usState', text: 'State where you charge tax' }), ssel, h('span', { class: 'tl-muted tl-small', text: 'Fills in the state base rate. City and county tax is extra, and some states tax services differently, so check with your state revenue department.' })));
+  }
   var r = st.region === 'custom' ? null : region(st.region), rates = r ? r.rates : [];
   var dl = h('datalist', { id: 'taxRates' }); (rates.length ? rates : [0, 5, 10, 12, 15, 18, 20]).forEach(function (x) { dl.appendChild(h('option', { value: x })); }); taxBody.appendChild(dl);
   if (st.taxMode === 'lines') {
