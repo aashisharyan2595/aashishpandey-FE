@@ -420,6 +420,6 @@
       "Letter counter",
       "Text length checker"
     ],
-    "k": "character counter, character count, char count, word counter, word count, letter count, text length, sentence counter, reading time, twitter limit, x limit, instagram bio limit, sms length, meta title length, meta description length"
+    "k": "character counter, character count, char count, word counter, word count, letter count, text length, sentence counter, reading time, twitter limit, x limit, instagram bio limit, sms length, meta title length, meta description length, change case, uppercase, lowercase, title case, sentence case, remove extra spaces, remove line breaks, keyword density, most used words, speaking time"
   }
 }
