@@ -140,7 +140,11 @@ a:hover{color:#f4efe6}
 .hx-gr[data-cat="seo-ai-and-developer"] li:not([data-g="seo-ai-and-developer"]){display:none}
 .hx-res{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;max-width:820px;border-top:1px solid rgba(244,239,230,.12)}
 .hx-res li{border-bottom:1px solid rgba(244,239,230,.1)}
-.hx-res a{margin:0;padding:16px 12px}
+.hx-res a{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"t g" "d d";gap:3px 16px;align-items:baseline;margin:0;padding:15px 12px;border-radius:10px;color:#f4efe6;transition:background .2s}
+.hx-res a:hover,.hx-res a:focus-visible{background:rgba(244,239,230,.05);color:#f4efe6}
+.hx-res .hx-t{grid-area:t;font-size:16.5px;font-weight:600;letter-spacing:-.01em;line-height:1.3;color:#f4efe6}
+.hx-res .hx-d{grid-area:d;font-size:13.5px;line-height:1.45;color:#9f9aae}
+.hx-res .hx-g{grid-area:g;margin:0;white-space:nowrap}
 .hx-g{font:500 10.5px/1 'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#8e89a0;margin-top:4px}
 .hx-sub{margin:26px 0 8px;font:500 11px/1 'Geist Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5b867}
 @media (max-width:640px){.hx-gr{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hx-cd{padding:16px 14px 18px}}
@@ -313,7 +317,7 @@ class Component extends DCLogic {
       searchRef: this.searchRef,
       onKey: e => { if (e.key === 'Escape') { this.setState({ q: '' }); e.target.blur(); } else if (e.key === 'ArrowDown') { const a = document.querySelector('a[data-res]'); if (a) { e.preventDefault(); a.focus(); } } else if (e.key === 'Enter') { e.preventDefault(); const h = window.apToolMatch && window.apToolMatch(e.target.value).filter(x => META[x]); if (h && h[0]) location.href = h[0]; } },
       strictRes, relatedRes, hasRelated: relatedRes.length > 0, noResults: !noQuery && count === 0, near, hasNear: near.length > 0,
-      countLabel: count === 1 ? '1 match' : count + ' matches',
+      countLabel: nStrict === 1 ? '1 match' : nStrict + ' matches',
       clear: () => { this.setState({ q: '' }); const u = new URL(location.href); u.searchParams.delete('q'); history.replaceState(null, '', u.pathname + u.search + u.hash); },
       f: s.f, on: { name: this.set('name'), email: this.set('email'), budget: this.set('budget'), timeline: this.set('timeline'), details: this.set('details') },
       kinds: KINDS.map(k => { const on = s.kinds.includes(k); return { label: k, on, off: !on, pick: () => this.setState(x => ({ kinds: on ? x.kinds.filter(y => y !== k) : [...x.kinds, k] })) }; }),
