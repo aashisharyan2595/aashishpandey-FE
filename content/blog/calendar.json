@@ -720,6 +720,36 @@
       "status": "planned",
       "topic": "ai",
       "key": "microsoft-ai-agents-evade-humans"
+    },
+    "2027-01-09": {
+      "title": "Ledger signing flaw can expose private keys in 8 crypto apps: what holders should do",
+      "kind": "news",
+      "angle": "Ledger says a key can be derived after enough signed transactions (Taproot accounts, 8 apps). Needs Ledger bulletin plus 2 outlets read in full before writing.",
+      "urls": [
+        "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "https://donjon.ledger.com/lsb/024/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "topic": "security"
+    },
+    "2027-01-10": {
+      "title": "Canva AI review: pros and cons for small business design",
+      "kind": "review",
+      "angle": "Magic tools, pricing, limits, who should use it.",
+      "urls": [],
+      "score": 5,
+      "status": "planned",
+      "topic": "ai"
+    },
+    "2027-01-11": {
+      "title": "RAG explained: why your company chatbot needs it",
+      "kind": "explainer",
+      "angle": "Retrieval in plain English, where it goes wrong, what to ask vendors.",
+      "urls": [],
+      "score": 5,
+      "status": "planned",
+      "topic": "explainer"
     }
   },
   "backlog": [
@@ -5051,6 +5081,31 @@
         "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
       ],
       "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
+      "added": "2026-12-12"
+    },
+    {
+      "key": "ledger-taproot-signing-flaw",
+      "title": "Ledger signing flaw can expose private keys in 8 crypto apps: what holders should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "https://donjon.ledger.com/lsb/024/"
+      ],
+      "angle": "Ledger says a key can be derived after enough signed transactions (Taproot accounts, 8 apps). Needs Ledger bulletin plus 2 outlets read in full before writing.",
+      "added": "2026-12-12"
+    },
+    {
+      "key": "shadowwraith-turla-backdoor",
+      "title": "Microsoft details ShadowWraith, a Windows backdoor that runs C# in memory",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+      ],
+      "angle": "Attributed to suspected Turla group by Microsoft; trade-only likely (--trade). Check Microsoft blog.",
       "added": "2026-12-12"
     }
   ],
