@@ -7,3 +7,4 @@ QA reviewer: fresh subagent, same model family as the writer.
 - 2026-12-12 QA pass 3: SIGNOFF (42 supported, 0 unsupported, 0 contradicted)
 - 2026-12-12 stage (stage-1212 preview): qa.js front PASS; QA screenshots and diff review: SIGNOFF FOR GO-LIVE
 go-live: 2026-12-12 now (breaking)
+live: 2026-12-12 QA LIVE OK (qa.js front and content PASS on production)
