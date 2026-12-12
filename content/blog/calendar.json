@@ -3978,12 +3978,13 @@
       "key": "principal-financial-cyberattack",
       "title": "Principal Financial Group takes systems offline after a cyberattack",
       "kind": "news",
-      "topic": "security",
+      "topic": "finance",
       "score": 8,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+        "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
       ],
-      "angle": "Pension and insurance customers; what is confirmed vs not; need a second outlet",
+      "angle": "Retirement accounts locked for nine days (NPR 2026-12-11) plus BleepingComputer cyberattack report: two outlets, check what Principal has confirmed",
       "added": "2026-12-07"
     },
     {
@@ -4960,6 +4961,79 @@
       ],
       "angle": "Reported by Reuters; need second outlet; attribute as reports",
       "added": "2026-12-11"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-12",
+      "key": "openai-gpt-6-3-astra",
+      "title": "OpenAI GPT-6.3 Astra: what changed from 6.2",
+      "topic": "ai",
+      "score": 9,
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra"
+      ],
+      "angle": "Launched 2026-12-11; only OpenAI and Hacker News (1,100 points) so far, wait for 2 outlets before breaking"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-12",
+      "key": "ryanair-apexx-breach",
+      "title": "Ryanair data breach at payment provider APEXX hits 500,000 passengers: what to do",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+      ],
+      "angle": "Third-party processor breach; what passengers should check"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-12",
+      "key": "czech-interior-ministry-cyberattack",
+      "title": "Czech Interior Ministry takes IT offline after cyberattack",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+      ],
+      "angle": "Need second outlet; what is confirmed"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-12",
+      "key": "vite-flaw-havoc",
+      "title": "Critical Vite flaw exploited to deploy Havoc: what developers should patch",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+      ],
+      "angle": "Trade-only likely (--trade); need advisory plus 3 outlets"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-12",
+      "key": "orjson-unpatched-critical",
+      "title": "Unpatched critical orjson flaws allow code execution: what Python teams can do",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+      ],
+      "angle": "Trade-only likely; need advisory"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-12",
+      "key": "mozilla-gpt6-cyber-146-bugs",
+      "title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs: what it shows",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      ],
+      "angle": "Vendor customer story only; need independent outlet and Mozilla source"
     }
   ],
   "covered": [
