@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/": 1796190281187,
-    "https://atproto.com/blog/the-spaces-public-beta-is-now-live": 1796190281187,
     "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/": 1796204650965,
     "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/": 1796204650965,
     "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa": 1796204650965,
@@ -1031,7 +1029,10 @@
     "https://twitter.com/jcenters/status/2131159012800626885": 1797039940812,
     "https://cryptography-letter.ai/": 1797039940812,
     "https://www.gamespot.com/articles/ace-attorney-next-chapter-announced-but-you-still-may-have-to-wait-a-while/": 1797039940812,
-    "https://openai.com/business/customer-stories/mozilla-firefox-security": 1797039940812
+    "https://openai.com/business/customer-stories/mozilla-firefox-security": 1797039940812,
+    "https://portablemarkdown.com/": 1797054340106,
+    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": 1797054340106,
+    "https://earendil.com/posts/radius/": 1797054340106
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -1082,6 +1083,7 @@
     "riemann-hypothesis-ai-proof-explained",
     "doordash-breach-ai-tools-what-to-do",
     "f5-big-ip-apm-zero-day-exploited-patch",
-    "hashicorp-breach-pause-terraform-upgrades"
+    "hashicorp-breach-pause-terraform-upgrades",
+    "nano-banana-3-review-layers-pros-cons"
   ]
 }

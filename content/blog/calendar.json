@@ -4970,9 +4970,10 @@
       "topic": "ai",
       "score": 9,
       "urls": [
-        "https://openai.com/index/introducing-gpt-6-3-astra"
+        "https://openai.com/index/introducing-gpt-6-3-astra",
+        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
       ],
-      "angle": "Launched 2026-12-11; only OpenAI and Hacker News (1,100 points) so far, wait for 2 outlets before breaking"
+      "angle": "Launched 2026-12-11; only OpenAI and Hacker News (1,100 points) so far, wait for 2 outlets before breaking; 2026-12-12: Artificial Analysis benchmark (GPT-6.3 Astra 1 point behind Claude Fable 5.2 at ~4x lower cost per task, HN 344 pts); still no mainstream outlet found"
     },
     {
       "kind": "news",
