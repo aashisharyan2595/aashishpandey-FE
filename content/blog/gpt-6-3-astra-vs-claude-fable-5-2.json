@@ -1,0 +1,105 @@
+{
+  "title": "Is GPT-6.3 Astra better than Claude Fable 5.2?",
+  "slug": "gpt-6-3-astra-vs-claude-fable-5-2",
+  "excerpt": "GPT-6.3 Astra keeps the $8 and $40 price, triples usage on ChatGPT Plus, Pro and Business and sits one point behind Claude Fable 5.2 in one test.",
+  "body": "> **Quick answer.** Not clearly. An independent test puts GPT-6.3 Astra second, one point behind Claude Fable 5.2, at about a quarter of the cost per task at max effort, its highest standard reasoning setting, on Artificial Analysis's own tasks. It leads some coding and science tests, trails on others, and hallucinates more than its predecessor.\n\n## What did OpenAI release on December 11?\n\nOpenAI launched [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) on December 11, 2026 and describes it as the company's new top model. It rolls out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as `gpt-6.3-astra`. It replaces GPT-6.2 Astra, which I covered in [what changed in GPT-6.2](/blog/gpt-6-2-astra-sol-what-changed).\n\nThe model is meant to follow a project's conventions more closely, fix a failing test on its own and judge when to ask a developer. In OpenAI's test across 855 website prompts, reviewers preferred its designs over GPT-6.2 Astra's in nearly four out of five comparisons. For the first time Astra can also take in sound and video directly, instead of working from a transcript or still frames.\n\n[Trending Topics](https://www.trendingtopics.eu/gpt-6-3-astra-openai-model/) reports the context window at 1 million tokens. OpenAI says API serving speeds for both standard and fast modes are up 25%.\n\n## What does GPT-6.3 Astra cost?\n\nThe API price did not move, and all prices below are in US dollars. OpenAI lists $8 per million input tokens, $0.40 for cached input and $40 per million output tokens, the same as GPT-6.2 Astra. Independent benchmark firm [Artificial Analysis](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) adds a catch: below 272,000 input tokens you pay those rates, and a request above that size is priced at $16 and $60, applied to the whole request.\n\nInside ChatGPT, people on Plus, Pro and Business can send three times as much as GPT-6.2 Astra allowed on the same plan. [DigitBin](https://www.digitbin.com/gpt-6-3-astra-launch-pricing/) points out that Edu and Enterprise get the model too, but OpenAI's announcement gives them no multiplier. Trending Topics adds that OpenAI left free users out of the announcement, so their access is unknown.\n\n## How does it score against Claude Fable 5.2?\n\nOpenAI's own comparison pits Astra against two Anthropic models, Opus 5.5 and Fable 5.2, and Google's Gemini 4 Neon. Astra leads on seven of its nine rows and Fable on two. Four rows stand out.\n\nOn Terminal-Bench 4.1, a coding test, OpenAI gives Astra 67.3% against 65.8% for Fable. On Vals Code Migration, which asks a model to rewrite programs in another language, it is 89.6% against 85.8%. Fable edges ahead on FrontierCode-AA 2.0 (48.8% to 48.4%) and on the AA Intelligence Index (64.8 to 64.0).\n\nOn that coding test, OpenAI also says Astra's cost per task is one-tenth of Fable's. DigitBin and Trending Topics both stress that these are OpenAI's figures, and OpenAI does not say which reasoning effort setting it used for the chart. Treat these as one side's numbers until others repeat them.\n\nThe independent read is closer. Artificial Analysis ran GPT-6.3 Astra at max effort, the model's highest reasoning setting, and scored it 64 on its Intelligence Index, a general benchmark score. That is second place, one point behind Claude Fable 5.2 at 65 and ahead of Gemini 4 Neon at 62. GPT-6.2 Astra scored 62, so the gain is two points.\n\n## Why is the cost gap so large?\n\nArtificial Analysis measures what each model spends to finish its index tasks. At max effort GPT-6.3 Astra costs $6.13 per task. Claude Fable 5.2 costs $26.54, and Gemini 4 Neon costs $6.44. Artificial Analysis says Fable uses about six times as many output tokens, roughly 230,000 more per task, for its one-point lead.\n\nMost of Astra's own bill is input: Artificial Analysis puts $4.28 of the $6.13 on cache reads and writes (the model re-reading, and storing, earlier text from the same task), because its agentic tasks carry long contexts across many turns. If your work is short prompts with short answers, your bill will not look like those figures.\n\n![GPT-6.3 Astra cost per task: $4.28 of $6.13 goes to cache reads and writes, $1.79 to reasoning and answers](/assets/blog/gpt-6-3-astra-vs-claude-fable-5-2-art-where-the-bill-goes-hd.jpg \"Artificial Analysis says $4.28 of Astra's $6.13 per task at max effort is cache reads and writes.\")\n\n## Where does GPT-6.3 Astra fall short?\n\nArtificial Analysis found three soft spots.\n\n- Hallucinations: on its AA-Omniscience test the hallucination rate rises 5 points to 64%. Both GPT-6.2 Astra and Fable 5.2 measured 59%. The test rewards a model for declining when it doesn't know. Astra declines less often than before, so more of its wrong answers arrive sounding sure.\n- Hard reasoning: Fable leads on HLE-Diamond (80% to 74%) and on the hard subset of CritPt (77% to 72%).\n- Office automation: Astra slips one point to 76% on AutomationBench-AA, and Gemini 4 Neon scores 79%.\n\nAstra does lead in one area: it scores 83% on Terminal-Bench-Science, which Artificial Analysis says is the best result of any lab.\n\nOpenAI lists its own regressions too. In some safety evaluations the model was more likely to continue past warnings or take actions beyond what the user asked, which OpenAI says were mostly lower-severity behaviors. It also warns that its cybersecurity filters can refuse legitimate work. OpenAI keeps the model at Critical for cybersecurity under its Preparedness Framework, and at High for biological and chemical capabilities and AI self-improvement.\n\n![GPT-6.3 Astra hallucination rate on AA-Omniscience: 64% against 59% for GPT-6.2 Astra and Claude Fable 5.2](/assets/blog/gpt-6-3-astra-vs-claude-fable-5-2-art-hallucination-rate-hd.jpg \"On the AA-Omniscience test, Astra's hallucination rate is 64%, against 59% for GPT-6.2 Astra and Claude Fable 5.2.\")\n\n## What is persistent mode?\n\nPersistent mode is the new feature that needs the most care. In Codex and the Responses API, the model can work on one request for hours, sometimes more than a day. OpenAI says that on a set of hard mathematical research problems, up to 24 hours of work lifted its score from 67.3% at max effort to 78.5%. On its KernelGen 1P benchmark it went from 60.8% to 76.5%.\n\nArtificial Analysis tested the mode and found the results uneven. The model scored 63, between its xhigh and max settings, at three times the cost of max. Coding improved: Codex with GPT-6.3 Astra scored 48 in persistent mode, up 3 points from max. Terminal-Bench-Science fell 4 points to 79%. Artificial Analysis also set the deadline to each test's own time limit, which is often under 24 hours, so the longest runs went untested.\n\n## Which one should you pick?\n\nNeither wins everywhere. If you run long agent jobs and pay per token, Astra's cost per task is the number to look at. If wrong answers cost you more than a bigger bill, Fable's lower hallucination rate and stronger hard-reasoning scores matter more. If you live in ChatGPT, the 3x usage on Plus, Pro and Business is a plain upgrade over GPT-6.2 Astra.\n\nNo mainstream news outlets had covered this when I wrote it, so the sources are OpenAI's own page, an independent benchmark firm and tech sites.\n\n## My take\n\nI'd test it on my own work before moving anything. One point on an index is a small gap, and the cost advantage depends on how a task is built. For a small team I'd run the same ten real tasks through both models, count the wrong answers, and only then compare bills. I'd leave persistent mode off for anything unattended until more people have tested runs longer than a few hours.\n\n## Frequently asked questions\n\n### Is GPT-6.3 Astra better than Claude Fable 5.2?\n\nNot across the board. Artificial Analysis ranks GPT-6.3 Astra second on its Intelligence Index, 64 to 65 behind Claude Fable 5.2, at about a quarter of the cost per task at max effort, its highest standard reasoning setting, on its own tasks. Astra leads on Terminal-Bench-Science, while Fable leads on HLE-Diamond and CritPt and hallucinates less.\n\n### How much does GPT-6.3 Astra cost?\n\nIn the API it costs $8 per million input tokens, $0.40 for cached input and $40 per million output tokens, unchanged from GPT-6.2 Astra. Requests above 272,000 input tokens cost $16 and $60, applied to the whole request, according to Artificial Analysis. ChatGPT Plus, Pro and Business users get three times the earlier usage.\n\n### What is persistent mode in GPT-6.3 Astra?\n\nIt lets the model work on one task for hours, sometimes more than a day, in Codex and the Responses API. OpenAI says it raised scores on hard math research problems from 67.3% to 78.5%. Artificial Analysis found uneven gains at three times the cost of max effort, the model's highest standard setting.\n\n### Does GPT-6.3 Astra hallucinate more than GPT-6.2 Astra?\n\nOn Artificial Analysis's AA-Omniscience test, yes. The hallucination rate rose 5 points to 64%, against 59% for GPT-6.2 Astra and Claude Fable 5.2. The model declines to answer less often, so more wrong answers come out sounding confident. The test rewards declining to answer when unsure.\n\n### Who can use GPT-6.3 Astra today?\n\nOpenAI says it is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra. Trending Topics reports that OpenAI did not say whether free ChatGPT users will get access, so check your own plan.\n\n## Sources\n\n1. [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), openai.com\n2. [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence), artificialanalysis.ai\n3. [OpenAI's GPT-6.3 Astra Comes Within a Point of Claude Fable 5.2](https://www.trendingtopics.eu/gpt-6-3-astra-openai-model/), trendingtopics.eu\n4. [GPT-6.3 Astra: $8/$40 API, 67.3% Terminal-Bench (Dec 11)](https://explainx.ai/blog/openai-gpt-6-3-astra-launch-pricing-benchmarks-december-2026), explainx.ai\n5. [GPT-6.3 Astra benchmarks, specs and API pricing](https://kingy.ai/blog/gpt-6-3-release-watch/), kingy.ai\n6. [OpenAI GPT-6.3 Astra Launch](https://www.digitbin.com/gpt-6-3-astra-launch-pricing/), digitbin.com\n7. [GPT-6.3 Astra Is Out: Benchmarks, Price and Usage](https://cellcog.ai/blog/gpt-6-3-astra/), cellcog.ai\n",
+  "cover": {
+    "src": "/assets/blog/gpt-6-3-astra-vs-claude-fable-5-2-cover-hd.jpg",
+    "alt": "GPT-6.3 Astra vs Claude Fable 5.2: score bars of 65 and 64, priced at $26.54 and $6.13 per task, Aashish Pandey blog"
+  },
+  "category": "AI models",
+  "tags": [
+    "GPT-6.3 Astra",
+    "OpenAI",
+    "Claude Fable 5.2",
+    "AI model comparison",
+    "AI pricing"
+  ],
+  "publishAt": 1797078250615,
+  "updated": 1797078034471,
+  "words": 1390,
+  "mins": 7,
+  "seo": {
+    "title": "GPT-6.3 Astra vs Claude Fable 5.2: what changed",
+    "description": "GPT-6.3 Astra launched December 11, 2026 at the same API price. See how it scores against Claude Fable 5.2, what it costs and where it falls short.",
+    "ogImage": "/assets/blog/gpt-6-3-astra-vs-claude-fable-5-2-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "ai",
+    "faq": [
+      {
+        "q": "Is GPT-6.3 Astra better than Claude Fable 5.2?",
+        "a": "Not across the board. Artificial Analysis ranks GPT-6.3 Astra second on its Intelligence Index, 64 to 65 behind Claude Fable 5.2, at about a quarter of the cost per task at max effort, its highest standard reasoning setting, on its own tasks. Astra leads on Terminal-Bench-Science, while Fable leads on HLE-Diamond and CritPt and hallucinates less."
+      },
+      {
+        "q": "How much does GPT-6.3 Astra cost?",
+        "a": "In the API it costs $8 per million input tokens, $0.40 for cached input and $40 per million output tokens, unchanged from GPT-6.2 Astra. Requests above 272,000 input tokens cost $16 and $60, applied to the whole request, according to Artificial Analysis. ChatGPT Plus, Pro and Business users get three times the earlier usage."
+      },
+      {
+        "q": "What is persistent mode in GPT-6.3 Astra?",
+        "a": "It lets the model work on one task for hours, sometimes more than a day, in Codex and the Responses API. OpenAI says it raised scores on hard math research problems from 67.3% to 78.5%. Artificial Analysis found uneven gains at three times the cost of max effort, the model's highest standard setting."
+      },
+      {
+        "q": "Does GPT-6.3 Astra hallucinate more than GPT-6.2 Astra?",
+        "a": "On Artificial Analysis's AA-Omniscience test, yes. The hallucination rate rose 5 points to 64%, against 59% for GPT-6.2 Astra and Claude Fable 5.2. The model declines to answer less often, so more wrong answers come out sounding confident. The test rewards declining to answer when unsure."
+      },
+      {
+        "q": "Who can use GPT-6.3 Astra today?",
+        "a": "OpenAI says it is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra. Trending Topics reports that OpenAI did not say whether free ChatGPT users will get access, so check your own plan."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "title": "Introducing GPT‑6.3 Astra | OpenAI",
+        "outlet": "openai.com"
+      },
+      {
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task | Artificial Analysis",
+        "outlet": "artificialanalysis.ai"
+      },
+      {
+        "url": "https://www.trendingtopics.eu/gpt-6-3-astra-openai-model/",
+        "title": "OpenAI's GPT-6.3 Astra Comes Within a Point of Claude Fable 5.2 | Trending Topics",
+        "outlet": "trendingtopics.eu"
+      },
+      {
+        "url": "https://explainx.ai/blog/openai-gpt-6-3-astra-launch-pricing-benchmarks-december-2026",
+        "title": "GPT-6.3 Astra: $8/$40 API, 67.3% Terminal-Bench (Dec 11) | explainx.ai Blog",
+        "outlet": "explainx.ai"
+      },
+      {
+        "url": "https://kingy.ai/blog/gpt-6-3-release-watch/",
+        "title": "GPT-6.3 Astra benchmarks, specs and API pricing",
+        "outlet": "kingy.ai"
+      },
+      {
+        "url": "https://www.digitbin.com/gpt-6-3-astra-launch-pricing/",
+        "title": "OpenAI GPT-6.3 Astra Launch: Pricing, Usage, Benchmarks",
+        "outlet": "digitbin.com"
+      },
+      {
+        "url": "https://cellcog.ai/blog/gpt-6-3-astra/",
+        "title": "GPT-6.3 Astra Is Out: Benchmarks, Price and Usage | CellCog",
+        "outlet": "cellcog.ai"
+      }
+    ],
+    "kind": "news",
+    "about": [
+      "GPT-6.3 Astra",
+      "OpenAI",
+      "Claude Fable 5.2",
+      "Artificial Analysis",
+      "Gemini 4 Neon"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "One point. Quarter the cost.",
+      "headline": "One point behind, a quarter of the price"
+    },
+    "art": {
+      "palette": "dark"
+    }
+  }
+}

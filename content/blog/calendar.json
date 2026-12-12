@@ -410,15 +410,19 @@
       "key": "anthropic-ipo"
     },
     "2026-12-13": {
-      "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
+      "title": "Is GPT-6.3 Astra better than Claude Fable 5.2?",
       "kind": "news",
-      "topic": "security",
-      "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
+      "topic": "ai",
+      "angle": "",
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "https://www.trendingtopics.eu/gpt-6-3-astra-openai-model/"
       ],
-      "score": 8,
-      "status": "planned"
+      "score": 9,
+      "status": "written",
+      "slug": "gpt-6-3-astra-vs-claude-fable-5-2",
+      "key": "openai-gpt-6-3-astra"
     },
     "2026-12-14": {
       "title": "Nestlé confirms hackers accessed employee and consumer data: what is known",
@@ -4965,19 +4969,6 @@
     {
       "kind": "news",
       "added": "2026-12-12",
-      "key": "openai-gpt-6-3-astra",
-      "title": "OpenAI GPT-6.3 Astra: what changed from 6.2",
-      "topic": "ai",
-      "score": 9,
-      "urls": [
-        "https://openai.com/index/introducing-gpt-6-3-astra",
-        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
-      ],
-      "angle": "Launched 2026-12-11; only OpenAI and Hacker News (1,100 points) so far, wait for 2 outlets before breaking; 2026-12-12: Artificial Analysis benchmark (GPT-6.3 Astra 1 point behind Claude Fable 5.2 at ~4x lower cost per task, HN 344 pts); still no mainstream outlet found"
-    },
-    {
-      "kind": "news",
-      "added": "2026-12-12",
       "key": "ryanair-apexx-breach",
       "title": "Ryanair data breach at payment provider APEXX hits 500,000 passengers: what to do",
       "topic": "security",
@@ -5049,6 +5040,18 @@
       ],
       "angle": "Why a free public DNS resolver left a country rather than block sites; what changes for users and VPN/DNS choices. Belgium-specific, so low India relevance.",
       "added": "2026-12-12"
+    },
+    {
+      "key": "college-board-breach",
+      "title": "College Board confirms data breach after students’ passwords were changed without permission: what students should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      ],
+      "angle": "Only BleepingComputer so far (2026-11-29); need a second outlet or the College Board statement before writing.",
+      "added": "2026-12-12"
     }
   ],
   "covered": [
@@ -5101,6 +5104,7 @@
     "doordash-breach-ai-tools",
     "f5-bigip-apm-exploited",
     "nano-banana-3-review",
-    "hashicorp-github-breach"
+    "hashicorp-github-breach",
+    "openai-gpt-6-3-astra"
   ]
 }
