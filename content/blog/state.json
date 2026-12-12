@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/": 1796204650965,
-    "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/": 1796204650965,
-    "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa": 1796204650965,
-    "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": 1796204650965,
-    "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/": 1796204650965,
-    "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers": 1796204650965,
     "https://www.pcgamer.com/games/call-of-duty/call-of-duty-modern-warfare-4-has-added-a-pve-option-to-dmz-but-itll-have-fewer-incentives-than-its-pvp-counterpart/": 1796229909352,
     "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/": 1796229909352,
     "https://www.pcgamer.com/hardware/gaming-mice/steelseries-sensei-pro-review/": 1796229909352,
@@ -1032,7 +1026,10 @@
     "https://openai.com/business/customer-stories/mozilla-firefox-security": 1797039940812,
     "https://portablemarkdown.com/": 1797054340106,
     "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": 1797054340106,
-    "https://earendil.com/posts/radius/": 1797054340106
+    "https://earendil.com/posts/radius/": 1797054340106,
+    "https://github.com/jart/cosmopolitan/releases/tag/5.0.0": 1797068772287,
+    "https://moreisdifferent.blog/p/detecting-random-number-generator": 1797068772287,
+    "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa": 1797068772287
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
