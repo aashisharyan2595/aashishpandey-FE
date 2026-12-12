@@ -10,7 +10,7 @@ module.exports = {
   cover: { alt: 'HashiCorp breach: a large pause button next to a cracked signing key, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${pause}${key}`)}
 ${head(`Pause the<br><i style="color:${AC}">upgrade.</i>`, { c: INK, k: AC, kick: 'HASHICORP BREACH', t: 110, w: 540 })}${mk()}</div>` },
-  art: [{ name: 'four-dates', alt: 'HashiCorp incident timeline: CI activity found Dec 5, Aikido report Dec 7, HCP Terraform paused Dec 9, customers told Dec 11', caption: 'The HashiCorp incident in four dates, as reported by HashiCorp, BleepingComputer and The Hacker News.', before: 'What is confirmed and what is not',
-    html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${step(96, 'Dec 5', 'HashiCorp spots CI activity')}${step(236, 'Dec 7', 'Aikido publishes its findings')}${step(376, 'Dec 9', 'HCP Terraform is suspended')}${step(516, 'Dec 11', 'A small subset told directly', true)}`)}
+  art: [{ name: 'four-dates', alt: 'HashiCorp incident timeline: CI activity Dec 5, Aikido report Dec 7, HCP Terraform paused Dec 9, some customers hit Dec 11', caption: 'The HashiCorp incident in four dates, as reported by HashiCorp, BleepingComputer and The Hacker News.', before: 'What is confirmed and what is not',
+    html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${step(96, 'Dec 5', 'HashiCorp spots CI activity')}${step(236, 'Dec 7', 'Aikido publishes its findings')}${step(376, 'Dec 9', 'HCP Terraform is suspended')}${step(516, 'Dec 11', 'A small subset is affected', true)}`)}
 ${head(`Four dates,<br><i style="color:${AC}">one incident.</i>`, { c: INK, k: AC, kick: 'HASHICORP, 2026', t: 110, w: 480, font: "400 92px/.92 'Instrument Serif'" })}${mk('right:auto;left:64px')}</div>` }],
 };
