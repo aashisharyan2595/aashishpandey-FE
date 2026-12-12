@@ -93,7 +93,16 @@ const TELLS = [
   [/, (?:so you can (?:focus|get back|spend)|which means (?:less|more|fewer) |helping (?:teams|you|users|businesses) |allowing (?:teams|you|users) to )/i, 'payoff clause tacked on a fact: keep the fact, cut the tail'],
   [/\b(?:pivotal|multifaceted|vibrant|testament|plays? a (?:key|vital|crucial|pivotal) role|marks a (?:significant|major|new) (?:shift|milestone|moment)|stark reminder|serves as a|stands as a|reshap(?:e|es|ing) the (?:future|landscape)|foster(?:s|ing)?|empower(?:s|ing)?|streamlin(?:e|es|ing)|elevat(?:e|es|ing)|navigat(?:e|es|ing) the)\b/i, 'stock AI word or inflated significance: say the plain fact'],
   [/\b(?:experts (?:agree|say|warn)|studies (?:show|suggest)|many (?:businesses|people|users) (?:find|say))\b/i, 'vague authority: name who says it or cut the claim'],
-  [/\b(?:may|might|could) (?:potentially|possibly|perhaps)\b/i, 'stacked qualifiers: keep one']
+  [/\b(?:may|might|could) (?:potentially|possibly|perhaps)\b/i, 'stacked qualifiers: keep one'],
+  // added from humanizer v4.0.0 (blader/humanizer, MIT): sections 2, 3, 4, 5, 12, 15, 16, 18
+  [/\b(?:that'?s|that is) the real (?:win|story|point)\b|\b(?:read that again|let that sink in|that distinction matters)\b/i, 'one-line closer: cut it or add a new fact'],
+  [/\b(?:the real question is|at its core|what really matters|the heart of the matter|the deeper issue)\b/i, 'saying that sounds deep: state the specific claim'],
+  [/\b(?:the (?:hard|new|slow|tricky|interesting|important) part is|the part (?:that|worth) )|(?:^|[.!?]\s+)(?:honestly|look)[?,.] /i, 'staged run-up: name the thing or state the point'],
+  [/\b(?:i'?m not saying|to be clear|don'?t get me wrong|this is not to say|a tempting approach|one might be tempted|you might think)\b|\bthis isn'?t (?:mainly |really )?about\b/i, 'arguing with no one: state the claim, drop the defence'],
+  [/\b(?:delve[sd]?|tapestry|underscor(?:e|es|ed|ing)|showcas(?:e|es|ed|ing)|meticulous(?:ly)?|intricat(?:e|ies)|garner(?:s|ed)?|bolster(?:s|ed)?|interplay|enduring)\b/i, 'stock AI word: say the plain fact'],
+  [/, (?:highlighting|underscoring|emphasi[sz]ing|showcasing|symboli[sz]ing|cultivating|fostering|reflecting (?:a|the|its|their)) /i, 'shallow -ing phrase tacked on a fact: keep the fact, cut the tail'],
+  [/\b(?:nestled|breathtaking|must-visit|renowned|groundbreaking|stunning|boasts)\b|\b(?:serves|stands|functions|operates) as an?\b/i, 'sales language or "serves as": use is, are, has'],
+  [/[\u00AD\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF\u3164]|[\u00A0\u2000-\u200A\u202F\u205F\u3000]/, 'invisible or exotic space character in the text: retype it with a normal space or remove it']
 ];
 function lint(text) {
   const plain = String(text).replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[#>*_`|]/g, ' '), low = plain.toLowerCase(), issues = [];
