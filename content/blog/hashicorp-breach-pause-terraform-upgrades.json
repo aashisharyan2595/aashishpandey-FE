@@ -1,0 +1,97 @@
+{
+  "title": "HashiCorp breach: pause Terraform and Vault upgrades",
+  "slug": "hashicorp-breach-pause-terraform-upgrades",
+  "excerpt": "HashiCorp says attackers hit its build systems and HCP Terraform. Releases look clean so far, but it asks users to pause automatic upgrades.",
+  "body": "> **Quick answer.** HashiCorp confirmed that attackers got into its build systems on December 5 and later into HCP Terraform, its hosted service. It says it has found no sign that published releases were tampered with, but it asks users to pin dependencies and pause automatic upgrades.\n\n## What happened\n\nHashiCorp, an IBM company, [said it spotted malicious activity in its continuous integration (CI) systems on December 5](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844). Security firm Aikido reported that two HashiCorp bot accounts pushed branches to 12 repositories with workflows built to steal secrets, [according to BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/). Aikido says credentials left the build environment of at least six of them, including Vault, Packer and the Terraform providers for AWS, Google Cloud and Azure.\n\nOn December 9, HashiCorp added a second problem: [unauthorized access inside HCP Terraform](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/), its hosted version of Terraform. It suspended the service to contain it. On December 11 the company said a small subset of customers were affected, that it had told them directly, and that HCP Terraform was still suspended.\n\n![HashiCorp incident timeline: CI activity found Dec 5, Aikido report Dec 7, HCP Terraform paused Dec 9, customers told Dec 11](/assets/blog/hashicorp-breach-pause-terraform-upgrades-art-four-dates-hd.jpg \"The HashiCorp incident in four dates, as reported by HashiCorp, BleepingComputer and The Hacker News.\")\n\n## What is confirmed and what is not\n\nHashiCorp says it has found no evidence that published community or enterprise releases were compromised. It also says its review of release signing from December 4 to December 8 found no unauthorized signing, and that it saw no evidence that its Signore1 signing key was compromised or taken. The company adds that the self-managed editions of Vault, Terraform, Packer, Boundary, Consul and Nomad sit outside the HCP Terraform incident.\n\nAikido's reading is more cautious. [The Hacker News reports](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html) that the credentials likely exposed include release and signing credentials, a Terraform Registry sync token, and GitHub, Artifactory, AWS and Azure credentials. The researchers say nobody has shown the stolen tokens being used to publish anything, but misuse cannot be ruled out, because GitHub does not show who downloaded the files.\n\nStill open:\n\n- How the attacker took over the two bot accounts.\n- Whether the CI attack and the HCP Terraform access are linked. HashiCorp has not said.\n- How many HCP Terraform customers were hit. The bulletin says only \"a small subset\".\n\n## What to do now\n\nHashiCorp's own advice is short. Check your logs, including for the indicators it lists in the bulletin. Pin Terraform dependencies with lock files. Get providers only from official channels such as the Terraform Registry. Hold off on automatic upgrades of Terraform, providers and other HashiCorp products for now.\n\nTerraform keeps a checksum for each provider version you already chose and refuses a package that matches none of them. [The Hacker News adds](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html) that recording a checksum for a new version does not prove that version is safe.\n\nIf you use HCP Terraform, Aikido suggests listing which credentials your organization stores there and how fast you could rotate each one, and checking cloud audit logs for unfamiliar use of those credentials.\n\n## Why a build breach is a bigger deal\n\n[InfoWorld](https://www.infoworld.com/article/4257896/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html) explains the risk: signing credentials are what an attacker needs to build, sign and publish a release that users would trust. Aikido goes as far as saying a valid signature alone should not count as proof for new releases until HashiCorp confirms the rotation.\n\nNo mainstream news outlets had covered this when I wrote it, so the sources are the official record and trade sites.\n\n## My take\n\nI'd take this as a reason to pause. Freeze automatic upgrades, keep your lock files, and wait for HashiCorp to say the credentials are rotated. If you run HCP Terraform, I'd start the credential inventory today, because that's the part you control.\n\n## Frequently asked questions\n\n### Is it safe to use Terraform and Vault right now?\n\nHashiCorp says it has found no evidence that published releases were compromised, and that self-managed Vault, Terraform, Packer, Boundary, Consul and Nomad are not affected by the HCP Terraform access. Its investigation is still open, so it asks users to pin dependencies with lock files and avoid automated upgrades for now.\n\n### What is HCP Terraform and is it still down?\n\nHCP Terraform is HashiCorp's hosted version of Terraform, previously called Terraform Cloud. HashiCorp suspended it on December 9 after finding unauthorized access. In its December 11 update the company said the service was still suspended while it hardens the environment ahead of restoring it.\n\n### Were the signing keys stolen?\n\nIt depends who you ask. Aikido and other researchers say signing service credentials appear to have left HashiCorp's build environment. HashiCorp says its investigation found no evidence that its Signore1 signing key was compromised or taken, and no unauthorized release signing from December 4 to December 8.\n\n### What should I check in my own setup?\n\nReview logs for the indicators of compromise in HashiCorp's bulletin, commit your Terraform lock file, take providers only from the Terraform Registry, and hold off on automatic upgrades. HCP Terraform users should also list the credentials stored there and check cloud audit logs for unfamiliar use.\n\n## Sources\n\n1. [HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 11, 2026) - Security](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844), discuss.hashicorp.com\n2. [HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/), bleepingcomputer.com\n3. [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/), bleepingcomputer.com\n4. [HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html), thehackernews.com\n5. [Why the HashiCorp breach is more dangerous than a source-code compromise](https://www.infoworld.com/article/4257896/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html), infoworld.com\n6. [HashiCorp suspends HCP Terraform after finding unauthorized access](https://aikido.dev/blog/hcp-terraform-unauthorized-access), aikido.dev\n",
+  "cover": {
+    "src": "/assets/blog/hashicorp-breach-pause-terraform-upgrades-cover-hd.jpg",
+    "alt": "HashiCorp breach: a large pause button next to a cracked signing key, Aashish Pandey blog"
+  },
+  "category": "Security",
+  "tags": [
+    "HashiCorp breach",
+    "Terraform",
+    "Vault",
+    "supply chain attack",
+    "HCP Terraform",
+    "CI/CD security"
+  ],
+  "publishAt": 1797040077026,
+  "updated": 1797040143616,
+  "words": 830,
+  "mins": 4,
+  "seo": {
+    "title": "HashiCorp breach: what to do with Terraform",
+    "description": "HashiCorp confirmed a CI attack and unauthorized access in HCP Terraform. What is confirmed, what is not, and what to check before your next upgrade.",
+    "ogImage": "/assets/blog/hashicorp-breach-pause-terraform-upgrades-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "security",
+    "faq": [
+      {
+        "q": "Is it safe to use Terraform and Vault right now?",
+        "a": "HashiCorp says it has found no evidence that published releases were compromised, and that self-managed Vault, Terraform, Packer, Boundary, Consul and Nomad are not affected by the HCP Terraform access. Its investigation is still open, so it asks users to pin dependencies with lock files and avoid automated upgrades for now."
+      },
+      {
+        "q": "What is HCP Terraform and is it still down?",
+        "a": "HCP Terraform is HashiCorp's hosted version of Terraform, previously called Terraform Cloud. HashiCorp suspended it on December 9 after finding unauthorized access. In its December 11 update the company said the service was still suspended while it hardens the environment ahead of restoring it."
+      },
+      {
+        "q": "Were the signing keys stolen?",
+        "a": "It depends who you ask. Aikido and other researchers say signing service credentials appear to have left HashiCorp's build environment. HashiCorp says its investigation found no evidence that its Signore1 signing key was compromised or taken, and no unauthorized release signing from December 4 to December 8."
+      },
+      {
+        "q": "What should I check in my own setup?",
+        "a": "Review logs for the indicators of compromise in HashiCorp's bulletin, commit your Terraform lock file, take providers only from the Terraform Registry, and hold off on automatic upgrades. HCP Terraform users should also list the credentials stored there and check cloud audit logs for unfamiliar use."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+        "title": "HCSEC-2026-64 - Security Update Regarding HashiCorp CI Systems (Updated: December 11, 2026) - Security - HashiCorp Discuss",
+        "outlet": "discuss.hashicorp.com"
+      },
+      {
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+        "title": "HashiCorp GitHub breach exposes keys used to publish software",
+        "outlet": "bleepingcomputer.com"
+      },
+      {
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+        "outlet": "bleepingcomputer.com"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+        "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+        "outlet": "thehackernews.com"
+      },
+      {
+        "url": "https://www.infoworld.com/article/4257896/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html",
+        "title": "Why the HashiCorp breach is more dangerous than a source-code compromise | InfoWorld",
+        "outlet": "infoworld.com"
+      },
+      {
+        "url": "https://aikido.dev/blog/hcp-terraform-unauthorized-access",
+        "title": "HashiCorp suspends HCP Terraform after finding unauthorized access",
+        "outlet": "aikido.dev"
+      }
+    ],
+    "kind": "breaking",
+    "about": [
+      "HashiCorp",
+      "Terraform",
+      "HCP Terraform",
+      "Vault",
+      "IBM"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Pause the upgrade",
+      "headline": "Pause the upgrade"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
