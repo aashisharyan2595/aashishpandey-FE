@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": 1796276786771,
-    "https://huggingface.co/blog/qvac/visionpsy2-blog": 1796276786771,
-    "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/": 1796276786771,
-    "https://openai.com/index/joint-statement-post-quantum-cryptography": 1796276786771,
-    "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": 1796291086674,
-    "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/": 1796291086674,
-    "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms": 1796291086674,
-    "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": 1796291086674,
-    "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": 1796291086674,
-    "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html": 1796291086674,
-    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-benefactor-dubsta-location/": 1796291086674,
-    "https://openai.com/index/joint-statement-post-quantum-cryptography/": 1796291086674,
     "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": 1796316278646,
     "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/": 1796316278646,
     "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/": 1796316278646,
@@ -981,7 +969,9 @@
     "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/": 1797126356764,
     "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/": 1797140743210,
     "https://math.mit.edu/~drew/erh/": 1797140743210,
-    "https://news.ycombinator.com/item?id=50865757": 1797140743210
+    "https://news.ycombinator.com/item?id=50865757": 1797140743210,
+    "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": 1797155167289,
+    "https://pet-the-cat.pages.dev/": 1797155167289
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
