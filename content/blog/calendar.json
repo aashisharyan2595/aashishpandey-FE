@@ -4445,9 +4445,10 @@
       "urls": [
         "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-am",
         "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-        "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+        "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+        "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern"
       ],
-      "angle": "AP source (via SecurityWeek 10 Dec): AI-driven attacks hit at least 17 states, 7 portals offline. Single-source so far, need a second outlet.",
+      "angle": "AP source (via SecurityWeek 10 Dec): AI-driven attacks hit at least 17 states, 7 portals offline. Single-source so far, need a second outlet. Update 2026-12-13: NPR reports Maryland declared a state of emergency; more than a dozen states face possible threats to unemployment or payroll systems.",
       "added": "2026-12-09"
     },
     {
@@ -5107,6 +5108,42 @@
       ],
       "angle": "Attributed to suspected Turla group by Microsoft; trade-only likely (--trade). Check Microsoft blog.",
       "added": "2026-12-12"
+    },
+    {
+      "key": "eve-online-breach-real-identities",
+      "title": "EVE Online breach links players to real identities: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+      ],
+      "angle": "Fenris Creations warns of a breach letting an attacker link in-game characters to real identities; need a second outlet and the official notice before writing",
+      "added": "2026-12-13"
+    },
+    {
+      "key": "mediatek-ap-driver-wifi-flaws",
+      "title": "MediaTek access point driver flaws: WPA2/WPA3 auth bypass, what to check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+      ],
+      "angle": "oss-security disclosure 2026-12-12 (HN 273 points); needs vendor advisory and trade coverage; trade-only likely",
+      "added": "2026-12-13"
+    },
+    {
+      "key": "openai-revenue-slowdown-november",
+      "title": "OpenAI reportedly missed most revenue targets in November: what it means",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      ],
+      "angle": "Reported, unconfirmed; need a second outlet and OpenAI response",
+      "added": "2026-12-13"
     }
   ],
   "covered": [
