@@ -1,0 +1,81 @@
+{
+  "title": "CGPA to Percentage: Formula and Examples",
+  "slug": "cgpa-to-percentage-formula-examples",
+  "excerpt": "For CBSE, multiply CGPA by 9.5. Other universities use different rules. Here is the formula, a worked example and the mistakes that cost marks.",
+  "body": "> **Quick answer.** For CBSE, multiply CGPA by 9.5 (8.4 gives 79.8 percent). VTU uses (CGPA - 0.75) x 10 and other universities publish their own rule, so use the one in your own regulations.\n\n## The short answer\n\nFor CBSE, multiply your CGPA by 9.5. A CGPA of 8.4 works out to 79.8 percent. Other universities use their own rule, so check your regulations before you put the number on a form.\n\n## The formula and a worked example\n\nCareers360 explains the CBSE method this way: to estimate the percentage in a subject, [multiply the grade points you earned by 9.5](https://news.careers360.com/cbse-10th-result-2026-out-how-calculate-cgpa-percentage-cbseresults-nic-in-digilocker-umang-9-point-grading-passing-marks/amp). The same factor works on your overall CGPA.\n\nCGPA 8.4 x 9.5 = 79.8 percent. Going backwards, divide the percentage by 9.5. So 79.8 percent divided by 9.5 gives 8.4 again. A [CGPA to percentage calculator](/tools/cgpa-to-percentage-calculator) does both directions and shows the working, which helps when a form asks you to state the formula.\n\n![CGPA 8.4 times 9.5 equals 79.8 percent, shown as a three-part formula](/assets/blog/cgpa-to-percentage-formula-examples-art-formula-hd.jpg \"A CGPA of 8.4 under the CBSE rule.\")\n\n## Where 9.5 comes from\n\nByju's describes the logic like this. The board looked at five years of results, took the students who scored in the 91 to 100 band, and found their average was close to 95. That band carries a grade point of 10, so 95 divided by 10 gives 9.5. Byju's also says the board treats the result as an approximation, not an exact percentage. I couldn't find the board's own page for this, so treat the history as Byju's account.\n\n## Other universities don't all use 9.5\n\nThere's no single law for converting CGPA to percentage. VTU uses (CGPA - 0.75) x 10, which turns 8.4 into 76.5 percent, three points lower than the CBSE answer for the same CGPA. Many universities use a plain multiplier of 10, and some publish a conversion table instead.\n\nThat gap is the reason to find your own rule first. The calculator on this site lets you pick CBSE, VTU or a plain 10-point rule, or type your own multiplier.\n\n## SGPA to CGPA\n\nYour CGPA is not simply the average of your semester SGPAs. It only matches when every semester has the same credits. Otherwise each semester has to be weighted by its credits. The SGPA tab in the calculator does that when you enter each semester with its credits.\n\n## Mistakes to avoid\n\n- Using 9.5 for a university that publishes a different rule. If your university gives an official conversion, use it on forms and applications.\n- Rounding too early. The calculator shows two decimals, so round the way your form asks.\n- Treating the CBSE figure as an exact percentage. The board describes it as indicative.\n\n## My take\n\nIf a form asks for a percentage and you only have a CGPA, I'd look for the conversion line in your own board or university notice first and use that. Only fall back on 9.5 when the notice is silent and you're a CBSE student. Keep a screenshot of the working so you can explain it if someone asks.\n\n## Frequently asked questions\n\n### How do I convert CGPA to percentage?\n\nMultiply your CGPA by the multiplier your board or university uses. For CBSE it is 9.5, so a CGPA of 8.4 is 79.8 percent. If your university publishes its own formula or table, use that one instead.\n\n### How do I convert percentage to CGPA?\n\nDivide the percentage by the multiplier. With the CBSE rule, 79.8 percent divided by 9.5 is a CGPA of 8.4. Use the same rule in both directions, or the numbers won't match.\n\n### Why does CBSE use 9.5?\n\nByju's says the board averaged the marks of students in the 91 to 100 band over five years, got a figure close to 95, and divided it by the grade point of 10. The board treats the result as an approximation, not an exact percentage.\n\n### Is CGPA the average of my SGPAs?\n\nOnly when every semester has the same credits. Otherwise each SGPA has to be weighted by that semester's credits before you average them. A calculator with credit weights does this for you.\n\n## Sources\n\n1. [&#x27;Formula&#x27; devised to calculate marks of CBSC students](https://www.deccanherald.com/content/72524/formula-devised-calculate-marks-cbsc.html), deccanherald.com\n2. [byjus.com](https://byjus.com/cbse/cgpa-to-percentage), byjus.com\n3. [How to calculate percentage of marks in CBSE Class 10](https://news.careers360.com/cbse-10th-result-2026-out-how-calculate-cgpa-percentage-cbseresults-nic-in-digilocker-umang-9-point-grading-passing-marks/amp), news.careers360.com\n",
+  "cover": {
+    "src": "/assets/blog/cgpa-to-percentage-formula-examples-cover-hd.jpg",
+    "alt": "CGPA to percentage guide: a green circle showing the CBSE multiplier ×9.5, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "CGPA to percentage",
+    "CBSE",
+    "VTU",
+    "SGPA",
+    "Grade conversion"
+  ],
+  "publishAt": 1797307200000,
+  "updated": 1797202026855,
+  "words": 651,
+  "mins": 3,
+  "seo": {
+    "title": "CGPA to Percentage: Formula and Examples",
+    "description": "Convert CGPA to percentage: CBSE multiplies by 9.5, VTU uses (CGPA - 0.75) x 10. See worked examples and how to go from SGPA to CGPA.",
+    "ogImage": "/assets/blog/cgpa-to-percentage-formula-examples-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "How do I convert CGPA to percentage?",
+        "a": "Multiply your CGPA by the multiplier your board or university uses. For CBSE it is 9.5, so a CGPA of 8.4 is 79.8 percent. If your university publishes its own formula or table, use that one instead."
+      },
+      {
+        "q": "How do I convert percentage to CGPA?",
+        "a": "Divide the percentage by the multiplier. With the CBSE rule, 79.8 percent divided by 9.5 is a CGPA of 8.4. Use the same rule in both directions, or the numbers won't match."
+      },
+      {
+        "q": "Why does CBSE use 9.5?",
+        "a": "Byju's says the board averaged the marks of students in the 91 to 100 band over five years, got a figure close to 95, and divided it by the grade point of 10. The board treats the result as an approximation, not an exact percentage."
+      },
+      {
+        "q": "Is CGPA the average of my SGPAs?",
+        "a": "Only when every semester has the same credits. Otherwise each SGPA has to be weighted by that semester's credits before you average them. A calculator with credit weights does this for you."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.deccanherald.com/content/72524/formula-devised-calculate-marks-cbsc.html",
+        "title": "&#x27;Formula&#x27; devised to calculate marks of CBSC students",
+        "outlet": "deccanherald.com"
+      },
+      {
+        "url": "https://byjus.com/cbse/cgpa-to-percentage",
+        "title": "",
+        "outlet": "byjus.com"
+      },
+      {
+        "url": "https://news.careers360.com/cbse-10th-result-2026-out-how-calculate-cgpa-percentage-cbseresults-nic-in-digilocker-umang-9-point-grading-passing-marks/amp",
+        "title": "How to calculate percentage of marks in CBSE Class 10",
+        "outlet": "news.careers360.com"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "CGPA",
+      "CBSE",
+      "VTU",
+      "SGPA",
+      "Percentage"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "WHY 9.5?",
+      "headline": "The number behind your CGPA"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}

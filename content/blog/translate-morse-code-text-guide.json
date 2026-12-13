@@ -1,0 +1,80 @@
+{
+  "title": "How to Translate Morse Code to Text and Back",
+  "slug": "translate-morse-code-text-guide",
+  "excerpt": "Morse code is dots, dashes and gaps. Here is how the timing works, how to translate text both ways, and why SOS is sent as one signal.",
+  "body": "> **Quick answer.** Morse writes letters as dots and dashes. A dash is three dots long, letters are separated by a gap of three dots and words by seven. Type text in one box and Morse in the other to translate both ways.\n\n## The short answer\n\nMorse code writes each letter as a pattern of short signals (dots) and long signals (dashes). To translate text, type it into a [Morse code translator](/tools/morse-code-translator). To read Morse, put a space between letters and a slash between words, then type or paste it into the Morse box.\n\n## How the timing works\n\nThe timing is what makes Morse readable. According to Wikipedia's description of the ITU standard, a dash lasts three times as long as a dot. Each dot or dash is followed by a gap one dot long. Letters in a word are separated by a gap of three dots, and words by a gap of seven.\n\nThat's why the gaps matter as much as the signals. Send the same dots and dashes with the wrong gaps and the letters run together into something else.\n\n![Morse timing bars: a dot is 1 unit, a dash 3, a letter gap 3 and a word gap 7](/assets/blog/translate-morse-code-text-guide-art-timing-hd.jpg \"Relative lengths in ITU International Morse.\")\n\n## What the standard covers\n\nThe current international standard is ITU-R M.1677-1, and the ITU lists it as in force. Per Wikipedia, it encodes the 26 basic Latin letters, one accented letter (É), the digits 0 to 9, and some punctuation and procedural signals. There's no difference between upper and lower case.\n\nSo a translator will skip characters the code can't express. The one on this site tells you how many it left out.\n\n## How to translate text to Morse and back\n\n1. Type your text in the Text box. The Morse box fills in straight away, with a space between letters and a slash between words.\n2. To go the other way, paste dots and dashes into the Morse box. The decoded message appears in the Text box.\n3. Press Play to hear it and watch it flash as light. You can change the speed from 5 to 30 words per minute and the pitch from 300 to 1000 Hz.\n4. Copy the result, or use the tap key to practise sending by hand.\n\n## SOS is a special case\n\nSOS looks like three dots, three dashes, three dots. Wikipedia points out it isn't sent as three separate letters. It's a single prosign, run together with no gaps between the letters. You can send it by keying a radio, flashing a mirror or toggling a flashlight.\n\n## Speed, and why learners still bother\n\nOperators measure Morse speed in words per minute. Because words differ in length, standard words such as PARIS and CODEX are used for timing. The ARRL notes that the US amateur radio licence stopped requiring code entirely in 2007, yet it still lists training courses and practice files for people who want to learn it.\n\n## My take\n\nIf you're learning, don't memorise dots and dashes on paper. Learn each letter as a sound, since that's how it's actually used on air. Start at a speed where the gaps between letters are long enough to hear, and use a translator to check your answers.\n\n## Frequently asked questions\n\n### How do I translate text to Morse code?\n\nType or paste your text into the text box of a Morse translator. The Morse box fills in straight away, with a space between letters and a slash between words. Copy the result to take it with you.\n\n### How do I translate Morse code to text?\n\nPaste dots and dashes into the Morse box, with spaces between letters and a slash between words. The decoded message appears in the text box.\n\n### What does SOS look like in Morse code?\n\nThree dots, three dashes, three dots. Wikipedia notes it is sent as a single prosign, run together with no gaps between the letters, not as three separate letters.\n\n### How long is a dash compared with a dot?\n\nThree times as long. Letters in a word are separated by a gap of three dots and words by a gap of seven, according to Wikipedia's description of the ITU standard.\n\n## Sources\n\n1. [Morse code](https://en.wikipedia.org/wiki/Morse_code), en.wikipedia.org\n2. [M.1677�](https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en), itu.int\n3. [Learning Morse Code](https://www.arrl.org/learning-morse-code), arrl.org\n",
+  "cover": {
+    "src": "/assets/blog/translate-morse-code-text-guide-cover-hd.jpg",
+    "alt": "Morse code translator guide: dots and dashes as black blocks on a warm cream background, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "Morse code",
+    "Morse translator",
+    "SOS",
+    "ITU",
+    "Text to Morse"
+  ],
+  "publishAt": 1797480000000,
+  "updated": 1797202028012,
+  "words": 637,
+  "mins": 3,
+  "seo": {
+    "title": "Translate Morse Code to Text and Back",
+    "description": "How to translate Morse code to text and text to Morse: the dot and dash timing, what the ITU standard covers, and why SOS is one signal.",
+    "ogImage": "/assets/blog/translate-morse-code-text-guide-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "How do I translate text to Morse code?",
+        "a": "Type or paste your text into the text box of a Morse translator. The Morse box fills in straight away, with a space between letters and a slash between words. Copy the result to take it with you."
+      },
+      {
+        "q": "How do I translate Morse code to text?",
+        "a": "Paste dots and dashes into the Morse box, with spaces between letters and a slash between words. The decoded message appears in the text box."
+      },
+      {
+        "q": "What does SOS look like in Morse code?",
+        "a": "Three dots, three dashes, three dots. Wikipedia notes it is sent as a single prosign, run together with no gaps between the letters, not as three separate letters."
+      },
+      {
+        "q": "How long is a dash compared with a dot?",
+        "a": "Three times as long. Letters in a word are separated by a gap of three dots and words by a gap of seven, according to Wikipedia's description of the ITU standard."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Morse_code",
+        "title": "Morse code - Wikipedia",
+        "outlet": "en.wikipedia.org"
+      },
+      {
+        "url": "https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en",
+        "title": "M.1677�:�International Morse code",
+        "outlet": "itu.int"
+      },
+      {
+        "url": "https://www.arrl.org/learning-morse-code",
+        "title": "Learning Morse Code",
+        "outlet": "arrl.org"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Morse code",
+      "ITU",
+      "SOS",
+      "ARRL"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "THE GAPS MATTER",
+      "headline": "Dots, dashes and gaps"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}

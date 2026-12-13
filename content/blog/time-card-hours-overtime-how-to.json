@@ -1,0 +1,85 @@
+{
+  "title": "Time Card Calculator: Hours, Breaks and Overtime",
+  "slug": "time-card-hours-overtime-how-to",
+  "excerpt": "How to add up hours from start and finish times, take off breaks, convert to decimal hours and work out overtime, with the US and UK rules in brief.",
+  "body": "> **Quick answer.** Subtract start from finish, take off unpaid breaks, add the days, and convert to decimals for pay (7 hours 45 minutes is 7.75). In the US, covered employees get time and a half over 40 hours a week.\n\n## The short answer\n\nFor each day, subtract the start time from the finish time, then subtract unpaid breaks. Add the days for the week total. For pay, convert the hours to decimals first: 7 hours 45 minutes is 7.75. A [time card calculator](/tools/time-card-calculator) does the whole sum and splits out overtime.\n\n## Why time cards go wrong\n\nClock times rarely line up with whole hours, so subtracting 8:47 from 17:18 by hand is where mistakes creep in. Payroll forms then want the answer as a decimal, which adds a second step to get wrong.\n\nConverting is simple once you see it. Divide the minutes by 60 and add them to the hours. 7 hours 45 minutes is 7.75, and 7 hours 20 minutes is 7.33, rounded to two places. Then you can multiply by the hourly rate directly.\n\n## Overnight shifts\n\nIf the finish time is earlier than the start time, the shift ended the next day. A shift from 10:00 pm to 6:00 am is 8 hours before breaks. The calculator makes that assumption for you, so you don't have to split the shift across two days.\n\n## How overtime works in the US\n\nThe US Department of Labor says that, unless exempt, employees covered by the Fair Labor Standards Act must receive overtime pay for [hours worked over 40 in a workweek at not less than time and one-half their regular rate](https://www.dol.gov/agencies/whd/overtime). The Act sets no limit on weekly hours for employees aged 16 and over, and it doesn't require overtime for weekends or holidays as such.\n\nSo the basic sum is hours above 40, multiplied by your rate and by 1.5. If your own rules also count overtime per day, set a daily limit in the calculator too. The larger result applies and no hour is counted twice.\n\n![One work week as a bar: the first 40 hours are regular time, the hours after are overtime at time and a half](/assets/blog/time-card-hours-overtime-how-to-art-week-split-hd.jpg \"The US federal rule for covered, non-exempt staff.\")\n\n## Working hours in the UK\n\nThe UK works differently. Under GOV.UK's guidance the limit is an average of 48 hours a week, normally measured over 17 weeks, and you can choose to opt out. That's a cap on hours, not an overtime rate, so your contract decides how extra hours are paid.\n\n## Step by step\n\n1. Enter the start time, finish time and unpaid break in minutes for each day. Leave days off blank.\n2. Add your hourly rate if you want pay, and set the weekly overtime limit. It is 40 hours by default.\n3. Choose hours and minutes or decimal hours.\n4. Copy the summary or print it for your records.\n\n## My take\n\nRound the way your employer rounds, not the way that's easiest. If your payroll rounds to the nearest 15 minutes, set that in the calculator so your number matches theirs. Keep your own record too. If something looks off, a dated copy of your hours is the quickest way to raise it. This is a calculator, not payroll advice, so check your contract or local rules.\n\n## Frequently asked questions\n\n### How do I calculate hours worked on a time card?\n\nSubtract the start time from the end time, then subtract unpaid break time. Do it for each day and add the days for the weekly total. A time card calculator does all of it from your clock times.\n\n### How do I convert hours and minutes to decimals?\n\nDivide the minutes by 60 and add them to the hours. So 7 hours 45 minutes is 7.75, and 7 hours 20 minutes is 7.33.\n\n### Does it handle overnight shifts?\n\nYes. If the end time is earlier than the start time, the calculator treats the shift as ending the next day, so 10:00 pm to 6:00 am is 8 hours before breaks.\n\n### How is overtime worked out in the US?\n\nThe Department of Labor says covered, non-exempt employees must be paid at least time and one-half their regular rate for hours over 40 in a workweek. Your own rules may also count overtime per day, so check them.\n\n## Sources\n\n1. [Overtime Pay](https://www.dol.gov/agencies/whd/overtime), dol.gov\n2. [Fact Sheet #23: Overtime Pay Requirements of the FLSA](https://www.dol.gov/whd/regs/compliance/whdfs23.htm), dol.gov\n3. [Maximum weekly working hours: Overview](https://www.gov.uk/maximum-weekly-working-hours), gov.uk\n4. [Time clock](https://en.wikipedia.org/wiki/Time_clock), en.wikipedia.org\n",
+  "cover": {
+    "src": "/assets/blog/time-card-hours-overtime-how-to-cover-hd.jpg",
+    "alt": "Time card calculator guide: a weekly hours bar split at 40 hours, the part after it marked ×1.5, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "Time card calculator",
+    "Overtime",
+    "Decimal hours",
+    "Timesheet",
+    "Work hours"
+  ],
+  "publishAt": 1797566400000,
+  "updated": 1797202028596,
+  "words": 666,
+  "mins": 3,
+  "seo": {
+    "title": "Time Card Calculator: Hours and Overtime",
+    "description": "How to calculate hours worked on a time card: subtract breaks, convert to decimal hours, handle overnight shifts and work out overtime.",
+    "ogImage": "/assets/blog/time-card-hours-overtime-how-to-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "How do I calculate hours worked on a time card?",
+        "a": "Subtract the start time from the end time, then subtract unpaid break time. Do it for each day and add the days for the weekly total. A time card calculator does all of it from your clock times."
+      },
+      {
+        "q": "How do I convert hours and minutes to decimals?",
+        "a": "Divide the minutes by 60 and add them to the hours. So 7 hours 45 minutes is 7.75, and 7 hours 20 minutes is 7.33."
+      },
+      {
+        "q": "Does it handle overnight shifts?",
+        "a": "Yes. If the end time is earlier than the start time, the calculator treats the shift as ending the next day, so 10:00 pm to 6:00 am is 8 hours before breaks."
+      },
+      {
+        "q": "How is overtime worked out in the US?",
+        "a": "The Department of Labor says covered, non-exempt employees must be paid at least time and one-half their regular rate for hours over 40 in a workweek. Your own rules may also count overtime per day, so check them."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.dol.gov/agencies/whd/overtime",
+        "title": "Overtime Pay | U.S. Department of Labor",
+        "outlet": "dol.gov"
+      },
+      {
+        "url": "https://www.dol.gov/whd/regs/compliance/whdfs23.htm",
+        "title": "Fact Sheet #23: Overtime Pay Requirements of the FLSA | U.S. Department of Labor",
+        "outlet": "dol.gov"
+      },
+      {
+        "url": "https://www.gov.uk/maximum-weekly-working-hours",
+        "title": "Maximum weekly working hours: Overview - GOV.UK",
+        "outlet": "gov.uk"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Time_clock",
+        "title": "Time clock - Wikipedia",
+        "outlet": "en.wikipedia.org"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Time card",
+      "Overtime",
+      "FLSA",
+      "GOV.UK"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "40 HOURS, THEN?",
+      "headline": "Where overtime starts"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
