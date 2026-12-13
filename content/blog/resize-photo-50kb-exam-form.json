@@ -1,0 +1,80 @@
+{
+  "title": "Resize a Photo to 50 KB for Exam Forms",
+  "slug": "resize-photo-50kb-exam-form",
+  "excerpt": "Exam portals reject photos that are too big or too small. Here is how to hit the exact KB and size your form asks for, and why to trust the notice.",
+  "body": "> **Quick answer.** Take the size from your own notice, resize the photo or signature in a browser tool until the file size gauge turns green, then download. Don't rely on pixel numbers quoted on blogs.\n\n## The short answer\n\nUse the numbers in your own form's notice, not the ones on a blog. Pick the size in a resizer, drag your face or signature into the frame, and download once the file size sits inside the allowed range. The one on this site runs in your browser, so the photo isn't uploaded.\n\n## Why uploads fail\n\nApplication portals set a file-size range in KB, and sometimes pixels or millimetres too. A photo straight from a phone is far too big, and a heavily compressed one can fall under the minimum. Either way the portal refuses it.\n\nThe range also changes by exam and by year. For SSC CGL 2026, PracticeMock says the signature is a JPEG or JPG of 10 to 20 KB, and that the photo is [captured live through a webcam or mobile device](https://www.practicemock.com/blog/ssc-cgl-signature-size-and-photo-rules/) rather than uploaded. Physics Wallah gives the same signature range.\n\n## Don't trust the pixel numbers you see online\n\nPracticeMock adds a warning that's worth remembering. Many online pages quote 140 x 60 pixels for the SSC CGL signature, but it says that shouldn't be treated as an official requirement for 2026, because the notice gives the file-size range and physical dimensions, not a fixed pixel count.\n\nSo copy the numbers from your own notification, and check them again when the exam cycle changes.\n\n## How to resize a photo or signature for a form\n\n1. Choose Photo, Signature or Any image in the [exam photo resizer](/tools/exam-photo-resizer).\n2. Pick a common size, or type the numbers from your form: pixels or millimetres, plus the smallest and largest file size.\n3. Drop in your image, drag it into the frame and zoom until your face or signature sits where you want it.\n4. Watch the gauge. It shows where the file lands inside the allowed weight, and you download when it turns green.\n\n![Three steps for an exam form photo: pick the size, frame the picture, wait for the gauge to turn green](/assets/blog/resize-photo-50kb-exam-form-art-three-steps-hd.jpg \"The whole job in three moves.\")\n\n## A few habits that save a rejected form\n\n- Sign on plain white paper with a dark pen, then scan or photograph it in good light, so the signature stays readable after compression.\n- Keep your face centred with some space above the head, since the crop frame is fixed.\n- Save a copy of the final file. Some portals ask for the same image again at a later stage.\n- Check the format as well as the size. PracticeMock says the SSC signature has to be JPEG or JPG.\n\n## My take\n\nI'd resize the files before you open the application form, not during it. Form sessions time out, and it's easier to fix a file when you aren't racing a clock. If the notice and a coaching site disagree, believe the notice.\n\n## Frequently asked questions\n\n### How do I reduce a photo to 50 KB for a form?\n\nOpen the resizer, choose Photo, then type the smallest and largest file size from your form. Drag your face into the frame and zoom, then download once the gauge shows the file is inside the allowed range.\n\n### Is my photo uploaded when I resize it?\n\nNo. The resizer on this site works in your browser, so the image stays on your device.\n\n### What size should an SSC CGL signature be?\n\nPracticeMock and Physics Wallah both give a JPEG or JPG of 10 to 20 KB for SSC CGL 2026. Always confirm against the current notice, because sizes change by exam and year.\n\n### Should I use the pixel size I found on a blog?\n\nOnly if it matches your notice. PracticeMock says the 140 x 60 pixel figure quoted for the SSC CGL signature shouldn't be presented as an official 2026 requirement.\n\n## Sources\n\n1. [SSC CGL Signature Size 2026](https://www.practicemock.com/blog/ssc-cgl-signature-size-and-photo-rules/), practicemock.com\n2. [SSC CGL Photo and Signature Size 2026, Check Dimensions, Format, Upload Rules](https://www.pw.live/ssc/exams/ssc-cgl-photo-and-signature-size-2026), pw.live\n3. [SSC CHSL Recruitment 2026, Notification Out for 2536 Vacancies, Online Form, Exam Dates](https://testbook.com/ssc-chsl/photo-and-signature-size), testbook.com\n",
+  "cover": {
+    "src": "/assets/blog/resize-photo-50kb-exam-form-cover-hd.jpg",
+    "alt": "Exam photo resizer guide: a file size gauge with the allowed range in blue and the file inside it, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "Exam photo resizer",
+    "Resize photo to KB",
+    "Signature size",
+    "Form upload",
+    "SSC"
+  ],
+  "publishAt": 1797393600000,
+  "updated": 1797202027442,
+  "words": 624,
+  "mins": 3,
+  "seo": {
+    "title": "Resize a Photo to 50 KB for Exam Forms",
+    "description": "How to resize a photo or signature to the exact KB, pixels or mm an exam form asks for, and why you should trust your notice over blogs.",
+    "ogImage": "/assets/blog/resize-photo-50kb-exam-form-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "How do I reduce a photo to 50 KB for a form?",
+        "a": "Open the resizer, choose Photo, then type the smallest and largest file size from your form. Drag your face into the frame and zoom, then download once the gauge shows the file is inside the allowed range."
+      },
+      {
+        "q": "Is my photo uploaded when I resize it?",
+        "a": "No. The resizer on this site works in your browser, so the image stays on your device."
+      },
+      {
+        "q": "What size should an SSC CGL signature be?",
+        "a": "PracticeMock and Physics Wallah both give a JPEG or JPG of 10 to 20 KB for SSC CGL 2026. Always confirm against the current notice, because sizes change by exam and year."
+      },
+      {
+        "q": "Should I use the pixel size I found on a blog?",
+        "a": "Only if it matches your notice. PracticeMock says the 140 x 60 pixel figure quoted for the SSC CGL signature shouldn't be presented as an official 2026 requirement."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.practicemock.com/blog/ssc-cgl-signature-size-and-photo-rules/",
+        "title": "SSC CGL Signature Size 2026: Dimensions, KB & Photo Rules",
+        "outlet": "practicemock.com"
+      },
+      {
+        "url": "https://www.pw.live/ssc/exams/ssc-cgl-photo-and-signature-size-2026",
+        "title": "SSC CGL Photo and Signature Size 2026, Check Dimensions, Format, Upload Rules",
+        "outlet": "pw.live"
+      },
+      {
+        "url": "https://testbook.com/ssc-chsl/photo-and-signature-size",
+        "title": "SSC CHSL Recruitment 2026, Notification Out for 2536 Vacancies, Online Form, Exam Dates",
+        "outlet": "testbook.com"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "SSC CGL",
+      "JPEG",
+      "File size",
+      "Signature"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "TOO BIG? TOO SMALL?",
+      "headline": "Hit the exact KB"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
