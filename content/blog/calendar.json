@@ -436,7 +436,9 @@
         "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
       ],
       "score": 9,
-      "status": "planned"
+      "status": "written",
+      "slug": "nestle-data-breach-what-is-confirmed",
+      "key": "nestle-data-breach"
     },
     "2026-12-15": {
       "title": "Perplexity says it caught an autonomous AI hacker trying to steal tokens",
@@ -750,6 +752,18 @@
       "score": 5,
       "status": "planned",
       "topic": "explainer"
+    },
+    "2027-01-12": {
+      "title": "Valve Steam antitrust lawsuit finally heads to a jury trial: what players and developers should know",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Need trial date and claims from court filings or a second outlet.",
+      "urls": [
+        "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
+      ],
+      "score": 8,
+      "key": "valve-antitrust-jury-trial",
+      "status": "planned"
     }
   },
   "backlog": [
@@ -4445,9 +4459,10 @@
       "urls": [
         "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-am",
         "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-        "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+        "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+        "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern"
       ],
-      "angle": "AP source (via SecurityWeek 10 Dec): AI-driven attacks hit at least 17 states, 7 portals offline. Single-source so far, need a second outlet.",
+      "angle": "AP source (via SecurityWeek 10 Dec): AI-driven attacks hit at least 17 states, 7 portals offline. Single-source so far, need a second outlet. Update 2026-12-13: NPR reports Maryland declared a state of emergency; more than a dozen states face possible threats to unemployment or payroll systems.",
       "added": "2026-12-09"
     },
     {
@@ -4601,18 +4616,6 @@
         "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/"
       ],
       "angle": "Same lane as the FC 27 Motson AI voice post. Need a second outlet and the studio statement."
-    },
-    {
-      "kind": "news",
-      "added": "2026-12-09",
-      "key": "valve-antitrust-jury-trial",
-      "title": "Valve Steam antitrust lawsuit finally heads to a jury trial: what players and developers should know",
-      "topic": "gaming",
-      "score": 8,
-      "urls": [
-        "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
-      ],
-      "angle": "Need trial date and claims from court filings or a second outlet."
     },
     {
       "kind": "news",
@@ -5107,6 +5110,54 @@
       ],
       "angle": "Attributed to suspected Turla group by Microsoft; trade-only likely (--trade). Check Microsoft blog.",
       "added": "2026-12-12"
+    },
+    {
+      "key": "eve-online-breach-real-identities",
+      "title": "EVE Online breach links players to real identities: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+      ],
+      "angle": "Fenris Creations warns of a breach letting an attacker link in-game characters to real identities; need a second outlet and the official notice before writing",
+      "added": "2026-12-13"
+    },
+    {
+      "key": "mediatek-ap-driver-wifi-flaws",
+      "title": "MediaTek access point driver flaws: WPA2/WPA3 auth bypass, what to check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+      ],
+      "angle": "oss-security disclosure 2026-12-12 (HN 273 points); needs vendor advisory and trade coverage; trade-only likely",
+      "added": "2026-12-13"
+    },
+    {
+      "key": "openai-revenue-slowdown-november",
+      "title": "OpenAI reportedly missed most revenue targets in November: what it means",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      ],
+      "angle": "Reported, unconfirmed; need a second outlet and OpenAI response",
+      "added": "2026-12-13"
+    },
+    {
+      "key": "home-assistant-critical-update-2026-12-2",
+      "title": "Home Assistant 2026.12.2 critical security update: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+      ],
+      "angle": "Smart-home hub patch advisory; HN 257 points. Needs a second independent outlet (Trail of Bits post referenced) before writing.",
+      "added": "2026-12-13"
     }
   ],
   "covered": [
@@ -5160,6 +5211,7 @@
     "f5-bigip-apm-exploited",
     "nano-banana-3-review",
     "hashicorp-github-breach",
-    "openai-gpt-6-3-astra"
+    "openai-gpt-6-3-astra",
+    "nestle-data-breach"
   ]
 }
