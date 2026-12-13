@@ -5146,6 +5146,18 @@
       ],
       "angle": "Reported, unconfirmed; need a second outlet and OpenAI response",
       "added": "2026-12-13"
+    },
+    {
+      "key": "home-assistant-critical-update-2026-12-2",
+      "title": "Home Assistant 2026.12.2 critical security update: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+      ],
+      "angle": "Smart-home hub patch advisory; HN 257 points. Needs a second independent outlet (Trail of Bits post referenced) before writing.",
+      "added": "2026-12-13"
     }
   ],
   "covered": [
