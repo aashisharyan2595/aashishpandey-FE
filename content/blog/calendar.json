@@ -750,6 +750,18 @@
       "score": 5,
       "status": "planned",
       "topic": "explainer"
+    },
+    "2027-01-12": {
+      "title": "Valve Steam antitrust lawsuit finally heads to a jury trial: what players and developers should know",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Need trial date and claims from court filings or a second outlet.",
+      "urls": [
+        "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
+      ],
+      "score": 8,
+      "key": "valve-antitrust-jury-trial",
+      "status": "planned"
     }
   },
   "backlog": [
@@ -4602,18 +4614,6 @@
         "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/"
       ],
       "angle": "Same lane as the FC 27 Motson AI voice post. Need a second outlet and the studio statement."
-    },
-    {
-      "kind": "news",
-      "added": "2026-12-09",
-      "key": "valve-antitrust-jury-trial",
-      "title": "Valve Steam antitrust lawsuit finally heads to a jury trial: what players and developers should know",
-      "topic": "gaming",
-      "score": 8,
-      "urls": [
-        "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
-      ],
-      "angle": "Need trial date and claims from court filings or a second outlet."
     },
     {
       "kind": "news",

@@ -978,7 +978,10 @@
     "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/": 1797126356764,
     "https://github.com/McFredward/TableTop-Beamer": 1797126356764,
     "https://www.pcgamer.com/games/action/silksong-boatbug-location/": 1797126356764,
-    "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/": 1797126356764
+    "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/": 1797126356764,
+    "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/": 1797140743210,
+    "https://math.mit.edu/~drew/erh/": 1797140743210,
+    "https://news.ycombinator.com/item?id=50865757": 1797140743210
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -1030,6 +1033,7 @@
     "doordash-breach-ai-tools-what-to-do",
     "f5-big-ip-apm-zero-day-exploited-patch",
     "hashicorp-breach-pause-terraform-upgrades",
-    "nano-banana-3-review-layers-pros-cons"
+    "nano-banana-3-review-layers-pros-cons",
+    "gpt-6-3-astra-vs-claude-fable-5-2"
   ]
 }
