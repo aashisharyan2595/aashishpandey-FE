@@ -436,7 +436,9 @@
         "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
       ],
       "score": 9,
-      "status": "planned"
+      "status": "written",
+      "slug": "nestle-data-breach-what-is-confirmed",
+      "key": "nestle-data-breach"
     },
     "2026-12-15": {
       "title": "Perplexity says it caught an autonomous AI hacker trying to steal tokens",
@@ -5197,6 +5199,7 @@
     "f5-bigip-apm-exploited",
     "nano-banana-3-review",
     "hashicorp-github-breach",
-    "openai-gpt-6-3-astra"
+    "openai-gpt-6-3-astra",
+    "nestle-data-breach"
   ]
 }
