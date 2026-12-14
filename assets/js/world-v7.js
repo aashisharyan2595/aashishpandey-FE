@@ -942,8 +942,9 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     scene.add(mts);
     // snow caps on the tallest peaks
     const NC = 60, caps = new THREE.InstancedMesh(new THREE.ConeGeometry(1, 1, 7).translate(0, 0.5, 0), new THREE.MeshBasicMaterial({ color: '#eef3fb', fog: false }), NC); caps.name = 'far-mountain-caps'; let ci = 0;
-    for (let k = 0; k < N && ci < NC; k++) { mts.getMatrixAt(k, dummy.matrix); dummy.matrix.decompose(dummy.position, dummy.quaternion, dummy.scale); if (dummy.scale.y < 520 && rnd() > 0.3) continue;
+    for (let k = 0; k < N && ci < NC; k++) { mts.getMatrixAt(k, dummy.matrix); dummy.matrix.decompose(dummy.position, dummy.quaternion, dummy.scale); if (dummy.scale.y < 480) continue;
       const h = dummy.scale.y, r = dummy.scale.x; dummy.position.y += h * 0.32; dummy.scale.set(r * 0.4, h * 0.26, r * 0.4); dummy.updateMatrix(); caps.setMatrixAt(ci++, dummy.matrix); }
+    { let sd = seed, c = 0; for (let k = 59; k < N && c < 34; k++) { sd = (sd * 16807) % 2147483647; if ((sd - 1) / 2147483646 <= 0.55) c++; } seed = sd; } // keep the seeded random stream exactly as before so no other prop moves
     caps.count = ci; scene.add(caps); farMts = { m: mts.material, c: caps.material }; }
 
   // Clouds
