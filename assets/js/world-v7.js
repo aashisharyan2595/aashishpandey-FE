@@ -2216,7 +2216,23 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       rk.count = k; scene.add(rk); }
     { const NRd = lp ? 200 : 420, rd = inst(new THREE.CylinderGeometry(0.014, 0.022, 1, 3).translate(0, 0.5, 0), std('#8a9a4a'), NRd, 'lagoon-reeds'); let k = 0;
       for (let i = 0; i < NRd * 6 && k < NRd; i++) { const a = rnd() * 6.28, r = LAGOON.r * (0.85 + rnd() * 0.35), x = LAGOON.x + Math.cos(a) * r, z = LAGOON.z + Math.sin(a) * r, g = hFast(x, z); if (g < LAGOON.y - 0.5 || g > LAGOON.y + 0.6) continue; putI(rd, k++, x, Math.min(g, LAGOON.y - 0.05), z, 0, 1, 1 + rnd() * 1.1, 1, null, (rnd() - 0.5) * 0.2, (rnd() - 0.5) * 0.2); }
-      rd.count = k; scene.add(rd); } });
+      rd.count = k; scene.add(rd); }
+    // Denser savanna: thorn shrubs, straw tufts, dead trees and wildflowers (own RNG seed, so existing draws are unchanged)
+    { const keep = seed; seed = 5151;
+      { const NS = Math.round(260 * n), sm = std('#ffffff'); windify(sm, 0.15); const sb = inst(new THREE.IcosahedronGeometry(1, 1), sm, NS, 'savanna-thorn-shrubs'), SH = ['#7a8a3e', '#6a7a34', '#8a8a46', '#5f7030']; let c = 0;
+        for (let i = 0; i < NS * 3 && c < NS; i++) { const q = inReg(R, 1, 4); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 0.8)) continue; const sc = 0.5 + rnd() * 0.8; putI(sb, c++, x, hFast(x, z) + sc * 0.3, z, rnd() * 6, sc * 1.5, sc * 0.55, sc * 1.4, pick(SH)); }
+        sb.count = c; scene.add(sb); }
+      { const NT = Math.round(240 * n), tf = std('#ffffff'); windify(tf, 0.6, 1); const tg = inst(new THREE.ConeGeometry(0.05, 1, 3).translate(0, 0.5, 0), tf, NT * 7, 'savanna-tufts'), TC = ['#d8bc68', '#c8a858', '#e0c878', '#b89a4c']; let c = 0;
+        for (let i = 0; i < NT * 3 && c < NT * 7; i++) { const q = inReg(R, 1, 3); if (!q) continue; const [cx, cz] = q, col = pick(TC); for (let j = 0; j < 7; j++) { const x = cx + (rnd() - 0.5) * 0.9, z = cz + (rnd() - 0.5) * 0.9; putI(tg, c++, x, hFast(x, z) - 0.03, z, rnd() * 6, 1, 1.1 + rnd() * 1.1, 1, col, (rnd() - 0.5) * 0.3, (rnd() - 0.5) * 0.3); } }
+        tg.count = c; scene.add(tg); }
+      { const ND = Math.round(26 * n), dt = inst(new THREE.CylinderGeometry(0.06, 0.16, 1, 5).translate(0, 0.5, 0), std('#9a8a76'), ND * 4, 'savanna-dead-trees'); let c = 0, k = 0;
+        for (let i = 0; i < ND * 4 && k < ND; i++) { const q = inReg(R, 0.95, 6); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 2.5)) continue; const y = hFast(x, z) - 0.1, h = 3 + rnd() * 2.5, a = rnd() * 6.28;
+          putI(dt, c++, x, y, z, a, 1.2, h, 1.2); for (let j = 0; j < 3; j++) putI(dt, c++, x, y + h * (0.55 + j * 0.15), z, a + j * 2.1, 0.6, h * (0.4 - j * 0.07), 0.6, null, 0, 0.7 + rnd() * 0.5); addSolid(x, z, 0.3); k++; }
+        dt.count = c; scene.add(dt); }
+      { const NF = Math.round(480 * n), fl = inst(new THREE.SphereGeometry(0.09, 6, 4), std('#ffffff', { roughness: 0.7 }), NF, 'savanna-flowers'), FC = ['#e8742a', '#d83a3a', '#e8c23a', '#b04a9a']; let c = 0;
+        for (let i = 0; i < NF && c < NF; i++) { const q = inReg(R, 1, 3); if (!q) continue; const [cx, cz] = q, col = pick(FC); for (let j = 0; j < 5 && c < NF; j++) { const x = cx + (rnd() - 0.5) * 1.6, z = cz + (rnd() - 0.5) * 1.6; putI(fl, c++, x, hFast(x, z) + 0.3 + rnd() * 0.25, z, 0, 1, 1, 1, col); } }
+        fl.count = c; scene.add(fl); }
+      seed = keep; } });
   await __y(); deferred.push(() => { const n = lp ? 0.5 : 1, R = BLOSSOM, PK = ['#f4b8cc', '#f8c8d8', '#eea8c0', '#fbe0ea', '#f2a6c2'], CT = [];
     { const NT = Math.round(200 * n), tr = inst(new THREE.CylinderGeometry(0.16, 0.3, 1, 7).translate(0, 0.5, 0), std('#4a3230'), NT * 3, 'cherry-trunks'), cm = std('#ffffff'); windify(cm, 0.22);
       const cr = inst(new THREE.IcosahedronGeometry(1, 1), cm, NT * 4, 'cherry-crowns'); let k = 0, t = 0, c = 0;
@@ -2236,7 +2252,42 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       for (let k = 0; k < (lp ? 6 : 10); k++) { const [x0, z0, dx, dz] = polyAt(S, 0.62 + k / 10 * 0.36), sd = k % 2 ? 1 : -1, x = x0 - dz * 3.8 * sd, z = z0 + dx * 3.8 * sd, y = hFast(x, z), grp = new THREE.Group(); grp.name = 'stone-lantern'; grp.position.set(x, y, z);
         const add = (geo, mat, py, ry = 0) => { const m = mk(geo, mat, 'stone-lantern-part'); m.position.y = py; m.rotation.y = ry; m.castShadow = !lp; grp.add(m); };
         add(new THREE.BoxGeometry(0.5, 0.2, 0.5), stoneM, 0.1); add(new THREE.CylinderGeometry(0.1, 0.12, 0.8, 8), stoneM, 0.6); add(new THREE.BoxGeometry(0.36, 0.3, 0.36), warmBasic, 1.15); add(new THREE.ConeGeometry(0.4, 0.24, 4), roofM, 1.42, Math.PI / 4); add(new THREE.SphereGeometry(0.06, 8, 6), roofM, 1.58);
-        scene.add(grp); const gl = glowSprite('#ffc36b', 1.6, 0.8); gl.position.set(x, y + 1.15, z); scene.add(gl); glows.push({ s: gl, base: 0.12, n: 0.95 }); addSolid(x, z, 0.35); } } });
+        scene.add(grp); const gl = glowSprite('#ffc36b', 1.6, 0.8); gl.position.set(x, y + 1.15, z); scene.add(gl); glows.push({ s: gl, base: 0.12, n: 0.95 }); addSolid(x, z, 0.35); } }
+    // Denser blossom valley: bamboo clumps, hydrangea bushes and mossy stones (own RNG seed)
+    { const keep = seed; seed = 6161;
+      { const NB = Math.round(60 * n), bm = std('#ffffff'); windify(bm, 0.3); const st = inst(new THREE.CylinderGeometry(0.035, 0.05, 1, 5).translate(0, 0.5, 0), bm, NB * 7, 'bamboo-stalks'), lf = inst(new THREE.IcosahedronGeometry(1, 0), bm, NB * 14, 'bamboo-leaves'), BC2 = ['#7aa84a', '#8ab850', '#6a984a'], LC = ['#5a9a3a', '#6aaa44', '#4a8a34']; let c = 0, d = 0;
+        for (let i = 0; i < NB * 10 && c < NB * 7; i++) { const q = inReg(R, 0.95, 5); if (!q) continue; const [cx, cz] = q; if (collideAt(cx, cz, 1.5) || steep(cx, cz)) continue;
+          for (let j = 0; j < 7; j++) { const x = cx + (rnd() - 0.5) * 1.6, z = cz + (rnd() - 0.5) * 1.6, y = hFast(x, z) - 0.05, h = 4.5 + rnd() * 3.5, lean = (rnd() - 0.5) * 0.18; putI(st, c++, x, y, z, rnd() * 6, 1, h, 1, pick(BC2), lean, lean * 0.6);
+            for (let m = 0; m < 2; m++) putI(lf, d++, x - Math.sin(lean) * h * (0.7 + m * 0.3), y + h * (0.72 + m * 0.26), z, rnd() * 6, 0.55, 0.14, 0.38, pick(LC)); } addSolid(cx, cz, 0.8); }
+        st.count = c; lf.count = d; scene.add(st, lf); }
+      { const NH = Math.round(240 * n), hm = std('#ffffff'); windify(hm, 0.2); const hb = inst(new THREE.IcosahedronGeometry(1, 1), hm, NH, 'hydrangea-bushes'), HC = ['#8a7ad8', '#6a8ae0', '#e08ac0', '#b88ae8', '#7ab0e8']; let c = 0;
+        for (let i = 0; i < NH * 3 && c < NH; i++) { const q = inReg(R, 1, 3.5); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 0.9)) continue; const sc = 0.45 + rnd() * 0.6; putI(hb, c++, x, hFast(x, z) + sc * 0.4, z, rnd() * 6, sc * 1.3, sc * 0.8, sc * 1.2, pick(HC)); }
+        hb.count = c; scene.add(hb); }
+      { const NR = Math.round(90 * n), rk = inst(new THREE.DodecahedronGeometry(1, 0), std('#ffffff'), NR, 'mossy-stones'); let c = 0;
+        for (let i = 0; i < NR * 3 && c < NR; i++) { const q = inReg(R, 1, 4); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 1)) continue; const s = 0.4 + rnd() * 0.9; putI(rk, c++, x, hFast(x, z) + s * 0.25, z, rnd() * 6, s * 1.2, s * 0.7, s, pick(['#7a8a6a', '#8a9478', '#6a7a60'])); if (s > 0.9) addSolid(x, z, s * 0.9, s * 0.8); }
+        rk.count = c; scene.add(rk); }
+      seed = keep; } });
+  // Wayside variety along the whole map (outside the three biomes): own RNG seed
+  await __y(); deferred.push(() => { const n = lp ? 0.5 : 1, keep = seed; seed = 6363;
+    const free = (minR, maxR) => { for (let t = 0; t < 30; t++) { const z = lerp(TZ0 - 20, ZEND + 10, rnd()), x = roadX(z) + (rnd() < 0.5 ? -1 : 1) * (minR + Math.pow(rnd(), 1.3) * (maxR - minR));
+        if (!okSpot(x, z, minR * 0.8) || waterAt(x, z) !== null || regW(JUNGLE, x, z) > 0.02 || regW(SAVANNA, x, z) > 0.02 || regW(BLOSSOM, x, z) > 0.02) continue; const y = hFast(x, z); if (y < SEA_Y + 1.5 || snowAt(x, y, z) > 0.1 || steep(x, z) || collideAt(x, z, 1)) continue; return [x, z, y]; } return null; };
+    { const NT = Math.round(380 * n), tf = std('#ffffff'); windify(tf, 0.5, 1); const tg = inst(new THREE.ConeGeometry(0.05, 1, 3).translate(0, 0.5, 0), tf, NT * 6, 'wayside-tufts'), TC = ['#5a8a3a', '#6a9a42', '#7aa24a', '#a8a850', '#4a7a34']; let c = 0;
+      for (let i = 0; i < NT && c < NT * 6; i++) { const q = free(5, 95); if (!q) continue; const col = pick(TC); for (let j = 0; j < 6; j++) { const x = q[0] + (rnd() - 0.5) * 0.9, z = q[1] + (rnd() - 0.5) * 0.9; putI(tg, c++, x, hFast(x, z) - 0.03, z, rnd() * 6, 1, 0.8 + rnd() * 0.9, 1, col, (rnd() - 0.5) * 0.3, (rnd() - 0.5) * 0.3); } }
+      tg.count = c; scene.add(tg); }
+    { const NS = Math.round(420 * n), sm = std('#ffffff'); windify(sm, 0.2); const sb = inst(new THREE.IcosahedronGeometry(1, 1), sm, NS, 'wayside-shrubs'), fl = inst(new THREE.SphereGeometry(0.08, 6, 4), std('#ffffff', { roughness: 0.7 }), NS * 5, 'wayside-blooms'), SC3 = ['#4a7a34', '#5a8a3a', '#3a6a30', '#6a8a3a', '#9a6a34', '#b8742e'], FC = ['#ffffff', '#f2e27a', '#e8742a', '#c8a0f0', '#f08ab0']; let c = 0, d = 0;
+      for (let i = 0; i < NS && c < NS; i++) { const q = free(5, 95); if (!q) continue; const sc = 0.4 + rnd() * 0.7; putI(sb, c++, q[0], q[2] + sc * 0.35, q[1], rnd() * 6, sc * 1.3, sc * 0.8, sc * 1.2, pick(SC3));
+        if (rnd() < 0.5) { const col = pick(FC); for (let j = 0; j < 5; j++) putI(fl, d++, q[0] + (rnd() - 0.5) * sc * 1.6, q[2] + sc * (0.6 + rnd() * 0.4), q[1] + (rnd() - 0.5) * sc * 1.6, 0, 1, 1, 1, col); } }
+      sb.count = c; fl.count = d; scene.add(sb, fl); }
+    { const NR = Math.round(260 * n), rk = inst(new THREE.DodecahedronGeometry(1, 0), std('#ffffff'), NR, 'wayside-boulders'), NSt = Math.round(110 * n), sm2 = inst(new THREE.CylinderGeometry(0.3, 0.38, 1, 7).translate(0, 0.5, 0), std('#5a4430'), NSt, 'wayside-stumps'); let c = 0, e = 0;
+      for (let i = 0; i < NR && c < NR; i++) { const q = free(6, 100); if (!q) continue; const s = 0.4 + Math.pow(rnd(), 2) * 1.6; putI(rk, c++, q[0], q[2] + s * 0.25, q[1], rnd() * 6, s * 1.2, s * 0.7, s, pick(['#6a6a60', '#7a7a6e', '#5a6a54', '#7a7064'])); if (s > 1.1) addSolid(q[0], q[1], s * 0.9, s * 0.8); }
+      for (let i = 0; i < NSt && e < NSt; i++) { const q = free(7, 100); if (!q) continue; putI(sm2, e++, q[0], q[2] - 0.05, q[1], rnd() * 6, 0.8 + rnd() * 0.6, 0.35 + rnd() * 0.45, 0.8 + rnd() * 0.6); addSolid(q[0], q[1], 0.35); }
+      rk.count = c; sm2.count = e; scene.add(rk, sm2); }
+    { const NC = Math.round(60 * n), cm = std('#5f8a4a'), cb = inst(new THREE.CylinderGeometry(0.22, 0.26, 1, 7).translate(0, 0.5, 0), cm, NC * 3, 'cactus'), ND = Math.round(110 * n), ds = inst(new THREE.ConeGeometry(0.7, 0.9, 6).translate(0, 0.45, 0), std('#ffffff'), ND, 'desert-scrub'); let c = 0, k = 0, e = 0;
+      for (let i = 0; i < NC * 4 && k < NC; i++) { const a = rnd() * 6.28, r = Math.sqrt(rnd()) * DESERT.r * 0.95, x = DESERT.x + Math.cos(a) * r, z = DESERT.z + Math.sin(a) * r; if (collideAt(x, z, 1.5) || waterAt(x, z) !== null) continue; const y = hFast(x, z) - 0.1, h = 1.6 + rnd() * 1.8, ry = rnd() * 6;
+        putI(cb, c++, x, y, z, ry, 1, h, 1); for (const sd of [-1, 1]) putI(cb, c++, x + Math.cos(ry) * 0.2 * sd, y + h * 0.5, z - Math.sin(ry) * 0.2 * sd, ry, 0.6, h * 0.35, 0.6, null, 0, sd * 1.1); addSolid(x, z, 0.3); k++; }
+      for (let i = 0; i < ND * 3 && e < ND; i++) { const a = rnd() * 6.28, r = Math.sqrt(rnd()) * DESERT.r * 1.05, x = DESERT.x + Math.cos(a) * r, z = DESERT.z + Math.sin(a) * r; if (collideAt(x, z, 1) || waterAt(x, z) !== null) continue; const s = 0.4 + rnd() * 0.7; putI(ds, e++, x, hFast(x, z) - 0.05, z, rnd() * 6, s, s * (0.6 + rnd() * 0.5), s, pick(['#8a7a4a', '#9a8450', '#7a6a40'])); }
+      cb.count = c; ds.count = e; scene.add(cb, ds); }
+    seed = keep; });
   // Contact shadows: soft dark blobs under trunks and boulders (cheap ambient occlusion)
   await __y(); deferred.push(() => { const bc = document.createElement('canvas'); bc.width = bc.height = 64; const g2 = bc.getContext('2d'), gr = g2.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.5, 'rgba(255,255,255,.5)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g2.fillStyle = gr; g2.fillRect(0, 0, 64, 64);
     const mat = new THREE.MeshBasicMaterial({ color: '#000000', alphaMap: new THREE.CanvasTexture(bc), transparent: true, opacity: 0.42, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 });
