@@ -2203,7 +2203,8 @@
       "urls": [
         "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
         "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-        "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"
+        "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+        "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
       ],
       "angle": "Confirm on cisa.gov KEV and a second outlet; patch steps for small IT teams running Mitel phones or Juniper gear.",
       "added": "2026-11-26"
@@ -5008,9 +5009,10 @@
       "score": 8,
       "urls": [
         "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-        "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+        "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+        "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
       ],
-      "angle": "Third-party processor breach; what passengers should check"
+      "angle": "Third-party processor breach; what passengers should check; 14 Dec: SecurityWeek says five European airlines disclosed breaches, check if one story"
     },
     {
       "kind": "news",
@@ -5030,11 +5032,12 @@
       "key": "vite-flaw-havoc",
       "title": "Critical Vite flaw exploited to deploy Havoc: what developers should patch",
       "topic": "security",
-      "score": 7,
+      "score": 8,
       "urls": [
-        "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
       ],
-      "angle": "Trade-only likely (--trade); need advisory plus 3 outlets"
+      "angle": "Trade-only likely (--trade); need advisory plus 3 outlets; 14 Dec: backdoor reportedly targets Claude Code and Codex users, extra reader pull"
     },
     {
       "kind": "news",
@@ -5170,6 +5173,31 @@
       ],
       "angle": "What the malware does, which devices, how to check and remove. Needs 3+ outlets and a primary source before writing.",
       "added": "2026-12-14"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-14",
+      "key": "trump-federal-cyber-review-ai-attacks",
+      "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states: what is known",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+        "https://www.npr.org/2026/12/14/nx-s1-6074593/director-of-national-employment-law-project-discusses-hacking-in-several-states"
+      ],
+      "angle": "Memo plus state hacks; need a second outlet and the memo text; keep US-political framing neutral, note India relevance only if sources cover it"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-14",
+      "key": "south-korea-free-ai-agents-51m",
+      "title": "South Korea gives all 51M citizens a free homegrown AI agent: what it is",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+      ],
+      "angle": "Launch 15 Dec; need a Korean or second outlet and official source"
     }
   ],
   "covered": [
