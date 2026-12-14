@@ -2091,7 +2091,17 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   await __y(); WPOOLS.forEach(P => { const S2 = P.r * 3, N2 = 40, sd = new Uint8Array(N2 * N2 * 4);
     for (let j = 0; j < N2; j++) for (let i = 0; i < N2; i++) { const x = P.x - S2 / 2 + (i + 0.5) / N2 * S2, z = P.z - S2 / 2 + (j + 0.5) / N2 * S2, o = (j * N2 + i) * 4; sd[o] = Math.round(clamp((P.y - H(x, z)) / 4, 0, 1) * 255); sd[o + 3] = 255; }
     const tex = new THREE.DataTexture(sd, N2, N2); tex.magFilter = tex.minFilter = THREE.LinearFilter; tex.needsUpdate = true;
-    const mat = water.material.clone(); mat.uniforms = { ...wU, shore: { value: tex }, lakeO: { value: new THREE.Vector3(P.x - S2 / 2, P.z - S2 / 2, S2) }, lakeC: { value: new THREE.Vector3(P.x, P.z, P.r) } };
+    const mat = water.material.clone(), cl = P.dx !== undefined; mat.uniforms = { ...wU, shore: { value: tex }, lakeO: { value: new THREE.Vector3(P.x - S2 / 2, P.z - S2 / 2, S2) }, lakeC: { value: new THREE.Vector3(P.x, P.z, P.r) },
+      // waterfall pools: tinted by the surroundings, with a splash and rings where the fall lands (tint.w = 0 keeps the lagoon and ponds as they were)
+      tint: { value: new THREE.Vector4(...(P === JPOOL ? [0.1, 0.34, 0.27] : [0.17, 0.4, 0.52]), cl ? 1 : 0) }, fallP: { value: new THREE.Vector3(cl ? P.x + P.dx * (P.r + 1.5) : 1e6, cl ? P.z + P.dz * (P.r + 1.5) : 1e6, cl ? 1 : 0) } };
+    if (cl) { const rep = (a, b) => { if (!mat.fragmentShader.includes(a)) throw new Error('pool shader patch'); mat.fragmentShader = mat.fragmentShader.replace(a, b); };
+      rep('uniform sampler2D shore;', 'uniform sampler2D shore; uniform vec4 tint; uniform vec3 fallP;');
+      rep('float depth=texture2D', 'skyR=mix(tint.rgb*(.3+.5*(1.-night*.7)),skyR,smoothstep(.04,.42,r.y)); float depth=texture2D');
+      rep('vec3 c=mix(shallow,skyR,fr);', 'shallow=mix(shallow,tint.rgb*.9+vec3(.02,.07,.06),.6); vec3 c=mix(shallow,skyR,fr*.8);');
+      rep('pow(sr,5.)*.9*', 'pow(sr,5.)*.27*');
+      rep('c=mix(c,vec3(.94,.96,.98)*(1.-night*.55),foam*.85);', 'float fd=distance(vW.xz,fallP.xy); float spl=smoothstep(7.5,1.5,fd)*(.55+.45*vn(vW.xz*3.2+vec2(0.,time*1.6)))*fallP.z; float rg=smoothstep(.55,.9,sin(fd*2.6-time*2.2+fn*2.)*.5+.5)*smoothstep(11.,3.,fd)*.35*fallP.z; foam=clamp(foam*.45+spl+rg,0.,1.); c=mix(c,vec3(.94,.96,.98)*(1.-night*.55),foam*.85);');
+      rep('fogF*0.9', 'fogF*.6');
+      rep('gl_FragColor=vec4(c,mix(.93,.98,foam)*', 'gl_FragColor=vec4(c,mix(.93,.98,foam)*(1.-.4*smoothstep(.2,0.,depth)*(1.-foam))*'); }
     const m = mk(new THREE.PlaneGeometry(S2, S2, lp ? 16 : 32, lp ? 16 : 32).rotateX(-Math.PI / 2), mat, 'pool'); m.position.set(P.x, P.y, P.z); scene.add(m); });
   // Waterfalls off the plateau lips, with a stream feeding each one
   await __y(); const fallMat = new THREE.ShaderMaterial({ uniforms: { time: wU.time, night: skyU.night }, transparent: true, depthWrite: false, side: THREE.DoubleSide,
@@ -2155,7 +2165,31 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       st.count = cp.count = k; scene.add(st, cp); }
     { const NR = Math.round(140 * n), rk = inst(new THREE.DodecahedronGeometry(1, 0), std('#ffffff'), NR, 'jungle-rocks'); let k = 0;
       for (let i = 0; i < NR * 2 && k < NR; i++) { const q = inReg(R, 1); if (!q) continue; const [x, z] = q, s = 0.5 + rnd() * 1.6; putI(rk, k++, x, hFast(x, z) + s * 0.2, z, rnd() * 6, s, s * 0.7, s * 1.1, rnd() < 0.6 ? '#4f6a44' : '#6a6a5c', rnd(), rnd()); if (s > 1) addSolid(x, z, s * 0.8, s * 0.9); }
-      rk.count = k; scene.add(rk); } });
+      rk.count = k; scene.add(rk); }
+    // Denser jungle: palms, broadleaf plants, a shrub layer, flowers and fallen logs. Runs on its own RNG seed so the draws above and in later regions stay unchanged.
+    { const keep = seed; seed = 4242;
+      const lm = std('#ffffff', { side: THREE.DoubleSide }); windify(lm, 0.5);
+      const fg = new THREE.PlaneGeometry(0.8, 3, 1, 5).translate(0, 1.5, 0), fp = fg.attributes.position; for (let i = 0; i < fp.count; i++) { const v = fp.getY(i) / 3; fp.setZ(i, v * v * 1.1); } fg.computeVertexNormals();
+      const NP = Math.round(170 * n), NBn = Math.round(480 * n), fr = inst(fg, lm, (NP * 8 + NBn * 5), 'jungle-fronds'), pt = inst(new THREE.CylinderGeometry(0.1, 0.2, 1, 6).translate(0, 0.5, 0), std('#6a5238'), NP, 'jungle-palm-trunks');
+      const PC = ['#2f6a2c', '#3c7a30', '#2a5c28', '#4a8a36'], BC = ['#3f8a30', '#4a9a38', '#357a2c', '#58a63c']; let f = 0, k = 0;
+      for (let i = 0; i < NP * 3 && k < NP; i++) { const q = inReg(R, 0.98, 5); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 1.2) || steep(x, z)) continue; const y = hFast(x, z) - 0.1, h = 4 + rnd() * 4.5, lean = (rnd() - 0.5) * 0.25;
+        putI(pt, k, x, y, z, rnd() * 6, 1, h, 1, null, 0, lean); const tx = x - Math.sin(lean) * h, ty = y + h * Math.cos(lean);
+        for (let j = 0; j < 8; j++) putY(fr, f++, tx, ty, z, j / 8 * 6.28 + rnd() * 0.3, 1.0 + rnd() * 0.5, 1.3, 1.5 + rnd() * 0.7, 1.3, pick(PC)); k++; }
+      pt.count = k; let b = 0;
+      for (let i = 0; i < NBn * 3 && b < NBn; i++) { const q = inReg(R, 1, 3.5); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 0.8)) continue; const y = hFast(x, z) - 0.05, s2 = 0.7 + rnd() * 0.9;
+        for (let j = 0; j < 5; j++) putY(fr, f++, x, y, z, j / 5 * 6.28 + rnd() * 0.5, 0.55 + rnd() * 0.6, s2 * 1.3, s2 * 0.8, s2 * 1.3, pick(BC)); b++; }
+      fr.count = f; scene.add(fr, pt);
+      { const NS = Math.round(450 * n), sm = std('#ffffff'); windify(sm, 0.25); const sb = inst(new THREE.IcosahedronGeometry(1, 1), sm, NS, 'jungle-shrubs'), SC2 = ['#3a7430', '#468438', '#336a2a', '#52943c']; let c = 0;
+        for (let i = 0; i < NS * 3 && c < NS; i++) { const q = inReg(R, 1, 3.5); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 0.9)) continue; const sc = 0.45 + rnd() * 0.75; putI(sb, c++, x, hFast(x, z) + sc * 0.4, z, rnd() * 6, sc * 1.3, sc * 0.8, sc * 1.2, pick(SC2)); }
+        sb.count = c; scene.add(sb); }
+      { const NH = Math.round(520 * n), hs = inst(new THREE.CylinderGeometry(0.015, 0.02, 1, 4).translate(0, 0.5, 0), std('#3a6a2a'), NH, 'jungle-flower-stems'), hb = inst(new THREE.ConeGeometry(0.12, 0.42, 5).translate(0, 0.21, 0), std('#ffffff'), NH, 'jungle-flowers'); let c = 0;
+        for (let i = 0; i < NH && c < NH; i++) { const q = inReg(R, 1, 3); if (!q) continue; const [cx, cz] = q, col = pick(['#ff4a3a', '#ff8a2a', '#ff5fa0', '#ffd23a', '#b04aff']);
+          for (let j = 0; j < 3 && c < NH; j++) { const x = cx + (rnd() - 0.5) * 1.4, z = cz + (rnd() - 0.5) * 1.4, y = hFast(x, z) - 0.02, h = 0.5 + rnd() * 0.6; putI(hs, c, x, y, z, 0, 1, h, 1); putI(hb, c, x, y + h, z, rnd() * 6, 1, 1, 1, col, 0.4, 0); c++; } }
+        hs.count = hb.count = c; scene.add(hs, hb); }
+      { const NL = Math.round(70 * n), lg = inst(new THREE.CylinderGeometry(0.28, 0.32, 1, 7).rotateZ(Math.PI / 2), std('#ffffff'), NL, 'jungle-logs'); let c = 0;
+        for (let i = 0; i < NL * 3 && c < NL; i++) { const q = inReg(R, 1, 4); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 1.5) || steep(x, z)) continue; const L = 2.5 + rnd() * 3; putI(lg, c++, x, hFast(x, z) + 0.2, z, rnd() * 6, L, 1, 1, rnd() < 0.6 ? '#5c4a34' : '#4a6a38'); addSolid(x, z, 0.6, 0.5); }
+        lg.count = c; scene.add(lg); }
+      seed = keep; } });
   await __y(); deferred.push(() => { const n = lp ? 0.5 : 1, R = SAVANNA;
     { const NA = Math.round(110 * n), tr = inst(new THREE.CylinderGeometry(0.1, 0.18, 1, 6).translate(0, 0.5, 0), std('#5a4630'), NA * 3, 'acacia-trunks'), cm = std('#ffffff'); windify(cm, 0.12);
       const cr = inst(new THREE.CylinderGeometry(1, 0.8, 1, 9), cm, NA * 2, 'acacia-crowns'), AC = ['#5f7a36', '#6b8a3c', '#56702f', '#7a8a40']; let k = 0, t = 0, c = 0;
