@@ -5158,6 +5158,18 @@
       ],
       "angle": "Smart-home hub patch advisory; HN 257 points. Needs a second independent outlet (Trail of Bits post referenced) before writing.",
       "added": "2026-12-13"
+    },
+    {
+      "key": "android-malware-220k-hidden",
+      "title": "Hidden malware found on more than 220,000 Android devices: how to check yours",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.foxnews.com/tech/hidden-malware-found-220000-android-devices"
+      ],
+      "angle": "What the malware does, which devices, how to check and remove. Needs 3+ outlets and a primary source before writing.",
+      "added": "2026-12-14"
     }
   ],
   "covered": [
