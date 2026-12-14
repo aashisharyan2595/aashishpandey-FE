@@ -502,11 +502,17 @@
       "key": "teamcity-build-agent-hijack"
     },
     "2026-12-20": {
-      "title": "NotebookLM review: pros and cons for research and study",
-      "kind": "review",
-      "angle": "What it does well, limits, privacy, who it is for.",
-      "urls": [],
-      "score": 5,
+      "title": "India orders WhatsApp, Telegram and Signal to bind accounts to your SIM from 1 Jan 2027: what changes",
+      "kind": "news",
+      "angle": "India lane: what DoT order requires, who is affected (new vs existing accounts, web/desktop), what to check before 1 Jan; note the shutdown-on-SIM-removal rule was reported dropped; official DoT notice as primary",
+      "urls": [
+        "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+        "https://www.fonearena.com/blog/498671/dot-sim-binding-mandate-messaging-apps.html",
+        "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/",
+        "https://www.business-standard.com/industry/news/sim-binding-rules-whatsapp-telegram-to-require-active-sim-from-jan-2027-126102300121_1.html"
+      ],
+      "score": 8,
+      "topic": "tech",
       "status": "planned"
     },
     "2026-12-21": {
@@ -5199,6 +5205,140 @@
         "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
       ],
       "angle": "Launch 15 Dec; need a Korean or second outlet and official source"
+    },
+    {
+      "key": "m365-brand-spoof-phishing",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+      ],
+      "angle": "Phishing trick, what to check in a sender; ordinary-people angle",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "shai-hulud-ai-agents",
+      "title": "Shai-Hulud returns, this time targeting AI agents",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
+      ],
+      "angle": "Supply-chain worm aimed at developer AI agents; what to check",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "ssa-state-connections-cyberattacks",
+      "title": "Social Security Administration cuts some state connections amid cyberattacks",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+      ],
+      "angle": "Government benefits system, what is known vs not",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "official-installers-malware-zotero-mailbird",
+      "title": "Official installers hijacked: Zotero MCP server and Mailbird shipped malware",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+        "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+      ],
+      "angle": "Trusted-source updates delivering malware; how to check what you installed",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "deloitte-payroll-breach",
+      "title": "Deloitte notifies US employees of payroll data breach",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+        "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+      ],
+      "angle": "Employee payroll data; what employees should do",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "akira-takedown",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers and domains",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+      ],
+      "angle": "What the takedown does and does not change for victims",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "vite-exploited-before-cve",
+      "title": "Critical Vite flaw exploited before CVE publication",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+      ],
+      "angle": "Developer patch advisory",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "medcom-radnet-health-breaches",
+      "title": "MedCom breach hits 500,000 people and RadNet discloses incidents",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+        "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/"
+      ],
+      "angle": "Health-data breaches; what affected people do",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "final-fantasy-7-revelation-250gb",
+      "title": "Final Fantasy 7 Revelation needs 250 GB of SSD space",
+      "kind": "news",
+      "score": 6,
+      "topic": "gaming",
+      "urls": [
+        "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+        "https://www.gamespot.com/articles/good-news-final-fantasy-7-revelation-wont-be-a-200gb-download-bad-news-its-much-bigger/"
+      ],
+      "angle": "Storage and price context for PC players",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "windows-server-2016-end-of-support",
+      "title": "Windows Server 2016 reaches end of support next month",
+      "kind": "news",
+      "score": 5,
+      "topic": "tech",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
+      ],
+      "angle": "What small businesses on 2016 servers should do",
+      "added": "2026-12-14"
+    },
+    {
+      "key": "notebooklm-review",
+      "title": "NotebookLM review: pros and cons for research and study",
+      "kind": "review",
+      "score": 5,
+      "topic": "ai",
+      "urls": [],
+      "angle": "What it does well, limits, privacy, who it is for.",
+      "added": "2026-12-14"
     }
   ],
   "covered": [
