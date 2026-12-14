@@ -933,17 +933,18 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
         n.computeBoundingSphere(); n.userData.chunked = true; n.userData.cx = n.boundingSphere.center.x; n.userData.cz = n.boundingSphere.center.z; n.userData.r = n.boundingSphere.radius; scene.add(n); chunks.push(n); v4Chunk(n); freeze(n); if (n.userData.lo) freeze(n.userData.lo); });
       scene.remove(im); }); mergeStatic(); };
   await __y(); chunkify();
-  // Far mountains
+  // Far mountains: tall ranges (up to ~1000 m, 20-40 degrees above the horizon) that sit past the fog, so their colour is set each frame from the fog (aerial perspective) in saTick
+  let farMts = null;
   await __y(); { const g = new THREE.ConeGeometry(1, 1, 7, 3); const pp = g.attributes.position; for (let i = 0; i < pp.count; i++) { const y = pp.getY(i); if (y < 0.49) { const k = Math.round(pp.getX(i) * 50) * 31 + Math.round(y * 50) * 7 + Math.round(pp.getZ(i) * 50); const s = 0.8 + h2(k, 4) * 0.45; pp.setX(i, pp.getX(i) * s); pp.setZ(i, pp.getZ(i) * s); } } g.computeVertexNormals();
-    const N = 90, mts = new THREE.InstancedMesh(g, std('#ffffff'), N); mts.name = 'far-mountains';
-    for (let k = 0; k < N; k++) { const back = k > 58; const z = back ? ZEND - 380 - rnd() * 280 : lerp(Z0 + 220, ZEND - 220, k / 58), s = rnd() < 0.5 ? -1 : 1, x = back ? (400 + rnd() * 500) * s : roadX(z) + s * (s < 0 ? 900 + rnd() * 420 : 1300 + rnd() * 340), h = back ? 220 + rnd() * 300 : 170 + rnd() * 300, r = Math.min(h * (0.95 + rnd() * 0.65), back ? Math.min(300, ZEND - 240 - z) : Math.abs(x - roadX(z)) - (s < 0 ? 780 : 1120));
-      dummy.position.set(x, h / 2 - 30, z); dummy.rotation.set(0, rnd() * 6, 0); dummy.scale.set(r, h, r); dummy.updateMatrix(); mts.setMatrixAt(k, dummy.matrix); mts.setColorAt(k, new THREE.Color(back ? '#4a4f78' : '#5a5f82').multiplyScalar(0.85 + rnd() * 0.3)); }
+    const N = 90, mts = new THREE.InstancedMesh(g, new THREE.MeshBasicMaterial({ color: '#8a96bd', fog: false }), N); mts.name = 'far-mountains';
+    for (let k = 0; k < N; k++) { const back = k > 58; const z = back ? ZEND - 380 - rnd() * 280 : lerp(Z0 + 220, ZEND - 220, k / 58), s = rnd() < 0.5 ? -1 : 1, x = back ? (400 + rnd() * 500) * s : roadX(z) + s * (s < 0 ? 900 + rnd() * 420 : 1300 + rnd() * 340), h = (back ? 220 + rnd() * 300 : 170 + rnd() * 300) * 2, r = Math.min(h * (0.95 + rnd() * 0.65), back ? Math.min(420, ZEND - 240 - z) : Math.abs(x - roadX(z)) - (s < 0 ? 600 : 900));
+      dummy.position.set(x, h / 2 - 30, z); dummy.rotation.set(0, rnd() * 6, 0); dummy.scale.set(r, h, r); dummy.updateMatrix(); mts.setMatrixAt(k, dummy.matrix); mts.setColorAt(k, new THREE.Color().setScalar((back ? 0.86 : 1) * (0.88 + rnd() * 0.2))); }
     scene.add(mts);
     // snow caps on the tallest peaks
-    const NC = 34, caps = new THREE.InstancedMesh(new THREE.ConeGeometry(1, 1, 7).translate(0, 0.5, 0), std('#eef3fb', { roughness: 0.7 }), NC); caps.name = 'far-mountain-caps'; let ci = 0;
-    for (let k = 0; k < N && ci < NC; k++) { const back = k > 58; if (!back || rnd() > 0.55) continue; mts.getMatrixAt(k, dummy.matrix); dummy.matrix.decompose(dummy.position, dummy.quaternion, dummy.scale);
+    const NC = 60, caps = new THREE.InstancedMesh(new THREE.ConeGeometry(1, 1, 7).translate(0, 0.5, 0), new THREE.MeshBasicMaterial({ color: '#eef3fb', fog: false }), NC); caps.name = 'far-mountain-caps'; let ci = 0;
+    for (let k = 0; k < N && ci < NC; k++) { mts.getMatrixAt(k, dummy.matrix); dummy.matrix.decompose(dummy.position, dummy.quaternion, dummy.scale); if (dummy.scale.y < 520 && rnd() > 0.3) continue;
       const h = dummy.scale.y, r = dummy.scale.x; dummy.position.y += h * 0.32; dummy.scale.set(r * 0.4, h * 0.26, r * 0.4); dummy.updateMatrix(); caps.setMatrixAt(ci++, dummy.matrix); }
-    caps.count = ci; scene.add(caps); }
+    caps.count = ci; scene.add(caps); farMts = { m: mts.material, c: caps.material }; }
 
   // Clouds
   await __y(); const cloudMat = std('#ffd9bd', { transparent: true, opacity: 0.92, roughness: 1 });
@@ -3530,8 +3531,10 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     scene.add(balloon); const BL = { x: 0, z: 0, t: -1 };
     return { lights, lm, ring, ringM, cars, plane, blink, PL, balloon, BL };
   })();
+  const FMT = new THREE.Color(), FMN = new THREE.Color('#1c2347'), FMW = new THREE.Color('#ffffff');
   function saTick(dt, T, bp, night) { const cp = camera.position;
     SA.lm.opacity = sstep(0.3, 0.75, night) * 0.95; SA.lights.visible = SA.lm.opacity > 0.01; LMKM.opacity = sstep(0.35, 0.7, night); for (const sp of LMKG) sp.material.opacity = LMKM.opacity * 0.85; for (const s0 of SMOKE) { const u = (T * 0.12 + s0.userData.ph) % 1; s0.position.y = 5.3 + u * 7; s0.position.x = 1.4 + u * 2.2; const sc = 0.8 + u * 3; s0.scale.set(sc, sc, sc); s0.material.opacity = 0.35; }
+    if (farMts) { farMts.m.color.copy(scene.fog.color).lerp(FMT.set('#5b6590').lerp(FMN, night), 0.42); farMts.c.color.copy(scene.fog.color).lerp(FMW, 0.72).multiplyScalar(lerp(1, 0.6, night)); }
     SA.ring.position.set(cp.x, Math.min(cp.y, 40) - 10, cp.z); SA.ringM.color.copy(scene.fog.color).multiplyScalar(lerp(0.86, 0.7, night)); SA.ring.visible = FOGK.on;
     for (const c of SA.cars) { if (!free || !FOGK.on) { c.g.visible = false; c.on = false; continue; }
       if (!c.on || Math.abs(c.z - bp.z) > 280) { c.z = bp.z + (rnd() < 0.5 ? -1 : 1) * (180 + rnd() * 80); c.on = true; }
