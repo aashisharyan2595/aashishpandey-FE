@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/": 1796363066495,
-    "https://www.pcgamer.com/games/life-sim/petit-planet-codes/": 1796363066495,
-    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": 1796363066495,
-    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/": 1796363066495,
-    "https://huggingface.co/Qwen/Qwen4-35B-A3B": 1796363066495,
-    "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/": 1796363066495,
-    "https://drawsolve.com/blog/building-with-ai": 1796363066495,
-    "https://huggingface.co/blog/qwen4": 1796363066495,
-    "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/": 1796363066495,
-    "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": 1796363066495,
     "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/": 1796377441133,
     "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": 1796377441133,
     "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/": 1796377441133,
@@ -881,7 +871,10 @@
     "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat": 1797212758322,
     "https://www.adriankrebs.ch/blog/white-christmas/": 1797212758322,
     "https://news.ycombinator.com/item?id=50872798": 1797212758322,
-    "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/": 1797212758322
+    "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/": 1797212758322,
+    "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/": 1797227152168,
+    "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": 1797227152168,
+    "https://news.ycombinator.com/item?id=50876124": 1797227152168
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -935,6 +928,7 @@
     "hashicorp-breach-pause-terraform-upgrades",
     "nano-banana-3-review-layers-pros-cons",
     "gpt-6-3-astra-vs-claude-fable-5-2",
-    "kruti-dev-to-unicode-how-to-convert"
+    "kruti-dev-to-unicode-how-to-convert",
+    "nestle-data-breach-what-is-confirmed"
   ]
 }
