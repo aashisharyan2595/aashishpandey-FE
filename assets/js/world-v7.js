@@ -937,7 +937,8 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   let farMts = null;
   await __y(); { const g = new THREE.ConeGeometry(1, 1, 7, 3); const pp = g.attributes.position; for (let i = 0; i < pp.count; i++) { const y = pp.getY(i); if (y < 0.49) { const k = Math.round(pp.getX(i) * 50) * 31 + Math.round(y * 50) * 7 + Math.round(pp.getZ(i) * 50); const s = 0.8 + h2(k, 4) * 0.45; pp.setX(i, pp.getX(i) * s); pp.setZ(i, pp.getZ(i) * s); } } g.computeVertexNormals();
     const N = 90, mts = new THREE.InstancedMesh(g, new THREE.MeshBasicMaterial({ color: '#8a96bd', fog: false }), N); mts.name = 'far-mountains';
-    for (let k = 0; k < N; k++) { const back = k > 58; const z = back ? ZEND - 380 - rnd() * 280 : lerp(Z0 + 220, ZEND - 220, k / 58), s = rnd() < 0.5 ? -1 : 1, x = back ? (400 + rnd() * 500) * s : roadX(z) + s * (s < 0 ? 900 + rnd() * 420 : 1300 + rnd() * 340), h = (back ? 220 + rnd() * 300 : 170 + rnd() * 300) * 2, r = Math.min(h * (0.95 + rnd() * 0.65), back ? Math.min(420, ZEND - 240 - z) : Math.abs(x - roadX(z)) - (s < 0 ? 600 : 900));
+    for (let k = 0; k < N; k++) { const back = k > 58, zr = back ? rnd() : 0, s = rnd() < 0.5 ? -1 : 1, xr = rnd(), h = (back ? 220 + rnd() * 300 : 170 + rnd() * 300) * 2, rb = h * (0.95 + rnd() * 0.65); // footprints start outside the playable box (x -700..1040, ends at ZEND-230), wider when taller, so no mountain wall stands inside the map
+      const r = back ? Math.min(rb, 700) : rb, z = back ? ZEND - 240 - r - zr * 260 : lerp(Z0 + 220, ZEND - 220, k / 58), x = back ? (400 + xr * 500) * s : roadX(z) + s * ((s < 0 ? 780 : 1120) + r + xr * 300);
       dummy.position.set(x, h / 2 - 30, z); dummy.rotation.set(0, rnd() * 6, 0); dummy.scale.set(r, h, r); dummy.updateMatrix(); mts.setMatrixAt(k, dummy.matrix); mts.setColorAt(k, new THREE.Color().setScalar((back ? 0.86 : 1) * (0.88 + rnd() * 0.2))); }
     scene.add(mts);
     // snow caps on the tallest peaks
