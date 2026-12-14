@@ -436,7 +436,9 @@
         "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
       ],
       "score": 9,
-      "status": "planned"
+      "status": "written",
+      "slug": "nestle-data-breach-what-is-confirmed",
+      "key": "nestle-data-breach"
     },
     "2026-12-15": {
       "title": "Perplexity says it caught an autonomous AI hacker trying to steal tokens",
@@ -448,7 +450,8 @@
         "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
       ],
       "score": 8,
-      "status": "planned"
+      "status": "written",
+      "slug": "perplexity-ai-agent-attack-cloud-keys"
     },
     "2026-12-16": {
       "title": "SAP confirms Project Granite incident: hackers reportedly used stolen GitHub tokens on source code",
@@ -750,6 +753,18 @@
       "score": 5,
       "status": "planned",
       "topic": "explainer"
+    },
+    "2027-01-12": {
+      "title": "Valve Steam antitrust lawsuit finally heads to a jury trial: what players and developers should know",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Need trial date and claims from court filings or a second outlet.",
+      "urls": [
+        "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
+      ],
+      "score": 8,
+      "key": "valve-antitrust-jury-trial",
+      "status": "planned"
     }
   },
   "backlog": [
@@ -2189,7 +2204,8 @@
       "urls": [
         "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
         "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-        "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"
+        "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+        "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
       ],
       "angle": "Confirm on cisa.gov KEV and a second outlet; patch steps for small IT teams running Mitel phones or Juniper gear.",
       "added": "2026-11-26"
@@ -4606,18 +4622,6 @@
     {
       "kind": "news",
       "added": "2026-12-09",
-      "key": "valve-antitrust-jury-trial",
-      "title": "Valve Steam antitrust lawsuit finally heads to a jury trial: what players and developers should know",
-      "topic": "gaming",
-      "score": 8,
-      "urls": [
-        "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
-      ],
-      "angle": "Need trial date and claims from court filings or a second outlet."
-    },
-    {
-      "kind": "news",
-      "added": "2026-12-09",
       "key": "munich-re-cyberattacks",
       "title": "Cyberattacks hit several Munich Re group companies: what is known",
       "topic": "security",
@@ -5006,9 +5010,10 @@
       "score": 8,
       "urls": [
         "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-        "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+        "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+        "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
       ],
-      "angle": "Third-party processor breach; what passengers should check"
+      "angle": "Third-party processor breach; what passengers should check; 14 Dec: SecurityWeek says five European airlines disclosed breaches, check if one story"
     },
     {
       "kind": "news",
@@ -5028,11 +5033,12 @@
       "key": "vite-flaw-havoc",
       "title": "Critical Vite flaw exploited to deploy Havoc: what developers should patch",
       "topic": "security",
-      "score": 7,
+      "score": 8,
       "urls": [
-        "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+        "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
       ],
-      "angle": "Trade-only likely (--trade); need advisory plus 3 outlets"
+      "angle": "Trade-only likely (--trade); need advisory plus 3 outlets; 14 Dec: backdoor reportedly targets Claude Code and Codex users, extra reader pull"
     },
     {
       "kind": "news",
@@ -5144,6 +5150,55 @@
       ],
       "angle": "Reported, unconfirmed; need a second outlet and OpenAI response",
       "added": "2026-12-13"
+    },
+    {
+      "key": "home-assistant-critical-update-2026-12-2",
+      "title": "Home Assistant 2026.12.2 critical security update: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+      ],
+      "angle": "Smart-home hub patch advisory; HN 257 points. Needs a second independent outlet (Trail of Bits post referenced) before writing.",
+      "added": "2026-12-13"
+    },
+    {
+      "key": "android-malware-220k-hidden",
+      "title": "Hidden malware found on more than 220,000 Android devices: how to check yours",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.foxnews.com/tech/hidden-malware-found-220000-android-devices"
+      ],
+      "angle": "What the malware does, which devices, how to check and remove. Needs 3+ outlets and a primary source before writing.",
+      "added": "2026-12-14"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-14",
+      "key": "trump-federal-cyber-review-ai-attacks",
+      "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states: what is known",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+        "https://www.npr.org/2026/12/14/nx-s1-6074593/director-of-national-employment-law-project-discusses-hacking-in-several-states"
+      ],
+      "angle": "Memo plus state hacks; need a second outlet and the memo text; keep US-political framing neutral, note India relevance only if sources cover it"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-14",
+      "key": "south-korea-free-ai-agents-51m",
+      "title": "South Korea gives all 51M citizens a free homegrown AI agent: what it is",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+      ],
+      "angle": "Launch 15 Dec; need a Korean or second outlet and official source"
     }
   ],
   "covered": [
@@ -5197,6 +5252,8 @@
     "f5-bigip-apm-exploited",
     "nano-banana-3-review",
     "hashicorp-github-breach",
-    "openai-gpt-6-3-astra"
+    "openai-gpt-6-3-astra",
+    "nestle-data-breach",
+    "perplexity-ai-agent-attack"
   ]
 }

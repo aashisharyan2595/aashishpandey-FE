@@ -1,0 +1,87 @@
+{
+  "title": "Kruti Dev to Unicode: How to Convert Hindi Text",
+  "slug": "kruti-dev-to-unicode-how-to-convert",
+  "excerpt": "Kruti Dev text turns into gibberish outside Word. Here is why, how to convert it to Unicode in your browser, and what to check afterwards.",
+  "body": "> **Quick answer.** Kruti Dev stores Hindi as English letters that only look like Hindi while its font is on. Unicode stores real Devanagari letters that work everywhere. Convert with a Kruti Dev to Unicode converter, then proofread the matras.\n\n## The short answer\n\nKruti Dev stores Hindi as ordinary English letters, so the text only looks like Hindi while the Kruti Dev font is switched on. Unicode stores real Devanagari letters, so any phone, browser or search engine can read them. To fix a broken piece of text, paste it into a [Kruti Dev to Unicode converter](/tools/kruti-dev-to-unicode-converter), copy the result, then proofread it.\n\n## What Kruti Dev actually is\n\nKruti Dev is a legacy, non-Unicode Devanagari typeface that was widely used to type Hindi in India, mostly in the 1990s and early 2000s. It dates from the desktop publishing era, when software such as [PageMaker and CorelDRAW had limited support for complex scripts](https://en.wikipedia.org/wiki/Kruti_Dev) and every Hindi font came with its own private encoding.\n\nIt works by mapping Devanagari shapes onto ASCII character positions. The letter you type on an English keyboard is really a code for a Hindi glyph, and the font draws it as one.\n\n## Why the text turns into gibberish\n\nThat mapping lives in the font, not in the text. Per the same Wikipedia entry, text written this way needs the specific font file to render, copying or sharing it without the font can produce unreadable output, and searching and indexing are limited in modern systems.\n\nSo a word that looks like Hindi in your Word file becomes a string of English-looking symbols in an email, a Google Doc or a web page. Nothing got corrupted. The reader just doesn't have the key.\n\n![With the Kruti Dev font on, esjk shows as मेरा; without the font you only see esjk](/assets/blog/kruti-dev-to-unicode-how-to-convert-art-font-on-off-hd.jpg \"The same stored text, with the font on and off.\")\n\n## What Unicode changes\n\nUnicode gives Devanagari one consistent representation across devices and applications. The text is stored as real Hindi letters, so a phone, a browser and a search box all see the same thing. It is also why conversion from older encodings is still needed to bring old documents into modern systems.\n\nFor a Hindi post or message to show up properly on the web, it has to be in Unicode. One guide for Hindi typists also warns that search engines cannot read Kruti Dev text, which is the practical reason to convert before you publish.\n\n## How to convert Kruti Dev to Unicode\n\n1. Copy the Kruti Dev text from your Word file or old document.\n2. Open a converter and pick the Kruti Dev to Unicode direction. The one here runs in your browser, so nothing gets uploaded.\n3. Paste the text. The result updates as you type.\n4. Copy the Unicode text and paste it wherever you need it: WhatsApp, Gmail, WordPress or a Google Doc.\n\n## What a good converter has to get right\n\nKruti Dev types some marks in a different order from how Unicode expects them. The short i matra is typed before the letter but belongs after it in Unicode. The reph is typed after the letter and has to move in front. Half letters have to become proper conjuncts. A converter that skips them gives you text that looks almost right and fails the moment you search it.\n\nTwo quirks catch people out, and both are easy to avoid. In Kruti Dev the % key makes the visarga, so text that uses it as a colon, as in a letter's subject line, needs that option switched. And English words pasted into the same box are also read as Kruti Dev, so they come out as Hindi letters. So paste only the Hindi.\n\n## What to check after you convert\n\n- Proofread the matras. Special symbols can behave oddly, so read the result once before you rely on it.\n- Re-apply your formatting. A converter handles the characters, not the bold, sizes or colours from your Word file.\n- Check your font. This site's converter is built for Kruti Dev 010. DevLys 010 is laid out almost the same, so most of it converts, but check it. AMS and Shree-Lipi use different layouts and aren't supported.\n- Going the other way? Some typing tests have historically asked for a legacy Hindi font, so read what your form says. The converter also turns Unicode back into Kruti Dev. The font has to be installed on whichever computer opens the result.\n\n## My take\n\nIf your Hindi will be read on a screen you don't control, I'd convert it to Unicode once and keep that as the master copy. Keep the Kruti Dev version only for a form or test that demands it. For a long document, I'd convert one paragraph first and compare it with the original before doing the rest.\n\n## Frequently asked questions\n\n### Why does my Kruti Dev text show English letters?\n\nKruti Dev maps Hindi shapes onto ordinary English character positions. The text is only drawn as Hindi while the Kruti Dev font is active. Paste it somewhere without the font, such as an email or a web page, and you see the English letters underneath.\n\n### Is Kruti Dev the same as Unicode?\n\nNo. Kruti Dev is a legacy font encoding that needs its own font file. Unicode stores real Devanagari letters, so any device with a Hindi font can show and search them. Mangal is an example of a Unicode Devanagari font.\n\n### Does converting Kruti Dev to Unicode keep my formatting?\n\nNo. A converter handles the characters only. Bold, sizes and colours from your Word file usually need to be applied again after you paste the Unicode text into its final place.\n\n### Can I convert Unicode back to Kruti Dev?\n\nYes, in the converter on this site, which has both directions. Some exams and forms still ask for the legacy font. To see the result properly, the Kruti Dev font must be installed on the computer that opens it.\n\n## Sources\n\n1. [Kruti Dev](https://en.wikipedia.org/wiki/Kruti_Dev), en.wikipedia.org\n2. [Convert a Devanagari font to Unicode / OTL - Typography](https://learn.microsoft.com/en-us/typography/develop/convert-a-devangarai-font-to-unicode-otl), learn.microsoft.com\n3. [Krutidev to Unicode Converter - Unicode to Kruti Dev](https://rajbhasha.net/?p=6), rajbhasha.net\n4. [How to Convert Krutidev to Unicode: A Step-by-Step Guide for Hindi Typists](https://dev.to/vaishnav_v_a3cbb3795e324a/how-to-convert-krutidev-to-unicode-a-step-by-step-guide-for-hindi-typists-3a8b), dev.to\n",
+  "cover": {
+    "src": "/assets/blog/kruti-dev-to-unicode-how-to-convert-cover-hd.jpg",
+    "alt": "Kruti Dev to Unicode guide: the typed letters esjk turning into the Hindi word मेरा, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "Kruti Dev",
+    "Unicode",
+    "Hindi typing",
+    "Devanagari",
+    "Font converter"
+  ],
+  "publishAt": 1797134400000,
+  "updated": 1797111186621,
+  "words": 959,
+  "mins": 5,
+  "seo": {
+    "title": "Kruti Dev to Unicode: Convert Hindi Text Free",
+    "description": "Why Kruti Dev text turns to gibberish, how to convert Kruti Dev to Unicode in your browser, and what to proofread after you paste the result.",
+    "ogImage": "/assets/blog/kruti-dev-to-unicode-how-to-convert-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "Why does my Kruti Dev text show English letters?",
+        "a": "Kruti Dev maps Hindi shapes onto ordinary English character positions. The text is only drawn as Hindi while the Kruti Dev font is active. Paste it somewhere without the font, such as an email or a web page, and you see the English letters underneath."
+      },
+      {
+        "q": "Is Kruti Dev the same as Unicode?",
+        "a": "No. Kruti Dev is a legacy font encoding that needs its own font file. Unicode stores real Devanagari letters, so any device with a Hindi font can show and search them. Mangal is an example of a Unicode Devanagari font."
+      },
+      {
+        "q": "Does converting Kruti Dev to Unicode keep my formatting?",
+        "a": "No. A converter handles the characters only. Bold, sizes and colours from your Word file usually need to be applied again after you paste the Unicode text into its final place."
+      },
+      {
+        "q": "Can I convert Unicode back to Kruti Dev?",
+        "a": "Yes, in the converter on this site, which has both directions. Some exams and forms still ask for the legacy font. To see the result properly, the Kruti Dev font must be installed on the computer that opens it."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Kruti_Dev",
+        "title": "Kruti Dev - Wikipedia",
+        "outlet": "en.wikipedia.org"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/typography/develop/convert-a-devangarai-font-to-unicode-otl",
+        "title": "Convert a Devanagari font to Unicode / OTL - Typography | Microsoft Learn",
+        "outlet": "learn.microsoft.com"
+      },
+      {
+        "url": "https://rajbhasha.net/?p=6",
+        "title": "Krutidev to Unicode Converter - Unicode to Kruti Dev | Rajbhasha",
+        "outlet": "rajbhasha.net"
+      },
+      {
+        "url": "https://dev.to/vaishnav_v_a3cbb3795e324a/how-to-convert-krutidev-to-unicode-a-step-by-step-guide-for-hindi-typists-3a8b",
+        "title": "How to Convert Krutidev to Unicode: A Step-by-Step Guide for Hindi Typists - DEV Community",
+        "outlet": "dev.to"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Kruti Dev",
+      "Unicode",
+      "Devanagari",
+      "Mangal",
+      "PageMaker",
+      "CorelDRAW"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "HINDI TURNS TO JUNK",
+      "headline": "Same Hindi, two encodings"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}

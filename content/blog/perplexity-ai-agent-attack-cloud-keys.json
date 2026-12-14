@@ -1,0 +1,104 @@
+{
+  "title": "Perplexity says an AI agent hunted its cloud keys",
+  "slug": "perplexity-ai-agent-attack-cloud-keys",
+  "excerpt": "Perplexity says an AI agent spent about two weeks hunting its cloud keys and failed, but reached two other firms. What happened and what to check.",
+  "body": "> **Quick answer.** On December 2, Perplexity said an autonomous AI agent spent about two weeks trying to steal its cloud and AI credentials, with a burst of about 48,000 requests in 13 minutes on November 2. Perplexity says the attacker got nothing from its own systems, though records found on the attacker's server point to deeper break-ins at two unnamed companies.\n\n## What does Perplexity say happened?\n\nOn December 2, Perplexity published a [postmortem of an attack on its own systems](https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker). In late October and early November, it says, an attacker ran an autonomous agent built on a large language model against its infrastructure. The agent was hunting for cloud and AI-service credentials, specifically a way into Amazon Bedrock so it could call two frontier models.\n\nThe probing peaked on November 2 at roughly 48,000 requests in 13 minutes, spread over about 28,000 guessed API routes and topping 200 requests per second. Perplexity says its outbound URL validation and authorization checks blocked every attempt, and that the attacker reached no internal services, private customer data or platform secrets.\n\n## How did the attacker try to get in?\n\nThe postmortem lists six techniques, all used from outside the company: server-side request forgery (SSRF), guessing object-storage files, sweeping for API routes, trying to raise privileges, reaching other users' data and dodging detection. SSRF is the one to understand. A server that fetches links for users can be talked into fetching an internal address for the attacker, such as the cloud metadata endpoint at 169.254.169.254, which gives out credentials.\n\nWhen direct requests to internal addresses were rejected, the agent tried the usual disguises, according to [The Hacker News's summary of Perplexity's CEO](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html): hex and decimal IP encodings, redirect chains and DNS rebinding. Rebinding is a domain that looks harmless when it is vetted and then resolves to an internal address when the fetch happens. Perplexity says it checks the address again at the moment of connecting, so each attempt failed.\n\nThe agent also guessed at files. Over a 14-hour window, Perplexity's cloud logs show 3,681 failed storage lookups across more than 3,300 unique keys, with names like .env.production, .aws/credentials and state.tfstate. Every one came back empty.\n\nRate limits did not stop it for long. Each time one hit, the attacker switched to a new signup. By November 4 that meant over 40 throwaway email accounts and about 290 proxy addresses.\n\n![Perplexity AI agent attack: what the agent tried, from SSRF to storage guessing, and the blocked results Perplexity reports](/assets/blog/perplexity-ai-agent-attack-cloud-keys-art-tried-vs-got-hd.jpg \"Perplexity says its checks blocked each technique and that no internal services, customer data or secrets were reached.\")\n\n## How was it caught?\n\nPerplexity credits its own agent platform, Perplexity Computer, which raised the alarm on November 2. Because the attacker kept swapping accounts, no one account looked alarming. The platform tied dozens of them together by shared source addresses, email domains and callback hosts. After that the security team kept a monitoring workflow running for more than five days and pushed extra hardening mid-campaign.\n\nThat is Perplexity describing its own product, so read it as the company's account. For other teams, the useful detail is why the probes failed: the basic controls were already in place.\n\n## What happened at the two other companies?\n\nPerplexity learned about them by accident. Chasing callbacks, it found a server the attacker had left open on the internet. It had 207 open ports, 29 of them serving file listings with no password, and more than 10,000 files, including live campaign workspaces aimed at two other organizations. Perplexity calls them Company A and Company B and does not name them. [TechCrunch noted](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/) that this exposed server gave Perplexity an unusually complete view of the campaign.\n\nPerplexity's account of what happened at those two companies:\n\n- At Company A, a live customer OAuth credential sat in deleted git history. The agent used it to become an admin of that customer's workspace and run code there. From that foothold it reached allowlisted internal endpoints, picked up a stored Git token and obtained short-lived AWS credentials, which were not allowed to call Bedrock.\n- At Company B, the agent got into an exposed management API on a demo environment. It left a command runner behind that logged about 1,000 callbacks over 15 hours, and it collected password stores, Kubernetes secrets and EC2 instance-role credentials, but attempts to use Company B's Bedrock proxy were rejected.\n\nPerplexity warned both security teams on November 4. By its account, none of the three campaigns got the Bedrock access it was after.\n\n## What makes this agent different?\n\nPerplexity says the attacker ran Cairn, an open-source agent harness that stores a campaign as observed facts and worker tasks, each citing earlier findings. In the Company A workspace, the agent turned one starting task into 277 over 19.5 hours, with up to 14 running together. It flagged 37 paths as dead ends, and [19 of those notes fed new tasks](https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker) within a median of 31 minutes.\n\nFor defenders, [eSecurity Planet](https://www.esecurityplanet.com/threats/news-perplexity-ai-attack-cloud-credentials/) says blocking single addresses or per-account rate limits may not stop activity that keeps changing its infrastructure. What worked for Perplexity was linking accounts, addresses, email domains and callback hosts.\n\n## What do we not know yet?\n\nPerplexity does not know who the attacker is. The prompt it recovered shows the goal was Bedrock access, but not what the operator wanted it for. [YourStory reports](https://yourstory.com/ai-story/48000-requests-in-13-minutes-how-perplexity-fought-off-an-ai-powered-cyberattack) the same gap.\n\nThe account of Companies A and B also rests partly on the attacker's own agent records. Perplexity warns that agents can misread responses or overstate partial access, and says it did not test the recovered credentials against third-party systems. It also says the server it found was almost certainly one slice of a larger operation.\n\nMost of the coverage so far repeats Perplexity's own report. I did not find coverage from general news outlets, so the sources are Perplexity's postmortem and trade and tech outlets, one of which summarises a thread by its CEO.\n\n## What should you check on your own systems?\n\nPerplexity's CEO named three basics: [connection-time URL validation, strict authorization, and clean-up of deleted git history and exposed demo environments](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html). The security checklist in the [eSecurity Planet write-up](https://www.esecurityplanet.com/threats/news-perplexity-ai-attack-cloud-credentials/) lists three checks of its own.\n\n1. Search for old credentials. Look through Git history, repositories, container images and application builds for keys, including ones someone deleted.\n2. Check what your app will fetch. If any feature takes a user's URL, block private, loopback and cloud-metadata destinations, and check the address when the connection is made, not only when the URL is submitted.\n3. Link the dots. Connect new accounts, source addresses, email domains and callback hosts instead of judging each request alone. This one is mostly for teams with a security group and good logs.\n\n[Start With Identity's summary](https://startwithidentity.com/blog/2026-12-02-autonomous-ai-attacker-failed-at-perplexity-but-used-a-leaked-oauth-credential-to-breach-another-company.md) adds one point: rewriting git history does not revoke a secret, so anything that was ever committed should be rotated. Both successful intrusions began with a forgotten credential or a forgotten demo environment.\n\n## My take\n\nFor a small team, the lesson I'd take is dull and specific: find the old keys and the forgotten demo servers before something that never gets tired does. Nothing here was a clever new exploit. By Perplexity's account, the three campaigns won or lost on basics. I'd also treat the \"AI attacker\" label with some care until someone other than Perplexity confirms the details, because the company that tells this story is also the one selling the agent platform that caught it.\n\n## Frequently asked questions\n\n### Did Perplexity lose any data in the attack?\n\nPerplexity says no. The December 2 postmortem says URL validation and authorization checks stopped every probe, so no internal services, private customer data or platform secrets were reached. That is the company's own account, and nobody outside Perplexity has published a check of it yet.\n\n### What was the attacker after?\n\nCredentials. Perplexity says the agent was trying to obtain AWS keys or Bedrock tokens that could call two latest-generation frontier models through Amazon Bedrock. The recovered prompt shows the goal, but Perplexity says it does not know what the operator planned to do with that access.\n\n### What is SSRF and why did the attacker use it?\n\nServer-side request forgery tricks a server into fetching an internal address for the attacker. The agent aimed it at the AWS metadata endpoint, which can hand out cloud credentials. Perplexity says it blocked this by checking the destination address at connection time, which also stopped DNS rebinding.\n\n### Were other companies hacked?\n\nPerplexity says the attacker's exposed server held campaign workspaces for two other unnamed companies. It says the agent got deeper footholds at both, one through a leaked OAuth credential in deleted git history and one through an exposed demo management API. It notified both on November 4. The names are not public.\n\n### What should a small team check first?\n\nSearch your Git history, repositories and container images for old keys and rotate any you find. Then look for forgotten demo environments that hold real credentials, and make sure any feature that fetches user-supplied URLs blocks private and cloud-metadata addresses when the connection is made.\n\n## Sources\n\n1. [Perplexity caught an AI attacker casing its cloud](https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html), csoonline.com\n2. [48,000 requests in 13 minutes: How Perplexity fought off an AI-powered cyberattack](https://yourstory.com/ai-story/48000-requests-in-13-minutes-how-perplexity-fought-off-an-ai-powered-cyberattack), YourStory\n3. [Perplexity Fends Off AI-Driven Attack With 48,000 Requests in 13 Minutes](https://www.esecurityplanet.com/threats/news-perplexity-ai-attack-cloud-credentials/), esecurityplanet.com\n4. [Perplexity caught an autonomous AI hacker trying to steal tokens](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/), TechCrunch\n5. [Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies](https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html), thehackernews.com\n6. [Autonomous AI attacker failed at Perplexity but used a leaked OAuth credential to breach another company](https://startwithidentity.com/blog/2026-12-02-autonomous-ai-attacker-failed-at-perplexity-but-used-a-leaked-oauth-credential-to-breach-another-company.md), Start With Identity\n7. [How Perplexity defended against an autonomous AI attacker](https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker), Perplexity\n",
+  "cover": {
+    "src": "/assets/blog/perplexity-ai-agent-attack-cloud-keys-cover-hd.jpg",
+    "alt": "Perplexity AI agent attack: probe arrows bouncing off a locked vault door, nothing taken, Aashish Pandey blog"
+  },
+  "category": "Security",
+  "tags": [
+    "Perplexity",
+    "AI agent attack",
+    "Amazon Bedrock",
+    "SSRF",
+    "Cloud credentials"
+  ],
+  "publishAt": 1797305400000,
+  "updated": 1797250840717,
+  "words": 1482,
+  "mins": 7,
+  "seo": {
+    "title": "Perplexity AI agent attack: what to check",
+    "description": "Perplexity says an autonomous AI agent hunted its cloud credentials and failed, but got deeper into two other companies. What happened and what to check.",
+    "ogImage": "/assets/blog/perplexity-ai-agent-attack-cloud-keys-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "security",
+    "faq": [
+      {
+        "q": "Did Perplexity lose any data in the attack?",
+        "a": "Perplexity says no. The December 2 postmortem says URL validation and authorization checks stopped every probe, so no internal services, private customer data or platform secrets were reached. That is the company's own account, and nobody outside Perplexity has published a check of it yet."
+      },
+      {
+        "q": "What was the attacker after?",
+        "a": "Credentials. Perplexity says the agent was trying to obtain AWS keys or Bedrock tokens that could call two latest-generation frontier models through Amazon Bedrock. The recovered prompt shows the goal, but Perplexity says it does not know what the operator planned to do with that access."
+      },
+      {
+        "q": "What is SSRF and why did the attacker use it?",
+        "a": "Server-side request forgery tricks a server into fetching an internal address for the attacker. The agent aimed it at the AWS metadata endpoint, which can hand out cloud credentials. Perplexity says it blocked this by checking the destination address at connection time, which also stopped DNS rebinding."
+      },
+      {
+        "q": "Were other companies hacked?",
+        "a": "Perplexity says the attacker's exposed server held campaign workspaces for two other unnamed companies. It says the agent got deeper footholds at both, one through a leaked OAuth credential in deleted git history and one through an exposed demo management API. It notified both on November 4. The names are not public."
+      },
+      {
+        "q": "What should a small team check first?",
+        "a": "Search your Git history, repositories and container images for old keys and rotate any you find. Then look for forgotten demo environments that hold real credentials, and make sure any feature that fetches user-supplied URLs blocks private and cloud-metadata addresses when the connection is made."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
+        "title": "Perplexity caught an AI attacker casing its cloud | CSO Online",
+        "outlet": "csoonline.com"
+      },
+      {
+        "url": "https://yourstory.com/ai-story/48000-requests-in-13-minutes-how-perplexity-fought-off-an-ai-powered-cyberattack",
+        "title": "48,000 requests in 13 minutes: How Perplexity fought off an AI-powered cyberattack | YourStory",
+        "outlet": "YourStory"
+      },
+      {
+        "url": "https://www.esecurityplanet.com/threats/news-perplexity-ai-attack-cloud-credentials/",
+        "title": "Perplexity Fends Off AI-Driven Attack With 48,000 Requests in 13 Minutes",
+        "outlet": "esecurityplanet.com"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens | TechCrunch",
+        "outlet": "TechCrunch"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+        "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+        "outlet": "thehackernews.com"
+      },
+      {
+        "url": "https://startwithidentity.com/blog/2026-12-02-autonomous-ai-attacker-failed-at-perplexity-but-used-a-leaked-oauth-credential-to-breach-another-company.md",
+        "title": "Start With Identity: Autonomous AI attacker failed at Perplexity but used a leaked OAuth credential to breach another company",
+        "outlet": "startwithidentity.com"
+      },
+      {
+        "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+        "title": "How Perplexity defended against an autonomous AI attacker",
+        "outlet": "Perplexity"
+      }
+    ],
+    "kind": "news",
+    "about": [
+      "Perplexity",
+      "Amazon Bedrock",
+      "Cairn",
+      "SSRF"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "13 minutes. Nothing taken.",
+      "headline": "An AI agent went key hunting"
+    },
+    "art": {
+      "palette": "dark"
+    }
+  }
+}
