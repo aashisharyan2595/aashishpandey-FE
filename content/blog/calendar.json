@@ -5213,7 +5213,8 @@
       "score": 8,
       "topic": "security",
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+        "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+        "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
       ],
       "angle": "Phishing trick, what to check in a sender; ordinary-people angle",
       "added": "2026-12-14"
@@ -5250,7 +5251,8 @@
       "topic": "security",
       "urls": [
         "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-        "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+        "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+        "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
       ],
       "angle": "Trusted-source updates delivering malware; how to check what you installed",
       "added": "2026-12-14"
@@ -5275,7 +5277,8 @@
       "score": 7,
       "topic": "security",
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+        "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+        "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
       ],
       "angle": "What the takedown does and does not change for victims",
       "added": "2026-12-14"
@@ -5339,6 +5342,78 @@
       "urls": [],
       "angle": "What it does well, limits, privacy, who it is for.",
       "added": "2026-12-14"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-15",
+      "key": "openai-skydive-voice-computer-use",
+      "title": "OpenAI Skydive: voice-controlled computer use, what it does and the risks",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://openai.com/index/meet-skydive/",
+        "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      ],
+      "angle": "New product, HN 3k points; what it can do on your computer, pros and cons, what to check before giving it access."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-15",
+      "key": "popup-maker-plugin-feed-backdoor",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress sites",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+      ],
+      "angle": "Single outlet so far; confirm a second outlet and what site owners should check."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-15",
+      "key": "python-fastcore-unpatched-5-months",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+      ],
+      "angle": "Single outlet; dev audience, check against python-lib-238m-unpatched."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-15",
+      "key": "gemini-agent-launch-dec",
+      "title": "Google Gemini Agent launch takes on Muse and Instinct",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "https://gemini.google/overview/agent/"
+      ],
+      "angle": "Review with pros and cons once hands-on facts exist."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-15",
+      "key": "deepseek-v4-1-flash",
+      "title": "DeepSeek-v4.1-Flash: what changed",
+      "topic": "ai",
+      "score": 6,
+      "urls": [],
+      "angle": "Trending on HN (1.9k points); no outlet source fetched yet."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-15",
+      "key": "saros-actor-backlash",
+      "title": "Saros actor says he does not like the community after backlash",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.gamespot.com/articles/saros-actor-reacts-to-backlash-and-how-gaming-is-a-battleground/"
+      ],
+      "angle": "Single outlet; fan backlash story, handle without naming private individuals."
     }
   ],
   "covered": [
