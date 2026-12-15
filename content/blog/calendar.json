@@ -5461,6 +5461,138 @@
       "angle": "Held again 2026-11-27 16:44 UTC: SAP statement page still not fetchable and no L/C/R spread (only BleepingComputer, SecurityWeek, Handelsblatt, heise). Retry once Reuters/dpa or an SAP statement exists, or publish as --trade if allowed.",
       "topic": "security",
       "added": "2026-12-15"
+    },
+    {
+      "key": "m365-phishing-kit-2800-accounts",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts: what to check",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+      ],
+      "angle": "Automated phishing kit takes over M365 accounts in seconds; what small teams should switch on",
+      "topic": "security",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "citrix-netscaler-ai-agent-exploit",
+      "title": "Suspected AI agent exploits Citrix NetScaler flaw in six hours: what to patch",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+      ],
+      "angle": "AI-driven exploitation speed; patch and config-theft checks",
+      "topic": "security",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "apple-347-fixes-chrome-exploited",
+      "title": "Apple fixes 347 flaws, one already exploited in Chrome: update now",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
+      ],
+      "angle": "Update steps for iPhone and Mac; what was exploited",
+      "topic": "security",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "ios-273-private-relay-ip-bug",
+      "title": "iOS 27.3 brings back iCloud Private Relay IP leak: what it exposes",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+      ],
+      "angle": "Who is affected and what to do until a fix",
+      "topic": "security",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "akira-ransomware-disrupted",
+      "title": "Akira ransomware disrupted, hosting provider arrested: what changes",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
+      ],
+      "angle": "What the takedown means for small businesses; not the end of the threat",
+      "topic": "security",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "predator-spyware-zero-days-us-firm",
+      "title": "US security firm accused of arming Predator spyware maker with zero-days",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
+      ],
+      "angle": "Allegation only, attribute carefully",
+      "topic": "security",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "france-treasury-unauthorized-access",
+      "title": "France finance ministry treasury directorate systems accessed: what is known",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+      ],
+      "angle": "Official statement only; unknowns",
+      "topic": "security",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "claude-widgets-ios-android",
+      "title": "Claude widgets on iOS and Android: what they do, pros and cons",
+      "kind": "review",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+      ],
+      "angle": "Hands-on style review once outlets test it",
+      "topic": "ai",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "chatgpt-computer-use-feature",
+      "title": "OpenAI new ChatGPT computer-use feature: pros and cons",
+      "kind": "review",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/software/ai/openai-claims-its-new-chatgpt-feature-is-better-at-using-your-computer-than-you/"
+      ],
+      "angle": "Claims vs independent tests",
+      "topic": "ai",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "uk-cma-whatsapp-ai-agents",
+      "title": "UK CMA orders WhatsApp to allow other AI agents: what it means",
+      "kind": "news",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+      ],
+      "angle": "Competition ruling; who it affects",
+      "topic": "tech",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "nvidia-pauses-china-chip-shipments",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "kind": "news",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      ],
+      "angle": "Report only; pair with Southeast Asia item",
+      "topic": "tech",
+      "added": "2026-12-15"
     }
   ],
   "covered": [
