@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony": 1796449482955,
-    "https://echo.ls/dots-cwc/": 1796449482955,
-    "https://github.com/weavon/weavon": 1796449482955,
-    "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": 1796463831370,
-    "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": 1796463831370,
-    "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": 1796463831370,
     "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/": 1796489065288,
     "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/": 1796489065288,
     "https://www.foxnews.com/tech/fall-detection-robot-help-seniors-living-alone": 1796489065288,
@@ -890,7 +884,19 @@
     "https://openai.com/business/customer-stories/mixi-codex": 1797299143436,
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": 1797299143436,
     "https://openai.com/business/customer-stories/ollive-ai-decisions-api": 1797299143436,
-    "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/": 1797299143436
+    "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/": 1797299143436,
+    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": 1797327949263,
+    "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/": 1797327949263,
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/": 1797327949263,
+    "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html": 1797327949263,
+    "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": 1797327949263,
+    "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/": 1797327949263,
+    "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/": 1797327949263,
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": 1797327949263,
+    "https://github.com/ds-kimi/keytremor": 1797327949263,
+    "https://rfd.shared.oxide.computer/rfd/0801": 1797327949263,
+    "https://mrlokans.work/posts/towards-a-more-secure-local-environment/": 1797327949263,
+    "https://www.lighthousereports.com/investigation/hidden-exploits/": 1797327949263
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -945,6 +951,8 @@
     "nano-banana-3-review-layers-pros-cons",
     "gpt-6-3-astra-vs-claude-fable-5-2",
     "kruti-dev-to-unicode-how-to-convert",
-    "nestle-data-breach-what-is-confirmed"
+    "nestle-data-breach-what-is-confirmed",
+    "cgpa-to-percentage-formula-examples",
+    "perplexity-ai-agent-attack-cloud-keys"
   ]
 }

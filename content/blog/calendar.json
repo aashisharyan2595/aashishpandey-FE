@@ -771,6 +771,30 @@
       "score": 8,
       "key": "valve-antitrust-jury-trial",
       "status": "planned"
+    },
+    "2027-01-13": {
+      "title": "Malicious Chrome extension hijacks bank transfers and hides payment fraud",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Cleafy report; what online-banking users should check",
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "chrome-extension-bank-transfer-fraud"
+    },
+    "2027-01-14": {
+      "title": "Barnes & Noble data breach via a service provider: what customers should do",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Retail breach through a vendor; what is confirmed, what customers should check; need 2nd outlet and company notice",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "barnes-noble-vendor-breach"
     }
   },
   "backlog": [
@@ -4886,18 +4910,6 @@
       "added": "2026-12-11"
     },
     {
-      "key": "chrome-extension-bank-transfer-fraud",
-      "title": "Malicious Chrome extension hijacks bank transfers and hides payment fraud",
-      "kind": "news",
-      "topic": "security",
-      "score": 8,
-      "urls": [
-        "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
-      ],
-      "angle": "Cleafy report; what online-banking users should check",
-      "added": "2026-12-11"
-    },
-    {
       "key": "gitlab-hidden-ai-agent-instructions",
       "title": "GitLab shipped hidden instructions for AI coding agents",
       "kind": "news",
@@ -5425,6 +5437,18 @@
         "https://github.com/ds-kimi/keytremor"
       ],
       "angle": "PoC from GitHub, 254 HN points; needs independent coverage before writing; trade-only route likely",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "firefox-banking-extensions-brazil",
+      "title": "19 malicious Firefox extensions target corporate banking logins: how to check your add-ons",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
+      ],
+      "angle": "Targets Banco do Brasil corporate customers; practical add-on hygiene for small business owners",
       "added": "2026-12-15"
     }
   ],
