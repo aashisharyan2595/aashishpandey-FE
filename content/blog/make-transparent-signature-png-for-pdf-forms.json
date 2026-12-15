@@ -1,0 +1,100 @@
+{
+  "title": "Make a Transparent Signature PNG for PDFs and Forms",
+  "slug": "make-transparent-signature-png-for-pdf-forms",
+  "excerpt": "Draw or type a signature, save it as a transparent PNG, and place it on a PDF. What a signature image is good for in India, and where it falls short.",
+  "body": "> **Quick answer.** Draw or type your signature in the signature maker and download it as a transparent PNG, then place it on a PDF. It works for everyday forms. It is not a certified digital signature, so ask what the other side accepts.\n\n## The short answer\n\nDraw your signature, or type your name in a handwriting style, then save it as a PNG with a transparent background. A transparent file shows only the ink, so it sits cleanly on a PDF or a form instead of dragging a white box along with it. The [signature maker](/tools/signature-maker) on this site does this in your browser, so the signature is not uploaded.\n\n## What a signature image is, and what it isn't\n\nA signature image is a picture of your signature, the same as signing a printout and scanning it. The tool page says it suits things like a rental form, an offer letter or a school application. Whether that is enough in law is a different question, covered next. It isn't a certified digital signature. The tool page says a signature image is not a legally certified digital signature, and the PDF tool says a placed signature has no cryptographic seal or audit trail.\n\nThe Information Technology Act also separates the two. Under the Information Technology Act, an electronic signature has to be reliable and use a technique from the Act's Second Schedule, which [DocuSign's India summary](https://www.docusign.com/products/electronic-signature/legality/india) lists as Aadhaar e-KYC or a service run by a licensed Certifying Authority. A lawyer writing on TaxGuru adds that [merely pasting a scanned signature image does not automatically make a valid electronic signature](https://taxguru.in/corporate-law/electronically-signed-agreements-valid-india.html).\n\n## When an image is enough, and when it isn't\n\nZoho's overview says e-signatures can be [typed, drawn on a screen or uploaded](https://www.zoho.com/sign/electronic-signatures/legality/india.html). [Protean](https://proteantech.in/articles/electronic-signatures-legal-recognition-in-india), which provides Aadhaar eSign, counts scanned signatures and typed names as electronic signatures in the broad sense. It uses \"digital signature\" for the cryptographic kind built on a key pair.\n\nWhether the other side accepts it is a separate question. Ask before you sign, and check sector rules too, which Protean says include those of MCA, RBI and SEBI. A few documents can't be signed electronically at all. [DocuSign's list of exclusions](https://www.docusign.com/products/electronic-signature/legality/india) names promissory notes, bills of exchange other than cheques, powers of attorney, trust deeds, wills, and contracts to sell or transfer immovable property.\n\nDocuSign also notes that a private contract in India doesn't need a signature to be valid, as long as the agreement meets the Indian Contract Act's tests: capable parties who agree freely, something exchanged on both sides, and nothing the law forbids. In other words, a signature is not one of the express requirements for a private contract.\n\n![A signature on a white form line next to the same signature on a transparent background](/assets/blog/make-transparent-signature-png-for-pdf-forms-art-ink-only-hd.jpg \"A transparent PNG keeps only the ink, so no white box lands on your PDF.\")\n\n## How to make the PNG\n\n1. Open the [signature maker](/tools/signature-maker) and choose Draw, Type or From a photo.\n2. In Draw, sign inside the box with a mouse, finger or stylus. In Type, write your name and choose from four handwriting styles. In From a photo, upload a picture of your real signature on white paper.\n3. Pick black, blue or green ink. In draw mode you can also change the pen thickness.\n4. Press Download PNG. The image is trimmed to the signature and has a transparent background.\n\n## How to put it on a PDF\n\nDownload the PNG, then open the [PDF merge, split and sign tool](/tools/pdf-merge-split-sign) and choose Sign. Drop in the PDF, add your signature image, press Place signature, tap where it should go, then press Apply. You can drag it to move it, pull the corner to resize it, and add initials, the date or a line of text. Your device builds the finished file, and the download starts right away.\n\nYou can also skip the PNG. The PDF tool accepts a drawn, typed or uploaded signature, and a photo of a signature gets its white paper background removed.\n\n## A few practical tips\n\n- If you use the photo option, sign on white paper in good light. The tool turns the paper transparent and gives the ink the colour you pick, so a clean sheet helps.\n- Typed styles use fonts already on your device, so the same name can look slightly different on a phone and a laptop. Download the PNG once and reuse that file.\n- Keep the file private. A signature image is easy to copy, so don't post it publicly or send it to people who don't need it.\n\n## My take\n\nI'd keep one clean PNG in a folder and reuse it for everyday paperwork. For anything with money in it, I'd ask the other side what they accept first, and use Aadhaar eSign or a certified service if they want one. Property sales, wills and the other excluded documents have to be signed on paper. [Protean](https://proteantech.in/articles/electronic-signatures-legal-recognition-in-india) says courts weigh industry practice, the security measures in place and whether anyone objected in time, so for anything that could be disputed I wouldn't rely on the image alone.\n\n## Frequently asked questions\n\n### How do I make a transparent signature PNG online?\n\nOpen the signature maker, choose Draw, sign in the box and press Download PNG. The file is trimmed to your signature and has no background, so only the ink shows when you place it on a document. You can then add it in the PDF tool's Sign option.\n\n### Can I type my signature instead of drawing it?\n\nYes. Switch to Type, write your name and choose from four handwriting styles. Those styles use fonts already on your device, so they may look a little different on a phone and a laptop. Download the PNG once and reuse that file so it always looks the same.\n\n### Is a signature image legally valid in India?\n\nIt depends on who asks and what the document is. The IT Act expects a reliable method such as Aadhaar eSign or a Certifying Authority certificate, and TaxGuru says a pasted scanned image does not automatically qualify. Ask the other side what it accepts before you rely on one.\n\n### Is my signature uploaded when I make it?\n\nNo. The tool draws and cleans the signature in your browser and downloads it straight to your device. The PDF signing tool also runs in the page, so your document stays on your device too. Nothing is sent to a server.\n\n### Which documents can't be signed electronically in India?\n\nDocuSign's exclusion list names promissory notes, bills of exchange other than cheques, powers of attorney, trust deeds, wills, and contracts to sell or transfer immovable property. Check the other party and any regulator too. The exclusions come from the First Schedule of the IT Act.\n\n## Sources\n\n1. [India](https://www.docusign.com/products/electronic-signature/legality/india), docusign.com\n2. [eSignature Legality | e-Sign Laws and Regulations in India](https://www.zoho.com/sign/electronic-signatures/legality/india.html), zoho.com\n3. [Are Electronically Signed Agreements Valid in India?](https://taxguru.in/corporate-law/electronically-signed-agreements-valid-india.html), taxguru.in\n4. [Electronic Signatures in India: Legal Framework, Aadhaar eSign & Compliance](https://proteantech.in/articles/electronic-signatures-legal-recognition-in-india), proteantech.in\n5. [Signature Maker: Draw or Type Your Signature, Download a Transparent PNG](https://aashishpandey.com/tools/signature-maker), aashishpandey.com\n6. [PDF Merge, Split & Sign](https://aashishpandey.com/tools/pdf-merge-split-sign), aashishpandey.com\n",
+  "cover": {
+    "src": "/assets/blog/make-transparent-signature-png-for-pdf-forms-cover-hd.jpg",
+    "alt": "Signature maker guide: a signature lifted off a paper form onto a transparent checkerboard, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "signature maker",
+    "transparent signature png",
+    "e-signature india",
+    "sign pdf online",
+    "signature image"
+  ],
+  "publishAt": 1797391800000,
+  "updated": 1797337506148,
+  "words": 1096,
+  "mins": 5,
+  "seo": {
+    "title": "Transparent Signature PNG for PDFs and Forms",
+    "description": "Make a transparent signature PNG in your browser, place it on a PDF, and see what a signature image can and can't do in India.",
+    "ogImage": "/assets/blog/make-transparent-signature-png-for-pdf-forms-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "How do I make a transparent signature PNG online?",
+        "a": "Open the signature maker, choose Draw, sign in the box and press Download PNG. The file is trimmed to your signature and has no background, so only the ink shows when you place it on a document. You can then add it in the PDF tool's Sign option."
+      },
+      {
+        "q": "Can I type my signature instead of drawing it?",
+        "a": "Yes. Switch to Type, write your name and choose from four handwriting styles. Those styles use fonts already on your device, so they may look a little different on a phone and a laptop. Download the PNG once and reuse that file so it always looks the same."
+      },
+      {
+        "q": "Is a signature image legally valid in India?",
+        "a": "It depends on who asks and what the document is. The IT Act expects a reliable method such as Aadhaar eSign or a Certifying Authority certificate, and TaxGuru says a pasted scanned image does not automatically qualify. Ask the other side what it accepts before you rely on one."
+      },
+      {
+        "q": "Is my signature uploaded when I make it?",
+        "a": "No. The tool draws and cleans the signature in your browser and downloads it straight to your device. The PDF signing tool also runs in the page, so your document stays on your device too. Nothing is sent to a server."
+      },
+      {
+        "q": "Which documents can't be signed electronically in India?",
+        "a": "DocuSign's exclusion list names promissory notes, bills of exchange other than cheques, powers of attorney, trust deeds, wills, and contracts to sell or transfer immovable property. Check the other party and any regulator too. The exclusions come from the First Schedule of the IT Act."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.docusign.com/products/electronic-signature/legality/india",
+        "title": "India | DocuSign",
+        "outlet": "docusign.com"
+      },
+      {
+        "url": "https://www.zoho.com/sign/electronic-signatures/legality/india.html",
+        "title": "eSignature Legality | e-Sign Laws and Regulations in India - Zoho Sign",
+        "outlet": "zoho.com"
+      },
+      {
+        "url": "https://taxguru.in/corporate-law/electronically-signed-agreements-valid-india.html",
+        "title": "Are Electronically Signed Agreements Valid in India?",
+        "outlet": "taxguru.in"
+      },
+      {
+        "url": "https://proteantech.in/articles/electronic-signatures-legal-recognition-in-india",
+        "title": "Electronic Signatures in India: Legal Framework, Aadhaar eSign & Compliance",
+        "outlet": "proteantech.in"
+      },
+      {
+        "url": "https://aashishpandey.com/tools/signature-maker",
+        "title": "Signature Maker: Draw or Type Your Signature, Download a Transparent PNG",
+        "outlet": "aashishpandey.com"
+      },
+      {
+        "url": "https://aashishpandey.com/tools/pdf-merge-split-sign",
+        "title": "PDF Merge, Split & Sign: Free, Private, No Upload",
+        "outlet": "aashishpandey.com"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Signature",
+      "PNG",
+      "PDF",
+      "Information Technology Act",
+      "Aadhaar eSign"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "NO BOX, JUST INK",
+      "headline": "No box, just ink"
+    },
+    "art": {
+      "palette": "dark"
+    }
+  }
+}

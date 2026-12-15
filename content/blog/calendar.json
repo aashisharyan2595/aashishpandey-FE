@@ -454,19 +454,15 @@
       "slug": "perplexity-ai-agent-attack-cloud-keys"
     },
     "2026-12-16": {
-      "title": "SAP confirms Project Granite incident: hackers reportedly used stolen GitHub tokens on source code",
-      "kind": "news",
-      "topic": "security",
-      "angle": "Held again 2026-11-27 16:44 UTC: SAP statement page still not fetchable and no L/C/R spread (only BleepingComputer, SecurityWeek, Handelsblatt, heise). Retry once Reuters/dpa or an SAP statement exists, or publish as --trade if allowed.",
-      "urls": [
-        "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-        "https://www.handelsblatt.com/technik/ki/sap-it-sicherheitsvorfall-haben-verdaechtige-aktivitaeten-identifiziert/100273138.html",
-        "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html",
-        "https://businessupturn.com/technology/sap-reports-suspicious-activity-after-github-source-code-attack-claims/"
-      ],
-      "score": 10,
-      "status": "planned",
-      "key": "sap-github-incident"
+      "title": "Make a Transparent Signature PNG for PDFs and Forms",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide: signature maker",
+      "urls": [],
+      "score": 7,
+      "status": "written",
+      "slug": "make-transparent-signature-png-for-pdf-forms",
+      "key": "signature-maker-guide"
     },
     "2026-12-17": {
       "title": "What India’s DPDP rules mean for a small business",
@@ -5450,6 +5446,21 @@
       ],
       "angle": "Targets Banco do Brasil corporate customers; practical add-on hygiene for small business owners",
       "added": "2026-12-15"
+    },
+    {
+      "key": "sap-github-incident",
+      "title": "SAP confirms Project Granite incident: hackers reportedly used stolen GitHub tokens on source code",
+      "kind": "news",
+      "score": 10,
+      "urls": [
+        "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+        "https://www.handelsblatt.com/technik/ki/sap-it-sicherheitsvorfall-haben-verdaechtige-aktivitaeten-identifiziert/100273138.html",
+        "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html",
+        "https://businessupturn.com/technology/sap-reports-suspicious-activity-after-github-source-code-attack-claims/"
+      ],
+      "angle": "Held again 2026-11-27 16:44 UTC: SAP statement page still not fetchable and no L/C/R spread (only BleepingComputer, SecurityWeek, Handelsblatt, heise). Retry once Reuters/dpa or an SAP statement exists, or publish as --trade if allowed.",
+      "topic": "security",
+      "added": "2026-12-15"
     }
   ],
   "covered": [
@@ -5505,6 +5516,7 @@
     "hashicorp-github-breach",
     "openai-gpt-6-3-astra",
     "nestle-data-breach",
-    "perplexity-ai-agent-attack"
+    "perplexity-ai-agent-attack",
+    "signature-maker-guide"
   ]
 }
