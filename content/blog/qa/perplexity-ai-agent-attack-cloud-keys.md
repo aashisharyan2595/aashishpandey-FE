@@ -1,2 +1,3 @@
 go-live: 2026-12-15T03:30:00.000Z
 - 2026-12-14 QA (independent agent, same model family): relevance OK; pass 1 CHANGES NEEDED (7 fixes, 3 nits), pass 2 SIGNOFF (cycle 1; 56 facts supported); stage preview qa.js front PASS (13 checks) and stage pass SIGNOFF FOR GO-LIVE (screenshots and diff against main). Trade-only route (Perplexity postmortem plus tech and security outlets), said in the post. Humanizer: humanize-blog-posts skill method plus built-in rules; humanizer, writing-enforcer and humanize-writing plugins not run.
+live: 2026-12-15 LIVE OK (qa.js front PASS, content PASS, QA agent LIVE OK; cookie banner and popup covered parts of screenshots, text matched)

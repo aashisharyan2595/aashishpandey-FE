@@ -5414,6 +5414,18 @@
         "https://www.gamespot.com/articles/saros-actor-reacts-to-backlash-and-how-gaming-is-a-battleground/"
       ],
       "angle": "Single outlet; fan backlash story, handle without naming private individuals."
+    },
+    {
+      "key": "macbook-keytremor-keystrokes",
+      "title": "MacBook motion sensor can read your keystrokes: what the keytremor research shows",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://github.com/ds-kimi/keytremor"
+      ],
+      "angle": "PoC from GitHub, 254 HN points; needs independent coverage before writing; trade-only route likely",
+      "added": "2026-12-15"
     }
   ],
   "covered": [
