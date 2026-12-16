@@ -719,7 +719,7 @@ export async function createWorld(host, opts = {}) {
   // Desert/canyon pocket — scenery only, off the free-ride area
   await __y(); { const sandC = new THREE.Color('#e8c07d'), duneRock = std('#b3703f'), capRock = std('#e8c07d', { roughness: 0.85 });
     for (let k = 0; k < 5; k++) { const a = k / 5 * Math.PI * 2 + 0.4, rr = DESERT.r * 0.35 + rnd() * DESERT.r * 0.4, x = DESERT.x + Math.cos(a) * rr, z = DESERT.z + Math.sin(a) * rr, y = H(x, z);
-      const h = 9 + rnd() * 15, rad = 4.5 + rnd() * 4; const mesa = mk(new THREE.CylinderGeometry(rad * 0.68, rad, h, 8), duneRock, 'mesa'); mesa.position.set(x, y + h / 2, z); mesa.rotation.y = rnd() * 6; mesa.castShadow = !lp; scene.add(mesa); solids.push({ x, z, r: rad * 0.7 });
+      const h = (9 + rnd() * 15) * 2.4, rad = 4.5 + rnd() * 4; const mesa = mk(new THREE.CylinderGeometry(rad * 0.68, rad, h, 8), duneRock, 'mesa'); mesa.position.set(x, y + h / 2, z); mesa.rotation.y = rnd() * 6; mesa.castShadow = !lp; scene.add(mesa); solids.push({ x, z, r: rad * 0.7 });
       const cap = mk(new THREE.CylinderGeometry(rad * 0.7, rad * 0.7, 0.7, 8), capRock, 'mesa-cap'); cap.position.set(x, y + h + 0.35, z); scene.add(cap); }
     for (let k = 0; k < 10; k++) { const a = rnd() * Math.PI * 2, rr = rnd() * DESERT.r * 0.9, x = DESERT.x + Math.cos(a) * rr, z = DESERT.z + Math.sin(a) * rr, y = H(x, z), s = 0.6 + rnd() * 1.4;
       const b = mk(new THREE.DodecahedronGeometry(s, 0), duneRock, 'desert-boulder'); b.scale.y = 0.6; b.position.set(x, y + s * 0.25, z); b.rotation.set(rnd(), rnd() * 6, rnd()); b.castShadow = !lp; scene.add(b); solids.push({ x, z, r: s * 0.85, h: s * 0.8 }); }
@@ -801,14 +801,14 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   await __y(); const place = (isPine) => { for (let tries = 0; tries < 30; tries++) { const z = lerp(TZ0 - 20, TZ1 + 20, rnd()); const prog = fO(z); if (rnd() > 0.4 + 0.6 * prog + 0.2) continue;
       const s = rnd() < 0.5 ? -1 : 1; const x = z < ZEND - 20 ? lerp(TX0 + 10, TX1 - 10, rnd()) : roadX(z) + s * (8.5 + Math.pow(rnd(), 1.5) * 230); if (x < TX0 + 5 || x > TX1 - 5 || !okSpot(x, z, 8)) continue;
       const y = H(x, z); if (y - roadY(clamp(z, ZEND, Z0)) > 70) continue; return [x, y, z]; } return null; };
-  await __y(); for (let k = 0; k < NP; k++) { const q = place(true); if (!q) continue; const [x, y, z] = q; const h = 6 + Math.pow(rnd(), 1.6) * 13, r = 1.4 + rnd() * 1.9, th = h * 0.28;
+  await __y(); for (let k = 0; k < NP; k++) { const q = place(true); if (!q) continue; const [x, y, z] = q; const h = (6 + Math.pow(rnd(), 1.6) * 13) * 1.6, r = (1.4 + rnd() * 1.9) * 1.3, th = h * 0.28;
     solids.push({ x, z, r: 0.4 });
     dummy.position.set(x, y - 0.2, z); dummy.rotation.set(0, rnd() * 6, 0); dummy.scale.set(1, th + 0.2, 1); dummy.updateMatrix(); trunks.setMatrixAt(ti++, dummy.matrix);
     const c = PC[Math.floor(rnd() * PC.length)];
     dummy.position.set(x, y + th, z); dummy.scale.set(r, h * 0.62, r); dummy.updateMatrix(); pines.setMatrixAt(pi, dummy.matrix); pines.setColorAt(pi++, c);
     dummy.position.set(x, y + th + h * 0.38, z); dummy.scale.set(r * 0.68, h * 0.5, r * 0.68); dummy.rotation.y += 0.5; dummy.updateMatrix(); pines.setMatrixAt(pi, dummy.matrix); pines.setColorAt(pi++, c);
     if (rnd() < 0.08) { const bc = BIO[Math.floor(rnd() * BIO.length)], inten = 0.35 + rnd() * 1.2; tbPos.push(x, y + th + h * 0.3, z); tbCol.push(bc.r * inten, bc.g * inten, bc.b * inten); } }
-  await __y(); for (let k = 0; k < NR; k++) { const q = place(false); if (!q) continue; const [x, y, z] = q; const r = 1.6 + rnd() * 2.2, th = 1.6 + rnd() * 2.4;
+  await __y(); for (let k = 0; k < NR; k++) { const q = place(false); if (!q) continue; const [x, y, z] = q; const r = (1.6 + rnd() * 2.2) * 1.5, th = (1.6 + rnd() * 2.4) * 1.5;
     solids.push({ x, z, r: 0.45 });
     dummy.position.set(x, y - 0.2, z); dummy.rotation.set(0, rnd() * 6, 0); dummy.scale.set(1.2, th + r * 0.5, 1.2); dummy.updateMatrix(); trunks.setMatrixAt(ti++, dummy.matrix);
     dummy.position.set(x, y + th + r * 0.7, z); dummy.scale.set(r, r * (0.8 + rnd() * 0.4), r); dummy.rotation.set(rnd(), rnd() * 6, 0); dummy.updateMatrix(); rounds.setMatrixAt(ri, dummy.matrix); rounds.setColorAt(ri++, RC[Math.floor(rnd() * RC.length)]);
@@ -2147,9 +2147,9 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   await __y(); deferred.push(() => { const n = lp ? 0.5 : 1, R = JUNGLE, JC = ['#2f5e2a', '#3a6e30', '#2a5226', '#467a34', '#355f2c'];
     { const NT = Math.round(320 * n), tr = inst(new THREE.CylinderGeometry(0.3, 0.55, 1, 7).translate(0, 0.5, 0), std('#5a4232'), NT, 'jungle-trunks'), cm = std('#ffffff'); windify(cm, 0.16);
       const cr = inst(new THREE.IcosahedronGeometry(1, 1), cm, NT * 3, 'jungle-crowns'), vm = inst(new THREE.CylinderGeometry(0.02, 0.012, 1, 3).translate(0, -0.5, 0), std('#4a6a2a'), NT * 3, 'jungle-vines'); let k = 0, c = 0, v = 0;
-      for (let i = 0; i < NT * 3 && k < NT; i++) { const q = inReg(R, 0.98); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 1.4) || steep(x, z)) continue; const y = hFast(x, z) - 0.3, h = 11 + rnd() * 12, s = 0.9 + rnd() * 0.6;
+      for (let i = 0; i < NT * 3 && k < NT; i++) { const q = inReg(R, 0.98); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 1.4) || steep(x, z)) continue; const y = hFast(x, z) - 0.3, h = (11 + rnd() * 12) * 1.5, s = (0.9 + rnd() * 0.6) * 1.3;
         putI(tr, k, x, y, z, rnd() * 6, s, h, s);
-        for (let j = 0; j < 3; j++) { const a = rnd() * 6.28, o = j ? 2 + rnd() * 1.6 : 0, cs = (j ? 3.2 : 4.6) + rnd() * 1.8, cx = x + Math.cos(a) * o, cy = y + h - j * 1.5 + rnd() * 0.6, cz = z + Math.sin(a) * o; putI(cr, c++, cx, cy, cz, rnd() * 6, cs, cs * 0.46, cs, pick(JC));
+        for (let j = 0; j < 3; j++) { const a = rnd() * 6.28, o = j ? 2 + rnd() * 1.6 : 0, cs = ((j ? 3.2 : 4.6) + rnd() * 1.8) * 1.3, cx = x + Math.cos(a) * o, cy = y + h - j * 1.5 + rnd() * 0.6, cz = z + Math.sin(a) * o; putI(cr, c++, cx, cy, cz, rnd() * 6, cs, cs * 0.46, cs, pick(JC));
           if (rnd() < 0.7) putI(vm, v++, cx + Math.cos(a + 2) * cs * 0.7, cy - cs * 0.2, cz + Math.sin(a + 2) * cs * 0.7, 0, 1, 2 + rnd() * 5, 1); }
         addSolid(x, z, 0.55 * s); k++; }
       tr.count = k; cr.count = c; vm.count = v; tr.castShadow = !lp; scene.add(tr, cr, vm); }
@@ -2197,9 +2197,9 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   await __y(); deferred.push(() => { const n = lp ? 0.5 : 1, R = SAVANNA;
     { const NA = Math.round(110 * n), tr = inst(new THREE.CylinderGeometry(0.1, 0.18, 1, 6).translate(0, 0.5, 0), std('#5a4630'), NA * 3, 'acacia-trunks'), cm = std('#ffffff'); windify(cm, 0.12);
       const cr = inst(new THREE.CylinderGeometry(1, 0.8, 1, 9), cm, NA * 2, 'acacia-crowns'), AC = ['#5f7a36', '#6b8a3c', '#56702f', '#7a8a40']; let k = 0, t = 0, c = 0;
-      for (let i = 0; i < NA * 4 && k < NA; i++) { const q = inReg(R, 0.95, 6); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 3)) continue; const y = hFast(x, z) - 0.1, h = 3.5 + rnd() * 2.5, a = rnd() * 6.28;
+      for (let i = 0; i < NA * 4 && k < NA; i++) { const q = inReg(R, 0.95, 6); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 3)) continue; const y = hFast(x, z) - 0.1, h = (3.5 + rnd() * 2.5) * 1.5, a = rnd() * 6.28;
         putI(tr, t++, x, y, z, a, 1.3, h, 1.3, null, (rnd() - 0.5) * 0.2, 0); for (const sd of [-1, 1]) putI(tr, t++, x, y + h * 0.75, z, a, 0.7, h * 0.55, 0.7, null, 0, sd * 0.6);
-        const cs = 3.5 + rnd() * 2.8; putI(cr, c++, x, y + h + 0.9, z, a, cs, 0.7 + rnd() * 0.4, cs * (0.8 + rnd() * 0.3), pick(AC)); putI(cr, c++, x + Math.cos(a) * cs * 0.4, y + h + 1.5, z + Math.sin(a) * cs * 0.4, a, cs * 0.55, 0.5, cs * 0.5, pick(AC));
+        const cs = (3.5 + rnd() * 2.8) * 1.3; putI(cr, c++, x, y + h + 0.9, z, a, cs, 0.7 + rnd() * 0.4, cs * (0.8 + rnd() * 0.3), pick(AC)); putI(cr, c++, x + Math.cos(a) * cs * 0.4, y + h + 1.5, z + Math.sin(a) * cs * 0.4, a, cs * 0.55, 0.5, cs * 0.5, pick(AC));
         addSolid(x, z, 0.35); k++; }
       tr.count = t; cr.count = c; tr.castShadow = !lp; scene.add(tr, cr); }
     { const NBb = lp ? 8 : 14, tr = inst(new THREE.CylinderGeometry(0.75, 1.1, 1, 10).translate(0, 0.5, 0), std('#8a7866'), NBb, 'baobab-trunks'), br = inst(new THREE.CylinderGeometry(0.06, 0.14, 1, 5).translate(0, 0.5, 0), std('#7a6858'), NBb * 7, 'baobab-branches'), bc = inst(new THREE.IcosahedronGeometry(1, 0), std('#ffffff'), NBb * 7, 'baobab-crowns'); let k = 0, b = 0;
@@ -2237,9 +2237,9 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   await __y(); deferred.push(() => { const n = lp ? 0.5 : 1, R = BLOSSOM, PK = ['#f4b8cc', '#f8c8d8', '#eea8c0', '#fbe0ea', '#f2a6c2'], CT = [];
     { const NT = Math.round(200 * n), tr = inst(new THREE.CylinderGeometry(0.16, 0.3, 1, 7).translate(0, 0.5, 0), std('#4a3230'), NT * 3, 'cherry-trunks'), cm = std('#ffffff'); windify(cm, 0.22);
       const cr = inst(new THREE.IcosahedronGeometry(1, 1), cm, NT * 4, 'cherry-crowns'); let k = 0, t = 0, c = 0;
-      for (let i = 0; i < NT * 3 && k < NT; i++) { const q = inReg(R, 0.95); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 2) || steep(x, z)) continue; const y = hFast(x, z) - 0.15, h = 2.6 + rnd() * 1.8, a = rnd() * 6.28;
+      for (let i = 0; i < NT * 3 && k < NT; i++) { const q = inReg(R, 0.95); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 2) || steep(x, z)) continue; const y = hFast(x, z) - 0.15, h = (2.6 + rnd() * 1.8) * 1.5, a = rnd() * 6.28;
         putI(tr, t++, x, y, z, a, 1, h, 1, null, (rnd() - 0.5) * 0.2, 0); for (const sd of [-1, 1]) putI(tr, t++, x, y + h * 0.8, z, a, 0.55, h * 0.6, 0.55, null, 0, sd * 0.7);
-        for (let j = 0; j < 4; j++) { const b = rnd() * 6.28, o = j ? 1.3 + rnd() * 0.9 : 0, cs = (j ? 1.6 : 2.3) + rnd() * 0.8; putI(cr, c++, x + Math.cos(b) * o, y + h + 0.9 + rnd() * 0.8 - (j ? 0.4 : 0), z + Math.sin(b) * o, rnd() * 6, cs, cs * 0.7, cs, pick(PK)); }
+        for (let j = 0; j < 4; j++) { const b = rnd() * 6.28, o = j ? 1.3 + rnd() * 0.9 : 0, cs = ((j ? 1.6 : 2.3) + rnd() * 0.8) * 1.3; putI(cr, c++, x + Math.cos(b) * o, y + h + 0.9 + rnd() * 0.8 - (j ? 0.4 : 0), z + Math.sin(b) * o, rnd() * 6, cs, cs * 0.7, cs, pick(PK)); }
         addSolid(x, z, 0.3); CT.push([x, z]); k++; }
       tr.count = t; cr.count = c; tr.castShadow = !lp; scene.add(tr, cr); }
     grassPatch(R, 'blossom-grass', Math.round(4200 * n), 0.5, ['#86b45a', '#94c066', '#7aa84e', '#a0c870'], 1.2, 0.35, 0.55);
@@ -2258,7 +2258,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     { const keep = seed; seed = 6161;
       { const NB = Math.round(60 * n), bm = std('#ffffff'); windify(bm, 0.3); const st = inst(new THREE.CylinderGeometry(0.035, 0.05, 1, 5).translate(0, 0.5, 0), bm, NB * 7, 'bamboo-stalks'), lf = inst(new THREE.IcosahedronGeometry(1, 0), bm, NB * 14, 'bamboo-leaves'), BC2 = ['#7aa84a', '#8ab850', '#6a984a'], LC = ['#5a9a3a', '#6aaa44', '#4a8a34']; let c = 0, d = 0;
         for (let i = 0; i < NB * 10 && c < NB * 7; i++) { const q = inReg(R, 0.95, 5); if (!q) continue; const [cx, cz] = q; if (collideAt(cx, cz, 1.5) || steep(cx, cz)) continue;
-          for (let j = 0; j < 7; j++) { const x = cx + (rnd() - 0.5) * 1.6, z = cz + (rnd() - 0.5) * 1.6, y = hFast(x, z) - 0.05, h = 4.5 + rnd() * 3.5, lean = (rnd() - 0.5) * 0.18; putI(st, c++, x, y, z, rnd() * 6, 1, h, 1, pick(BC2), lean, lean * 0.6);
+          for (let j = 0; j < 7; j++) { const x = cx + (rnd() - 0.5) * 1.6, z = cz + (rnd() - 0.5) * 1.6, y = hFast(x, z) - 0.05, h = (4.5 + rnd() * 3.5) * 1.4, lean = (rnd() - 0.5) * 0.18; putI(st, c++, x, y, z, rnd() * 6, 1, h, 1, pick(BC2), lean, lean * 0.6);
             for (let m = 0; m < 2; m++) putI(lf, d++, x - Math.sin(lean) * h * (0.7 + m * 0.3), y + h * (0.72 + m * 0.26), z, rnd() * 6, 0.55, 0.14, 0.38, pick(LC)); } addSolid(cx, cz, 0.8); }
         st.count = c; lf.count = d; scene.add(st, lf); }
       { const NH = Math.round(240 * n), hm = std('#ffffff'); windify(hm, 0.2); const hb = inst(new THREE.IcosahedronGeometry(1, 1), hm, NH, 'hydrangea-bushes'), HC = ['#8a7ad8', '#6a8ae0', '#e08ac0', '#b88ae8', '#7ab0e8']; let c = 0;
@@ -2284,8 +2284,8 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       for (let i = 0; i < NSt && e < NSt; i++) { const q = free(7, 100); if (!q) continue; putI(sm2, e++, q[0], q[2] - 0.05, q[1], rnd() * 6, 0.8 + rnd() * 0.6, 0.35 + rnd() * 0.45, 0.8 + rnd() * 0.6); addSolid(q[0], q[1], 0.35); }
       rk.count = c; sm2.count = e; scene.add(rk, sm2); }
     { const NC = Math.round(60 * n), cm = std('#5f8a4a'), cb = inst(new THREE.CylinderGeometry(0.22, 0.26, 1, 7).translate(0, 0.5, 0), cm, NC * 3, 'cactus'), ND = Math.round(110 * n), ds = inst(new THREE.ConeGeometry(0.7, 0.9, 6).translate(0, 0.45, 0), std('#ffffff'), ND, 'desert-scrub'); let c = 0, k = 0, e = 0;
-      for (let i = 0; i < NC * 4 && k < NC; i++) { const a = rnd() * 6.28, r = Math.sqrt(rnd()) * DESERT.r * 0.95, x = DESERT.x + Math.cos(a) * r, z = DESERT.z + Math.sin(a) * r; if (collideAt(x, z, 1.5) || waterAt(x, z) !== null) continue; const y = hFast(x, z) - 0.1, h = 1.6 + rnd() * 1.8, ry = rnd() * 6;
-        putI(cb, c++, x, y, z, ry, 1, h, 1); for (const sd of [-1, 1]) putI(cb, c++, x + Math.cos(ry) * 0.2 * sd, y + h * 0.5, z - Math.sin(ry) * 0.2 * sd, ry, 0.6, h * 0.35, 0.6, null, 0, sd * 1.1); addSolid(x, z, 0.3); k++; }
+      for (let i = 0; i < NC * 4 && k < NC; i++) { const a = rnd() * 6.28, r = Math.sqrt(rnd()) * DESERT.r * 0.95, x = DESERT.x + Math.cos(a) * r, z = DESERT.z + Math.sin(a) * r; if (collideAt(x, z, 1.5) || waterAt(x, z) !== null) continue; const y = hFast(x, z) - 0.1, h = (1.6 + rnd() * 1.8) * 2, ry = rnd() * 6;
+        putI(cb, c++, x, y, z, ry, 1.6, h, 1.6); for (const sd of [-1, 1]) putI(cb, c++, x + Math.cos(ry) * 0.32 * sd, y + h * 0.5, z - Math.sin(ry) * 0.32 * sd, ry, 0.96, h * 0.35, 0.96, null, 0, sd * 1.1); addSolid(x, z, 0.45); k++; }
       for (let i = 0; i < ND * 3 && e < ND; i++) { const a = rnd() * 6.28, r = Math.sqrt(rnd()) * DESERT.r * 1.05, x = DESERT.x + Math.cos(a) * r, z = DESERT.z + Math.sin(a) * r; if (collideAt(x, z, 1) || waterAt(x, z) !== null) continue; const s = 0.4 + rnd() * 0.7; putI(ds, e++, x, hFast(x, z) - 0.05, z, rnd() * 6, s, s * (0.6 + rnd() * 0.5), s, pick(['#8a7a4a', '#9a8450', '#7a6a40'])); }
       cb.count = c; ds.count = e; scene.add(cb, ds); }
     seed = keep; });
@@ -2595,7 +2595,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
         const [x0, z0, dx, dz] = bAt(u), x = x0 - dz * off, z = z0 + dx * off; if (sroadD(x, z) < 4.5 || trailD(x, z) < 4 || streamD(x, z) < 4 || collideAt(x, z, 2)) continue;
         const y = H(x, z) - 0.15, h = 2.6 + rnd() * 1.8, a = rnd() * 6.28;
         putI(tr, t++, x, y, z, a, 1, h, 1, null, (rnd() - 0.5) * 0.2, 0); for (const sd of [-1, 1]) putI(tr, t++, x, y + h * 0.8, z, a, 0.55, h * 0.6, 0.55, null, 0, sd * 0.7);
-        for (let j = 0; j < 4; j++) { const b = rnd() * 6.28, o = j ? 1.3 + rnd() * 0.9 : 0, cs = (j ? 1.6 : 2.3) + rnd() * 0.8; putI(cr, c++, x + Math.cos(b) * o, y + h + 0.9 + rnd() * 0.8 - (j ? 0.4 : 0), z + Math.sin(b) * o, rnd() * 6, cs, cs * 0.7, cs, pick(PK)); }
+        for (let j = 0; j < 4; j++) { const b = rnd() * 6.28, o = j ? 1.3 + rnd() * 0.9 : 0, cs = ((j ? 1.6 : 2.3) + rnd() * 0.8) * 1.3; putI(cr, c++, x + Math.cos(b) * o, y + h + 0.9 + rnd() * 0.8 - (j ? 0.4 : 0), z + Math.sin(b) * o, rnd() * 6, cs, cs * 0.7, cs, pick(PK)); }
         addSolid(x, z, 0.3); CT.push([x, z]); k++; }
       tr.count = t; cr.count = c; tr.castShadow = !lp; scene.add(tr, cr); }
     { const NPc = Math.round(2400 * n), pc = inst(new THREE.CircleGeometry(0.07, 5).rotateX(-Math.PI / 2), std('#ffffff', { roughness: 0.8, side: THREE.DoubleSide }), NPc, 'petal-carpet'); let k = 0;
@@ -2801,11 +2801,11 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     for (let i = 0; i < 14; i++) { const x = i * 9.4; g2.beginPath(); g2.moveTo(x, 0); g2.lineTo(x + 4 + (i % 3), 0); g2.lineTo(x + 7, 128); g2.lineTo(x + 1, 128); g2.fill(); } const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; })();
   await __y(); const BM = { giraffe: sm2('#ffffff', { map: patchTex('#e0b25c', '#7a4a22', 34), roughness: 0.85 }), horn: sm2('#6a4a2a'), zebra: sm2('#ffffff', { map: zebraTex, roughness: 0.85 }), dark: sm2('#1c1a1c'), ele: sm2('#8c8a88', { roughness: 0.95 }), eleD: sm2('#6e6c6a'), tusk: sm2('#efe8d4'), camel: sm2('#c9a066'), camelD: sm2('#8a6a3c'),
     panda: sm2('#b8512a'), pandaD: sm2('#2a1a14'), white: sm2('#f4f6f8'), fennec: sm2('#e8c898'), monkey: sm2('#6a4a30'), monkeyFace: sm2('#d8b898'), capy: sm2('#8a6a48'), hedge: std('#4a3a28'), hedgeFace: sm2('#d8c4a0') };
-  await __y(); const buildGiraffe = quad({ n: 'giraffe', s: 0.9, r: 0.38, len: 1, legH: 1.7, legR: 0.09, mat: BM.giraffe, neck: [1.7, 0.32, 0.2], head: [0.15, 0.8, 0.8, 1.5], ears: [0.04, 0.12, 0.1, 0.9], tail: [0.7, 0.03], tmat: BM.horn,
+  await __y(); const buildGiraffe = quad({ n: 'giraffe', s: 1.25, r: 0.38, len: 1, legH: 1.7, legR: 0.09, mat: BM.giraffe, neck: [1.7, 0.32, 0.2], head: [0.15, 0.8, 0.8, 1.5], ears: [0.04, 0.12, 0.1, 0.9], tail: [0.7, 0.03], tmat: BM.horn,
     x: (put, c) => [-1, 1].forEach(sd => { put(new THREE.CylinderGeometry(0.012, 0.016, 0.2, 5), BM.horn, 'ossicone', sd * 0.05, c.hp.y + 0.2, c.hp.z + 0.12); put(new THREE.SphereGeometry(0.025, 6, 5), BM.dark, 'ossicone-tip', sd * 0.05, c.hp.y + 0.32, c.hp.z + 0.12); }) });
   await __y(); const buildZebra = quad({ n: 'zebra', r: 0.29, len: 0.95, legH: 0.8, legR: 0.06, mat: BM.zebra, neck: [0.45, 0.75, 0.12], head: [0.11, 0.75, 0.85, 1.7], ears: [0.035, 0.1, 0.08, 0.35], emat: BM.dark, tail: [0.45, 0.03], tmat: BM.dark,
     x: (put, c) => put(new THREE.BoxGeometry(0.03, 0.28, 0.5), BM.dark, 'mane', 0, c.by + c.R * 0.35 + 0.22, -c.L / 2 - 0.2, -0.75) });
-  await __y(); const buildElephant = quad({ n: 'elephant', r: 0.55, len: 1.4, legH: 1.0, legR: 0.2, mat: BM.ele, head: [0.45, 1, 1.05, 1.1], tail: [0.9, 0.04], tmat: BM.eleD,
+  await __y(); const buildElephant = quad({ n: 'elephant', s: 1.35, r: 0.55, len: 1.4, legH: 1.0, legR: 0.2, mat: BM.ele, head: [0.45, 1, 1.05, 1.1], tail: [0.9, 0.04], tmat: BM.eleD,
     x: (put, c) => { const hp = c.hp; c.root.add(mk(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([V(0, hp.y - 0.1, hp.z - 0.38), V(0, hp.y - 0.5, hp.z - 0.62), V(0, hp.y - 0.9, hp.z - 0.7), V(0, hp.y - 1.15, hp.z - 0.5)]), 10, 0.1, 7), BM.ele, 'elephant-trunk'));
       [-1, 1].forEach(sd => { put(new THREE.SphereGeometry(0.4, 8, 6), BM.eleD, 'ear', sd * 0.45, hp.y + 0.05, hp.z + 0.22, 0, 0, 0.15, 1, 0.85); put(new THREE.ConeGeometry(0.035, 0.5, 5), BM.tusk, 'tusk', sd * 0.2, hp.y - 0.35, hp.z - 0.55, -1.35); }); } });
   await __y(); const buildCamel = quad({ n: 'camel', r: 0.38, len: 1.2, legH: 1.2, legR: 0.09, mat: BM.camel, neck: [0.85, 0.55, 0.15], head: [0.17, 0.8, 0.75, 1.6], ears: [0.03, 0.08, 0.07, 0.3], tail: [0.5, 0.04], tmat: BM.camelD,
@@ -2896,8 +2896,8 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     grassPatch(SAVANNA, 'savanna-tall-grass', Math.round(2200 * n), 0.7, ['#d8c27a', '#c8b068', '#e0cc88', '#b89a52'], 1.6, 1.3, 1.0);
     // Blossom valley: red maples, wisteria, camellia bushes, lotus on the pond
     { const NM = Math.round(70 * n), tr = inst(new THREE.CylinderGeometry(0.12, 0.22, 1, 7).translate(0, 0.5, 0), std('#4a3430'), NM, 'bd-maple-trunks'), cm = std('#ffffff'); windify(cm, 0.22); const cr = inst(new THREE.IcosahedronGeometry(1, 1), cm, NM * 3, 'bd-maple-crowns'), MC2 = ['#c8321e', '#d8481e', '#e86a24', '#a82418']; let k = 0, c = 0;
-      for (let i = 0; i < NM * 4 && k < NM; i++) { const q = bdB(); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 2) || steep(x, z)) continue; const y = hFast(x, z) - 0.1, h = 2.4 + rnd() * 1.2, col = pick(MC2); putI(tr, k, x, y, z, rnd() * 6, 1, h, 1);
-        for (let j = 0; j < 3; j++) { const a = rnd() * 6.28, o = j ? 1 + rnd() * 0.7 : 0, cs = (j ? 1.3 : 1.8) + rnd() * 0.5; putI(cr, c++, x + Math.cos(a) * o, y + h + 0.6 - (j ? 0.3 : 0), z + Math.sin(a) * o, rnd() * 6, cs, cs * 0.7, cs, col); } addSolid(x, z, 0.25); k++; }
+      for (let i = 0; i < NM * 4 && k < NM; i++) { const q = bdB(); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 2) || steep(x, z)) continue; const y = hFast(x, z) - 0.1, h = (2.4 + rnd() * 1.2) * 1.6, col = pick(MC2); putI(tr, k, x, y, z, rnd() * 6, 1, h, 1);
+        for (let j = 0; j < 3; j++) { const a = rnd() * 6.28, o = j ? 1 + rnd() * 0.7 : 0, cs = ((j ? 1.3 : 1.8) + rnd() * 0.5) * 1.3; putI(cr, c++, x + Math.cos(a) * o, y + h + 0.6 - (j ? 0.3 : 0), z + Math.sin(a) * o, rnd() * 6, cs, cs * 0.7, cs, col); } addSolid(x, z, 0.25); k++; }
       tr.count = k; cr.count = c; scene.add(tr, cr); }
     { const NW = Math.round(40 * n), tr = inst(new THREE.CylinderGeometry(0.1, 0.18, 1, 6).translate(0, 0.5, 0), std('#5a4a3a'), NW, 'wisteria-trunks'), cm = std('#ffffff'); windify(cm, 0.2); const cr = inst(new THREE.IcosahedronGeometry(1, 1), cm, NW, 'wisteria-crowns'), ts = inst(new THREE.ConeGeometry(0.1, 0.9, 5).translate(0, -0.45, 0), wm(0.3), NW * 14, 'wisteria-tassels'), WC = ['#b48ae0', '#c8a0ee', '#9a70d0'], GC = ['#5a8a44', '#4a7a3a']; let k = 0, c = 0;
       for (let i = 0; i < NW * 4 && k < NW; i++) { const q = bdB(); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 2) || steep(x, z)) continue; const y = hFast(x, z) - 0.1, h = 2 + rnd() * 0.6; putI(tr, k, x, y, z, rnd() * 6, 1, h, 1); putI(cr, k, x, y + h + 0.3, z, rnd() * 6, 1.8, 0.6, 1.8, pick(GC));
