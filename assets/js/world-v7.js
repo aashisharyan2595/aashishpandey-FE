@@ -2,7 +2,7 @@ import * as THREE from '/assets/vendor/three-0.184.0/three.module.min.js';
 import { createLearner } from './dino-learn.js?v=2';
 
 const L = 1575, Z0 = 20, NSTOP = 9;
-const RS = 0.65; // rider, bike and dino scale: the world is built in metres, this makes the rider read smaller next to trees and hills
+const RS = 0.8; // rider, bike and dino scale: the world is built in metres, this makes the rider read smaller next to trees and hills
 export const zAt = t => Z0 - t * L;
 const SEG = L / NSTOP, warpS = s => s <= 3.5 ? s : s <= 4 ? 3.5 + (s - 3.5) * 3 : s + 1, unwarpS = u => u <= 3.5 ? u : u <= 5 ? 3.5 + (u - 3.5) / 3 : u - 1;
 const zW = f => Z0 - warpS(f * 8) * SEG, fO = z => Math.max(0, Math.min(1, unwarpS((Z0 - z) / SEG) / 8));
