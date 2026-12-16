@@ -2,6 +2,7 @@ import * as THREE from '/assets/vendor/three-0.184.0/three.module.min.js';
 import { createLearner } from './dino-learn.js?v=2';
 
 const L = 1575, Z0 = 20, NSTOP = 9;
+const RS = 0.65; // rider, bike and dino scale: the world is built in metres, this makes the rider read smaller next to trees and hills
 export const zAt = t => Z0 - t * L;
 const SEG = L / NSTOP, warpS = s => s <= 3.5 ? s : s <= 4 ? 3.5 + (s - 3.5) * 3 : s + 1, unwarpS = u => u <= 3.5 ? u : u <= 5 ? 3.5 + (u - 3.5) / 3 : u - 1;
 const zW = f => Z0 - warpS(f * 8) * SEG, fO = z => Math.max(0, Math.min(1, unwarpS((Z0 - z) / SEG) / 8));
@@ -1266,7 +1267,7 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     bike.children.filter(c => c !== sg && (FRONT.has(c.name) || (c.type === 'Sprite' && c.position.z < -0.3) || (c.type === 'Object3D' && c.position.z < -5) || (c.isLight && c.position.z < -0.3))).forEach(c => sg.attach(c));
     bike.userData.steerG = sg; bike.userData.steerAx = new THREE.Vector3(0, 0.64, 0.23).normalize(); }
   await __y(); bike.traverse(o => { if (o.isMesh) o.castShadow = !lp; });
-  await __y(); const bikeRoot = new THREE.Group(); await __y(); bikeRoot.add(bike); await __y(); scene.add(bikeRoot);
+  await __y(); const bikeRoot = new THREE.Group(); await __y(); bikeRoot.add(bike); await __y(); bikeRoot.scale.setScalar(RS); await __y(); scene.add(bikeRoot);
   await __y(); const head = new THREE.SpotLight('#eaf2ff', 0, 70, 0.5, 0.55, 1); await __y(); head.position.set(0, 0.95, -0.75); await __y(); const headT = new THREE.Object3D(); await __y(); headT.position.set(0, 0, -14); await __y(); bike.add(head, headT); await __y(); head.target = headT;
   await __y(); const headGlow = glowSprite('#dff0ff', 1.3, 0.8); await __y(); headGlow.position.set(0, 0.95, -0.8); await __y(); bike.add(headGlow);
   await __y(); const buddies = []; await __y(); if (!lp && !opts.mobile) for (let k = 0; k < 2; k++) { const l = new THREE.PointLight('#d6ff8a', 0, 7, 2); const sp = glowSprite('#e4ff8a', 0.45, 0); scene.add(l, sp); buddies.push({ l, s: sp, ph: k * 2.7 + 0.5 }); }
@@ -4396,8 +4397,8 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     let a = cc[0] * dwell * (si === 8 ? 1 : -sd) + (free ? 0 : steer * 0.12) + yawOff, D = (free ? 6.4 + (reduceMotion ? 0 : sstep(8, 27, curSpeed) * 0.8 + punch * 1.0) : 5.6) + dwell * 1.2 + cc[2] * dwell * 1.5; FOOT.k += ((FOOT.st === 'walk' || FOOT.st === 'dis' ? 1 : 0) - FOOT.k) * (1 - Math.exp(-dt * 2.5)); D = lerp(D, 3.7, FOOT.k);
     const back = tmp2.copy(fr.f).multiplyScalar(-Math.cos(a) * D).addScaledVector(fr.r, -Math.sin(a) * D);
     const chase = camPos.clone().copy(bp).add(back); chase.y = bp.y + 2.1 - FOOT.k * 0.55 - (free && !reduceMotion ? sstep(8, 27, curSpeed) * 0.3 : 0) + cc[2] * dwell + pitchOff * D;
-    const gy = hFast(chase.x, chase.z) + 1.2; if (chase.y < gy) chase.y = gy;
-    const look = new THREE.Vector3().copy(bp).addScaledVector(fr.f, 2.5); look.y += 0.9;
+    chase.sub(bp).multiplyScalar(RS).add(bp); const gy = hFast(chase.x, chase.z) + 1.2 * RS; if (chase.y < gy) chase.y = gy;
+    const look = new THREE.Vector3().copy(bp).addScaledVector(fr.f, 2.5 * RS); look.y += 0.9 * RS;
     if (si === 8) look.lerp(new THREE.Vector3(LAKE.x, LAKE.y + 6, LAKE.z - 10), dwell * 0.35);
     if (si === 9) look.lerp(new THREE.Vector3(FIRE.x, hFast(FIRE.x, FIRE.z) + 1.1, FIRE.z), dwell * 0.4);
     if (si === 9 && !free && dwell > 0) { const fy = hFast(FIRE.x, FIRE.z), k = sstep(0, 1, dwell), a0 = Math.atan2(chase.x - FIRE.x, chase.z - FIRE.z), r0 = Math.hypot(chase.x - FIRE.x, chase.z - FIRE.z), a1 = Math.atan2(2.2, -6.2); let da = a1 - a0; da = Math.atan2(Math.sin(da), Math.cos(da));
