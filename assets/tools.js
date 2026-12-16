@@ -27,6 +27,16 @@
   }
   window.ApToast = toast;
 
+  /* ApCopy(text, done): copy text, with a hidden-textarea fallback for browsers without the async clipboard.
+     done runs either way, so a tool can flash "Copied" on its own button. */
+  window.ApCopy = function (text, done) {
+    var d = done || function () {};
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(d, d); return; }
+    var t = doc.createElement('textarea'); t.value = text; body().appendChild(t); t.select();
+    try { doc.execCommand('copy'); } catch (e) {}
+    t.remove(); d();
+  };
+
   if (opts.toast !== 'off') {
     var cb = navigator.clipboard;
     if (cb) ['writeText', 'write'].forEach(function (k) {
