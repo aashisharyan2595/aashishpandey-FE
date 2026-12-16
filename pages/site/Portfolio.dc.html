@@ -1065,7 +1065,7 @@ class Component extends DCLogic {
     let seen = false; try { seen = sessionStorage.getItem('apos-booted') === '1'; } catch (e) {}
     if (seen || scrollY > 10 || this.state.reduceMotion) this.finishBoot(true); else { this.bootT = [500, 1100, 1700, 2400, 3100].map((ms, i) => setTimeout(() => this.setState({ bootLine: i + 1 }), ms)); this.bootT.push(setTimeout(() => this.finishBoot(), 3900)); }
     const base = new URL('.', location.href).href;
-    this.loadAudio = () => this.audioP || (this.audioP = import('/assets/js/audio-v3.js').then(m => { this.radio = new m.Radio(); this.radio.setBrakeMuted(!this.state.snd.brake); this.score = new m.Score(this.radio); this.score.mute.nature = this.state.snd.nature ? 1 : 0; this.score.mute.fire = this.state.snd.fire ? 1 : 0; }).catch(e => console.warn('audio', e)));
+    this.loadAudio = () => this.audioP || (this.audioP = import('/assets/js/audio-v3.js?v=4').then(m => { this.radio = new m.Radio(); this.radio.setBrakeMuted(!this.state.snd.brake); this.score = new m.Score(this.radio); this.score.mute.nature = this.state.snd.nature ? 1 : 0; this.score.mute.fire = this.state.snd.fire ? 1 : 0; }).catch(e => console.warn('audio', e)));
     this.mapI = setInterval(() => this.drawMap(), 100);
     this.poll = setInterval(() => { if (this.score && this.score.on && this.world) this.score.update(this.world.getState()); this.rideTick(); }, 150);
     const lp = !!this.props.lowPower || (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4;
@@ -1161,15 +1161,15 @@ class Component extends DCLogic {
   flute(on) { if (on) { if (!this.bz) this.playFlute('alap'); } else if (!this.bz || this.bz.mode !== 'song') this.bansuriStop(); }
   bansuriFile() { if (this._bzFile !== undefined) return Promise.resolve(this._bzFile); const u = 'assets/audio/bansuri.mp3'; return fetch(u, { method: 'HEAD' }).then(r => (this._bzFile = r.ok ? u : null)).catch(() => (this._bzFile = null)); }
   playFlute(mode) { this.bansuriFile().then(f => { if (mode !== 'song' && this.state.snd && this.state.snd.sfx === false) return; if (f) this.bansuriAudio(f, mode); else this.bansuri(mode); }); }
-  bansuriAudio(src, mode) { if (this.bz && this.bz.mode === 'song') return; this.bansuriStop(0.3); const a = new Audio(src); a.preload = 'auto'; a.volume = 0; const B = { audio: a, mode, iv: 0 }; this.bz = B; a.play().catch(() => {});
+  bansuriAudio(src, mode) { if (this.bz && this.bz.mode === 'song') return; this.bansuriStop(0.3); const a = new Audio(src); a.preload = 'auto'; a.volume = 0; const B = { audio: a, mode, iv: 0 }; this.bz = B; this.score && this.score.duck(true); a.play().catch(() => {});
     B.iv = setInterval(() => { if (this.bz !== B) return; a.volume = Math.min(0.8, a.volume + 0.04); if (mode === 'song' && a.duration) { const pr = a.currentTime / a.duration; if (Math.abs(pr - (this.state.fluteProg || 0)) > 0.01) this.setState({ fluteProg: pr }); } }, 100);
     a.onended = () => { if (this.bz !== B) return; if (mode === 'song' && this.world && this.world.setFluteHold) this.world.setFluteHold(false); this.bansuriStop(0.2); }; this.setState({ fluteMode: mode, fluteProg: 0 }); }
-  bansuriStop(fade = 1.6) { const B = this.bz; if (!B) return; this.bz = null; clearInterval(B.iv); clearTimeout(B.tm);
+  bansuriStop(fade = 1.6) { const B = this.bz; if (!B) return; this.bz = null; this.score && this.score.duck(false); clearInterval(B.iv); clearTimeout(B.tm);
     if (B.audio) { const a = B.audio, step = Math.max(0.02, a.volume / Math.max(1, fade * 20)); const fi = setInterval(() => { a.volume = Math.max(0, a.volume - step); if (a.volume <= 0.001) { clearInterval(fi); a.pause(); } }, 50); if (this.state.fluteMode) this.setState({ fluteMode: null, fluteProg: 0 }); return; } const C = B.C, t = C.currentTime; try { B.out.gain.cancelScheduledValues(t); B.out.gain.setValueAtTime(Math.max(0.0001, B.out.gain.value), t); B.out.gain.linearRampToValueAtTime(0.0001, t + fade); } catch (e) {} setTimeout(() => { try { B.out.disconnect(); } catch (e) {} }, fade * 1000 + 300); if (this.state.fluteMode) this.setState({ fluteMode: null, fluteProg: 0 }); }
   bansuri(mode) { if (this.bz && this.bz.mode === 'song') return; this.bansuriStop(0.3); let C; try { C = this.actx || (this.actx = new (window.AudioContext || window.webkitAudioContext)()); if (C.state === 'suspended') C.resume(); } catch (e) { return; }
     // the earlier flute, slowed down: soft sine notes with vibrato, wandering a pentatonic scale
     const S = [0, 2, 4, 7, 9, 12, 14, 16], base = 392, total = mode === 'song' ? 60 : 30, out = C.createGain(); out.gain.value = 1; out.connect(C.destination);
-    const B = { C, out, mode, iv: 0, t0: C.currentTime, tm: 0 }; this.bz = B; let i = 3;
+    const B = { C, out, mode, iv: 0, t0: C.currentTime, tm: 0 }; this.bz = B; this.score && this.score.duck(true); let i = 3;
     const note = () => { if (this.bz !== B) return; const el = C.currentTime - B.t0; if (el > total) { if (mode === 'song' && this.world && this.world.setFluteHold) this.world.setFluteHold(false); this.bansuriStop(1.5); return; }
       if (document.hidden) { B.tm = setTimeout(note, 500); return; }
       i = Math.max(0, Math.min(S.length - 1, i + [-2, -1, -1, 0, 1, 1, 2][Math.floor(Math.random() * 7)])); const end = total - el < 4, f = base * Math.pow(2, (end ? 0 : S[i]) / 12), dur = end ? 3.2 : [0.8, 1.1, 1.1, 1.5, 2.2][Math.floor(Math.random() * 5)], t0 = C.currentTime;
