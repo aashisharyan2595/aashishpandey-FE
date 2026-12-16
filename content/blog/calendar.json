@@ -5696,6 +5696,66 @@
       ],
       "angle": "Minor; only if gaming slot is short",
       "added": "2026-12-16"
+    },
+    {
+      "key": "redsys-payment-gateway-breach",
+      "title": "Redsys payment gateway breach: 500,000 cards reportedly exposed, what cardholders should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+      ],
+      "angle": "Spanish processor; need Redsys statement and a second outlet; card-holder steps; not breaking until a second outlet confirms",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "hostile-harbor-m365-phishing-kit",
+      "title": "Hostile Harbor phishing kit: 2,800 Microsoft 365 accounts taken over in 18 seconds",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
+      ],
+      "angle": "Small-business angle: MFA and session checks; need researcher report and a second outlet",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "deutz-serdia-supply-chain-attack",
+      "title": "DEUTZ SerDia update hijack pushes infostealer to hundreds of organizations",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+      ],
+      "angle": "Supply-chain lesson for firms that use vendor update tools; need vendor notice",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "gemini-decision-2",
+      "title": "Gemini Decision 2 review: what is new, benchmarks, pros and cons",
+      "kind": "review",
+      "topic": "ai",
+      "score": 8,
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      ],
+      "angle": "Google blog post 15 Dec, HN 316 points; need independent hands-on tests and pricing before writing",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "meta-muse-india-ios",
+      "title": "Meta brings Muse to India, iOS only at launch: what Indian users get",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      ],
+      "angle": "India angle; check against the earlier Meta Muse post (covered key meta-muse-mixup)",
+      "added": "2026-12-16"
     }
   ],
   "covered": [

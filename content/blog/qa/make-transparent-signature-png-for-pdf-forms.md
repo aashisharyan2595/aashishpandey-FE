@@ -5,3 +5,5 @@ go-live: 2026-12-16T03:30:00.000Z
 2026-12-15 QA agent pass 3: SIGNOFF (36 supported, 0 unsupported).
 2026-12-15 stage (stage-1216 preview): qa.js front PASS; QA agent stage pass: SIGNOFF FOR GO-LIVE. Cycles used: 2 of 3.
 Humanizer: skills (humanize-blog-posts method) plus built-in rules; the humanizer, writing-enforcer and humanize-writing skills were not run separately. QA agent is the same model family as the writer.
+
+live: 2026-12-16 gates PASS on production (qa.js front and content; no QA agent pass in the news-watch run)
