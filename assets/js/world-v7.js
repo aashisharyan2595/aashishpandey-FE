@@ -1453,6 +1453,10 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
 
   // New wildlife — rabbits, foxes, squirrels, mountain goats, a desert roadrunner: each an ownable silhouette with idle/wander/flee behavior
   await __y(); const critters = [];
+  // Animals move along the way they face, speed up and slow down over a second or so, ease off uphill and in sharp turns
+  await __y(); const stepC = (c, adx, adz, top, turn, dt) => { const p = c.g.position; let dy = Math.atan2(-adx, -adz) - c.g.rotation.y; dy = Math.atan2(Math.sin(dy), Math.cos(dy)); c.g.rotation.y += dy * Math.min(1, dt * turn);
+    const ry = c.g.rotation.y, hx = -Math.sin(ry), hz = -Math.cos(ry), up = hFast(p.x + hx, p.z + hz) - hFast(p.x, p.z), want = top * Math.max(0.25, Math.cos(Math.min(1.5, Math.abs(dy)))) * clamp(1 - up * 0.8, 0.5, 1.2), v = c.v || 0;
+    c.v = v + (want - v) * (1 - Math.exp(-dt * (want > v ? 2.5 : 5))); p.x += hx * c.v * dt; p.z += hz * c.v * dt; p.y = hFast(p.x, p.z); return Math.max(0.3, c.v / top); };
   function spawnCritter(kind, zRange, mat, opt) {
     for (let tries = 0; tries < 26; tries++) {
       const z = lerp(zRange[0], zRange[1], rnd()), x = roadX(z) + (rnd() < 0.5 ? -1 : 1) * (opt.minOff + rnd() * 45);
@@ -4100,20 +4104,20 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       surf = onRoad ? 0 : sandy ? 2 : 1;
       const onIce = FLAKE.y !== null && Math.hypot(fx - FLAKE.x, fz - FLAKE.z) < FLAKE.r - 0.4; iceOn = onIce;
       handK += ((hand && grounded && fs > 5 ? 1 : 0) - handK) * (1 - Math.exp(-dt * 8)); const grip = (onIce ? 0.5 : onRoad ? 9 : sandy ? 2.4 : 4.2) * (1 - handK * 0.85), drag = onIce ? 0.12 : onRoad ? 0.5 : sandy ? 1.5 : 0.9, topS = (onRoad ? 26.67 : sandy ? 18 : 24) + Math.max(boostAmt, punch) * 3.33;
-      const gk = clamp(1 - clamp(WX.rain || 0, 0, 1) * (onRoad ? 0.24 : 0.12) - clamp(WX.snowCover || 0, 0, 1) * (onIce ? 0 : 0.28), 0.55, 1), aLat = (onIce ? 2.4 : onRoad ? 15 : sandy ? 6.5 : 9) * gk, brakeMax = (onIce ? 2.5 : onRoad ? 15 : sandy ? 7 : 10) * gk;
+      const gk = clamp(1 - clamp(Math.max(WX.rain || 0, WX.wet || 0), 0, 1) * (onRoad ? 0.24 : 0.12) - clamp(WX.snowCover || 0, 0, 1) * (onIce ? 0 : 0.28), 0.55, 1), aLat = (onIce ? 2.4 : onRoad ? 15 : sandy ? 6.5 : 9) * gk, brakeMax = (onIce ? 2.5 : onRoad ? 15 : sandy ? 7 : 10) * gk;
       if (grounded && foot) { const vm = FOOT.st === 'walk' ? (keys.boost || touch.boost ? 6.2 : 2.7) : 0; fs += ((thr > 0 ? vm * thr : thr < 0 ? 1.6 * thr : 0) - fs) * (1 - Math.exp(-dt * 9)); } // on foot: simple walk and run, turns on the spot
       else if (grounded) {
         const accel = thr > 0 ? (fs < 0 ? 22 : 13 + boostAmt * (9 + 6 * sstep(0.3, 2.5, boostHold)) + punch * 34) * clamp((topS * 1.06 - Math.max(0, fs)) / (topS * 0.25), 0, 1) : thr < 0 ? (fs > 0 ? brakeMax : 7) : 0;
         fs += thr * dt * accel; if (handK > 0.05) fs -= Math.min(Math.abs(fs), handK * 0.5 * brakeMax * dt) * Math.sign(fs);
         if (thr) fs -= fs * dt * drag * 0.22; else { const c0 = onIce ? 0.35 : onRoad ? 1 : sandy ? 4 : 2.4, c1 = onIce ? 0.0008 : sandy ? 0.004 : 0.0045, rr = Math.min(Math.abs(fs), (c0 + c1 * fs * fs) * dt); fs -= Math.sign(fs) * rr; }
-        const sa = groundY(fx - Math.sin(fh) * 1.2, fz - Math.cos(fh) * 1.2) - groundY(fx + Math.sin(fh) * 1.2, fz + Math.cos(fh) * 1.2); fs -= clamp(sa / 2.4, -0.8, 0.8) * 6.5 * dt;
+        const sa = groundY(fx - Math.sin(fh) * 1.2, fz - Math.cos(fh) * 1.2) - groundY(fx + Math.sin(fh) * 1.2, fz + Math.cos(fh) * 1.2); fs -= 9.81 * Math.sin(Math.atan(clamp(sa / 2.4, -0.8, 0.8))) * dt; // gravity along the slope: g·sinθ
       }
       fs = Math.max(fs, -6); if (fs > topS) fs += (topS - fs) * Math.min(1, dt * 10);
       lonAcc += (clamp((fs - fsPrev) / Math.max(dt, 1e-3), -30, 16) - lonAcc) * (1 - Math.exp(-dt * 9)); fsPrev = fs;
       const turnRate = Math.min(4.8, aLat * 2.3 / Math.max(Math.abs(fs), 1) + 0.35) * (grounded ? 1 : 0.3) * (1 - 0.3 * sstep(17, 27, Math.abs(fs))) * (1 + handK * 0.45);
       const yawRate = foot ? (FOOT.st === 'walk' ? -steerIn * 2.6 : 0) : -steerIn * turnRate * clamp(Math.abs(fs) / 1.5, 0.3, 1) * (fs < 0 ? -1 : 1); fh += yawRate * dt; iceSpin = onIce && grounded ? iceSpin + yawRate * dt : 0;
       slip += -yawRate * Math.abs(fs) * 0.1 * (grounded ? (onIce ? 3 : onRoad ? 0.5 : 1.3) * (1 + handK * 5) : 0.2) * dt;
-      if (grounded) { if (thr < 0 && fs > 6) slip += -yawRate * Math.abs(fs) * 0.1 * (onIce ? 2 : onRoad ? 0.5 : 1.3) * dt; csN = (groundY(fx - Math.cos(fh) * 0.6, fz + Math.sin(fh) * 0.6) - groundY(fx + Math.cos(fh) * 0.6, fz - Math.sin(fh) * 0.6)) / 1.2; if (Math.abs(csN) > 0.32 && !onRoad) slip += clamp(csN, -1, 1) * 2.4 * dt; } else csN = 0; slip *= Math.exp(-dt * (grounded ? grip : 0.4)); slip = foot ? 0 : clamp(slip, -7, 7);
+      if (grounded) { if (thr < 0 && fs > 6) slip += -yawRate * Math.abs(fs) * 0.1 * (onIce ? 2 : onRoad ? 0.5 : 1.3) * dt; csN = (groundY(fx - Math.cos(fh) * 0.6, fz + Math.sin(fh) * 0.6) - groundY(fx + Math.cos(fh) * 0.6, fz - Math.sin(fh) * 0.6)) / 1.2; if (Math.abs(csN) > 0.32 && !onRoad) slip += clamp(csN, -1, 1) * 2.4 * dt; } else csN = 0; slip *= Math.exp(-dt * (grounded ? grip : 0.4)); if (!foot) slip += (wdx * Math.cos(fh) - wdz * Math.sin(fh)) * (windAmtU.value * 0.25 + gustNear * 1.6) * (grounded ? 1 : 2.5) * clamp(Math.abs(fs) / 8, 0.3, 1) * dt; slip = foot ? 0 : clamp(slip, -7, 7); // crosswind and gusts push the bike sideways, more in the air
       const fwx = -Math.sin(fh), fwz = -Math.cos(fh), rtx = Math.cos(fh), rtz = -Math.sin(fh);
       { const inS = collideAt(fx, fz, 0.25, airY + 0.1); if (inS) { const pdx = fx - inS.x, pdz = fz - inS.z, pl = Math.hypot(pdx, pdz) || 1, need = inS.r + 0.27; fx = inS.x + pdx / pl * need; fz = inS.z + pdz / pl * need; } }
       let nx = fx + (fwx * fs + rtx * slip) * dt, nz = fz + (fwz * fs + rtz * slip) * dt;
@@ -4143,11 +4147,12 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       const ga = groundY(fx - Math.sin(fh) * 0.8, fz - Math.cos(fh) * 0.8), gb = groundY(fx + Math.sin(fh) * 0.8, fz + Math.cos(fh) * 0.8);
       wheelie += ((!foot && grounded && thr > 0 && fs > 1 && fs < 9 ? 0.16 + boostAmt * 0.12 : 0) + (grounded ? punch * 0.22 : 0) - wheelie) * (1 - Math.exp(-dt * 6));
       const pT = grounded ? Math.atan2(ga - gb, 1.6) + wheelie + lonAcc * 0.003 : clamp(Math.atan2(airVel, Math.max(4, Math.abs(fs))) * 0.6, -0.5, 0.45); freePitch += (pT - freePitch) * (1 - Math.exp(-dt * (grounded ? 14 : 4))); if (!isFinite(freePitch)) freePitch = 0; pitch = freePitch;
-      { const lT = foot ? 0 : clamp(Math.atan(-yawRate * fs / 9.81) * 0.68 + slip * 0.05, -0.6, 0.6); leanV += ((lT - lean) * 70 - leanV * 11) * dt; lean += leanV * dt; rollS += ((grounded ? Math.atan(clamp(csN, -1, 1)) * 0.35 : 0) - rollS) * (1 - Math.exp(-dt * 6)); }
+      { const lT = foot ? 0 : clamp(Math.atan(-yawRate * fs / 9.81) * 0.85 + slip * 0.05, -0.7, 0.7); leanV += ((lT - lean) * 70 - leanV * 11) * dt; lean += leanV * dt; rollS += ((grounded ? Math.atan(clamp(csN, -1, 1)) * 0.35 : 0) - rollS) * (1 - Math.exp(-dt * 6)); }
       if (grounded && (surf > 0 && Math.abs(fs) > 5 || Math.abs(slip) > 1.6) && Math.random() < dt * (Math.abs(fs) * 1.6 + Math.abs(slip) * 10)) spawnDust(1, fx - fwx * 0.75, fz - fwz * 0.75, Math.abs(slip) > 1.6 && surf === 0 ? 3 : surf);
+      if (grounded && !inWater && surf === 0 && (WX.wet || 0) > 0.3 && Math.abs(fs) > 8 && Math.random() < dt * Math.abs(fs) * 0.8 * WX.wet) spawnSpray(1, fx - fwx * 0.8, airY + 0.05, fz - fwz * 0.8, 0.4 + Math.abs(fs) * 0.01, -fwx * fs * 0.15, -fwz * fs * 0.15); // spray off a wet road
       { const hardBrake = thr < -0.5 && fs > 8, slide = Math.abs(slip) > 1.4 || handK > 0.5 || hardBrake; if (slide && grounded && !onIce && !reduceMotion && surf < 2) { const sx = fx - fwx * 0.75, sz = fz - fwz * 0.75; skidAcc += Math.hypot(sx - skidLX, sz - skidLZ); if (skidAcc > 0.55) { const sy = Math.atan2(-(fwx * fs + rtx * slip), -(fwz * fs + rtz * slip)), n = Math.min(4, Math.floor(skidAcc / 0.55)); for (let q = 1; q <= n; q++) skidAdd(skidLX + (sx - skidLX) * q / n, skidLZ + (sz - skidLZ) * q / n, sy); skidAcc = 0; } } skidLX = fx - fwx * 0.75; skidLZ = fz - fwz * 0.75; }
       { const wS = waterAt(fx, fz), wet = wS !== null && airY <= wS + 0.08, as = Math.abs(fs);
-        if (wet) { const depth = clamp(wS - (hFast || H)(fx, fz), 0, 2.5); fs *= Math.exp(-dt * (0.5 + depth * 0.8));
+        if (wet) { const depth = clamp(wS - (hFast || H)(fx, fz), 0, 2.5); fs *= Math.exp(-dt * (0.5 + depth * (0.8 + as * 0.06))); // water drag grows with speed
           if (!wasGrounded && grounded) { const pw = clamp(0.9 + (-vyPrev) * 0.05 + as * 0.03, 0.9, 2); spawnSpray(34, fx, wS, fz, pw); addRipple(fx, fz); addRipple(fx + fwx * 1.5, fz + fwz * 1.5); shake = Math.max(shake, 0.35); opts.onSplash && opts.onSplash(pw); }
           else if (!inWater && as > 3) { spawnSpray(18, fx + fwx * 0.8, wS, fz + fwz * 0.8, 0.9 + as * 0.03, fwx * as * 0.2, fwz * as * 0.2); addRipple(fx, fz); opts.onSplash && opts.onSplash(0.7); }
           wakeT -= dt; if (as > 0.8 && wakeT <= 0) { wakeT = clamp(0.5 - as * 0.015, 0.18, 0.5); addRipple(fx - fwx * 0.7, fz - fwz * 0.7); }
@@ -4344,17 +4349,15 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       if (threat < c.fleeDist && c.state !== 'flee' && (c.state !== 'alert' || c.t <= 0.15)) { c.g.scale.set(1, 1, 1); c.state = 'flee'; const fromX = distBike < distDino ? bp.x : dino.position.x, fromZ = distBike < distDino ? bp.z : dino.position.z, dx = c.g.position.x - fromX, dz = c.g.position.z - fromZ, dl = Math.hypot(dx, dz) || 1; c.target.set(c.g.position.x + dx / dl * 10, 0, c.g.position.z + dz / dl * 10); }
       if (c.state === 'flee') { const dx = c.target.x - c.g.position.x, dz = c.target.z - c.g.position.z, dl = Math.hypot(dx, dz);
         if (dl < 0.4 || threat > c.fleeDist + 5) { c.state = 'idle'; c.t = 1.5 + rnd() * 2; } else { const [adx, adz] = dinoAvoid(c.g.position.x, c.g.position.z, dx / dl, dz / dl);
-          c.g.position.x += adx * c.fleeSpd * dt; c.g.position.z += adz * c.fleeSpd * dt; c.g.position.y = hFast(c.g.position.x, c.g.position.z);
-          const ty = Math.atan2(-adx, -adz); let dy = ty - c.g.rotation.y; dy = Math.atan2(Math.sin(dy), Math.cos(dy)); c.g.rotation.y += dy * Math.min(1, dt * 8);
-          c.phase += dt * c.gait; c.legs.forEach((l, i) => { l.rotation.x = Math.sin(c.phase + (i % 2 ? Math.PI : 0)) * (c.hop ? 0.9 : 0.6); });
+          const f = stepC(c, adx, adz, c.fleeSpd, 8, dt);
+          c.phase += dt * c.gait * f; c.legs.forEach((l, i) => { l.rotation.x = Math.sin(c.phase + (i % 2 ? Math.PI : 0)) * (c.hop ? 0.9 : 0.6); });
           if (c.hop) c.g.position.y += Math.abs(Math.sin(c.phase)) * 0.06; } }
-      else if (c.state === 'idle') { c.t -= dt; c.g.scale.setScalar(1 + Math.sin(T * 2.4 + c.phase) * 0.02);
+      else if (c.state === 'idle') { if (c.v > 0.05) { const p = c.g.position, ry = c.g.rotation.y; c.v *= Math.exp(-dt * 4); p.x -= Math.sin(ry) * c.v * dt; p.z -= Math.cos(ry) * c.v * dt; p.y = hFast(p.x, p.z); } c.t -= dt; c.g.scale.setScalar(1 + Math.sin(T * 2.4 + c.phase) * 0.02);
         if (c.t <= 0) { c.g.scale.setScalar(1); c.state = 'walk'; const a = rnd() * Math.PI * 2, r = 1.5 + rnd() * (c.kind === 'goat' ? 5 : 3), nx = (c.herd ? lerp(c.g.position.x, c.herd.x + c.hox, 0.35) : c.g.position.x) + Math.cos(a) * r, nz = (c.herd ? lerp(c.g.position.z, c.herd.z + c.hoz, 0.35) : c.g.position.z) + Math.sin(a) * r; if (!collideAt(nx, nz, 0.4)) c.target.set(nx, 0, nz); else c.t = 1; } }
       else if (c.state === 'walk') { const dx = c.target.x - c.g.position.x, dz = c.target.z - c.g.position.z, dl = Math.hypot(dx, dz);
         if (dl < 0.3) { c.state = 'idle'; c.t = 2 + rnd() * 3; } else { const [adx, adz] = dinoAvoid(c.g.position.x, c.g.position.z, dx / dl, dz / dl);
-          c.g.position.x += adx * c.wanderSpd * dt; c.g.position.z += adz * c.wanderSpd * dt; c.g.position.y = hFast(c.g.position.x, c.g.position.z);
-          const ty = Math.atan2(-adx, -adz); let dy = ty - c.g.rotation.y; dy = Math.atan2(Math.sin(dy), Math.cos(dy)); c.g.rotation.y += dy * Math.min(1, dt * 5);
-          c.phase += dt * c.gait * 0.6; c.legs.forEach((l, i) => { l.rotation.x = Math.sin(c.phase + (i % 2 ? Math.PI : 0)) * (c.hop ? 0.5 : 0.35); });
+          const f = stepC(c, adx, adz, c.wanderSpd, 5, dt);
+          c.phase += dt * c.gait * 0.6 * f; c.legs.forEach((l, i) => { l.rotation.x = Math.sin(c.phase + (i % 2 ? Math.PI : 0)) * (c.hop ? 0.5 : 0.35); });
           if (c.hop) c.g.position.y += Math.abs(Math.sin(c.phase)) * 0.035; } }
     });
     birds.forEach(b => { b.ph += dt * b.spd; b.flap += dt * 14; const distB = Math.hypot(bp.x - b.cx, bp.z - b.cz); b.scatter += ((distB < Math.max(22, alarmR * 2.4) || gustNear > 0.35 ? 1 : 0) - b.scatter) * dt * 2;
