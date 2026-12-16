@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="/assets/nav.css?v=46">
 <script src="/assets/nav.js?v=11" defer></script>
 <link rel="stylesheet" href="/assets/tools.css?v=11">
-<script src="/assets/tools.js?v=8" defer></script>
+<script src="/assets/tools.js?v=9" defer></script>
 <title>Text Compare: Find the Difference Between Two Texts or Files Online</title>
 <meta name="description" content="Paste two versions of a text and see every added, removed and changed line and word side by side. Free diff checker that runs in your browser.">
 <link rel="canonical" href="https://aashishpandey.com/tools/text-compare">
@@ -176,7 +176,7 @@ $('#txTry').addEventListener('click', function () { A.value = 'The quick brown f
 Array.prototype.forEach.call(document.querySelectorAll('[data-f]'), function (inp) { inp.addEventListener('change', function () { var f = inp.files[0]; if (!f) return; if (f.size > 2e6) { res.textContent = 'That file is over 2 MB. Please use a smaller one.'; return; } var rd = new FileReader(); rd.onload = function () { document.getElementById(inp.dataset.f).value = rd.result; run(); }; rd.readAsText(f); inp.value = ''; }); });
 $('#txCopy').addEventListener('click', function () {
   var b = this, done = function () { var o = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = o; }, 1400); };
-  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(last).then(done, done); else { var t = document.createElement('textarea'); t.value = last; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); done(); }
+  ApCopy(last, done);
 });
 })();
 </script>
