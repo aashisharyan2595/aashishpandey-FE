@@ -3,6 +3,7 @@ import { createLearner } from './dino-learn.js?v=2';
 
 const L = 1575, Z0 = 20, NSTOP = 9;
 const RS = 0.8; // rider, bike and dino scale: the world is built in metres, this makes the rider read smaller next to trees and hills
+const CAM_K = 0.85; // chase camera pulled in a little closer to the rider
 export const zAt = t => Z0 - t * L;
 const SEG = L / NSTOP, warpS = s => s <= 3.5 ? s : s <= 4 ? 3.5 + (s - 3.5) * 3 : s + 1, unwarpS = u => u <= 3.5 ? u : u <= 5 ? 3.5 + (u - 3.5) / 3 : u - 1;
 const zW = f => Z0 - warpS(f * 8) * SEG, fO = z => Math.max(0, Math.min(1, unwarpS((Z0 - z) / SEG) / 8));
@@ -193,6 +194,8 @@ function zoneCol(C, X, Y, Z, ny, hh) {
   const wc = regW(CANYON, X, Z); if (wc > 0.25) { const d = Math.abs(X - canyonX(Z)); let c; if (d < 8.5 && Y - CANYON.base < 3) c = hh < 0.5 ? ZC.bed : ZC.bed2; else { const b = Math.floor((Y - CANYON.base) / 3.2 + vnoise(X * 0.05, Z * 0.05) * 0.8); c = ZC.cr[((b % 5) + 5) % 5]; } C.lerp(c, clamp((wc - 0.25) * 2.2, 0, 1)); } }
 
 const V4_NAMES = ['jungle-trunks', 'jungle-crowns', 'jungle-leaves', 'jungle-ferns', 'jungle-grass', 'jungle-shroom-stems', 'jungle-shroom-caps', 'jungle-vines', 'jungle-rocks', 'acacia-trunks', 'acacia-crowns', 'baobab-trunks', 'baobab-crowns', 'savanna-grass', 'termite-mounds', 'kopje-rocks', 'lagoon-reeds', 'cherry-trunks', 'cherry-crowns', 'blossom-grass', 'blossom-flowers', 'petal-carpet', 'ao-blobs', 'bamboo-stalks', 'bamboo-leaves', 'prayer-flags', 'flag-poles', 'cairn-stones', 'seracs', 'icicles', 'stream-rocks', 'mustard-flowers', 'lavender-rows', 'wheat', 'paddy-shoots', 'furrows', 'stone-walls', 'tea-hedges', 'silver-oak-trunks', 'silver-oak-crowns', 'maple-trunks', 'maple-crowns', 'maple-leaves', 'spring-rocks', 'hoodoo-parts', 'hoodoo-caps', 'canyon-boulders', 'canyon-shrubs', 'meadow-drifts', 'fence-posts', 'fence-rails', 'loop-posts', 'loop-bands'];
+// Biome scatter added in the Dec 2026 density passes. Each is one draw over a whole biome, so it is only distance-culled as a unit (splitting it into tiles costs more draw calls).
+const LATE_NAMES = ['jungle-banana-stems','jungle-banana-leaves','jungle-bananas','jungle-taro','jungle-heliconia-stems','jungle-heliconia-bracts','jungle-toadstools-stems','jungle-toadstools','savanna-euphorbia-trunks','savanna-euphorbia-arms','savanna-aloe','savanna-aloe-stalks','savanna-aloe-blooms','savanna-tall-grass','bd-maple-trunks','bd-maple-crowns','wisteria-trunks','wisteria-crowns','wisteria-tassels','camellia-bushes','camellia-blooms','lotus-leaves','lotus-blooms','frost-crystals','alpine-shrubs','alpine-shrub-snow','alpine-flowers','snow-drifts','frost-boulders','frost-boulder-caps','agave','agave-stalks','prickly-pear','prickly-fruit','joshua-trunks','joshua-crowns','tumbleweeds','desert-blooms','hoodoos','foxglove-stems','foxglove-spikes','forest-toadstools-stems','forest-toadstools','wayside-ferns','jungle-bromeliad','jungle-bromeliad-hearts','jungle-orchid-stems','jungle-orchid-blooms','savanna-dry-brush','savanna-yellow-blooms','blossom-iris-blades','blossom-iris-blooms','bd-ginkgo-trunks','bd-ginkgo-crowns','frost-snags','desert-barrels','desert-barrel-blooms','wayside-poppy-stems','wayside-poppies','jungle-fronds','jungle-palm-trunks','jungle-shrubs','jungle-flower-stems','jungle-flowers','jungle-logs','savanna-thorn-shrubs','savanna-tufts','savanna-dead-trees','savanna-flowers','hydrangea-bushes','mossy-stones','wayside-tufts','wayside-shrubs','wayside-blooms','wayside-boulders','wayside-stumps','cactus','desert-scrub'];
 const V4_DETAIL = { 'mustard-flowers': 170, 'lavender-rows': 170, 'wheat': 170, 'paddy-shoots': 140, 'furrows': 160, 'stone-walls': 200, 'tea-hedges': 220, 'maple-leaves': 120, 'canyon-shrubs': 170, 'meadow-drifts': 150, 'fence-rails': 180, 'bamboo-leaves': 200, 'prayer-flags': 230, 'icicles': 150, 'ground-grass': 150, 'tall-grass': 170, 'wildflowers': 160, 'dandelion-stems': 120, 'dandelion-heads': 120, 'fallen-leaves': 110, 'shells': 90, 'dune-grass': 160, 'ferns': 200, 'glow-grass': 150, 'jungle-grass': 150, 'jungle-ferns': 190, 'jungle-leaves': 200, 'jungle-shroom-stems': 110, 'jungle-shroom-caps': 160, 'jungle-vines': 200, 'savanna-grass': 170, 'lagoon-reeds': 160, 'blossom-grass': 150, 'blossom-flowers': 140, 'petal-carpet': 120, 'ao-blobs': 190 };
 const V4_LODD = { 'tree-trunks': 140, 'pine-crowns': 170, 'round-crowns': 170, 'jungle-trunks': 150, 'jungle-crowns': 190, 'acacia-crowns': 200, 'cherry-crowns': 180 };
 let LODG = null;
@@ -345,7 +348,8 @@ export async function createWorld(host, opts = {}) {
   ].map(g => ({ ...g, fired: false }));
   let renderer;
   try {
-    renderer = new THREE.WebGLRenderer({ antialias: !lp, powerPreference: 'high-performance', preserveDrawingBuffer: (() => { try { return sessionStorage.getItem('apCapture') === '1'; } catch (e) { return false; } })() });
+    // no MSAA on the canvas: the scene renders into postRT, which has its own, and the canvas only gets a full-screen quad
+    renderer = new THREE.WebGLRenderer({ antialias: false, powerPreference: 'high-performance', preserveDrawingBuffer: (() => { try { return sessionStorage.getItem('apCapture') === '1'; } catch (e) { return false; } })() });
   } catch (e) { opts.onError && opts.onError(e); return null; }
   renderer.setPixelRatio(Math.min(devicePixelRatio || 1, lp ? 1.5 : 2));
   // Weak-GPU detection: old Mali/Adreno/PowerVR parts, low RAM/cores, or small texture limits start at reduced render scale and a 30fps cap
@@ -932,7 +936,9 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
       for (let i = 0; i < im.count; i++) { im.getMatrixAt(i, m4); const k = Math.floor((TZ0 - m4.elements[14]) / CH) * 1000 + Math.floor((m4.elements[12] + 2000) / CH); let b = B.get(k); if (!b) B.set(k, b = []); b.push(i); }
       B.forEach(ids => { const n = new THREE.InstancedMesh(im.geometry, im.material, ids.length); n.name = im.name; n.castShadow = im.castShadow; ids.forEach((id, j) => { im.getMatrixAt(id, m4); n.setMatrixAt(j, m4); if (im.instanceColor) { im.getColorAt(id, c3); n.setColorAt(j, c3); } });
         n.computeBoundingSphere(); n.userData.chunked = true; n.userData.cx = n.boundingSphere.center.x; n.userData.cz = n.boundingSphere.center.z; n.userData.r = n.boundingSphere.radius; scene.add(n); chunks.push(n); v4Chunk(n); freeze(n); if (n.userData.lo) freeze(n.userData.lo); });
-      scene.remove(im); }); mergeStatic(); };
+      scene.remove(im); });
+    scene.children.forEach(o => { if (!o.isInstancedMesh || o.userData.chunked || !LATE_NAMES.includes(o.name)) return; o.computeBoundingSphere(); const u = o.userData, b = o.boundingSphere; u.chunked = true; u.cx = b.center.x; u.cz = b.center.z; u.r = b.radius; chunks.push(o); });
+    mergeStatic(); };
   await __y(); chunkify();
   // Far mountains: tall ranges (up to ~1000 m, 20-40 degrees above the horizon) that sit past the fog, so their colour is set each frame from the fog (aerial perspective) in saTick
   let farMts = null;
@@ -3909,7 +3915,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
   await __y(); const TIERS = opts.mobile ? [{ pr: 1.25, sh: false, dd: 0.55 }, { pr: 1.5, sh: false, dd: 0.7 }, { pr: 1.75, sh: false, dd: 0.85 }, { pr: 2, sh: true, dd: 1 }] : [{ pr: 0.6, sh: false, dd: 0.6 }, { pr: 0.85, sh: false, dd: 0.8 }, { pr: 1.25, sh: true, dd: 1 }, { pr: 1.75, sh: true, dd: 1 }];
   await __y(); const DOWN_MS = opts.mobile ? 24 : 19.5, UP_MS = 17.2; let capOn = cap30, batLow = false;
   await __y(); renderer.shadowMap.autoUpdate = false;
-  await __y(); const setTier = k => { tier = k; const c = TIERS[k]; renderer.setPixelRatio(Math.max(0.3, Math.min(devicePixelRatio || 1, c.pr) * (k === 0 ? rScale : dyn))); renderer.setSize(host.clientWidth, host.clientHeight); resizePost(); if (key.castShadow !== c.sh) key.castShadow = c.sh; renderer.shadowMap.needsUpdate = true; drawDist = c.dd; document.documentElement.classList.toggle('lite', mobile || k <= 1); awStreaks.visible = k > 0; opts.onTier && opts.onTier(k); };
+  await __y(); const setTier = k => { tier = k; const c = TIERS[k]; { const ms = lp || opts.mobile || k < 2 ? 0 : 4; /* 4x MSAA only on the top two tiers: cheap on Apple GPUs, costly on PC ones, so a slow machine drops it with the other extras */ if (postRT.samples !== ms) { postRT.samples = ms; postRT.dispose(); } } renderer.setPixelRatio(Math.max(0.3, Math.min(devicePixelRatio || 1, c.pr) * (k === 0 ? rScale : dyn))); renderer.setSize(host.clientWidth, host.clientHeight); resizePost(); if (key.castShadow !== c.sh) key.castShadow = c.sh; renderer.shadowMap.needsUpdate = true; drawDist = c.dd; document.documentElement.classList.toggle('lite', mobile || k <= 1); awStreaks.visible = k > 0; opts.onTier && opts.onTier(k); };
   await __y(); setTier(tier);
   // ---- never-lag governor: one ladder of quality levels from the floor up. It reacts in about a third of a second, sheds several
   // levels at once when far over budget, backs off before retrying a level that failed, and remembers what held last time on this device.
@@ -4397,7 +4403,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     let a = cc[0] * dwell * (si === 8 ? 1 : -sd) + (free ? 0 : steer * 0.12) + yawOff, D = (free ? 6.4 + (reduceMotion ? 0 : sstep(8, 27, curSpeed) * 0.8 + punch * 1.0) : 5.6) + dwell * 1.2 + cc[2] * dwell * 1.5; FOOT.k += ((FOOT.st === 'walk' || FOOT.st === 'dis' ? 1 : 0) - FOOT.k) * (1 - Math.exp(-dt * 2.5)); D = lerp(D, 3.7, FOOT.k);
     const back = tmp2.copy(fr.f).multiplyScalar(-Math.cos(a) * D).addScaledVector(fr.r, -Math.sin(a) * D);
     const chase = camPos.clone().copy(bp).add(back); chase.y = bp.y + 2.1 - FOOT.k * 0.55 - (free && !reduceMotion ? sstep(8, 27, curSpeed) * 0.3 : 0) + cc[2] * dwell + pitchOff * D;
-    chase.sub(bp).multiplyScalar(RS).add(bp); const gy = hFast(chase.x, chase.z) + 1.2 * RS; if (chase.y < gy) chase.y = gy;
+    chase.sub(bp).multiplyScalar(RS * CAM_K).add(bp); const gy = hFast(chase.x, chase.z) + 1.2 * RS; if (chase.y < gy) chase.y = gy;
     const look = new THREE.Vector3().copy(bp).addScaledVector(fr.f, 2.5 * RS); look.y += 0.9 * RS;
     if (si === 8) look.lerp(new THREE.Vector3(LAKE.x, LAKE.y + 6, LAKE.z - 10), dwell * 0.35);
     if (si === 9) look.lerp(new THREE.Vector3(FIRE.x, hFast(FIRE.x, FIRE.z) + 1.1, FIRE.z), dwell * 0.4);
