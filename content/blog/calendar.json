@@ -5796,6 +5796,92 @@
       "urls": [],
       "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
       "added": "2026-12-16"
+    },
+    {
+      "key": "us-insurers-cyberattack-wave",
+      "title": "Cyberattack wave hits US insurers: MetLife, Athene and Allstate disclose incidents (US-centric, check what policyholders should do)",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+      ],
+      "angle": "",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "gitlab-exiftool-critical-flaw",
+      "title": "GitLab patches critical ExifTool flaw: crafted images can run code (link to our EXIF editor tool)",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+      ],
+      "angle": "",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "redis-github-accounts-hijacked",
+      "title": "Two Redis engineers' GitHub accounts hijacked in attack on a Linux package-signing key",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+      ],
+      "angle": "",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "states-sue-ai-labs-safety",
+      "title": "US states sue OpenAI, Meta, Anthropic and Chinese AI firms over safety risks",
+      "kind": "news",
+      "topic": "ai",
+      "score": 8,
+      "urls": [
+        "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+      ],
+      "angle": "",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "ea-savvy-entertainment-merger",
+      "title": "EA merges with Savvy Games Group to become Savvy Entertainment",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 8,
+      "urls": [
+        "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+        "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/"
+      ],
+      "angle": "",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "ryanair-jet2-wizz-passenger-breach",
+      "title": "Ryanair, Jet2 and Wizz Air passenger data breach (575,000 people): what travellers should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.itv.com/news/2026-12-12/ryanair-and-jet2-hit-by-data-breach-involving-575000-passengers",
+        "https://www.bbc.com/news/articles/cwgkl47djn35o"
+      ],
+      "angle": "",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "keychron-launcher-fake-downloads",
+      "title": "Keychron Launcher downloads may not have been genuine on 5 to 9 December",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/"
+      ],
+      "angle": "",
+      "added": "2026-12-16"
     }
   ],
   "covered": [
