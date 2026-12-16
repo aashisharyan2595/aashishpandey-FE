@@ -4,6 +4,15 @@ import { createLearner } from './dino-learn.js?v=2';
 const L = 1575, Z0 = 20, NSTOP = 9;
 const RS = 0.8; // rider, bike and dino scale: the world is built in metres, this makes the rider read smaller next to trees and hills
 const CAM_K = 0.85; // chase camera pulled in a little closer to the rider
+// Living world clock: days since 1 Oct 2026, the same for every visitor. One day = one generation. ?evo=N previews day N.
+const EVO_DAY = (() => { const q = +new URLSearchParams(location.search).get('evo'); return q > 0 ? q : Math.max(0, (Date.now() - Date.UTC(2026, 9, 1)) / 864e5); })();
+const EVO_K = 1 - Math.exp(-EVO_DAY / 120); // how far species have adapted to their biome (0 to 1)
+// Plant lifespans in days. Parts of one plant share a lifespan so trunks and crowns age together. Rocks, snow and dead wood are left out.
+const FLORA_L = {}; [[240, 0.6, 'bd-maple-trunks bd-maple-crowns wisteria-trunks wisteria-crowns wisteria-tassels bd-ginkgo-trunks bd-ginkgo-crowns joshua-trunks joshua-crowns savanna-euphorbia-trunks savanna-euphorbia-arms jungle-palm-trunks jungle-fronds'],
+  [90, 0.45, 'jungle-banana-stems jungle-banana-leaves jungle-bananas jungle-heliconia-stems jungle-heliconia-bracts jungle-taro camellia-bushes camellia-blooms hydrangea-bushes alpine-shrubs alpine-shrub-snow agave agave-stalks prickly-pear prickly-fruit desert-barrels desert-barrel-blooms cactus desert-scrub savanna-thorn-shrubs savanna-dry-brush savanna-yellow-blooms savanna-aloe savanna-aloe-stalks savanna-aloe-blooms jungle-shrubs wayside-shrubs wayside-blooms jungle-bromeliad jungle-bromeliad-hearts wayside-ferns'],
+  [21, 0.35, 'savanna-tall-grass savanna-tufts wayside-tufts alpine-flowers desert-blooms savanna-flowers foxglove-stems foxglove-spikes forest-toadstools-stems forest-toadstools jungle-toadstools-stems jungle-toadstools jungle-orchid-stems jungle-orchid-blooms blossom-iris-blades blossom-iris-blooms wayside-poppy-stems wayside-poppies jungle-flower-stems jungle-flowers']].forEach(([L, s0, ns]) => ns.split(' ').forEach(n => { FLORA_L[n] = [L, s0]; }));
+// Biome adaptation for animals, after real rules: Bergmann (bigger bodies in the cold), Allen (shorter ears and tails in the cold, bigger ears in the heat), Gloger (darker coats where it is humid, paler where it is dry)
+const EVO_RULE = { 'snow leopard': 'cold', 'arctic fox': 'cold', 'snow hare': 'cold', yak: 'cold', ibex: 'cold', marmot: 'cold', 'fennec fox': 'arid', jackrabbit: 'arid', camel: 'arid', roadrunner: 'arid', tiger: 'humid', monkey: 'humid', tapir: 'humid', capybara: 'humid', 'red panda': 'humid', giraffe: 'open', zebra: 'open', wildebeest: 'open', warthog: 'open', elephant: 'open' };
 export const zAt = t => Z0 - t * L;
 const SEG = L / NSTOP, warpS = s => s <= 3.5 ? s : s <= 4 ? 3.5 + (s - 3.5) * 3 : s + 1, unwarpS = u => u <= 3.5 ? u : u <= 5 ? 3.5 + (u - 3.5) / 3 : u - 1;
 const zW = f => Z0 - warpS(f * 8) * SEG, fO = z => Math.max(0, Math.min(1, unwarpS((Z0 - z) / SEG) / 8));
@@ -1577,7 +1586,22 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   await __y(); let inWater = false, wakeT = 0, wasGrounded = true;
   await __y(); const cV3 = new THREE.Vector3(), cV2 = new THREE.Vector3();
   await __y(); const fogHook = m => { if (!m || !m.fog || m.isShaderMaterial || m.userData.fogHooked) return; m.userData.fogHooked = true; const prev = m.onBeforeCompile, k0 = m.customProgramCacheKey(); m.onBeforeCompile = (sh, r) => { prev && prev.call(m, sh, r); Object.assign(sh.uniforms, FOGU); }; m.customProgramCacheKey = () => k0 + '|fogv1'; };
-  await __y(); const hookAll = () => scene.traverse(o => { if (!o.material) return; (Array.isArray(o.material) ? o.material : [o.material]).forEach(fogHook); });
+  await __y(); const DRY = new THREE.Color('#8a7444'), ageC = new THREE.Color(), evoN = {}, evoMats = new Map(), EVO_TINT = { cold: new THREE.Color('#f4f1ea'), arid: new THREE.Color('#e6cf9e'), humid: new THREE.Color('#1c1712') };
+  // Plants: each stand of plants is at its own point in a grow, mature, dry out, reseed cycle, set by the world clock
+  const ageFlora = () => scene.children.forEach(o => { const fl = FLORA_L[o.name]; if (!fl || !o.isInstancedMesh || o.userData.aged) return; o.userData.aged = true; const [L, s0] = fl, a = o.instanceMatrix.array, ic = o.instanceColor;
+    for (let i = 0; i < o.count; i++) { const e = i * 16, x = a[e + 12], y = a[e + 13], z = a[e + 14], p = (EVO_DAY / L + 0.25 * (2 + Math.sin(x * 0.045 + z * 0.02) + Math.sin(z * 0.05 - x * 0.03 + 1.3))) % 1;
+      if (p < 0.2) { const u = p / 0.2, s = s0 + (1 - s0) * u * u * (3 - 2 * u), g = hFast(x, z); for (const j of [0, 1, 2, 4, 5, 6, 8, 9, 10]) a[e + j] *= s; a[e + 13] = g + (y - g) * s; }
+      else if (p > 0.8 && ic) { o.getColorAt(i, ageC); o.setColorAt(i, ageC.lerp(DRY, (p - 0.8) * 3)); } }
+    o.instanceMatrix.needsUpdate = true; if (ic) ic.needsUpdate = true; });
+  // Animals: up to one in five of a kind is a youngster (which ones changes daily), and species drift toward their biome's rule as generations pass
+  const evoCritters = () => critters.forEach(c => { if (c.evo) return; c.evo = true; const i = evoN[c.kind] = (evoN[c.kind] || 0) + 1, r = EVO_RULE[c.kind], k = EVO_K, tint = r && EVO_TINT[r];
+    c.s = (i + Math.floor(EVO_DAY)) % 5 === 0 ? 0.6 : 1;
+    if (r === 'open') c.fleeSpd *= 1 + 0.2 * k; if (r === 'cold') c.s *= 1 + 0.12 * k; if (r === 'arid') c.s *= 1 - 0.06 * k;
+    if (r) c.g.traverse(o => { if (!o.isMesh) return;
+      if (r === 'cold' && /(^|-)(ear|tail)$/.test(o.name)) o.scale.multiplyScalar(1 - 0.3 * k); if (r === 'arid' && /(^|-)ear$/.test(o.name)) o.scale.multiplyScalar(1 + 0.3 * k);
+      if (tint && o.material && o.material.color) { const key = c.kind + '|' + o.material.uuid; let m = evoMats.get(key); if (!m) { m = o.material; const l = m.color.getHSL({}).l; if (l > 0.12 && l < 0.95) { const m0 = m; m = m0.clone(); m.onBeforeCompile = m0.onBeforeCompile; m.customProgramCacheKey = m0.customProgramCacheKey; m.color.lerp(tint, (r === 'humid' ? 0.25 : 0.3) * k); } evoMats.set(key, m); } o.material = m; } });
+    c.g.scale.setScalar(c.s); });
+  await __y(); const hookAll = () => { ageFlora(); evoCritters(); scene.traverse(o => { if (!o.material) return; (Array.isArray(o.material) ? o.material : [o.material]).forEach(fogHook); }); };
   await __y(); hookAll();
   // ===== v3 · Living world: day clock, weather, gusts, regional flora + fauna, tyre tracks, seasons =====
   await __y(); const QS = new URLSearchParams(location.search);
@@ -4340,16 +4364,16 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       { const u = c.g.userData, dC = Math.abs(bp.x - c.g.position.x) + Math.abs(bp.z - c.g.position.z); if (dC > 320) { if (!u.far) { u.far = true; u.wasVis = c.g.visible; c.g.visible = false; } return; } if (u.far) { u.far = false; c.g.visible = u.wasVis; } }
       const distBike = Math.hypot(bp.x - c.g.position.x, bp.z - c.g.position.z), distDino = Math.hypot(dino.position.x - c.g.position.x, dino.position.z - c.g.position.z), threat = Math.min(distBike / (0.55 + curSpeed / 14 + boostAmt * 0.8), distDino);
       if (c.state !== 'flee' && c.state !== 'alert' && threat < c.fleeDist * 1.7 && threat >= c.fleeDist) { c.state = 'alert'; c.t = 0.35 + rnd() * 0.5; }
-      if (c.state === 'alert') { faceTo(c.g, (distBike < distDino ? bp.x : dino.position.x) - c.g.position.x, (distBike < distDino ? bp.z : dino.position.z) - c.g.position.z, Math.min(1, dt * 6)); c.g.scale.set(1, 1.07, 1); c.t -= dt; if (c.t <= 0) { c.g.scale.set(1, 1, 1); c.state = 'idle'; c.t = 0.8 + rnd(); } }
-      if (threat < c.fleeDist && c.state !== 'flee' && (c.state !== 'alert' || c.t <= 0.15)) { c.g.scale.set(1, 1, 1); c.state = 'flee'; const fromX = distBike < distDino ? bp.x : dino.position.x, fromZ = distBike < distDino ? bp.z : dino.position.z, dx = c.g.position.x - fromX, dz = c.g.position.z - fromZ, dl = Math.hypot(dx, dz) || 1; c.target.set(c.g.position.x + dx / dl * 10, 0, c.g.position.z + dz / dl * 10); }
+      if (c.state === 'alert') { faceTo(c.g, (distBike < distDino ? bp.x : dino.position.x) - c.g.position.x, (distBike < distDino ? bp.z : dino.position.z) - c.g.position.z, Math.min(1, dt * 6)); c.g.scale.set(c.s || 1, (c.s || 1) * 1.07, c.s || 1); c.t -= dt; if (c.t <= 0) { c.g.scale.setScalar(c.s || 1); c.state = 'idle'; c.t = 0.8 + rnd(); } }
+      if (threat < c.fleeDist && c.state !== 'flee' && (c.state !== 'alert' || c.t <= 0.15)) { c.g.scale.setScalar(c.s || 1); c.state = 'flee'; const fromX = distBike < distDino ? bp.x : dino.position.x, fromZ = distBike < distDino ? bp.z : dino.position.z, dx = c.g.position.x - fromX, dz = c.g.position.z - fromZ, dl = Math.hypot(dx, dz) || 1; c.target.set(c.g.position.x + dx / dl * 10, 0, c.g.position.z + dz / dl * 10); }
       if (c.state === 'flee') { const dx = c.target.x - c.g.position.x, dz = c.target.z - c.g.position.z, dl = Math.hypot(dx, dz);
         if (dl < 0.4 || threat > c.fleeDist + 5) { c.state = 'idle'; c.t = 1.5 + rnd() * 2; } else { const [adx, adz] = dinoAvoid(c.g.position.x, c.g.position.z, dx / dl, dz / dl);
           c.g.position.x += adx * c.fleeSpd * dt; c.g.position.z += adz * c.fleeSpd * dt; c.g.position.y = hFast(c.g.position.x, c.g.position.z);
           const ty = Math.atan2(-adx, -adz); let dy = ty - c.g.rotation.y; dy = Math.atan2(Math.sin(dy), Math.cos(dy)); c.g.rotation.y += dy * Math.min(1, dt * 8);
           c.phase += dt * c.gait; c.legs.forEach((l, i) => { l.rotation.x = Math.sin(c.phase + (i % 2 ? Math.PI : 0)) * (c.hop ? 0.9 : 0.6); });
           if (c.hop) c.g.position.y += Math.abs(Math.sin(c.phase)) * 0.06; } }
-      else if (c.state === 'idle') { c.t -= dt; c.g.scale.setScalar(1 + Math.sin(T * 2.4 + c.phase) * 0.02);
-        if (c.t <= 0) { c.g.scale.setScalar(1); c.state = 'walk'; const a = rnd() * Math.PI * 2, r = 1.5 + rnd() * (c.kind === 'goat' ? 5 : 3), nx = (c.herd ? lerp(c.g.position.x, c.herd.x + c.hox, 0.35) : c.g.position.x) + Math.cos(a) * r, nz = (c.herd ? lerp(c.g.position.z, c.herd.z + c.hoz, 0.35) : c.g.position.z) + Math.sin(a) * r; if (!collideAt(nx, nz, 0.4)) c.target.set(nx, 0, nz); else c.t = 1; } }
+      else if (c.state === 'idle') { c.t -= dt; c.g.scale.setScalar((c.s || 1) * (1 + Math.sin(T * 2.4 + c.phase) * 0.02));
+        if (c.t <= 0) { c.g.scale.setScalar(c.s || 1); c.state = 'walk'; const a = rnd() * Math.PI * 2, r = 1.5 + rnd() * (c.kind === 'goat' ? 5 : 3), nx = (c.herd ? lerp(c.g.position.x, c.herd.x + c.hox, 0.35) : c.g.position.x) + Math.cos(a) * r, nz = (c.herd ? lerp(c.g.position.z, c.herd.z + c.hoz, 0.35) : c.g.position.z) + Math.sin(a) * r; if (!collideAt(nx, nz, 0.4)) c.target.set(nx, 0, nz); else c.t = 1; } }
       else if (c.state === 'walk') { const dx = c.target.x - c.g.position.x, dz = c.target.z - c.g.position.z, dl = Math.hypot(dx, dz);
         if (dl < 0.3) { c.state = 'idle'; c.t = 2 + rnd() * 3; } else { const [adx, adz] = dinoAvoid(c.g.position.x, c.g.position.z, dx / dl, dz / dl);
           c.g.position.x += adx * c.wanderSpd * dt; c.g.position.z += adz * c.wanderSpd * dt; c.g.position.y = hFast(c.g.position.x, c.g.position.z);
@@ -4512,6 +4536,12 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     snapshot() { renderer.setRenderTarget(null); renderer.render(postScene, postCam); return canvas.toDataURL('image/jpeg', 0.92); },
     setExplorerHat(on) { HAT.on = !!on; },
     getRegions() { return [...(DB.regAll || [])]; },
+    evoStats() { const k = EVO_K, pc = v => Math.round(v * 100) + '%'; return { day: Math.floor(EVO_DAY), adapted: pc(k), young: critters.filter(c => c.s && c.s < 0.75).length, animals: critters.length,
+      lines: [['Snow animals', 'Bodies ' + pc(0.12 * k) + ' bigger, ears and tails ' + pc(0.3 * k) + ' shorter, coats paler. Big bodies and small ears hold heat (Bergmann and Allen rules).'],
+        ['Desert animals', 'Ears ' + pc(0.3 * k) + ' bigger, bodies ' + pc(0.06 * k) + ' smaller, sandy coats. Big ears shed heat, pale fur hides on sand (Allen and Gloger rules).'],
+        ['Jungle animals', 'Coats ' + pc(0.25 * k) + ' darker in the wet air (Gloger rule).'],
+        ['Savanna grazers', pc(0.2 * k) + ' faster when chased. On open grass the slow ones get caught first.'],
+        ['Plants', 'Each stand grows from saplings, dries out with age and reseeds. Grass and flowers turn over every 3 weeks, shrubs every 3 months, trees every 8.']] }; },
     getMapInfo() { const P = (x, z) => [Math.round(x), Math.round(z)], road = [], coast = [], river = []; for (let z = Z0 + 140; z >= ZEND - 6; z -= 20) road.push(P(roadX(z), z)); for (let z = COAST.zHi; z >= COAST.zLo; z -= 25) coast.push(P(coastX(z), z)); for (let z = RIV.zHi; z >= RIV.zLo; z -= 20) river.push(P(riverX(z), z));
       return { road, coast, river, lake: { x: LAKE.x, z: LAKE.z, r: LAKE.r }, desert: { x: DESERT.x, z: DESERT.z, r: DESERT.r }, meadow: { x: MEADOW.x, z: MEADOW.z, r: MEADOW.r }, fire: { x: FIRE.x, z: FIRE.z }, secrets: SECRET_POS, regions: NREG.map(R => ({ id: R.id, x: R.x, z: R.z, sx: R.sx, sz: R.sz })), sroads: SROADS.map(S => S.pts.map(p => P(p[0], p[1]))), loop: LOOP.pts.map(p => P(p[0], p[1])), trail: TRAIL.pts.map(p => P(p[0], p[1])), peak: { x: PEAK.x, z: PEAK.z, r: PEAK.rE }, lanterns: LANTS.map(L => ({ x: L.x, z: L.z, lit: L.lit })), bounds: { x0: WB.x0, x1: WB.x1, z0: WB.z0, z1: ZEND - 230 }, stops: Array.from({ length: NSTOP + 1 }, (_, i) => { const z = zAt(i / NSTOP); return P(roadX(z), z); }) }; },
     getTier() { return tier; },
