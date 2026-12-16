@@ -4460,6 +4460,10 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     postU.time.value = T; postU.night.value = night;
     if (frameNo % 6 === 3) { cullScan(); cullStep(160); cullPass(); }
     if (frameNo % 90 === 7) tinyScan(); if (frameNo % 6 === 1) tinyPass();
+    // Desktop: build every deferred block behind the loader, then warm all shaders once, so the world doesn't pop in and stall
+    // for the first seconds of the ride. Phones keep the lazy path below, where time to first picture matters more.
+    if (!opts.mobile && warm === 0 && deferred.length) { const t0 = performance.now(); while (deferred.length && performance.now() - t0 < 30) { const fn = deferred.shift(), saved = seed; seed = 9001 + deferred.length * 131; try { fn(); } catch (err) { console.warn(err); } seed = saved; }
+      if (deferred.length) return; chunkify(); hookAll(); }
     if (warm < 2) { if (warm === 0) beginWarm(); warmStep(); if (warm < 2) return; }
     updateRoots();
     if (snapReq && !snapReq.on) { snapReq.on = true; const m = Math.max(host.clientWidth, host.clientHeight) || 1; renderer.setPixelRatio(Math.min(4096 / m, Math.max(renderer.getPixelRatio(), 2000 / m))); renderer.setSize(host.clientWidth, host.clientHeight); resizePost(); }
