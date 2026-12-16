@@ -9,6 +9,6 @@
     "chrome": "node scripts/chrome.cjs",
     "chrome:check": "node scripts/chrome.cjs --check",
     "sitemap": "node scripts/sitemap.cjs",
-    "check": "node scripts/check-site.cjs"
+    "check": "node scripts/check-syntax.cjs && node scripts/check-site.cjs"
   }
 }
