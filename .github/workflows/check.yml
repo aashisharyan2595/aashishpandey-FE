@@ -1,5 +1,6 @@
 # Builds the site the way Vercel does (in a temp copy, nothing is committed) and checks links, assets,
 # stylesheet versions, sitemaps and the tool count. See scripts/check-site.cjs.
+# Also syntax-checks every script first (scripts/check-syntax.cjs).
 name: Site check
 
 on:
@@ -25,6 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Syntax check
+        run: node scripts/check-syntax.cjs
       - name: Build and check
         env:
           BASE: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || github.event.before }}
