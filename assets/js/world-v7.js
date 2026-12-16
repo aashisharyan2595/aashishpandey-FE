@@ -2830,6 +2830,27 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
   await __y(); spawnIn('fennec fox', lp ? 4 : 8, bdDesert, buildFennec, { wanderSpd: 1.3, fleeSpd: 6.5, fleeDist: 6, gait: 10 });
   await __y(); spawnIn('hedgehog', lp ? 5 : 10, bdWay, buildHedgehog, { wanderSpd: 0.4, fleeSpd: 1.6, fleeDist: 4, gait: 12 });
 
+  await __y(); const buildTapir = quad({ n: 'tapir', r: 0.26, len: 0.8, legH: 0.35, legR: 0.05, mat: sm2('#3a3a3e'), head: [0.13, 0.8, 0.8, 1.7], ears: [0.04, 0.07, 0.09, 0.2], emat: BM.white, tail: [0.1, 0.03] });
+  await __y(); const buildWarthog = quad({ n: 'warthog', r: 0.2, len: 0.5, legH: 0.28, legR: 0.04, mat: sm2('#6a5a4a'), head: [0.14, 0.9, 0.85, 1.4], ears: [0.035, 0.07, 0.09, 0.3], tail: [0.3, 0.02],
+    x: (put, c) => [-1, 1].forEach(sd => put(new THREE.ConeGeometry(0.02, 0.14, 5), BM.tusk, 'tusk', sd * 0.08, c.hp.y - 0.05, c.hp.z - 0.12, -0.9)) });
+  await __y(); const buildWildebeest = quad({ n: 'wildebeest', r: 0.27, len: 0.85, legH: 0.7, legR: 0.05, mat: sm2('#5a5650'), neck: [0.3, 0.6, 0.11], head: [0.14, 0.8, 0.9, 1.6], tail: [0.5, 0.03], tmat: BM.dark,
+    x: (put, c) => { put(new THREE.BoxGeometry(0.04, 0.22, 0.45), BM.dark, 'mane', 0, c.by + c.R * 0.35 + 0.15, -c.L / 2 - 0.1, -0.6); [-1, 1].forEach(sd => put(new THREE.ConeGeometry(0.025, 0.22, 5), BM.horn, 'horn', sd * 0.1, c.hp.y + 0.14, c.hp.z + 0.05, 0, -sd * 0.7)); } });
+  await __y(); const buildMeerkat = quad({ n: 'meerkat', r: 0.05, len: 0.14, legH: 0.08, legR: 0.015, mat: sm2('#b89a6a'), head: [0.04, 1, 1, 1.2], tail: [0.2, 0.02] });
+  await __y(); const buildTanuki = quad({ n: 'tanuki', r: 0.1, len: 0.3, legH: 0.12, legR: 0.03, mat: sm2('#6a5440'), mat2: BM.pandaD, head: [0.09, 0.9, 0.85, 1.2], ears: [0.03, 0.05, 0.06, 0.1], tail: [0.25, 0.07],
+    x: (put, c) => put(new THREE.SphereGeometry(0.05, 8, 6), BM.pandaD, 'mask', 0, c.hp.y, c.hp.z - 0.03, 0, 0, 1.3, 0.6, 0.8) });
+  await __y(); const buildIbex = quad({ n: 'ibex', r: 0.17, len: 0.5, legH: 0.4, legR: 0.035, mat: sm2('#9a8466'), neck: [0.2, 0.7, 0.07], head: [0.08, 0.8, 0.9, 1.5], tail: [0.1, 0.03],
+    x: (put, c) => [-1, 1].forEach(sd => put(new THREE.ConeGeometry(0.025, 0.45, 5), BM.horn, 'horn', sd * 0.04, c.hp.y + 0.2, c.hp.z + 0.1, 0.6)) });
+  await __y(); const buildJackrabbit = quad({ n: 'jackrabbit', r: 0.07, len: 0.2, legH: 0.12, legR: 0.02, mat: sm2('#b89a76'), head: [0.055, 0.9, 0.9, 1.2], ears: [0.022, 0.22, 0.03, 0.1], tail: [0.07, 0.04] });
+  await __y(); const buildBadger = quad({ n: 'badger', r: 0.1, len: 0.35, legH: 0.09, legR: 0.03, mat: sm2('#55524e'), head: [0.08, 0.9, 0.8, 1.5], tail: [0.12, 0.04], x: (put, c) => put(new THREE.BoxGeometry(0.03, 0.02, 0.16), BM.white, 'stripe', 0, c.hp.y + 0.065, c.hp.z) });
+  await __y(); bdHerd('wildebeest', 2, lp ? 3 : 5, () => inReg(SAVANNA, 0.75, 8), buildWildebeest, { wanderSpd: 0.7, fleeSpd: 6, fleeDist: 10, gait: 5, shadow: true }, 18);
+  await __y(); spawnIn('warthog', lp ? 4 : 8, () => inReg(SAVANNA, 0.9, 5), buildWarthog, { wanderSpd: 0.9, fleeSpd: 5, fleeDist: 7, gait: 9 });
+  await __y(); spawnIn('meerkat', lp ? 4 : 8, () => inReg(SAVANNA, 0.9, 5), buildMeerkat, { wanderSpd: 0.8, fleeSpd: 4.5, fleeDist: 5, gait: 12 });
+  await __y(); spawnIn('tapir', lp ? 2 : 4, () => inReg(JUNGLE, 0.9, 5), buildTapir, { wanderSpd: 0.6, fleeSpd: 4, fleeDist: 7, gait: 6 });
+  await __y(); spawnIn('tanuki', lp ? 3 : 5, () => inReg(BLOSSOM, 0.9, 5), buildTanuki, { wanderSpd: 0.8, fleeSpd: 4.5, fleeDist: 6, gait: 8 });
+  await __y(); spawnIn('ibex', lp ? 3 : 6, () => bdSnow(15, 80), buildIbex, { wanderSpd: 0.7, fleeSpd: 5, fleeDist: 8, gait: 7 });
+  await __y(); spawnIn('jackrabbit', lp ? 4 : 8, bdDesert, buildJackrabbit, { hop: true, wanderSpd: 1.2, fleeSpd: 6, fleeDist: 6, gait: 10 });
+  await __y(); spawnIn('badger', lp ? 3 : 6, bdWay, buildBadger, { wanderSpd: 0.6, fleeSpd: 3.5, fleeDist: 5, gait: 10 });
+
   // ---- flyers: parrots over the jungle, songbirds over the blossom valley, bee-eaters over the savanna (one instanced mesh, bright colours)
   await __y(); const PAR = [{ R: JUNGLE, n: lp ? 10 : 20, alt: 15, cols: ['#e8352a', '#2a6ad8', '#f0c030', '#3aa84a'] }, { R: BLOSSOM, n: lp ? 7 : 14, alt: 9, cols: ['#ffffff', '#f4b8cc', '#f0e6a0'] }, { R: SAVANNA, n: lp ? 6 : 12, alt: 12, cols: ['#e8a020', '#2a8ab0', '#6ac04a'] }];
   await __y(); const PARN = PAR.reduce((a, f) => a + f.n, 0), parrots = new THREE.InstancedMesh(vGeo2, new THREE.MeshBasicMaterial({ color: '#ffffff', side: THREE.DoubleSide }), PARN); parrots.name = 'bird-flocks'; parrots.frustumCulled = false; scene.add(parrots);
@@ -2934,6 +2955,33 @@ transformed.z += sway * ${wdz.toFixed(3)} + crs * ${wdx.toFixed(3)};
     { const NF = Math.round(300 * n), fm = wm(0.3), fr = inst(fernGeo(), fm, NF, 'wayside-ferns'), FC = ['#3a6e2c', '#467a30', '#5a8a38']; let k = 0;
       for (let i = 0; i < NF * 2 && k < NF; i++) { const q = bdWay(); if (!q) continue; const s = 0.5 + rnd() * 0.7; putI(fr, k++, q[0], hFast(q[0], q[1]) - 0.05, q[1], rnd() * 6, s * 1.4, s * 0.7, s * 1.4, pick(FC)); }
       fr.count = k; scene.add(fr); }
+    // Round 2: more species per biome
+    { const NB = Math.round(110 * n), lv = inst(new THREE.ConeGeometry(0.07, 0.6, 4).translate(0, 0.3, 0), std('#ffffff'), NB * 6, 'jungle-bromeliad'), ht = inst(new THREE.SphereGeometry(0.1, 6, 4), std('#d8382c'), NB, 'jungle-bromeliad-hearts'); let k = 0, c = 0;
+      for (let i = 0; i < NB * 3 && k < NB; i++) { const q = bdJ(); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 0.8)) continue; const y = hFast(x, z) - 0.03, s2 = 0.8 + rnd() * 0.6, col = pick(['#4a9a38', '#3f8a30', '#58a63c']); for (let j = 0; j < 6; j++) putI(lv, c++, x, y, z, j / 6 * 6.28, s2, s2, s2, col, 0, 0.8); putI(ht, k++, x, y + 0.12 * s2, z, 0, s2, s2, s2); }
+      lv.count = c; ht.count = k; scene.add(lv, ht); }
+    { const NO = Math.round(140 * n), st = inst(new THREE.CylinderGeometry(0.012, 0.018, 1, 4).translate(0, 0.5, 0), std('#4a7a34'), NO, 'jungle-orchid-stems'), bl = inst(new THREE.SphereGeometry(0.06, 6, 4), std('#ffffff'), NO * 3, 'jungle-orchid-blooms'); let k = 0, c = 0;
+      for (let i = 0; i < NO * 3 && k < NO; i++) { const q = bdJ(); if (!q) continue; const [x, z] = q, y = hFast(x, z) - 0.02, h = 0.6 + rnd() * 0.6, col = pick(['#b050e0', '#f2f2f8', '#ff6ab0']); putI(st, k++, x, y, z, 0, 1, h, 1); for (let j = 0; j < 3; j++) putI(bl, c++, x + (rnd() - 0.5) * 0.15, y + h * (0.8 + j * 0.1), z + (rnd() - 0.5) * 0.15, 0, 1, 0.8, 1, col); }
+      st.count = k; bl.count = c; scene.add(st, bl); }
+    { const ND = Math.round(260 * n), br = inst(new THREE.IcosahedronGeometry(1, 0), std('#ffffff'), ND, 'savanna-dry-brush'), NY = Math.round(260 * n), yb = inst(new THREE.SphereGeometry(0.06, 6, 4), std('#f2c82a'), NY, 'savanna-yellow-blooms'); let k = 0, c = 0;
+      for (let i = 0; i < ND * 3 && k < ND; i++) { const q = bdS(); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 0.8)) continue; const s2 = 0.4 + rnd() * 0.5; putI(br, k++, x, hFast(x, z) + s2 * 0.3, z, rnd() * 6, s2 * 1.3, s2 * 0.7, s2, pick(['#a89258', '#b8a066', '#98844c'])); }
+      for (let i = 0; i < NY && c < NY; i++) { const q = bdS(); if (!q) continue; for (let j = 0; j < 8 && c < NY; j++) { const x = q[0] + (rnd() - 0.5) * 1.4, z = q[1] + (rnd() - 0.5) * 1.4; putI(yb, c++, x, hFast(x, z) + 0.12, z, 0, 1, 0.8, 1); } }
+      br.count = k; yb.count = c; scene.add(br, yb); }
+    { const NI = Math.round(200 * n), bl = inst(new THREE.ConeGeometry(0.04, 0.9, 3).translate(0, 0.45, 0), std('#4a8a3a'), NI * 5, 'blossom-iris-blades'), fl = inst(new THREE.SphereGeometry(0.07, 6, 4), std('#ffffff'), NI * 3, 'blossom-iris-blooms'); let k = 0, c = 0;
+      for (let i = 0; i < NI * 3 && k < NI; i++) { const q = bdB(); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 0.8)) continue; const y = hFast(x, z) - 0.03, col = pick(['#6a4ad8', '#8a5ae8', '#f2f2f8']); for (let j = 0; j < 5; j++) putI(bl, c++, x, y, z, j / 5 * 6.28, 1, 0.7 + rnd() * 0.5, 1, null, 0, 0.12); for (let j = 0; j < 3; j++) putI(fl, k * 3 + j, x + (rnd() - 0.5) * 0.3, y + 0.7 + rnd() * 0.3, z + (rnd() - 0.5) * 0.3, 0, 1, 0.8, 1, col); k++; }
+      bl.count = c; fl.count = k * 3; scene.add(bl, fl); }
+    { const NG = Math.round(40 * n), tr = inst(new THREE.CylinderGeometry(0.1, 0.18, 1, 6).translate(0, 0.5, 0), std('#5a4a3a'), NG, 'bd-ginkgo-trunks'), cm = std('#ffffff'); windify(cm, 0.2); const cr = inst(new THREE.IcosahedronGeometry(1, 1), cm, NG * 2, 'bd-ginkgo-crowns'); let k = 0, c = 0;
+      for (let i = 0; i < NG * 4 && k < NG; i++) { const q = bdB(); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 2) || steep(x, z)) continue; const y = hFast(x, z) - 0.1, h = 2.2 + rnd() * 1; putI(tr, k++, x, y, z, rnd() * 6, 1, h, 1); const col = pick(['#e8c030', '#f0d040', '#d8a828']); putI(cr, c++, x, y + h + 0.5, z, rnd() * 6, 1.4, 1.1, 1.4, col); putI(cr, c++, x + 0.6, y + h + 1.2, z, rnd() * 6, 1, 0.8, 1, col); addSolid(x, z, 0.25); }
+      tr.count = k; cr.count = c; scene.add(tr, cr); }
+    { const NS = Math.round(50 * n), tr = inst(new THREE.CylinderGeometry(0.08, 0.15, 1, 6).translate(0, 0.5, 0), std('#cfcac2'), NS * 4, 'frost-snags'); let c = 0, k = 0;
+      for (let i = 0; i < NS * 3 && k < NS; i++) { const q = bdSnow(10, 60); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 1)) continue; const y = hFast(x, z) - 0.05, h = 2 + rnd() * 2; putI(tr, c++, x, y, z, 0, 1, h, 1);
+        for (let j = 0; j < 3; j++) { const a = rnd() * 6.28; putI(tr, c++, x, y + h * (0.5 + j * 0.15), z, a, 0.45, h * 0.3, 0.45, null, Math.sin(a) * 0.9, -Math.cos(a) * 0.9); } addSolid(x, z, 0.25); k++; }
+      tr.count = c; scene.add(tr); }
+    { const NB = Math.round(110 * n), bs = inst(new THREE.SphereGeometry(0.3, 8, 6), std('#5a8a4a'), NB, 'desert-barrels'), bl = inst(new THREE.SphereGeometry(0.07, 6, 4), std('#f2c82a'), NB, 'desert-barrel-blooms'); let k = 0;
+      for (let i = 0; i < NB * 3 && k < NB; i++) { const q = bdDesert(); if (!q) continue; const [x, z] = q; if (collideAt(x, z, 0.8)) continue; const y = hFast(x, z), s2 = 0.6 + rnd() * 0.8; putI(bs, k, x, y + 0.2 * s2, z, rnd() * 6, s2, s2 * 1.1, s2); putI(bl, k, x, y + 0.5 * s2, z, 0, s2, s2, s2); addSolid(x, z, 0.25 * s2); k++; }
+      bs.count = bl.count = k; scene.add(bs, bl); }
+    { const NP = Math.round(260 * n), st = inst(new THREE.CylinderGeometry(0.01, 0.014, 1, 4).translate(0, 0.5, 0), std('#4a7a34'), NP * 4, 'wayside-poppy-stems'), hd = inst(new THREE.SphereGeometry(0.06, 6, 4), std('#ffffff'), NP * 4, 'wayside-poppies'); let k = 0;
+      for (let i = 0; i < NP && k < NP * 4; i++) { const q = bdWay(); if (!q) continue; const col = pick(['#e0301e', '#e8481e', '#f2c82a', '#f2f2e8']); for (let j = 0; j < 4; j++) { const x = q[0] + (rnd() - 0.5) * 1.2, z = q[1] + (rnd() - 0.5) * 1.2, y = hFast(x, z) - 0.02, h = 0.3 + rnd() * 0.3; putI(st, k, x, y, z, 0, 1, h, 1); putI(hd, k, x, y + h, z, 0, 1, 0.7, 1, col); k++; } }
+      st.count = hd.count = k; scene.add(st, hd); }
     seed = keep; });
   await __y(); seed = bdKeep;
 
