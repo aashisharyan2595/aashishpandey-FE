@@ -4045,7 +4045,8 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+        "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+        "https://www.foxnews.com/tech/liberty-mutual-data-breach-expose-photos-home"
       ],
       "angle": "Insurer says it is investigating; reports tie it to a vendor; confirm with a second outlet",
       "added": "2026-12-07"
@@ -4375,11 +4376,14 @@
       "title": "Allstate CEO says widespread tech outage was intentional: what customers should know",
       "kind": "news",
       "topic": "finance",
-      "score": 7,
+      "score": 8,
       "urls": [
-        "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+        "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
+        "https://www.wgcu.org/science-tech/2026-12-15/allstate-says-ai-sourced-attack-behind-november-outage-issues"
       ],
-      "angle": "CEO says outage was necessary and deliberate; what we know and do not know; what policyholders should check. Needs a second outlet.",
+      "angle": "Update 2026-12-15: Allstate filing says it suspects AI-driven attacks behind the November outage (earlier the CEO called it intentional). What is confirmed vs suspected, what policyholders should check. Three outlets now.",
       "added": "2026-12-08"
     },
     {
@@ -5593,6 +5597,105 @@
       "angle": "Report only; pair with Southeast Asia item",
       "topic": "tech",
       "added": "2026-12-15"
+    },
+    {
+      "key": "ios-hotd0g-sandbox-escape-zero-day",
+      "title": "Researcher publishes iOS \"hotd0g\" sandbox escape after Apple delay: what iPhone users should know",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://macnews.org/frustrated-researcher-shares-ios-exploit-apple-hasnt-fixed/",
+        "https://cryptobriefing.com/ios-zero-day-hotd0g-apple-sandbox-escape/",
+        "https://shattered.io/ios-zero-day-hotd0g-bounty-forfeited-140-days-after-apple-report-dec-16/",
+        "https://github.com/lostfnm/hotd0g"
+      ],
+      "angle": "Reported 2026-12-15. Needs a malicious app already installed (not remote), cannot reach Keychain or Health, iOS 15 to 27.3, no patch yet. Not breaking: low urgency for most people, coverage is secondary outlets. Fetch 9to5Mac or AppleInsider or Apple statement first.",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "softseal-microsoft-365-brand-spoofing",
+      "title": "SoftSeal flaw let hackers spoof 100+ brands through Microsoft 365: what it means",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365"
+      ],
+      "angle": "Trade source only so far; use --trade, find a second and third outlet and the Microsoft statement",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "bex-supply-chain-github-actions-secrets",
+      "title": "Bex supply chain attack dumps secrets into public GitHub Actions logs",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+      ],
+      "angle": "Developer-facing; trade only, use --trade; need official advisory plus 2 more outlets",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "attack-targeting-coding-agents",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+      ],
+      "angle": "Pair with the Bex and agentic engine-diagnostics supply-chain items as one explainer",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "agentic-attack-german-engine-diagnostics",
+      "title": "Agentic attack on German engine diagnostics software infects supply chain",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+      ],
+      "angle": "Single trade source; low reader relevance unless paired",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "amd-radeon-vbios-vulnerability",
+      "title": "Many AMD Radeon GPUs have a vBIOS flaw but only a few get a fix",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/"
+      ],
+      "angle": "Gamers with Radeon cards; need AMD advisory and a second outlet",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "epic-exec-ai-gta-style-games",
+      "title": "Epic Games exec says GTA 6-style games are within reach of AI: what he said and what is hype",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/"
+      ],
+      "angle": "Opinion from one exec; needs original interview source and a sceptic view",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "marvel-rivals-throwing-bans",
+      "title": "Marvel Rivals throwing epidemic: NetEase bans accounts for intentional deranking",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/"
+      ],
+      "angle": "Minor; only if gaming slot is short",
+      "added": "2026-12-16"
     }
   ],
   "covered": [
