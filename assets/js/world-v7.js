@@ -3910,7 +3910,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
       if (batOn && batH.some(b => near(b.x, b.z, 16))) hit('bat'); } }
 
   // Adaptive quality tiers
-  await __y(); const maxTier = lp ? 2 : 3; await __y(); let dyn = 1, tier = opts.mobile || weakGPU ? 0 : (lp ? 1 : 2), rScale = opts.softGPU ? 0.6 : weakGPU ? 0.75 : 1, lastDraw = 0, frameNo = 0, drawDist = 1, paused = false, forceLow = lp && !opts.mobile; await __y(); const perf = { acc: 0, n: 0, prev: 0, cool: 0, good: 0, t0: 0, saved: 0 };
+  await __y(); const maxTier = lp ? 2 : 3; await __y(); let dyn = 1, tier = opts.mobile || weakGPU ? 0 : (lp ? 1 : 2), rScale = opts.softGPU ? 0.6 : weakGPU ? 0.75 : 1, lastDraw = 0, frameNo = 0, drawDist = 1, paused = false, forceLow = lp && !opts.mobile; await __y(); const perf = { acc: 0, n: 0, prev: 0, cool: 0, good: 0, t0: 0, saved: 0, drop: null, ceil: 0 };
   // Phones: keep the pixel ratio at or above 1 (below that the low-poly world goes soft); pay for it with shadows + draw distance instead.
   await __y(); const TIERS = opts.mobile ? [{ pr: 1.25, sh: false, dd: 0.55 }, { pr: 1.5, sh: false, dd: 0.7 }, { pr: 1.75, sh: false, dd: 0.85 }, { pr: 2, sh: true, dd: 1 }] : [{ pr: 0.6, sh: false, dd: 0.6 }, { pr: 0.85, sh: false, dd: 0.8 }, { pr: 1.25, sh: true, dd: 1 }, { pr: 1.75, sh: true, dd: 1 }];
   await __y(); const DOWN_MS = opts.mobile ? 24 : 19.5, UP_MS = 17.2; let capOn = cap30, batLow = false;
@@ -3924,7 +3924,7 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
   await __y(); const lvTopNow = () => (forceLow || weakGPU) ? LADDER.findIndex(e => e.t === 0 && e.r === (weakGPU ? 0.75 : 1)) : (() => { let k = LADDER.length - 1; while (LADDER[k].t > (saver ? 1 : maxTier)) k--; return k; })(); const lvTop = lvTopNow();
   await __y(); const lvOf = (t, r, d) => { let b = 0; LADDER.forEach((e, i) => { if (e.t === t && (t === 0 ? Math.abs(e.r - r) < 0.07 : Math.abs(e.d - d) < 0.05)) b = i; }); return b; };
   await __y(); const gpuName = (() => { try { const gl = renderer.getContext(), x = gl.getExtension('WEBGL_debug_renderer_info'); return x ? String(gl.getParameter(x.UNMASKED_RENDERER_WEBGL)) : ''; } catch (e) { return ''; } })();
-  await __y(); const PKEY = 'apPerf', PK = gpuName + '|' + Math.round((devicePixelRatio || 1) * 10) + '|' + (opts.mobile ? 'm' : 'd');
+  await __y(); const PKEY = 'apPerf2', PK = gpuName + '|' + Math.round((devicePixelRatio || 1) * 10) + '|' + (opts.mobile ? 'm' : 'd');
   await __y(); let lv = (() => { let sv = null; try { const v = JSON.parse(localStorage.getItem(PKEY) || 'null'); if (v && v.k === PK && Date.now() - v.at < 30 * 864e5) sv = v; } catch (e) {} return Math.min(lvTop, sv ? sv.lv : lvOf(tier, rScale, dyn)); })();
   await __y(); const LBLOCK = [], LBO = LADDER.map(() => 20000);
   // low battery and not charging (Chrome and Edge only): pace at 30 fps while that lasts
@@ -4057,10 +4057,13 @@ Object.assign(DL, { flute: ["I love this song. He only knows one. I love it ever
     if (fi < 200) { perf.acc += fi; perf.n++; }
     if (readySent && !perf.t0) perf.t0 = now;
     if (perf.n >= 20) { const ms = perf.acc / perf.n; perf.acc = 0; perf.n = 0;
-      if (hud) hud.textContent = 'level ' + lv + '/' + lvTop + '  tier ' + tier + '  res ' + renderer.getPixelRatio().toFixed(2) + (capOn ? '  30 fps pacing' : '') + '\n' + Math.round(1000 / ms) + ' fps  ' + ms.toFixed(1) + ' ms\ncalls ' + renderer.info.render.calls + '  tris ' + Math.round(renderer.info.render.triangles / 1000) + 'k\n' + gpuName.slice(0, 54);
+      if (hud) hud.textContent = 'level ' + lv + '/' + lvTop + '  tier ' + tier + '  res ' + renderer.getPixelRatio().toFixed(2) + (capOn ? '  30 fps pacing' : '') + (perf.ceil ? '  browser limit ~' + Math.round(1000 / perf.ceil) + ' fps' : '') + '\n' + Math.round(1000 / ms) + ' fps  ' + ms.toFixed(1) + ' ms\ncalls ' + renderer.info.render.calls + '  tris ' + Math.round(renderer.info.render.triangles / 1000) + 'k\n' + gpuName.slice(0, 54);
       const dn = capOn ? 40 : DOWN_MS, up = capOn ? 35 : UP_MS, live = perf.t0 && now - perf.t0 > 2500;
-      if (live && ms > dn && now - perf.cool > 900) {
-        if (lv > 0) { LBLOCK[lv] = now + LBO[lv]; LBO[lv] = Math.min(LBO[lv] * 2, 300000); lv = Math.max(0, lv - (ms > dn * 1.6 ? 3 : ms > dn * 1.25 ? 2 : 1)); applyLv(); }
+      // A drop that didn't make frames faster means the limit isn't our rendering (Chrome's Energy Saver, a 30 Hz screen, a busy tab):
+      // undo it and treat that frame time as the ceiling, so the picture isn't blurred for nothing.
+      if (perf.drop && live && now - perf.cool > 900) { const d = perf.drop; perf.drop = null; if (ms > d.ms * 0.85) { lv = d.lv; LBLOCK[lv] = 0; perf.ceil = ms; applyLv(); perf.cool = now; perf.good = 0; } }
+      else if (live && ms > dn && !(perf.ceil && ms < perf.ceil * 1.2) && now - perf.cool > 900) {
+        if (lv > 0) { perf.drop = { lv, ms }; LBLOCK[lv] = now + LBO[lv]; LBO[lv] = Math.min(LBO[lv] * 2, 300000); lv = Math.max(0, lv - (ms > dn * 1.6 ? 3 : ms > dn * 1.25 ? 2 : 1)); applyLv(); }
         else if (!capOn) capOn = true; // already at the floor and still slow: pace at 30 fps for an even picture
         perf.cool = now; perf.good = 0;
       } else if (live && ms < up) {
