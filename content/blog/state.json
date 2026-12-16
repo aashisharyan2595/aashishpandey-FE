@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": 1796550256804,
-    "https://www.openbridge.no/": 1796550256804,
-    "https://blog.ovalerio.net/archives/3359": 1796550256804,
     "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": 1796575479328,
     "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/": 1796575479328,
     "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/": 1796575479328,
@@ -958,7 +955,17 @@
     "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": 1797399958195,
     "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/": 1797399958195,
     "https://news.ycombinator.com/item?id=50908326": 1797399958195,
-    "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/": 1797399958195
+    "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/": 1797399958195,
+    "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/": 1797414397471,
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/": 1797414397471,
+    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/": 1797414397471,
+    "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/": 1797414397471,
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/": 1797414397471,
+    "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html": 1797414397471,
+    "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html": 1797414397471,
+    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html": 1797414397471,
+    "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved": 1797414397471,
+    "https://github.com/tenderlove/zruby": 1797414397471
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",

@@ -5756,6 +5756,52 @@
       ],
       "angle": "India angle; check against the earlier Meta Muse post (covered key meta-muse-mixup)",
       "added": "2026-12-16"
+    },
+    {
+      "key": "metlife-group-benefits-portals-breach",
+      "title": "MetLife group benefits portals breach: what customers should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+      ],
+      "angle": "Systems taken offline Dec 16; confirm with a second outlet and MetLife statement",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "onlyoffice-zero-day-cisa-kev",
+      "title": "CISA urges patching ONLYOFFICE flaw exploited as zero-day",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/"
+      ],
+      "angle": "Pair with VMware vCenter KEV note; trade-only",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "oracle24shell-database-flaw",
+      "title": "Oracle24Shell: 24-year-old Oracle database flaw allows unauthenticated command execution",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/"
+      ],
+      "angle": "Trade-only; check patch status",
+      "added": "2026-12-16"
+    },
+    {
+      "key": "randreaper-uefi-wiper",
+      "title": "RandReaper UEFI wiper targets Israeli defense-linked firm",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [],
+      "angle": "Minor for our audience",
+      "added": "2026-12-16"
     }
   ],
   "covered": [
