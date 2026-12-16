@@ -465,12 +465,15 @@
       "key": "signature-maker-guide"
     },
     "2026-12-17": {
-      "title": "What India’s DPDP rules mean for a small business",
-      "kind": "explainer",
-      "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
+      "title": "Game Awards 2026: GTA 6 wins 8, plus 6 big reveals",
+      "kind": "news",
+      "angle": "Recap: GTA 6 wins, reveals, what was said, what is unconfirmed",
       "urls": [],
-      "score": 5,
-      "status": "planned"
+      "score": 8,
+      "status": "written",
+      "slug": "game-awards-2026-gta-6-wins-reveals",
+      "key": "game-awards-2026",
+      "topic": "gaming"
     },
     "2026-12-18": {
       "title": "Boston Scientific data breach exposes personal and medical info: what to do",
@@ -3859,25 +3862,6 @@
       "added": "2026-12-05"
     },
     {
-      "key": "game-awards-2026-tech",
-      "title": "The Game Awards 2026: GTA 6 spoiler, BioShock returns, Witcher 3 wins",
-      "kind": "news",
-      "score": 8,
-      "topic": "gaming",
-      "urls": [
-        "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-        "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
-        "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
-        "https://www.gamespot.com/articles/the-game-awards-2026-kicked-off-with-a-gta-6-spoiler-and-i-demand-an-explanation/",
-        "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original",
-        "https://www.pcgamer.com/games/the-witcher/the-witcher-3-just-won-its-first-game-award-in-over-a-decade/",
-        "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
-        "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/"
-      ],
-      "angle": "Show happened 10 Dec; recap of reveals and the GTA 6 moment. Goes stale fast, use soon.",
-      "added": "2026-12-05"
-    },
-    {
       "key": "ultramob-iphone-spyware-app-store",
       "title": "UltraMob spyware sat on Apple App Store for six months: what iPhone users should check",
       "kind": "news",
@@ -5802,6 +5786,16 @@
       "urls": [],
       "angle": "Minor for our audience",
       "added": "2026-12-16"
+    },
+    {
+      "key": "dpdp-rules-small-business",
+      "title": "What India’s DPDP rules mean for a small business",
+      "kind": "explainer",
+      "topic": "finance",
+      "score": 6,
+      "urls": [],
+      "angle": "Consent, notices, breach reporting, timelines; practical checklist.",
+      "added": "2026-12-16"
     }
   ],
   "covered": [
@@ -5858,6 +5852,7 @@
     "openai-gpt-6-3-astra",
     "nestle-data-breach",
     "perplexity-ai-agent-attack",
-    "signature-maker-guide"
+    "signature-maker-guide",
+    "game-awards-2026"
   ]
 }
