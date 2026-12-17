@@ -4079,10 +4079,12 @@
       "title": "Reports say Commerce Secretary meddled in Nvidia probes; AG says no crimes",
       "kind": "news",
       "topic": "tech",
-      "score": 6,
+      "score": 7,
       "urls": [
         "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-        "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+        "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
       ],
       "angle": "Political story; keep attributed, all viewpoints",
       "added": "2026-12-07"
@@ -5926,10 +5928,12 @@
       "key": "google-ftc-ai-schools",
       "title": "Google will let parents and schools turn off AI in Search after $1B FTC deal",
       "kind": "news",
-      "score": 7,
+      "score": 8,
       "urls": [
         "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
-        "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+        "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+        "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
       ],
       "angle": "What the deal changes for parents and schools and how to switch it off; note the reversal reported by PC Gamer",
       "added": "2026-12-17",
@@ -6090,7 +6094,9 @@
       "topic": "security",
       "urls": [
         "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-        "https://www.php.net/archive/2026.php"
+        "https://www.php.net/archive/2026.php",
+        "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+        "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod_php/"
       ],
       "angle": "Write after the release notes are public; what is fixed, who must update, how to check your PHP version",
       "added": "2026-12-17"
@@ -6131,6 +6137,30 @@
       ],
       "angle": "Niche for our readers",
       "added": "2026-12-17"
+    },
+    {
+      "key": "abbott-cancer-diagnostics-breach",
+      "score": 9,
+      "urls": [
+        "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+      ],
+      "added": "2026-12-17",
+      "title": "Abbott breach reportedly hits 14.5 million people: what to do",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Cancer Diagnostics business (formerly Exact Sciences); single outlet so far (SecurityWeek), needs a second outlet and the notice before writing. Same lane as Boston Scientific post; check topic balance."
+    },
+    {
+      "key": "tiktok-eu-dsa-fine-addictive-design",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+      ],
+      "added": "2026-12-17",
+      "title": "EU fines TikTok EUR 1.91 billion over addictive design: what changes for users",
+      "kind": "news",
+      "topic": "tech",
+      "angle": "DSA fine, facts and what the Commission says; needs a second outlet"
     }
   ],
   "covered": [
