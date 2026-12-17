@@ -542,12 +542,14 @@
       "key": "chrome-158-229-vulns"
     },
     "2026-12-23": {
-      "title": "How AI pricing works: tokens, seats and credits",
+      "title": "How to convert images to one PDF on your phone or laptop (free, no upload)",
       "kind": "explainer",
-      "angle": "How to estimate monthly cost for a small team.",
+      "topic": "explainer",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Image to PDF tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
       "urls": [],
-      "score": 5,
-      "status": "planned"
+      "score": 8,
+      "status": "planned",
+      "key": "image-to-pdf-guide"
     },
     "2026-12-24": {
       "title": "Why Microsoft offered 60,000 employees buyouts, in Nadella's words",
@@ -574,12 +576,14 @@
       "status": "planned"
     },
     "2026-12-26": {
-      "title": "Cursor vs GitHub Copilot: which AI coding tool to pick",
-      "kind": "review",
-      "angle": "Features, pricing, team fit, pros and cons.",
+      "title": "How to compress a PDF to under 1 MB or 200 KB for email and forms",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Compress PDF tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
       "urls": [],
-      "score": 5,
-      "status": "planned"
+      "score": 8,
+      "status": "planned",
+      "key": "compress-pdf-guide"
     },
     "2026-12-27": {
       "title": "Malicious GGUF models on Hugging Face reached 2,400 victims: how to vet local AI models",
@@ -604,12 +608,14 @@
       "status": "planned"
     },
     "2026-12-29": {
-      "title": "Perplexity review: pros and cons as a work search tool",
-      "kind": "review",
-      "angle": "Accuracy, citations, pricing, when Google is still better.",
+      "title": "How to calculate exact age in years, months and days (and between two dates)",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Age and date calculator tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
       "urls": [],
-      "score": 5,
-      "status": "planned"
+      "score": 8,
+      "status": "planned",
+      "key": "age-calculator-guide"
     },
     "2026-12-30": {
       "title": "Android malware Godfather Tech targets 182 banks and uses AI to pick rich victims: how to protect your banking app",
@@ -744,22 +750,24 @@
       "topic": "security"
     },
     "2027-01-10": {
-      "title": "Canva AI review: pros and cons for small business design",
-      "kind": "review",
-      "angle": "Magic tools, pricing, limits, who should use it.",
+      "title": "How many characters is that? Count characters, words and limits for forms, bios and SMS",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Character counter tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
       "urls": [],
-      "score": 5,
+      "score": 8,
       "status": "planned",
-      "topic": "ai"
+      "key": "character-counter-guide"
     },
     "2027-01-11": {
-      "title": "RAG explained: why your company chatbot needs it",
+      "title": "How to make a strong password you can actually remember, and when to use a generator",
       "kind": "explainer",
-      "angle": "Retrieval in plain English, where it goes wrong, what to ask vendors.",
+      "topic": "explainer",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Password generator tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
       "urls": [],
-      "score": 5,
+      "score": 8,
       "status": "planned",
-      "topic": "explainer"
+      "key": "password-generator-guide"
     },
     "2027-01-12": {
       "title": "Valve Steam antitrust lawsuit finally heads to a jury trial: what players and developers should know",
@@ -796,6 +804,33 @@
       "score": 8,
       "status": "planned",
       "key": "barnes-noble-vendor-breach"
+    },
+    "2027-01-15": {
+      "title": "SAP confirms Project Granite incident: hackers reportedly used stolen GitHub tokens on source code",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Held again 2026-11-27 16:44 UTC: SAP statement page still not fetchable and no L/C/R spread (only BleepingComputer, SecurityWeek, Handelsblatt, heise). Retry once Reuters/dpa or an SAP statement exists, or publish as --trade if allowed.",
+      "urls": [
+        "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+        "https://www.handelsblatt.com/technik/ki/sap-it-sicherheitsvorfall-haben-verdaechtige-aktivitaeten-identifiziert/100273138.html",
+        "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html",
+        "https://businessupturn.com/technology/sap-reports-suspicious-activity-after-github-source-code-attack-claims/"
+      ],
+      "score": 10,
+      "status": "planned",
+      "key": "sap-github-incident"
+    },
+    "2027-01-16": {
+      "title": "Optimizely compromised, served malware on Zoom and GitLab sites",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Single source so far (report-uri); needs second outlet and Optimizely statement before writing. Trade-only likely.",
+      "urls": [
+        "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/"
+      ],
+      "score": 9,
+      "status": "planned",
+      "key": "optimizely-malware-supply-chain"
     }
   },
   "backlog": [
@@ -1009,18 +1044,6 @@
         "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breac"
       ],
       "angle": "FBI says open-source AI hacking tool breached networks in under three hours; practical defences.",
-      "added": "2026-11-17",
-      "topic": "security"
-    },
-    {
-      "key": "optimizely-malware-supply-chain",
-      "title": "Optimizely compromised, served malware on Zoom and GitLab sites",
-      "kind": "news",
-      "score": 9,
-      "urls": [
-        "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/"
-      ],
-      "angle": "Single source so far (report-uri); needs second outlet and Optimizely statement before writing. Trade-only likely.",
       "added": "2026-11-17",
       "topic": "security"
     },
@@ -5438,21 +5461,6 @@
       "added": "2026-12-15"
     },
     {
-      "key": "sap-github-incident",
-      "title": "SAP confirms Project Granite incident: hackers reportedly used stolen GitHub tokens on source code",
-      "kind": "news",
-      "score": 10,
-      "urls": [
-        "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-        "https://www.handelsblatt.com/technik/ki/sap-it-sicherheitsvorfall-haben-verdaechtige-aktivitaeten-identifiziert/100273138.html",
-        "https://www.heise.de/news/IT-Vorfall-bei-SAP-Entwicklungssysteme-betroffen-11539973.html",
-        "https://businessupturn.com/technology/sap-reports-suspicious-activity-after-github-source-code-attack-claims/"
-      ],
-      "angle": "Held again 2026-11-27 16:44 UTC: SAP statement page still not fetchable and no L/C/R spread (only BleepingComputer, SecurityWeek, Handelsblatt, heise). Retry once Reuters/dpa or an SAP statement exists, or publish as --trade if allowed.",
-      "topic": "security",
-      "added": "2026-12-15"
-    },
-    {
       "key": "m365-phishing-kit-2800-accounts",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts: what to check",
       "kind": "news",
@@ -6005,6 +6013,68 @@
       "angle": "What the flaw is, who is affected, patch status; trade-only sourcing",
       "added": "2026-12-17",
       "topic": "security"
+    },
+    {
+      "key": "gemini-live-duplex-1",
+      "title": "Gemini Live 1 and Live Duplex 1: Google voice and video conversation models, pros and cons",
+      "kind": "review",
+      "score": 6,
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      ],
+      "angle": "Google announced 2026-12-16; needs second outlet and pricing/availability before writing; lead with Google own capabilities, rivals evenly (no-bias rule)",
+      "added": "2026-12-17",
+      "topic": "ai"
+    },
+    {
+      "key": "how-ai-pricing-works-tokens-seats-and-cr",
+      "title": "How AI pricing works: tokens, seats and credits",
+      "kind": "explainer",
+      "score": 5,
+      "urls": [],
+      "angle": "How to estimate monthly cost for a small team.",
+      "added": "2026-12-17",
+      "topic": "ai"
+    },
+    {
+      "key": "cursor-vs-github-copilot-which-ai-coding",
+      "title": "Cursor vs GitHub Copilot: which AI coding tool to pick",
+      "kind": "review",
+      "score": 5,
+      "urls": [],
+      "angle": "Features, pricing, team fit, pros and cons.",
+      "added": "2026-12-17",
+      "topic": "ai"
+    },
+    {
+      "key": "perplexity-review-pros-and-cons-as-a-wor",
+      "title": "Perplexity review: pros and cons as a work search tool",
+      "kind": "review",
+      "score": 5,
+      "urls": [],
+      "angle": "Accuracy, citations, pricing, when Google is still better.",
+      "added": "2026-12-17",
+      "topic": "ai"
+    },
+    {
+      "key": "canva-ai-review-pros-and-cons-for-small-",
+      "title": "Canva AI review: pros and cons for small business design",
+      "kind": "review",
+      "score": 5,
+      "urls": [],
+      "angle": "Magic tools, pricing, limits, who should use it.",
+      "added": "2026-12-17",
+      "topic": "ai"
+    },
+    {
+      "key": "rag-explained-why-your-company-chatbot-n",
+      "title": "RAG explained: why your company chatbot needs it",
+      "kind": "explainer",
+      "score": 5,
+      "urls": [],
+      "angle": "Retrieval in plain English, where it goes wrong, what to ask vendors.",
+      "added": "2026-12-17",
+      "topic": "explainer"
     }
   ],
   "covered": [

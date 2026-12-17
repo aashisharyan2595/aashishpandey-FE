@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/": 1796622266824,
-    "https://twitter.com/game00dev/status/2129709935953076495": 1796622266824,
     "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/": 1796636641879,
     "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/": 1796636641879,
     "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": 1796636641879,
@@ -1039,7 +1037,13 @@
     "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/": 1797471967300,
     "https://blog.ui.com/article/introducing-unifi-remote": 1797471967300,
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/": 1797471967300,
-    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": 1797471967300
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": 1797471967300,
+    "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/": 1797486364033,
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": 1797486364033,
+    "https://www.pcgamer.com/games/rpg/exodus-guide/": 1797486364033,
+    "https://seclists.org/oss-sec/2026/q4/1214": 1797486364033,
+    "https://news.ycombinator.com/item?id=50927980": 1797486364033,
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/": 1797486364033
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -1098,6 +1102,8 @@
     "cgpa-to-percentage-formula-examples",
     "perplexity-ai-agent-attack-cloud-keys",
     "make-transparent-signature-png-for-pdf-forms",
-    "resize-photo-50kb-exam-form"
+    "resize-photo-50kb-exam-form",
+    "game-awards-2026-gta-6-wins-reveals",
+    "translate-morse-code-text-guide"
   ]
 }
