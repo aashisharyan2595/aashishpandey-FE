@@ -515,17 +515,19 @@
       "status": "planned"
     },
     "2026-12-21": {
-      "title": "Java4Shell: RCE flaw in OpenJDK Base64 handling",
+      "title": "Cisco ASA and FTD firewall flaw (CVSS 10) is being exploited: what to patch",
       "kind": "news",
-      "angle": "What the flaw is, who is affected, patch status; trade-only sourcing",
+      "angle": "Who is affected, patch status, what to check; official Cisco advisory plus trade outlets (--trade)",
       "urls": [
-        "https://calif.io/java4shell/"
+        "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+        "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
       ],
-      "score": 7,
+      "score": 10,
       "status": "planned",
       "slug": "",
       "locked": false,
-      "key": "java4shell-openjdk-rce"
+      "key": "cisco-asa-ftd-cvss10-exploited",
+      "topic": "security"
     },
     "2026-12-22": {
       "title": "Chrome 158 patches 229 vulnerabilities: how to update and what it means",
@@ -5882,6 +5884,127 @@
       ],
       "angle": "",
       "added": "2026-12-16"
+    },
+    {
+      "key": "redis-dev-systems-breach",
+      "title": "Redis confirms breach: backups from 26 customer databases taken",
+      "kind": "news",
+      "score": 9,
+      "urls": [
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      ],
+      "angle": "What Redis says was taken, who is affected, what customers should do; find 2+ outlets before writing",
+      "added": "2026-12-17",
+      "topic": "security"
+    },
+    {
+      "key": "justice-dept-cyberattack-dec",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+      ],
+      "angle": "What is confirmed vs not; links to the ShinyHunters FBI item",
+      "added": "2026-12-17",
+      "topic": "security"
+    },
+    {
+      "key": "google-ftc-ai-schools",
+      "title": "Google will let parents and schools turn off AI in Search after $1B FTC deal",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+        "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+      ],
+      "angle": "What the deal changes for parents and schools and how to switch it off; note the reversal reported by PC Gamer",
+      "added": "2026-12-17",
+      "topic": "tech"
+    },
+    {
+      "key": "fortiweb-rogue-admin-exploited",
+      "title": "FortiWeb critical flaw exploited to create rogue admin accounts",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+      ],
+      "angle": "Patch status and what to check; trade-only",
+      "added": "2026-12-17",
+      "topic": "security"
+    },
+    {
+      "key": "linux-dirty-wrap-root",
+      "title": "Linux \"Dirty Wrap\" exploit gives unprivileged users root",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+      ],
+      "angle": "Which distros, fix status; trade-only",
+      "added": "2026-12-17",
+      "topic": "security"
+    },
+    {
+      "key": "omega-customer-data-breach",
+      "title": "OMEGA discloses customer data breach",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+      ],
+      "angle": "What was exposed and what customers should do",
+      "added": "2026-12-17",
+      "topic": "security"
+    },
+    {
+      "key": "hostelworld-booking-breach",
+      "title": "Hostelworld breach exposes guest bookings and contact details",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+      ],
+      "angle": "What was exposed, phishing risk for guests",
+      "added": "2026-12-17",
+      "topic": "security"
+    },
+    {
+      "key": "julia-ci-breach-keys",
+      "title": "Julia language CI systems breached, AWS keys and PyPI tokens stolen",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+      ],
+      "angle": "Supply-chain angle; trade-only",
+      "added": "2026-12-17",
+      "topic": "security"
+    },
+    {
+      "key": "google-titanium-cyber-model",
+      "title": "Google launches Titanium, a frontier model for cyber defence",
+      "kind": "news",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+      ],
+      "angle": "What it does vs Google claims",
+      "added": "2026-12-17",
+      "topic": "ai"
+    },
+    {
+      "key": "java4shell-openjdk-rce",
+      "title": "Java4Shell: RCE flaw in OpenJDK Base64 handling",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://calif.io/java4shell/"
+      ],
+      "angle": "What the flaw is, who is affected, patch status; trade-only sourcing",
+      "added": "2026-12-17",
+      "topic": "security"
     }
   ],
   "covered": [
