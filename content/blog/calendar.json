@@ -484,8 +484,9 @@
       ],
       "score": 8,
       "topic": "security",
-      "status": "planned",
-      "key": "boston-scientific-data-breach"
+      "status": "written",
+      "key": "boston-scientific-data-breach",
+      "slug": "boston-scientific-vishing-breach-what-to-do"
     },
     "2026-12-19": {
       "title": "Critical TeamCity flaw lets attackers hijack build agents: what to patch",
@@ -6187,6 +6188,7 @@
     "nestle-data-breach",
     "perplexity-ai-agent-attack",
     "signature-maker-guide",
-    "game-awards-2026"
+    "game-awards-2026",
+    "boston-scientific-data-breach"
   ]
 }
