@@ -5850,7 +5850,10 @@
       "topic": "ai",
       "score": 8,
       "urls": [
-        "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+        "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+        "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms",
+        "https://www.npr.org/2026/12/17/nx-s1-6081325/new-mexicos-attorney-general-torrez-on-ai-lawsuit",
+        "https://www.wkyufm.org/news/2026-12-16/kentucky-attorney-general-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations"
       ],
       "angle": "",
       "added": "2026-12-16"
@@ -5909,9 +5912,10 @@
       "key": "justice-dept-cyberattack-dec",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "kind": "news",
-      "score": 8,
+      "score": 9,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+        "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+        "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
       ],
       "angle": "What is confirmed vs not; links to the ShinyHunters FBI item",
       "added": "2026-12-17",
@@ -5936,7 +5940,8 @@
       "kind": "news",
       "score": 8,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+        "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+        "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
       ],
       "angle": "Patch status and what to check; trade-only",
       "added": "2026-12-17",
@@ -6075,6 +6080,56 @@
       "angle": "Retrieval in plain English, where it goes wrong, what to ask vendors.",
       "added": "2026-12-17",
       "topic": "explainer"
+    },
+    {
+      "key": "php-critical-security-release-dec17",
+      "title": "PHP critical security release: what site owners should do",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+        "https://www.php.net/archive/2026.php"
+      ],
+      "angle": "Write after the release notes are public; what is fixed, who must update, how to check your PHP version",
+      "added": "2026-12-17"
+    },
+    {
+      "key": "barracuda-esg-exploited-logs-erased",
+      "title": "Barracuda Email Security Gateway flaw exploited, logs erased: what to do",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+      ],
+      "angle": "Root access, persistent files, log removal; confirm with Barracuda advisory and a second outlet",
+      "added": "2026-12-17"
+    },
+    {
+      "key": "drupal-jsonapi-exploited-dec",
+      "title": "Drupal JSON:API flaw actively exploited: what site owners should do",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+      ],
+      "angle": "Check against existing Drupal item before writing",
+      "added": "2026-12-17"
+    },
+    {
+      "key": "ta393-gulf-hack-for-hire",
+      "title": "TA393 hack-for-hire group phishes Gulf governments",
+      "kind": "news",
+      "score": 6,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+        "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
+      ],
+      "angle": "Niche for our readers",
+      "added": "2026-12-17"
     }
   ],
   "covered": [
