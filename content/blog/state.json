@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://cohere.com/blog/transcribe-2": 1796708640589,
-    "https://news.ycombinator.com/item?id=50796504": 1796708640589,
     "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/": 1796723056005,
     "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": 1796723056005,
     "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": 1796723056005,
@@ -1070,7 +1068,11 @@
     "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/": 1797558364639,
     "https://thijs.net/posts/epstein-files-unshredded": 1797558364639,
     "https://www.seroundtable.com/google-search-login-30-results-42783.html": 1797558364639,
-    "https://xkcd.com/3338/": 1797558364639
+    "https://xkcd.com/3338/": 1797558364639,
+    "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": 1797572772862,
+    "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": 1797572772862,
+    "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": 1797572772862,
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797572772862
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",

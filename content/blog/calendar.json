@@ -6283,6 +6283,30 @@
       ],
       "angle": "Writer is Claude: lead with the feature facts, treat evenly against rivals, flag the conflict; no bias.",
       "added": "2026-12-18"
+    },
+    {
+      "key": "servicenow-ai-platform-rce-exploited",
+      "title": "ServiceNow AI Platform critical flaw exploited: what to patch",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+      ],
+      "angle": "Unauthenticated code execution, exploited in attacks; patch steps for admins; needs a second outlet and the ServiceNow advisory before writing",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "sonicwall-sma1000-exploit-attempts",
+      "title": "SonicWall SMA 1000 critical flaw: suspected exploitation, what to patch",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+      ],
+      "angle": "Vendor warns of attempted exploitation; patch steps; needs SonicWall advisory plus a second outlet",
+      "added": "2026-12-18"
     }
   ],
   "covered": [
