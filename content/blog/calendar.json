@@ -6108,9 +6108,11 @@
       "score": 8,
       "topic": "security",
       "urls": [
-        "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+        "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+        "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+        "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
       ],
-      "angle": "Root access, persistent files, log removal; confirm with Barracuda advisory and a second outlet",
+      "angle": "Root access, persistent files, log removal; confirm with Barracuda advisory and a second outlet; SecurityWeek: third exploited ESG flaw since November (root access, logs deleted, persistent files); CISA KEV add",
       "added": "2026-12-17"
     },
     {
@@ -6303,9 +6305,24 @@
       "score": 8,
       "topic": "security",
       "urls": [
-        "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+        "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+        "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
       ],
-      "angle": "Vendor warns of attempted exploitation; patch steps; needs SonicWall advisory plus a second outlet",
+      "angle": "Auth bypass patched 17 Dec, attackers targeting it; two outlets now (BleepingComputer, SecurityWeek) plus Hacker News; still need the SonicWall advisory",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "1password-fake-interview-followup",
+      "title": "1Password breach began with a fake job interview: what changed for customers",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+      ],
+      "angle": "Follow-up to the live 1password-breach post: developer PC infected, stolen token pushed unreviewed code, customer account records downloaded. Prefer an Updated edit or a short follow-up; need the 1Password write-up.",
       "added": "2026-12-18"
     }
   ],

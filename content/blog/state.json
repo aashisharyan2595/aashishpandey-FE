@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/": 1796723056005,
-    "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": 1796723056005,
-    "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": 1796723056005,
-    "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": 1796723056005,
-    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": 1796723056005,
-    "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": 1796723056005,
-    "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/": 1796723056005,
-    "https://huggingface.co/blog/ssh-post-quantum": 1796723056005,
-    "https://twitter.com/__alpoge__/status/2130080183470411888": 1796723056005,
-    "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/": 1796723056005,
-    "https://defyallchallenges.com/": 1796723056005,
     "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": 1796748238200,
     "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/": 1796748238200,
     "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/": 1796748238200,
@@ -1072,7 +1061,18 @@
     "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": 1797572772862,
     "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": 1797572772862,
     "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": 1797572772862,
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797572772862
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": 1797572772862,
+    "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": 1797587177676,
+    "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/": 1797587177676,
+    "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time": 1797587177676,
+    "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/": 1797587177676,
+    "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": 1797587177676,
+    "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": 1797587177676,
+    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": 1797587177676,
+    "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": 1797587177676,
+    "https://meet.hn/": 1797587177676,
+    "https://blog.magnolia-ca.eu/hello/": 1797587177676,
+    "https://support.google.com/mail/answer/17101213?hl=en": 1797587177676
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
