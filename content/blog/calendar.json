@@ -498,8 +498,9 @@
       ],
       "score": 9,
       "topic": "security",
-      "status": "planned",
-      "key": "teamcity-build-agent-hijack"
+      "status": "written",
+      "key": "teamcity-build-agent-hijack",
+      "slug": "teamcity-build-agent-flaw-patch"
     },
     "2026-12-20": {
       "title": "India orders WhatsApp, Telegram and Signal to bind accounts to your SIM from 1 Jan 2027: what changes",
@@ -6382,6 +6383,7 @@
     "perplexity-ai-agent-attack",
     "signature-maker-guide",
     "game-awards-2026",
-    "boston-scientific-data-breach"
+    "boston-scientific-data-breach",
+    "teamcity-build-agent-hijack"
   ]
 }
