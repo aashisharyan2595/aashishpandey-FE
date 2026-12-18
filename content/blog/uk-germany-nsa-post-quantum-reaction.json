@@ -1,0 +1,116 @@
+{
+  "title": "Do the UK and Germany agree with the NSA on encryption?",
+  "slug": "uk-germany-nsa-post-quantum-reaction",
+  "excerpt": "The UK, Germany and the Netherlands answered the NSA's post-quantum warning within days. Here is where they agree and where they differ.",
+  "body": "> **Quick answer.** The UK, Germany and the Netherlands all tell organizations to keep moving to post-quantum cryptography, and the UK and Germany say there is no immediate, widespread threat. They differ on dates: the UK keeps 2031, Germany warns timelines may shrink.\n\n## What did the NSA ask for, and who else answered?\n\nOn December 2 the NSA told the owners and vendors of US National Security Systems to speed up their move to post-quantum cryptography. It said AI companies had [disclosed recent discoveries](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095) affecting some cryptography in use, and it named neither the companies nor the algorithms. A joint statement from the NSA, CISA and the White House cyber office added that recent AI advances do not present an \"immediate and widespread threat.\"\n\nOur [main post on the warning](/blog/nsa-post-quantum-warning-what-to-do) covers the US side. This one is about the reply from Europe. Within a day or two, agencies in the UK, Germany and the Netherlands had each published their own line, and they are not identical.\n\n## What did the UK say?\n\nThe UK's National Cyber Security Centre spoke twice. On December 1, its chief technology officer Ollie Whitehouse called Anthropic's lattice papers [significant theoretical work](https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research) but not a threat to the ML-KEM and ML-DSA standards, because the resources needed for a practical attack are enormous. The agency's advice stayed the same: follow its timelines, with a focus on 2031 for high-priority systems, and keep systems flexible enough to swap algorithms.\n\nA day later chief executive Richard Horne tied that message to the NSA's, according to [PostQuantum.com](https://postquantum.com/security-pqc/nsa-post-quantum-advisory/). Organizations with high-value data, critical systems or complex dependencies should finish their highest-priority work by January 1, 2031, adopt the NCSC's post-quantum TLS profiles and ask their cloud providers about migration plans. For most users and systems he stressed overall cyber resilience and a measured approach. The British government also said, [per Reuters](https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062), that the AI advances do not present an immediate and widespread threat.\n\n## What did Germany say?\n\nGermany's BSI answered on Thursday, December 3, [according to AFP](https://de.finance.yahoo.com/nachrichten/bsi-us-beh%C3%B6rden-raten-besserer-092108195.html). It sees no immediate, large-scale threat to the cryptography in standard use today. It also said AI's fast progress in mathematics could change that, and that it can't rule out methods that endanger today's cryptography.\n\nBSI president Claudia Plattner said a final risk assessment, and any timing, is barely possible right now, so the official advice is to move quickly to the next safe form of encryption. The BSI added that if AI makes further big advances against classical cryptography, the existing quantum-threat timelines may have to be cut significantly.\n\n## What did the Netherlands say?\n\nThe Dutch NCSC and the national quantum-safe cryptography programme [went furthest on one point](https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie). They said AI developments may shorten the time before today's security methods become vulnerable, and they leaned on the \"harvest now, decrypt later\" risk: someone collects encrypted data today and reads it when the technology is ready.\n\nThat matters most for information that has to stay secret for years, such as medical records and state secrets. Quantum computers cannot break current protection yet, they note, but waiting is unwise because switching takes time.\n\n![The UK keeps its 2031 date, Germany warns timelines may shrink, the Netherlands stresses data stolen now and read later](/assets/blog/uk-germany-nsa-post-quantum-reaction-art-three-answers-hd.jpg \"All three agencies say keep moving; they stress different things.\")\n\n## Where do they agree, and where do they differ?\n\nAll three say keep moving, and none says panic. The differences are in emphasis:\n\n- **Dates.** The US agencies said \"immediately.\" [PostQuantum.com notes](https://postquantum.com/security-pqc/nsa-post-quantum-advisory/) that no agency changed a compliance deadline, and that the UK told organizations to keep the dates it set in March 2025: planning by 2028, highest-priority migrations by 2031, everything by 2035. Germany went the other way and warned that timelines could shrink.\n- **Reason.** The NSA pointed to AI discoveries it would not detail. The Dutch pointed to stolen data being read later. Germany pointed to the unknowns of fast-moving AI.\n- **Companies.** Eight large firms backed the guidance, and Cloudflare [moved its own target](https://blog.cloudflare.com/pq-is-still-safe/) for being fully post-quantum from 2029 to 2027.\n\nOne thing is missing from every statement: which algorithms are affected. Thales, a security vendor, [calls the lesson](https://cpl.thalesgroup.com/blog/cybersecurity/craziest-week-cybersecurity-quantum-ai) not that cryptography is broken but that the ground under it is moving faster than it used to.\n\n## What should you do?\n\nFor most people, nothing dramatic. Keep your phone, browser and apps updated, because the upgrades arrive through updates. Ask your bank or IT provider whether they have a migration plan.\n\nIf you run systems, the NSA's own checklist is a sensible start, per [PostQuantum.com](https://postquantum.com/security-pqc/nsa-post-quantum-advisory/): inventory where cryptography is used, move TLS services to TLS 1.3, update software and firmware to enable post-quantum algorithms, and flag anything that can't be upgraded. Hardware that is hard to update is where delay gets expensive.\n\n## My take\n\nI'd read the three statements as one message in three accents: no emergency, no excuse to wait. The UK is the most reassuring because it kept its dates, and Germany is the most candid about what nobody knows. If I had to pick one sentence to act on, it would be the Dutch one, that switching takes time. I'd start the inventory this quarter and not wait for the unnamed details.\n\n## Frequently asked questions\n\n### Do the UK and Germany think the NSA warning is overblown?\n\nNo. The UK government and Germany's BSI both say there is no immediate and widespread threat, but both still tell organizations to move to post-quantum cryptography. The BSI adds that fast AI progress could shorten the timelines, and the UK's NCSC kept its 2031 date for top-priority systems.\n\n### What is the UK's deadline for post-quantum migration?\n\nThe UK's NCSC timeline, set in March 2025, asks for planning by 2028, the highest-priority migrations by 2031 and full migration by 2035. After the NSA warning, chief executive Richard Horne repeated the January 1, 2031 date for high-priority work.\n\n### What does harvest now, decrypt later mean?\n\nIt means attackers collect encrypted data today and keep it until they can decrypt it. The Dutch NCSC highlights the risk for information that must stay confidential for years, such as medical records and state secrets, which is why waiting to migrate is unwise.\n\n### Did any agency name the affected algorithms?\n\nNo. The NSA said AI companies disclosed recent discoveries affecting some cryptographic systems in use, but it named neither the companies nor the algorithms. The UK, German and Dutch statements do not name them either.\n\n## Sources\n\n1. [NCSC statement on recent post-quantum cryptography research](https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research), ncsc.gov.uk\n2. [Ga aan de slag met de migratie naar post-quantumcryptografie](https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie), ncsc.nl\n3. [NSA Post-Quantum Advisory](https://postquantum.com/security-pqc/nsa-post-quantum-advisory/), postquantum.com\n4. [The Craziest Week in Cryptography](https://cpl.thalesgroup.com/blog/cybersecurity/craziest-week-cybersecurity-quantum-ai), cpl.thalesgroup.com\n5. [NSA pushes post-quantum cryptography, but quantum computers not the cause](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095), The Register\n6. [NSA Calls for “Immediate” Transition to Post-Quantum Cryptography](https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/), infosecurity-magazine.com\n7. [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/), blog.cloudflare.com\n8. [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography), openai.com\n9. [AI giants, tech companies urge organizations to adopt post-quantum cryptography 'as soon as possible'](https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062), CBC News (Reuters)\n10. [BSI und US-Behörden raten zu besserer Verschlüsselung wegen KI](https://de.finance.yahoo.com/nachrichten/bsi-us-beh%C3%B6rden-raten-besserer-092108195.html), AFP via Yahoo\n",
+  "cover": {
+    "src": "/assets/blog/uk-germany-nsa-post-quantum-reaction-cover-hd.jpg",
+    "alt": "Three signposts pointing the same way, headline \"Same alarm?\""
+  },
+  "category": "Security",
+  "tags": [
+    "post-quantum cryptography",
+    "NSA",
+    "NCSC",
+    "BSI",
+    "UK",
+    "Germany"
+  ],
+  "publishAt": 1796650200000,
+  "updated": 1796475533746,
+  "words": 1087,
+  "mins": 5,
+  "seo": {
+    "title": "UK and Germany react to NSA post-quantum warning",
+    "description": "UK, German and Dutch cyber agencies answered the NSA's post-quantum warning. See where they agree, where they differ and what to do now.",
+    "ogImage": "/assets/blog/uk-germany-nsa-post-quantum-reaction-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "security",
+    "faq": [
+      {
+        "q": "Do the UK and Germany think the NSA warning is overblown?",
+        "a": "No. The UK government and Germany's BSI both say there is no immediate and widespread threat, but both still tell organizations to move to post-quantum cryptography. The BSI adds that fast AI progress could shorten the timelines, and the UK's NCSC kept its 2031 date for top-priority systems."
+      },
+      {
+        "q": "What is the UK's deadline for post-quantum migration?",
+        "a": "The UK's NCSC timeline, set in March 2025, asks for planning by 2028, the highest-priority migrations by 2031 and full migration by 2035. After the NSA warning, chief executive Richard Horne repeated the January 1, 2031 date for high-priority work."
+      },
+      {
+        "q": "What does harvest now, decrypt later mean?",
+        "a": "It means attackers collect encrypted data today and keep it until they can decrypt it. The Dutch NCSC highlights the risk for information that must stay confidential for years, such as medical records and state secrets, which is why waiting to migrate is unwise."
+      },
+      {
+        "q": "Did any agency name the affected algorithms?",
+        "a": "No. The NSA said AI companies disclosed recent discoveries affecting some cryptographic systems in use, but it named neither the companies nor the algorithms. The UK, German and Dutch statements do not name them either."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+        "title": "NCSC statement on recent post-quantum cryptography research | National Cyber Security Centre",
+        "outlet": "ncsc.gov.uk"
+      },
+      {
+        "url": "https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie",
+        "title": "Ga aan de slag met de migratie naar post-quantumcryptografie | NCSC",
+        "outlet": "ncsc.nl"
+      },
+      {
+        "url": "https://postquantum.com/security-pqc/nsa-post-quantum-advisory/",
+        "title": "NSA Post-Quantum Advisory: Accelerate, Don't Panic",
+        "outlet": "postquantum.com"
+      },
+      {
+        "url": "https://cpl.thalesgroup.com/blog/cybersecurity/craziest-week-cybersecurity-quantum-ai",
+        "title": "The Craziest Week in Cryptography | Thales",
+        "outlet": "cpl.thalesgroup.com"
+      },
+      {
+        "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+        "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+        "outlet": "The Register"
+      },
+      {
+        "url": "https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/",
+        "title": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography - Infosecurity Magazine",
+        "outlet": "infosecurity-magazine.com"
+      },
+      {
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "title": "Post-quantum cryptography is still safe | Cloudflare Blog",
+        "outlet": "blog.cloudflare.com"
+      },
+      {
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "title": "Joint statement on transition to post-quantum cryptography | OpenAI",
+        "outlet": "openai.com"
+      },
+      {
+        "url": "https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062",
+        "title": "AI giants, tech companies urge organizations to adopt post-quantum cryptography 'as soon as possible'",
+        "outlet": "CBC News (Reuters)"
+      },
+      {
+        "url": "https://de.finance.yahoo.com/nachrichten/bsi-us-beh%C3%B6rden-raten-besserer-092108195.html",
+        "title": "BSI und US-Behörden raten zu besserer Verschlüsselung wegen KI-Fortschritts",
+        "outlet": "AFP via Yahoo"
+      }
+    ],
+    "kind": "news",
+    "about": [
+      "National Security Agency",
+      "National Cyber Security Centre",
+      "BSI",
+      "Post-quantum cryptography"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Same alarm?",
+      "headline": "Three agencies, one message"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
