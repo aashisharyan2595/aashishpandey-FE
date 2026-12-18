@@ -109,56 +109,24 @@ const GENS = {
   drone(r, s) { pad(r, s, [55, 82.4, 110, 164.8], 'sine', 600, 0.07); pad(r, s, [220, 329.6], 'triangle', 500, 0.012); const sh = [1318.5, 1760, 1975.5, 2637]; loop(s, 2500, 5500, () => tone(r, s, sh[Math.floor(Math.random() * 4)], { dur: 6, gain: 0.012, attack: 2, pan: Math.random() * 1.6 - 0.8 })); }
 };
 
-// Adaptive score v3 — calm, serene, a little magical. Everything is synthesized live.
-// Harmony: D major / lydian colour. Slow chords breathe under a dark hall reverb; celesta sparkles
-// drift through a ping-pong delay; a breathy flute sings now and then; glassy harmonics bloom in the forest.
+// Ride sound v4: a composed theme (assets/audio/ride-theme.mp3, D major) carries the music, and the world
+// around it is synthesized live: region beds, weather, water, fire, wildlife, wind gusts and thunder.
 const cl = (v, x, y) => Math.max(x, Math.min(y, v)), ss = (e0, e1, v) => { const x = cl((v - e0) / (e1 - e0), 0, 1); return x * x * (3 - 2 * x); };
-const CHORDS = [
-  [146.83, 220, 369.99, 554.37, 659.25],  // Dmaj9
-  [123.47, 185, 293.66, 329.63, 440],     // Bm11
-  [98, 146.83, 246.94, 369.99, 554.37],   // Gmaj7#11
-  [110, 164.81, 246.94, 293.66, 329.63],  // Asus
-  [82.41, 123.47, 196, 293.66, 369.99],   // Em9
-  [98, 146.83, 246.94, 369.99, 493.88]];  // Gmaj9
 const PENTA = [587.33, 659.25, 739.99, 880, 987.77, 1174.66, 1318.51, 1479.98, 1760];
-const MID = [440, 493.88, 587.33, 659.25, 739.99, 880];
-const LOW = [293.66, 329.63, 369.99, 440, 493.88, 587.33];
 function darkImpulse(ctx, sec, decay) { const r = ctx.sampleRate, len = Math.floor(r * sec), b = ctx.createBuffer(2, len, r);
   for (let c = 0; c < 2; c++) { const d = b.getChannelData(c); let y = 0; for (let i = 0; i < len; i++) { const k = i / len, a = 0.2 + 0.72 * k; y = y * a + (Math.random() * 2 - 1) * (1 - a); d[i] = y * Math.pow(1 - k, decay) * (i < r * 0.03 ? i / (r * 0.03) : 1); } } return b; }
-function padVoice(r, o, f, { dur = 18, attack = 5, release = 7, gain = 0.02, pan = 0, pure = false } = {}) {
-  const ctx = r.ctx, t = ctx.currentTime, g = ctx.createGain(), p = ctx.createStereoPanner(), lp = ctx.createBiquadFilter();
-  lp.type = 'lowpass'; lp.frequency.value = Math.min(3800, f * 3); lp.Q.value = 0.2; p.pan.value = pan;
-  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(gain, t + attack); g.gain.setValueAtTime(gain, t + dur - release); g.gain.linearRampToValueAtTime(0, t + dur);
-  const a = ctx.createOscillator(); a.type = 'sine'; a.frequency.value = f;
-  const b = ctx.createOscillator(); b.type = pure ? 'sine' : 'triangle'; b.frequency.value = f * (pure ? 2 : 1); b.detune.value = (Math.random() < 0.5 ? -1 : 1) * (4 + Math.random() * 5);
-  const bg = ctx.createGain(); bg.gain.value = pure ? 0.12 : 0.4;
-  const vib = ctx.createOscillator(); vib.frequency.value = 0.12 + Math.random() * 0.2; const vg = ctx.createGain(); vg.gain.value = 4; vib.connect(vg); vg.connect(a.detune); vg.connect(b.detune);
-  a.connect(lp); b.connect(bg); bg.connect(lp); lp.connect(g); g.connect(p); p.connect(o.bus);
-  [a, b, vib].forEach(n => { n.start(t); n.stop(t + dur + 0.1); });
-}
 function celesta(r, o, f, gain = 0.03, pan = 0, send = null, when = 0) {
   const ctx = r.ctx, t = ctx.currentTime + when, p = ctx.createStereoPanner(); p.pan.value = pan; p.connect(o.bus); if (send) { const sg = ctx.createGain(); sg.gain.value = 0.7; p.connect(sg); sg.connect(send); }
   [[1, 1, 3.8], [2, 0.26, 1.6], [3.01, 0.07, 0.7], [4.2, 0.035, 0.35]].forEach(([m, a, d]) => { const os = ctx.createOscillator(); os.type = 'sine'; os.frequency.value = f * m; const g = ctx.createGain();
     g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(gain * a, t + 0.008); g.gain.exponentialRampToValueAtTime(0.0001, t + d); os.connect(g); g.connect(p); os.start(t); os.stop(t + d + 0.05); });
 }
-function softFlute(r, o, f, dur, gain, pan) {
-  const ctx = r.ctx, t = ctx.currentTime, g = ctx.createGain(), p = ctx.createStereoPanner(); p.pan.value = pan;
-  const os = ctx.createOscillator(); os.type = 'sine'; os.frequency.setValueAtTime(f * 0.992, t); os.frequency.exponentialRampToValueAtTime(f, t + 0.25);
-  const lfo = ctx.createOscillator(); lfo.frequency.value = 4.6 + Math.random() * 0.6; const lg = ctx.createGain(); lg.gain.setValueAtTime(0, t); lg.gain.linearRampToValueAtTime(f * 0.005, t + dur * 0.6); lfo.connect(lg); lg.connect(os.frequency);
-  const n = ctx.createBufferSource(); n.buffer = r.noise; n.loop = true; const nf = ctx.createBiquadFilter(); nf.type = 'bandpass'; nf.frequency.value = f * 1.5; nf.Q.value = 2; const ng = ctx.createGain(); ng.gain.value = 0.012; n.connect(nf); nf.connect(ng); ng.connect(g);
-  g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(gain, t + 0.45); g.gain.setValueAtTime(gain, t + dur - 0.6); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-  os.connect(g); g.connect(p); p.connect(o.bus); [os, lfo, n].forEach(x => { x.start(t); x.stop(t + dur + 0.1); });
-}
-function kalimba(r, o, f, pan, send) {
-  const ctx = r.ctx, t = ctx.currentTime, g = ctx.createGain(), p = ctx.createStereoPanner(); p.pan.value = pan; g.connect(p); p.connect(o.bus); if (send) p.connect(send);
-  [[1, 0.06, 2.6], [2.01, 0.02, 1.4], [5.4, 0.006, 0.3]].forEach(([m, a, d]) => { const os = ctx.createOscillator(); os.type = 'sine'; os.frequency.value = f * m; const og = ctx.createGain();
-    og.gain.setValueAtTime(0.0001, t); og.gain.linearRampToValueAtTime(a, t + 0.004); og.gain.exponentialRampToValueAtTime(0.0001, t + d); os.connect(og); og.connect(g); os.start(t); os.stop(t + d + 0.05); });
-}
 function chirpS(r, o) { const ctx = r.ctx, pan = Math.random() * 1.6 - 0.8, base = 2400 + Math.random() * 1600, n = 2 + Math.floor(Math.random() * 3);
   for (let k = 0; k < n; k++) { const t = ctx.currentTime + k * 0.12, os = ctx.createOscillator(), g = ctx.createGain(), p = ctx.createStereoPanner(); p.pan.value = pan; os.frequency.setValueAtTime(base, t); os.frequency.exponentialRampToValueAtTime(base * (1.25 + Math.random() * 0.3), t + 0.08); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.012, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.1); os.connect(g); g.connect(p); p.connect(o.bus); os.start(t); os.stop(t + 0.13); } }
 
 export class Score {
-  constructor(radio) { this.r = radio; this.on = false; this.mute = { nature: 1, fire: 1 }; this.dens = 0.4; }
+  static THEME = '/assets/audio/ride-theme.mp3'; static LEVEL = 0.2;
+  constructor(radio) { this.r = radio; this.on = false; this.mute = { nature: 1, fire: 1 }; }
+  duck(on) { this.ducked = !!on; if (this.on) this.update(this.last || { t: 0, speed: 0, trail: 0 }); }
   setMute(cat, on) { this.mute[cat] = on ? 1 : 0; if (this.on) this.update(this.last || { t: 0, speed: 0, trail: 0 }); }
   start() {
     const r = this.r; r.init(); if (this.on) return; this.on = true; const ctx = r.ctx, now = ctx.currentTime;
@@ -172,30 +140,11 @@ export class Score {
     this.fb = fb; this.dOut = dOut; const s = this.s = { alive: true, nodes: [], bus: out, final }; const L = this.L = {}; this.send = dIn;
     const sub = name => { const g = ctx.createGain(); g.gain.value = 0; g.connect(out); L[name] = g; const o = Object.create(s); o.bus = g; return o; };
     const loopS = (min, max, fn, first = 400) => { const tick = () => { if (!s.alive) return; fn(); setTimeout(tick, min + Math.random() * (max - min)); }; setTimeout(tick, first); };
-    // chords + shimmer
-    { const po = sub('pad'), sh = sub('shimmer'); let ci = 0;
-      const chord = () => { if (!s.alive) return; const c = CHORDS[ci++ % CHORDS.length];
-        c.forEach((f, k) => padVoice(r, po, f, { gain: k === 0 ? 0.03 : 0.017, pan: (k - 2) * 0.22, attack: 4.5 + Math.random() * 1.5 }));
-        c.slice(-2).forEach((f, k) => padVoice(r, sh, f * 2, { gain: 0.006, pan: k ? 0.5 : -0.5, attack: 7, release: 8, pure: true }));
-        setTimeout(chord, 14000); };
-      chord(); }
-    // low drone that breathes
-    { const o = sub('drone'); [73.42, 110].forEach((f, k) => { const os = ctx.createOscillator(); os.type = 'sine'; os.frequency.value = f; const g = ctx.createGain(); g.gain.value = k ? 0.012 : 0.028;
-        const l = ctx.createOscillator(); l.frequency.value = 0.05 + k * 0.03; const lg = ctx.createGain(); lg.gain.value = g.gain.value * 0.5; l.connect(lg); lg.connect(g.gain); os.connect(g); g.connect(o.bus); os.start(); l.start(); s.nodes.push(os, l); }); }
-    // celesta sparkles
-    { const o = sub('twinkle'); loopS(1800, 5200, () => { if (Math.random() > this.dens) return; const n = Math.random() < 0.3 ? 3 : Math.random() < 0.5 ? 2 : 1; let idx = Math.floor(Math.random() * (PENTA.length - 2));
-        for (let k = 0; k < n; k++) { celesta(r, o, PENTA[Math.min(PENTA.length - 1, idx)], 0.022, (Math.random() - 0.5) * 1.4, dIn, k * (0.18 + Math.random() * 0.12)); idx += 1 + Math.floor(Math.random() * 2); } }, 3000); }
-    // breathy flute phrases
-    { const o = sub('flute'); const phrase = () => { if (!s.alive) return; const len = 2 + Math.floor(Math.random() * 3); let idx = 1 + Math.floor(Math.random() * 3), k = 0;
-        const seq = () => { if (!s.alive) return; const d = 2 + Math.random() * 1.6; softFlute(r, o, MID[idx], d, 0.026, (Math.random() - 0.5) * 0.8); idx = cl(idx + (Math.random() < 0.5 ? -1 : 1), 0, MID.length - 1); if (++k < len) setTimeout(seq, d * 780); };
-        seq(); setTimeout(phrase, 16000 + Math.random() * 12000); };
-      setTimeout(phrase, 9000); }
-    // kalimba, closer and warmer near the end of the road
-    { const o = sub('kalimba'); loopS(3200, 7800, () => kalimba(r, o, LOW[Math.floor(Math.random() * LOW.length)], (Math.random() - 0.5) * 1.2, dIn), 5000); }
-    // glass harmonics: the forest's bioluminescence
-    { const o = sub('glass'); loopS(4000, 8000, () => { const f = PENTA[3 + Math.floor(Math.random() * 6)]; padVoice(r, o, f, { dur: 11, attack: 4, release: 6, gain: 0.0045, pan: (Math.random() - 0.5) * 1.6, pure: true }); }, 2000); }
+    // The theme: a composed, looping track (scripts/score/render.cjs makes it). It carries the music; the world below adds the life.
+    { const mg = this.musicG = ctx.createGain(); mg.gain.value = 0; const lp = this.musicLP = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 12000; lp.Q.value = 0.4; lp.connect(mg); mg.connect(r.master);
+      const go = buf => { if (!s.alive || this.s !== s) return; const src = ctx.createBufferSource(); src.buffer = buf; src.loop = true; src.connect(lp); src.start(); s.nodes.push(src); this.musicOn = 1; this.update(this.last || { t: 0, speed: 0, trail: 0 }); };
+      if (Score.theme) go(Score.theme); else (Score.themeP || (Score.themeP = fetch(Score.THEME).then(x => x.arrayBuffer()).then(b => new Promise((ok, no) => ctx.decodeAudioData(b, ok, no))).then(b => (Score.theme = b)))).then(go).catch(e => { Score.themeP = null; console.warn('theme', e); }); }
     // nature
-    pad(r, sub('thin'), [110, 164.8], 'sine', 500, 0.04);
     { const o = sub('forest'); loopS(1800, 5600, () => chirpS(r, o)); noise(r, o, 'bandpass', 900, 0.006); }
     { const o = sub('insects'); noise(r, o, 'bandpass', 4300, 0.004);
       const cricket = () => { if (!o.alive) return; const t = ctx.currentTime, n = ctx.createBufferSource(); n.buffer = r.noise; const f = ctx.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = 3800 + Math.random() * 1400; f.Q.value = 8; const g = ctx.createGain(); const pulses = 3 + Math.floor(Math.random() * 3);
@@ -240,25 +189,27 @@ export class Score {
   arrive(i) { if (!this.on) return; const o = Object.create(this.s); o.bus = this.s.bus; const base = [0, 2, 4, 5, 7];
     base.forEach((k, j) => celesta(this.r, o, PENTA[Math.min(PENTA.length - 1, k + (i % 2))], 0.03 * (1 - j * 0.1), -0.6 + j * 0.3, this.send, j * 0.13)); }
   update(p) {
-    this.last = p; if (!this.on) return; const { t, speed, trail, water, lakePan, lakeDist, firePan, fireDist } = p, now = this.r.ctx.currentTime, sp = cl(speed / 20, 0, 1), L = this.L;
+    this.last = p; if (!this.on) return; const { t, speed, trail, water, lakePan, lakeDist, firePan, fireDist } = p, now = this.r.ctx.currentTime, L = this.L;
     const bump = (a, b, c, d) => ss(a, b, t) * (1 - ss(c, d, t));
-    const nm = this.mute.nature, fm = this.mute.fire, night = ss(0.45, 0.8, t), forestZ = bump(0.53, 0.6, 0.86, 0.92), end = ss(0.84, 0.96, t);
+    const nm = this.mute.nature, fm = this.mute.fire, night = ss(0.45, 0.8, t);
     const lakeProx = lakeDist != null ? cl(1 - lakeDist / 70, 0, 1) : 0, fireProx = fireDist != null ? cl(1 - fireDist / 45, 0, 1) : 0;
     if (this.lakePan) this.lakePan.pan.setTargetAtTime(lakePan || 0, now, 0.5);
     if (this.firePan) this.firePan.pan.setTargetAtTime(firePan || 0, now, 0.5);
-    this.dens = 0.35 + 0.5 * night - 0.2 * sp;
-    const w = { pad: 0.95 - 0.2 * end, shimmer: 0.5 + 0.5 * night + 0.25 * sp, drone: 0.7 - 0.3 * end, twinkle: 0.55 + 0.45 * night, flute: 0.8 - 0.35 * forestZ - 0.3 * end, kalimba: 0.2 + 0.7 * end, glass: Math.max(forestZ, trail * 0.5) * 0.9 + night * 0.2,
-      thin: bump(0.43, 0.48, 0.53, 0.58) * nm * 0.8, forest: Math.max(bump(0.53, 0.6, 0.84, 0.9), trail * 0.5, 0.3) * nm, insects: Math.max(bump(0.56, 0.66, 0.93, 0.98) * 0.7, trail * 0.3, 0.2) * nm * night,
+    const w = { forest: Math.max(bump(0.53, 0.6, 0.84, 0.9), trail * 0.5, 0.3) * nm, insects: Math.max(bump(0.56, 0.66, 0.93, 0.98) * 0.7, trail * 0.3, 0.2) * nm * night,
       lake: Math.max(bump(0.82, 0.86, 0.9, 0.94), (water || 0) * 0.9, lakeProx * 0.9) * nm, fire: Math.max(ss(0.92, 0.985, t), fireProx * 0.85) * fm };
+    // music: warmer and a touch softer at night, steps back in heavy weather or while Muja plays the flute
+    if (this.musicG) { const wx = p.wx || {}, nW = p.night != null ? p.night : night, storm = cl((wx.rain || 0) + (wx.dust || 0) * 0.8, 0, 1);
+      this.musicG.gain.setTargetAtTime((this.musicOn || 0) * Score.LEVEL * (1 - 0.12 * nW) * (1 - 0.3 * storm) * (this.ducked ? 0.3 : 1), now, this.ducked ? 0.4 : 1.5);
+      this.musicLP.frequency.setTargetAtTime(11000 - 6500 * nW - 2500 * storm, now, 2); }
     for (const k in w) L[k].gain.setTargetAtTime(w[k], now, 1.2);
     { const rg = p.region || {}, wx = p.wx || {}, nW = p.night != null ? p.night : night, day = 1 - nW, V = {
         meadow: (rg.meadow || 0) * (0.5 + 0.5 * nW) * nm, gulls: (rg.coast || 0) * day * nm * (1 - (wx.rain || 0) * 0.6), waves: (rg.coast || 0) * nm, canyon: (rg.canyon || 0) * nm, river: (rg.river || 0) * nm, jungle: (rg.jungle || 0) * nm, savanna: (rg.savanna || 0) * nm, blossom: (rg.blossom || 0) * nm,
         rainA: cl((wx.rain || 0) * 1.1, 0, 1) * nm, drizzleA: cl((wx.drizzle || 0) * 1.6, 0, 1) * nm, snowA: cl((wx.snow || 0) * 1.2 + (rg.snow || 0) * 0.4, 0, 1) * nm, dustA: cl((wx.dust || 0) * 1.1, 0, 1) * nm,
         frogs: (rg.lake || 0) * cl(nW * 1.4, 0.15, 1) * nm, owl: (rg.forest || 0) * nW * nm };
-      for (const k in V) if (L[k]) L[k].gain.setTargetAtTime(V[k], now, 1.5);
+      for (const k in V) if (L[k]) L[k].gain.setTargetAtTime(V[k] * 1.4, now, 1.5); // world beds sit a little forward so the places feel alive under the theme
       if (this.fb) { const cy = rg.canyon || 0; this.fb.gain.setTargetAtTime(0.4 + cy * 0.22, now, 1); this.dOut.gain.setTargetAtTime(0.55 + cy * 0.35, now, 1); } }
     const sf = t * 9, si = Math.round(sf);
     if (Math.abs(sf - si) < 0.025) { if (si !== this.atStop) { if (si > 0 && this.atStop !== undefined) this.arrive(si); this.atStop = si; } } else if (Math.abs(sf - si) > 0.12) this.atStop = -1;
   }
-  stop() { if (!this.on) return; this.on = false; window.removeEventListener('ap:gust', this._onGust); window.removeEventListener('ap:thunder', this._onThunder); const s = this.s, t = this.r.ctx.currentTime; s.alive = false; s.bus.gain.cancelScheduledValues(t); s.bus.gain.setValueAtTime(s.bus.gain.value, t); s.bus.gain.linearRampToValueAtTime(0, t + 1.6); setTimeout(() => { s.nodes.forEach(n => { try { n.stop(); } catch (e) {} }); s.bus.disconnect(); s.final.disconnect(); }, 1800); }
+  stop() { if (!this.on) return; this.on = false; window.removeEventListener('ap:gust', this._onGust); window.removeEventListener('ap:thunder', this._onThunder); const s = this.s, t = this.r.ctx.currentTime; s.alive = false; s.bus.gain.cancelScheduledValues(t); s.bus.gain.setValueAtTime(s.bus.gain.value, t); s.bus.gain.linearRampToValueAtTime(0, t + 1.6); const mg = this.musicG; this.musicOn = 0; this.musicG = null; if (mg) { mg.gain.cancelScheduledValues(t); mg.gain.setValueAtTime(mg.gain.value, t); mg.gain.linearRampToValueAtTime(0, t + 1.6); } setTimeout(() => { s.nodes.forEach(n => { try { n.stop(); } catch (e) {} }); s.bus.disconnect(); s.final.disconnect(); mg && mg.disconnect(); }, 1800); }
 }
