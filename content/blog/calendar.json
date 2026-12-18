@@ -6325,6 +6325,91 @@
       ],
       "angle": "Follow-up to the live 1password-breach post: developer PC infected, stolen token pushed unreviewed code, customer account records downloaded. Prefer an Updated edit or a short follow-up; need the 1Password write-up.",
       "added": "2026-12-18"
+    },
+    {
+      "key": "ping-identity-critical-exploited",
+      "title": "Critical Ping Identity flaw is being exploited: what admins should patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+      ],
+      "angle": "Enterprise sign-in product exploited; needs vendor advisory and a second outlet",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "litellm-proxy-admin-takeover",
+      "title": "Critical LiteLLM proxy flaws allow admin takeover and API key theft",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+      ],
+      "angle": "AI gateway flaws; trade-only likely, need advisory",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "apache-traffic-server-39-flaws",
+      "title": "Apache Traffic Server patches 39 flaws, two scoring CVSS 10",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+      ],
+      "angle": "Patch advisory; need Apache announcement",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "azure-outage-security-scan",
+      "title": "Microsoft says its own security scan triggered a major Azure outage",
+      "kind": "news",
+      "topic": "tech",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+      ],
+      "angle": "Need Microsoft post-incident report and a second outlet",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "openai-gpt-live-1-2",
+      "title": "OpenAI GPT-Live-1.2 adds full-duplex video chat: what is new",
+      "kind": "news",
+      "topic": "ai",
+      "score": 8,
+      "urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2",
+        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      ],
+      "angle": "Lead with the product own features; compare rivals evenly (no-bias rule)",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "holiday-scams-warn-family",
+      "title": "Holiday scams to warn your family about, and what to do if you got hit",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.foxnews.com/tech/4-holiday-scams-warn-family"
+      ],
+      "angle": "Evergreen for ordinary people; need 3 more sources",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "nexus-mods-gta6-modding",
+      "title": "Nexus Mods tells GTA 6 modders to hold off: what is the issue",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/"
+      ],
+      "angle": "Need second outlet and Nexus statement",
+      "added": "2026-12-18"
     }
   ],
   "covered": [
