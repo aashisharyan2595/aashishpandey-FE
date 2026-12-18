@@ -6161,6 +6161,128 @@
       "kind": "news",
       "topic": "tech",
       "angle": "DSA fine, facts and what the Commission says; needs a second outlet"
+    },
+    {
+      "key": "booking-com-id-verification-breach",
+      "title": "Booking.com warns of third-party breach exposing ID verification data: what guests should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-expo"
+      ],
+      "angle": "Third-party vendor breach of ID checks; what travellers and hosts should check. Needs a second outlet and the official notice before writing.",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "nodejs-26-jsonparse-rce",
+      "title": "Critical Node.js 26 JSON.parse flaw allows unauthenticated remote code execution: what to update",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+      ],
+      "angle": "Trade-only, use --trade; check the official Node.js advisory for affected versions and fixed releases.",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "china-gta6-ban-taiwan-flag",
+      "title": "China expands its GTA 6 ban after a Taiwan flag controversy: what is known",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 8,
+      "urls": [
+        "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/"
+      ],
+      "angle": "Gaming controversy, facts only from outlets; do not take a political side.",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "1password-autofill-leak",
+      "title": "1Password autofill leaked name, email and partial card numbers: what to check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.terra.security/blog/1leak-1password-autofill-leak"
+      ],
+      "angle": "Researcher report; need 1Password response and a second outlet before writing.",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "eu-fines-tiktok-addictive-design",
+      "title": "EU fines TikTok $2 billion over addictive design: what it means for users",
+      "kind": "news",
+      "topic": "tech",
+      "score": 7,
+      "urls": [
+        "https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-desig"
+      ],
+      "angle": "Regulation story with NPR and others; neutral on both sides.",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "google-search-login-30-results",
+      "title": "Google Search now forces a login after 30 results: what changes",
+      "kind": "news",
+      "topic": "tech",
+      "score": 7,
+      "urls": [
+        "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+      ],
+      "angle": "Single trade source so far; confirm with Google and a second outlet.",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "mistral-5-nano-flash",
+      "title": "Mistral 5 Nano and Flash: what is new, price and benchmarks",
+      "kind": "review",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-n"
+      ],
+      "angle": "Lead with Mistral own capabilities; rivals compared evenly (no-bias rule).",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "wow-forever-permadeath",
+      "title": "WoW: Forever permadeath mode has players worried: what Blizzard has said",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-foreve"
+      ],
+      "angle": "Gaming community reaction; check Blizzard statement.",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "lutnick-brick-smuggled-chips",
+      "title": "Lutnick wants tech firms to brick chips smuggled into China: what it means",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpu",
+        "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggl"
+      ],
+      "angle": "Export-control follow-up; facts and dates only.",
+      "added": "2026-12-18"
+    },
+    {
+      "key": "claude-voice-tasks",
+      "title": "Claude voice mode can now trigger tasks and write emails: pros and cons",
+      "kind": "review",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-b"
+      ],
+      "angle": "Writer is Claude: lead with the feature facts, treat evenly against rivals, flag the conflict; no bias.",
+      "added": "2026-12-18"
     }
   ],
   "covered": [
