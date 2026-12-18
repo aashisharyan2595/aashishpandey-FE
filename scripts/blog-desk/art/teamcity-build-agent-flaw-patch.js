@@ -8,7 +8,7 @@ const log = (y, ok, tok, s) => `<rect x="440" y="${y}" width="720" height="124" 
 module.exports = {
   slug: 'teamcity-build-agent-flaw-patch',
   palette: 'dark',
-  cover: { alt: 'TeamCity CVE-2026-136858 flaw: a dashed copy of a build agent card with a key sliding across to it, Aashish Pandey blog',
+  cover: { alt: 'TeamCity CVE-2026-136858 flaw: a build agent card and a dashed fake copy, with a key beside them, Aashish Pandey blog',
     html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${card(640, 90, false)}${card(850, 330, true)}${key}`)}
 ${head(`Fake agent.<br>Real <i style="color:${AC}">secrets.</i>`, { c: INK, k: AC, kick: 'TEAMCITY FLAW', t: 110, w: 520 })}${mk()}</div>` },
   art: [{ name: 'log-check', alt: 'TeamCity log check: an empty token in the log line is normal, a non-empty token may mean an agent takeover attempt', caption: 'In teamcity-server.log, an empty token is expected. A non-empty token after that text may mean someone tried to take over an existing build agent.', before: 'How do you check whether you were hit?',
