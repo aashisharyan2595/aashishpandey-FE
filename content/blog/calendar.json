@@ -3695,7 +3695,8 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+        "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+        "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
       ],
       "angle": "CISA added the flaw to its exploited list on 3 Dec; who is affected, what to patch, what is not confirmed. Trade-only so far.",
       "added": "2026-12-04"
@@ -4340,9 +4341,10 @@
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
       "kind": "news",
       "topic": "security",
-      "score": 7,
+      "score": 8,
       "urls": [
-        "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+        "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
       ],
       "angle": "Trade-only; what admins check; needs patch status.",
       "added": "2026-12-08"
@@ -6559,6 +6561,30 @@
       ],
       "angle": "Lead with the product’s own features (no-bias rule); plans, availability, privacy questions",
       "added": "2026-12-19"
+    },
+    {
+      "key": "fake-meta-muse-apps-app-store",
+      "title": "Five fake Meta Muse apps on the App Store hijack Facebook accounts despite 2FA: what to check",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+      ],
+      "angle": "Ordinary-user scam: how to spot a fake AI app, what to do if you installed one; attribute to the report",
+      "added": "2026-12-19",
+      "topic": "security"
+    },
+    {
+      "key": "reject-all-cookie-tracking-study",
+      "title": "\"Reject all\" did not stop tracking on popular websites, a study finds",
+      "kind": "news",
+      "score": 6,
+      "urls": [
+        "https://opendingo.com/research/2026-11-popular-websites"
+      ],
+      "angle": "Privacy explainer for ordinary users; check India DPDP angle only as check your own terms",
+      "added": "2026-12-19",
+      "topic": "tech"
     }
   ],
   "covered": [
