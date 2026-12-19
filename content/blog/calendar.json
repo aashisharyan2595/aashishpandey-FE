@@ -833,6 +833,30 @@
       "score": 9,
       "status": "planned",
       "key": "optimizely-malware-supply-chain"
+    },
+    "2027-01-17": {
+      "title": "Quest Diagnostics breach exposed health data of 2.45 million people: what to check",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Confirmed number up from October disclosure; need a second outlet and Quest notice",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "quest-diagnostics-breach-2-45m"
+    },
+    "2027-01-18": {
+      "title": "Gemini Helium review: what Google launched, pros and cons",
+      "kind": "news",
+      "topic": "ai",
+      "angle": "Official post is the primary; need independent tests; lead with its own capabilities, no Claude yardstick",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      ],
+      "score": 7,
+      "status": "planned",
+      "key": "gemini-helium-launch"
     }
   },
   "backlog": [
@@ -6414,18 +6438,6 @@
       "added": "2026-12-18"
     },
     {
-      "key": "quest-diagnostics-breach-2-45m",
-      "title": "Quest Diagnostics breach exposed health data of 2.45 million people: what to check",
-      "kind": "news",
-      "score": 8,
-      "topic": "security",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
-      ],
-      "angle": "Confirmed number up from October disclosure; need a second outlet and Quest notice",
-      "added": "2026-12-19"
-    },
-    {
       "key": "freshbooks-offline-security-threat",
       "title": "FreshBooks went offline after a security threat: what small businesses should do",
       "kind": "news",
@@ -6499,18 +6511,6 @@
       "added": "2026-12-19"
     },
     {
-      "key": "gemini-helium-launch",
-      "title": "Gemini Helium review: what Google launched, pros and cons",
-      "kind": "news",
-      "score": 7,
-      "topic": "ai",
-      "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-      ],
-      "angle": "Official post is the primary; need independent tests; lead with its own capabilities, no Claude yardstick",
-      "added": "2026-12-19"
-    },
-    {
       "key": "meta-muse-glimmer-1-5",
       "title": "Meta Muse Glimmer 1.5: open-weights model, what is new",
       "kind": "news",
@@ -6520,6 +6520,44 @@
         "https://dev.meta.ai/models/muse-glimmer"
       ],
       "angle": "Primary only so far (HF 30B weights); need independent coverage",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "1password-extension-side-channel",
+      "title": "1Password browser extension side-channel could leak vault data to any site: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+      ],
+      "angle": "Default config leaks emails, names, cards; check the fix and affected versions",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "sonicwall-sma1000-auth-bypass",
+      "title": "SonicWall SMA1000 critical authentication bypass is being targeted: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+      ],
+      "angle": "Patched 18 Dec; exploitation suspected",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "openai-gpt-live-1-2-video",
+      "title": "ChatGPT live video chat with GPT-Live-1.2: what it does, who gets it, privacy",
+      "kind": "news",
+      "topic": "ai",
+      "score": 8,
+      "urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/",
+        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      ],
+      "angle": "Lead with the product’s own features (no-bias rule); plans, availability, privacy questions",
       "added": "2026-12-19"
     }
   ],
