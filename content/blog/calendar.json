@@ -514,7 +514,8 @@
       ],
       "score": 8,
       "topic": "tech",
-      "status": "planned"
+      "status": "written",
+      "slug": "whatsapp-sim-binding-2027-what-changes"
     },
     "2026-12-21": {
       "title": "Cisco ASA and FTD firewall flaw (CVSS 10) is being exploited: what to patch",
@@ -6644,6 +6645,7 @@
     "signature-maker-guide",
     "game-awards-2026",
     "boston-scientific-data-breach",
-    "teamcity-build-agent-hijack"
+    "teamcity-build-agent-hijack",
+    "whatsapp-sim-binding-2027"
   ]
 }

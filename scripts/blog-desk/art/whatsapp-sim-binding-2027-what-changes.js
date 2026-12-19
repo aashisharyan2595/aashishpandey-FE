@@ -1,0 +1,17 @@
+// Cover: a SIM card tied by a dashed line and a padlock to a chat bubble inside a phone, hook "Is your SIM still in your phone?". In-post: what the check does to an existing account. Dark ground, one teal accent.
+const { head, mk, svg } = require('../art.js');
+const BG = '#0f1a24', INK = '#f4efe4', AC = '#7ff3e1', LINE = '#f4efe4';
+const sim = `<g transform="rotate(-8 700 330)"><path d="M610 190 h130 l60 60 v190 a18 18 0 0 1 -18 18 h-172 a18 18 0 0 1 -18 -18 v-232 a18 18 0 0 1 18 -18 z" fill="#17283a" stroke="${LINE}" stroke-width="10" stroke-linejoin="round"/><rect x="640" y="290" width="130" height="110" rx="14" fill="${AC}"/><path d="M640 345 h130 M640 372 h130" stroke="${BG}" stroke-width="7"/></g>`;
+const phone = `<rect x="880" y="60" width="230" height="450" rx="38" fill="#17283a" stroke="${LINE}" stroke-width="10"/><rect x="960" y="82" width="70" height="10" rx="5" fill="${LINE}" opacity=".5"/><path d="M915 190 h160 a18 18 0 0 1 18 18 v90 a18 18 0 0 1 -18 18 h-100 l-36 32 v-32 h-24 a18 18 0 0 1 -18 -18 v-90 a18 18 0 0 1 18 -18 z" fill="${LINE}"/><rect x="935" y="222" width="110" height="10" rx="5" fill="${BG}" opacity=".75"/><rect x="935" y="248" width="70" height="10" rx="5" fill="${BG}" opacity=".75"/>`;
+const link = `<path d="M790 300 C830 300 850 290 900 280" fill="none" stroke="${AC}" stroke-width="8" stroke-dasharray="4 18" stroke-linecap="round"/><g transform="translate(838 300)"><circle r="40" fill="${BG}" stroke="${AC}" stroke-width="8"/><rect x="-16" y="-4" width="32" height="26" rx="5" fill="${AC}"/><path d="M-10 -4 v-9 a10 10 0 0 1 20 0 v9" fill="none" stroke="${AC}" stroke-width="6"/></g>`;
+const row = (y, hot, t, s) => `<rect x="540" y="${y}" width="620" height="110" rx="18" fill="#17283a" stroke="${hot ? AC : LINE}" stroke-width="4"/><text x="580" y="${y + 48}" font-family="Geist" font-weight="700" font-size="34" fill="${INK}">${t}</text><text x="580" y="${y + 86}" font-family="Geist" font-size="28" fill="${hot ? AC : '#b9c4d2'}">${s}</text>`;
+module.exports = {
+  slug: 'whatsapp-sim-binding-2027-what-changes',
+  palette: 'dark',
+  cover: { alt: 'SIM binding: a SIM card tied by a padlock to a chat bubble inside a phone, Aashish Pandey blog',
+    html: `<div id="g" style="background:${BG};color:${INK}">${svg(`${sim}${link}${phone}`)}
+${head(`Is your SIM<br>still in your <i style="color:${AC}">phone?</i>`, { c: INK, k: AC, kick: 'INDIA, FROM 1 JAN 2027', t: 110, w: 520, font: "400 96px/.95 'Instrument Serif'" })}${mk()}</div>` },
+  art: [{ name: 'what-the-check-does', alt: 'SIM binding for an existing account: the check passes, then in-app notices, phased limits and a possible logout', caption: 'Per the ministry statement, an account whose SIM check fails gets notices and help, then phased limits, and a logout only after adequate opportunity.', before: 'What changes for your account on 1 January?',
+    html: `<div id="g" style="background:${BG}">${svg(`${row(40, false, 'Your number\u2019s SIM is in the phone', 'The check passes on its own')}${row(165, false, 'Dual SIM, no SIM, or another SIM', 'In-app notices and online help')}${row(290, false, 'Still not bound', 'Phased restrictions on app use')}${row(415, true, 'After adequate opportunity', 'Logout, then sign back in once bound')}`)}
+${head(`What the<br>check <i style="color:${AC}">does</i>`, { c: INK, k: AC, kick: 'EXISTING ACCOUNTS', t: 110, w: 480, font: "400 96px/.92 'Instrument Serif'" })}${mk('right:auto;left:64px')}</div>` }],
+};

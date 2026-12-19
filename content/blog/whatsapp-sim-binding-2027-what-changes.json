@@ -1,0 +1,111 @@
+{
+  "title": "WhatsApp SIM binding from 1 Jan 2027: what changes",
+  "slug": "whatsapp-sim-binding-2027-what-changes",
+  "excerpt": "From 1 January 2027, India wants WhatsApp, Telegram and other apps to check your registered SIM is in your phone. Here is what changes and what is unclear.",
+  "body": "> **Quick answer.** From 1 January 2027, WhatsApp, Telegram and other messaging apps in India must tie accounts to the SIM of your registered number. Existing accounts get an automatic check, then prompts, and a possible logout. Web and desktop stay usable once linked to your SIM-bound phone.\n\n## What did India's government order?\n\nOn 12 December 2026 the Ministry of Communications said that from 1 January 2027, messaging apps must create new accounts only with SIM binding. For accounts that already exist on 31 December 2026, the apps must check, [automatically, through the app, that the SIM of the registered mobile number is present](https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html). The ministry asked the companies for a \"graded, non-intrusive approach\", with in-app prompts and help before any restriction.\n\nThe rule is not new. The Department of Telecommunications (DoT) first ordered this on 28 November 2025, using the Telecom Cyber Security Rules, 2024 as amended. [Eight apps were named](https://swarajyamag.com/tech/centre-mandates-sim-binding-for-whatsapp-telegram-and-other-messaging-apps-from-1-january-2027-to-curb-cyber-fraud): WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh and JioChat. The Internet Freedom Foundation (IFF) says DoT's 10 December letter went to six of them and [dropped Snapchat and Josh without giving a reason](https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/).\n\nReports in between said otherwise. [Reuters reported that the government had withdrawn the mandate](https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/). The ministry then said it had asked for a graded rollout, and that the requirement stands.\n\n![SIM binding for an existing account: the check passes, then in-app notices, phased limits and a possible logout](/assets/blog/whatsapp-sim-binding-2027-what-changes-art-what-the-check-does-hd.jpg \"Per the ministry statement, an account whose SIM check fails gets notices and help, then phased limits, and a logout only after adequate opportunity.\")\n\n## What changes for your account on 1 January?\n\nNew accounts need an active SIM bound at registration. [Existing accounts get an automatic check](https://www.fonearena.com/blog/498671/dot-sim-binding-mandate-messaging-apps.html) that the SIM for the registered number is in the phone.\n\nIf the check can't pass, the app is meant to tell you. That applies to a dual-SIM phone, a phone with no SIM, or a phone with a different SIM. After in-app notices and online help, the provider may restrict the app in phases and, after adequate opportunity, log the account out. A logged-out user can sign back in once the requirement is met.\n\nWeb and desktop access is not blocked. The ministry says you can keep using web versions on a laptop or desktop [after linking them to the SIM-bound phone](https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html), and the computer does not need a SIM.\n\nFree Press Journal's October report named the people likely to be most affected: those who [keep the registered SIM in a second phone while using the app on another](https://www.freepressjournal.in/tech/sim-binding-rule-what-changes-for-whatsapp-telegram-and-other-messaging-apps-from-january-1), those who take the SIM out after setting up, and those who mostly use Wi-Fi. IFF adds travellers and families who share one phone. Free Press Journal also said eSIM profiles are expected to count, as long as the registered number is active on the device, while IFF says the position of eSIM-only phones has not been explained.\n\n## Why is the government doing this?\n\nThe stated target is fraud run from overseas. Swarajya reports the government's reasoning: criminals can [keep using a messaging account after the SIM is removed or deactivated](https://swarajyamag.com/tech/centre-mandates-sim-binding-for-whatsapp-telegram-and-other-messaging-apps-from-1-january-2027-to-curb-cyber-fraud), which makes it harder to identify the people behind digital arrest scams, impersonation, phishing and investment fraud. When the measure was introduced, the government cited cyber fraud losses above Rs 22,800 crore in India in 2024.\n\nSwarajya notes the directions extend a mechanism that banking and digital payment apps already use.\n\n## Are the apps ready?\n\nPartly, going by reports. Inc42 says Apple rolled out an iOS update to support SIM binding, and that WhatsApp and Arattai have confirmed they are working to comply. Deccan Herald reported in October that WhatsApp, [with an estimated 500 million users in India](https://www.deccanherald.com/india/india-set-to-enforce-sim-binding-for-messaging-apps-from-2027-to-curb-cyber-fraud-4191850), had begun beta-testing SIM binding on Android.\n\n## What don't we know yet?\n\nQuite a bit, mostly because the underlying documents are not public. IFF says DoT has not published the 28 November 2025 directions or the three later communications. It also says the 10 December letter to the companies and the 12 December press release [do not say the same thing](https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/). The letter lists steps the companies could take and asks for binding where technically feasible. The press release is firmer and says providers must act from 1 January. IFF says nobody has told users or companies which one governs.\n\nThree open points stand out:\n\n- Labels: according to IFF, the letter says accounts without SIM binding may be \"visibly and prominently identified\" to other users. The press release does not mention it, and IFF, citing MediaNama, says it is unclear whether the idea was dropped or left out.\n- Check frequency: IFF cites ThePrint as reporting that a February 2026 communication requires the SIM to be checked at least once every 24 hours. That text is unpublished.\n- Web logouts: the 2025 directions required web sessions to log out at least every six hours, [Outlook Business reported](https://www.outlookbusiness.com/deeptech/tech/dot-mandates-sim-binding-6-hour-logout-for-whatsapp-telegram-to-combat-cyber-fraud). IFF says an April 2026 Rajya Sabha answer moved that to risk-based logouts. The reports and IFF's account of the December press release mention no timer.\n\nThere is also a legal argument. IFF says the rules go further than the Telecommunications Act, 2023 allows, and that the Broadband India Forum sent DoT a senior counsel's opinion saying the same. IFF is a digital-rights group and it opposes the measure, so read its analysis as one side. IFF says the Cellular Operators Association of India, which backs the measure, has described it as a first anywhere in the world, and that IFF found no other country with a comparable rule.\n\n## What should I watch?\n\nWhether DoT publishes the directions, what the apps show users in the first days of January, and whether periodic web logouts return. Outlook Business reported in December 2025 that civil-liberties groups had signalled a court challenge if needed.\n\n## My take\n\nFor most people this comes down to one thing, and the ministry has stated it: from 1 January the app is meant to look for the SIM of the number your account uses. If the app runs on the phone that holds that SIM, I'd expect little to change.\n\nIf you don't, I'd sort it out before the date. Check which number each account is registered to, and where that SIM sits. A small business that runs WhatsApp from a spare phone or a tablet should look at that setup now, since the sources say web or desktop linked to the SIM-bound phone is the route that stays open. Anyone abroad for months should keep the Indian SIM in the phone if they can, and expect prompts.\n\nI'd also be wary of any message or link from outside the app that claims to bind or check your SIM. The sources describe notifications inside the app. That is my judgment, not DoT's advice.\n\nThe details could still shift, because the rules sit in letters nobody outside the companies has read. I'd check again around 1 January.\n\n## Frequently asked questions\n\n### When does SIM binding start for WhatsApp and Telegram in India?\n\nOn 1 January 2027, according to the Ministry of Communications. From that date new accounts can only be created with SIM binding. Accounts that already exist on 31 December 2026 are to be checked automatically through the app for the SIM of the registered number. The ministry asked for a graded rollout, so existing users should see prompts first.\n\n### Will I be logged out of WhatsApp on 1 January 2027?\n\nNot straight away, going by the ministry. If the app cannot confirm the SIM, it is meant to show in-app notices and offer online help, then restrict features in phases. Only after adequate opportunity, as the ministry puts it, may it log the account out. You can sign back in once you meet the requirement. The exact rules are unpublished, so details could change.\n\n### Can I still use WhatsApp Web or the desktop app?\n\nYes, according to the ministry. You can keep using web versions of messaging apps on a laptop or desktop after linking them to your SIM-bound phone, and the computer does not need a SIM. What is not clear is whether periodic web logouts, which the 2025 directions required, will return. The reports and the Internet Freedom Foundation summary of the December press release do not mention them.\n\n### Does SIM binding work with eSIM or a dual-SIM phone?\n\nOn a dual-SIM phone, or one without the registered SIM or with a different SIM, apps are meant to show guiding notifications. Free Press Journal reported in October that eSIM profiles are expected to count, as long as the registered number is active on the device, while the Internet Freedom Foundation says the eSIM-only position has not been explained..\n\n### Which apps have to follow the SIM binding rule?\n\nThe 28 November 2025 directions named eight apps: WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh and JioChat. The Internet Freedom Foundation says DoT's 10 December 2026 letter went to six of them, leaving out Snapchat and Josh, and that DoT gave no reason. The directions themselves have not been published.\n\n## Sources\n\n1. [India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027](https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html), thehackernews.com\n2. [DoT: SIM binding mandatory for messaging apps from Jan 1, 2027; web and desktop access unaffected](https://www.fonearena.com/blog/498671/dot-sim-binding-mandate-messaging-apps.html), FoneArena\n3. [Enforce SIM Binding For New Accounts](https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/), Inc42\n4. [SIM binding starts on 1 January 2027. DoT has not published the directions that require it.](https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/), internetfreedom.in\n5. [India set to enforce SIM-binding for messaging apps from 2027 to curb cyber fraud](https://www.deccanherald.com/india/india-set-to-enforce-sim-binding-for-messaging-apps-from-2027-to-curb-cyber-fraud-4191850), deccanherald.com\n6. [SIM-Binding Rule: What Changes For WhatsApp, Telegram And Other Messaging Apps From January 1](https://www.freepressjournal.in/tech/sim-binding-rule-what-changes-for-whatsapp-telegram-and-other-messaging-apps-from-january-1), freepressjournal.in\n7. [DoT Mandates SIM-Binding & 6-Hour Logout for WhatsApp, Telegram to Combat Cyber Fraud](https://www.outlookbusiness.com/deeptech/tech/dot-mandates-sim-binding-6-hour-logout-for-whatsapp-telegram-to-combat-cyber-fraud), outlookbusiness.com\n8. [Centre Mandates SIM Binding For WhatsApp, Telegram And Other Messaging Apps From 1 January 2027 To Curb Cyber ](https://swarajyamag.com/tech/centre-mandates-sim-binding-for-whatsapp-telegram-and-other-messaging-apps-from-1-january-2027-to-curb-cyber-fraud), Swarajya\n",
+  "cover": {
+    "src": "/assets/blog/whatsapp-sim-binding-2027-what-changes-cover-hd.jpg",
+    "alt": "SIM binding: a SIM card tied by a padlock to a chat bubble inside a phone, Aashish Pandey blog"
+  },
+  "category": "Tech news",
+  "tags": [
+    "SIM binding",
+    "WhatsApp",
+    "Telegram",
+    "DoT",
+    "India",
+    "cyber fraud"
+  ],
+  "publishAt": 1797683184463,
+  "updated": 1797683238924,
+  "words": 1526,
+  "mins": 8,
+  "seo": {
+    "title": "SIM binding for WhatsApp from 1 Jan 2027",
+    "description": "India's SIM binding rule starts 1 January 2027. What WhatsApp and Telegram users must do, how web access works, and what is still unclear.",
+    "ogImage": "/assets/blog/whatsapp-sim-binding-2027-what-changes-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "tech",
+    "faq": [
+      {
+        "q": "When does SIM binding start for WhatsApp and Telegram in India?",
+        "a": "On 1 January 2027, according to the Ministry of Communications. From that date new accounts can only be created with SIM binding. Accounts that already exist on 31 December 2026 are to be checked automatically through the app for the SIM of the registered number. The ministry asked for a graded rollout, so existing users should see prompts first."
+      },
+      {
+        "q": "Will I be logged out of WhatsApp on 1 January 2027?",
+        "a": "Not straight away, going by the ministry. If the app cannot confirm the SIM, it is meant to show in-app notices and offer online help, then restrict features in phases. Only after adequate opportunity, as the ministry puts it, may it log the account out. You can sign back in once you meet the requirement. The exact rules are unpublished, so details could change."
+      },
+      {
+        "q": "Can I still use WhatsApp Web or the desktop app?",
+        "a": "Yes, according to the ministry. You can keep using web versions of messaging apps on a laptop or desktop after linking them to your SIM-bound phone, and the computer does not need a SIM. What is not clear is whether periodic web logouts, which the 2025 directions required, will return. The reports and the Internet Freedom Foundation summary of the December press release do not mention them."
+      },
+      {
+        "q": "Does SIM binding work with eSIM or a dual-SIM phone?",
+        "a": "On a dual-SIM phone, or one without the registered SIM or with a different SIM, apps are meant to show guiding notifications. Free Press Journal reported in October that eSIM profiles are expected to count, as long as the registered number is active on the device, while the Internet Freedom Foundation says the eSIM-only position has not been explained.."
+      },
+      {
+        "q": "Which apps have to follow the SIM binding rule?",
+        "a": "The 28 November 2025 directions named eight apps: WhatsApp, Telegram, Signal, Snapchat, Arattai, ShareChat, Josh and JioChat. The Internet Freedom Foundation says DoT's 10 December 2026 letter went to six of them, leaving out Snapchat and Josh, and that DoT gave no reason. The directions themselves have not been published."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+        "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+        "outlet": "thehackernews.com"
+      },
+      {
+        "url": "https://www.fonearena.com/blog/498671/dot-sim-binding-mandate-messaging-apps.html",
+        "title": "DoT: SIM binding mandatory for messaging apps from Jan 1, 2027; web and desktop access unaffected",
+        "outlet": "FoneArena"
+      },
+      {
+        "url": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/",
+        "title": "Enforce SIM Binding For New Accounts: Govt To Messaging Apps",
+        "outlet": "Inc42"
+      },
+      {
+        "url": "https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/",
+        "title": "SIM binding starts on 1 January 2027. DoT has not published the directions that require it.",
+        "outlet": "internetfreedom.in"
+      },
+      {
+        "url": "https://www.deccanherald.com/india/india-set-to-enforce-sim-binding-for-messaging-apps-from-2027-to-curb-cyber-fraud-4191850",
+        "title": "India set to enforce SIM-binding for messaging apps from 2027 to curb cyber fraud",
+        "outlet": "deccanherald.com"
+      },
+      {
+        "url": "https://www.freepressjournal.in/tech/sim-binding-rule-what-changes-for-whatsapp-telegram-and-other-messaging-apps-from-january-1",
+        "title": "SIM-Binding Rule: What Changes For WhatsApp, Telegram And Other Messaging Apps From January 1",
+        "outlet": "freepressjournal.in"
+      },
+      {
+        "url": "https://www.outlookbusiness.com/deeptech/tech/dot-mandates-sim-binding-6-hour-logout-for-whatsapp-telegram-to-combat-cyber-fraud",
+        "title": "DoT Mandates SIM-Binding & 6-Hour Logout for WhatsApp, Telegram to Combat Cyber Fraud – Outlook Business",
+        "outlet": "outlookbusiness.com"
+      },
+      {
+        "url": "https://swarajyamag.com/tech/centre-mandates-sim-binding-for-whatsapp-telegram-and-other-messaging-apps-from-1-january-2027-to-curb-cyber-fraud",
+        "title": "Centre Mandates SIM Binding For WhatsApp, Telegram And Other Messaging Apps From 1 January 2027 To Curb Cyber Fraud",
+        "outlet": "Swarajya"
+      }
+    ],
+    "kind": "news",
+    "about": [
+      "WhatsApp",
+      "Telegram",
+      "Signal",
+      "Department of Telecommunications",
+      "Internet Freedom Foundation"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "SIM in your phone?",
+      "headline": "Is your SIM still in your phone?"
+    },
+    "art": {
+      "palette": "dark"
+    }
+  }
+}
