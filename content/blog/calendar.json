@@ -2847,9 +2847,10 @@
       "urls": [
         "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
         "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
-        "https://www.gamespot.com/articles/with-steam-skipping-februarys-next-fest-here-are-the-many-alternatives-popping-up/"
+        "https://www.gamespot.com/articles/with-steam-skipping-februarys-next-fest-here-are-the-many-alternatives-popping-up/",
+        "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
       ],
-      "angle": "what Valve said and what is unknown",
+      "angle": "what Valve said and what is unknown; Valve: no third-party events to fill in",
       "added": "2026-12-01"
     },
     {
@@ -6208,9 +6209,10 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.terra.security/blog/1leak-1password-autofill-leak"
+        "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
       ],
-      "angle": "Researcher report; need 1Password response and a second outlet before writing.",
+      "angle": "Researcher report; need 1Password response and a second outlet before writing.; BleepingComputer is the second outlet",
       "added": "2026-12-18"
     },
     {
@@ -6410,6 +6412,115 @@
       ],
       "angle": "Need second outlet and Nexus statement",
       "added": "2026-12-18"
+    },
+    {
+      "key": "quest-diagnostics-breach-2-45m",
+      "title": "Quest Diagnostics breach exposed health data of 2.45 million people: what to check",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+      ],
+      "angle": "Confirmed number up from October disclosure; need a second outlet and Quest notice",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "freshbooks-offline-security-threat",
+      "title": "FreshBooks went offline after a security threat: what small businesses should do",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+      ],
+      "angle": "Down 24h+; wait for cause and data-exposure statement before writing",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "orlen-tauron-cyberattacks",
+      "title": "Orlen and Tauron cyberattacks disrupt Polish fuel sales: what is known",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
+      ],
+      "angle": "Critical infrastructure; low direct effect on readers, attribution unconfirmed",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "cisco-barracuda-max-severity-kev",
+      "title": "Max-severity Cisco and Barracuda edge flaws are under attack: what to patch",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+      ],
+      "angle": "CISA KEV; Cisco ASA/FTD already slotted 21 Dec, Barracuda ESG in backlog; merge into those posts, do not write a third",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "mitel-micollab-eight-flaws-exploited",
+      "title": "Eight Mitel MiCollab and MiVoice flaws exploited, including critical RCE: what to do",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+      ],
+      "angle": "Mitel confirmed exploitation; need advisory and second outlet",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "hmrc-hack-8-5m-undisclosed",
+      "title": "British tax agency hack left 8.5 million people uninformed: what is reported",
+      "kind": "news",
+      "score": 7,
+      "topic": "security",
+      "urls": [
+        "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+      ],
+      "angle": "Single outlet so far; need second source and the agency statement",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "epic-removes-palworld",
+      "title": "Epic pulls Palworld from its store three days after launch",
+      "kind": "news",
+      "score": 7,
+      "topic": "gaming",
+      "urls": [
+        "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/"
+      ],
+      "angle": "Epic gave no reason yet; wait for cause",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "gemini-helium-launch",
+      "title": "Gemini Helium review: what Google launched, pros and cons",
+      "kind": "news",
+      "score": 7,
+      "topic": "ai",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      ],
+      "angle": "Official post is the primary; need independent tests; lead with its own capabilities, no Claude yardstick",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "meta-muse-glimmer-1-5",
+      "title": "Meta Muse Glimmer 1.5: open-weights model, what is new",
+      "kind": "news",
+      "score": 7,
+      "topic": "ai",
+      "urls": [
+        "https://dev.meta.ai/models/muse-glimmer"
+      ],
+      "angle": "Primary only so far (HF 30B weights); need independent coverage",
+      "added": "2026-12-19"
     }
   ],
   "covered": [
