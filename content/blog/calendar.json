@@ -6586,6 +6586,32 @@
       "angle": "Privacy explainer for ordinary users; check India DPDP angle only as check your own terms",
       "added": "2026-12-19",
       "topic": "tech"
+    },
+    {
+      "key": "konami-style-store-breach",
+      "title": "Konami Japan online store breach: 2.24 million accounts at risk, what is confirmed",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "https://www.gamereactor.eu/konami-style-security-breach-2-24-million-accounts/",
+        "https://beebom.com/konami-online-japan-store-breach-hits-over-2-million-accounts/"
+      ],
+      "angle": "Japan store only, accounts back to 2003 and sold game codes; check what Konami confirmed vs not; Indian players mostly unaffected, say so. Importance 6 + gaming 2.",
+      "added": "2026-12-19"
+    },
+    {
+      "key": "github-fake-fixes-ai-bug-reports",
+      "title": "Fake GitHub 'fixes' in Codex and Claude Code bug reports push malware: how to stay safe",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+      ],
+      "angle": "Developer safety; keep both vendors even, no slant. Trade-only likely, need a second outlet and the vendor/GitHub statement.",
+      "added": "2026-12-19"
     }
   ],
   "covered": [
