@@ -5,3 +5,4 @@ go-live: 2026-12-20T03:30:00.000Z
 Humanizer: humanize-blog-posts skill method + built-in rules (humanizer, writing-enforcer, humanize-writing plugin skills not run separately)
 2026-12-19 stage QA: gate PASS on stage URL; QA agent CHANGES NEEDED for one double full stop, fixed, gates re-run PASS; QA said it would then sign off without another pass (cycle 3 of 3). Sign-off for go-live recorded on that condition.
 go-live: pushed to main 2026-12-19; release restored publishAt 2026-12-20T03:30Z
+live: 2026-12-20 qa.js front (live URL) PASS, qa.js content PASS, live page matches the signed-off post (title, h1, body text checked by the news watch; no separate QA subagent pass)
