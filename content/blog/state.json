@@ -1,15 +1,5 @@
 {
   "seen": {
-    "https://huggingface.co/blog/qvac/transcribepsy2": 1796895856798,
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": 1796895856798,
-    "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/": 1796895856798,
-    "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/": 1796895856798,
-    "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": 1796895856798,
-    "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": 1796895856798,
-    "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": 1796895856798,
-    "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": 1796895856798,
-    "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": 1796895856798,
-    "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": 1796895856798,
     "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": 1796921054188,
     "https://www.gamespot.com/articles/xboxs-new-doombox-console-is-dressed-better-than-you-are/": 1796921054188,
     "https://www.gamespot.com/articles/kotor-remake-resurfaces-in-leaked-trailer-looks-great-and-is-reportedly-coming-to-game-pass/": 1796921054188,
@@ -974,7 +964,10 @@
     "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": 1797731162952,
     "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662": 1797731162952,
     "https://quin.fyi/posts/what-code-looks-like.html": 1797745553447,
-    "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter": 1797745553447
+    "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter": 1797745553447,
+    "https://compute.cheap/models/deepseek-v4-1-flash": 1797759956176,
+    "https://www.daniellitt.com/research-preview/": 1797759956176,
+    "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture": 1797759956176
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
