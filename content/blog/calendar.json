@@ -518,7 +518,7 @@
       "slug": "whatsapp-sim-binding-2027-what-changes"
     },
     "2026-12-21": {
-      "title": "Cisco ASA and FTD firewall flaw (CVSS 10) is being exploited: what to patch",
+      "title": "Cisco ASA and FTD flaw (CVSS 10) is exploited: what to do",
       "kind": "news",
       "angle": "Who is affected, patch status, what to check; official Cisco advisory plus trade outlets (--trade)",
       "urls": [
@@ -526,8 +526,8 @@
         "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
       ],
       "score": 10,
-      "status": "planned",
-      "slug": "",
+      "status": "written",
+      "slug": "cisco-asa-ftd-cvss-10-exploited-patch",
       "locked": false,
       "key": "cisco-asa-ftd-cvss10-exploited",
       "topic": "security"
@@ -6684,6 +6684,7 @@
     "game-awards-2026",
     "boston-scientific-data-breach",
     "teamcity-build-agent-hijack",
-    "whatsapp-sim-binding-2027"
+    "whatsapp-sim-binding-2027",
+    "cisco-asa-ftd-cvss10-exploited"
   ]
 }
