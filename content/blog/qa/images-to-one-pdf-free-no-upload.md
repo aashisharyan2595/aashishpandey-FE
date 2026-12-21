@@ -4,3 +4,4 @@ go-live: 2026-12-22T03:30:00.000Z
 2026-12-21 QA agent pass 2: 1 fix (PDFWhisk tool behaviour stated as general). Writer fixed.
 2026-12-21 QA agent pass 3: SIGNOFF (42 supported, 0 unsupported). Cycles used: 3 of 3.
 Humanizer: skills (humanize-blog-posts method) plus built-in rules; the humanizer, writing-enforcer and humanize-writing skills were not run separately. QA agent is the same model family as the writer.
+stage QA agent: SIGNOFF FOR GO-LIVE; qa.js front on preview PASS (13 gates)
