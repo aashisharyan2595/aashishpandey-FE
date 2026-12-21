@@ -6626,6 +6626,42 @@
       ],
       "angle": "Needs a second outlet and Microsoft's own announcement before writing.",
       "added": "2026-12-20"
+    },
+    {
+      "key": "senate-chip-export-controls-dec20",
+      "title": "US Senate passes new chip export controls: what changes for Nvidia and buyers",
+      "kind": "news",
+      "topic": "tech",
+      "score": 7,
+      "urls": [
+        "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+      ],
+      "angle": "Needs a second outlet and the bill text; only what passed and what is not yet law. Fold into the Nvidia export-rules slot if both are still open.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "gemini-chat-titles-leak",
+      "title": "Researcher says Gemini chat titles were visible in a live feed: what is confirmed",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      ],
+      "angle": "Single researcher writeup so far; wait for Google or a second outlet before writing.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "ps1-classics-steam-vibe-coded",
+      "title": "PS1 classics on Steam credit no original creators and players call them vibe coded: what is known",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/"
+      ],
+      "angle": "Needs a second outlet and the publisher response; accusations stay attributed.",
+      "added": "2026-12-21"
     }
   ],
   "covered": [
