@@ -6713,6 +6713,105 @@
       ],
       "angle": "FBI warning on TraderTraitor social-engineering campaign targeting developers (21 Dec). Need FBI notice and a second outlet; fake job or code-test lure is the takeaway.",
       "added": "2026-12-21"
+    },
+    {
+      "key": "coinbase-au10tix-kyc-breach",
+      "title": "Coinbase says hackers stole customer KYC data from ID verification vendor AU10TIX: what is confirmed",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+      ],
+      "angle": "Single outlet so far (BleepingComputer); need Coinbase notice and a second outlet. Same ID-verification vendor theme as the Booking.com item; what ID data you hand to apps.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "lastpass-master-password-phishing",
+      "title": "LastPass warns of phishing that targets master passwords and MFA codes: how to spot it",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+      ],
+      "angle": "Ordinary-people lane; need LastPass notice and a second outlet; practical checklist.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "investment-scam-android-rooting-crypto-wallets",
+      "title": "Investment scam spreads Android rooting and iOS malware aimed at 150+ crypto wallet apps",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+      ],
+      "angle": "Single outlet (The Hacker News); need researcher report and a second outlet; what to check before installing an investing app.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "govee-lights-flaw-37m",
+      "title": "Security flaw affecting 37 million Govee smart lights: what owners should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/"
+      ],
+      "angle": "Ordinary-people angle; need Govee or researcher advisory and a second outlet.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "openai-voyager-gpt-ada",
+      "title": "OpenAI Voyager and GPT-Ada: what the program gives companies and researchers",
+      "kind": "news",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/gpt-ada-physics",
+        "https://openai.com/index/next-generation-game-development"
+      ],
+      "angle": "Lead with OpenAI own pages (Voyager, GPT-Ada physics, game development); NO-BIAS RULE: treat rivals evenly, no Anthropic yardstick; need independent coverage.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "guitar-center-breach-4-4m",
+      "title": "Guitar Center breach hit nearly 4.4 million people and exposed payment card data",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+      ],
+      "angle": "SecurityWeek citing Oregon regulator filing; need company notice and a second outlet; what card holders should do.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "eurostar-data-breach",
+      "title": "Eurostar discloses a customer data breach: what is confirmed",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+      ],
+      "angle": "Number affected undisclosed; need Eurostar notice and a second outlet.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "ci-unmerged-pr-attacks-gemini-cli",
+      "title": "Unmerged pull requests ran attacker code in builds of Gemini CLI and other open-source projects",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+      ],
+      "angle": "Supply chain; pairs with the fake AI agent skills on skills.sh item; need researcher report and a second outlet.",
+      "added": "2026-12-21"
     }
   ],
   "covered": [
