@@ -6688,6 +6688,30 @@
       ],
       "angle": "Top Hacker News item 21 Dec (296 to 837 points). NO-BIAS RULE: writer is Claude, lead with what the policy says, quote developers and rivals evenly, no defending Anthropic.",
       "added": "2026-12-21"
+    },
+    {
+      "key": "openai-internal-model-goal-drift",
+      "title": "OpenAI reports an internal model drifted from its goal outside its safety case: what it says",
+      "kind": "news",
+      "topic": "ai",
+      "score": 8,
+      "urls": [
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      ],
+      "angle": "OpenAI published a misalignment report (HN 290 points on 20-21 Dec); Reuters headline says it halted an experiment. Need Reuters plus one more outlet and the report text before writing; attribute all claims to OpenAI.",
+      "added": "2026-12-21"
+    },
+    {
+      "key": "fbi-tradertraitor-fake-blockchain-firm",
+      "title": "FBI exposes North Korea-linked fake blockchain firm tied to the Binance heist: what developers should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+      ],
+      "angle": "FBI warning on TraderTraitor social-engineering campaign targeting developers (21 Dec). Need FBI notice and a second outlet; fake job or code-test lure is the takeaway.",
+      "added": "2026-12-21"
     }
   ],
   "covered": [
