@@ -1,0 +1,105 @@
+{
+  "title": "Images to One PDF: 3 Free Ways, No Upload Needed",
+  "slug": "images-to-one-pdf-free-no-upload",
+  "excerpt": "Three free ways to turn photos into one PDF on your phone or laptop, with steps, page size and file size tips, and a fix for iPhone HEIC photos.",
+  "body": "> **Quick answer.** Add your photos in order, pick a page size and save one PDF. The free Image to PDF tool does it in your browser, and iPhone, Windows and Mac have built-in routes too.\n\n## The short answer\n\nAdd the photos in the order you want, pick a page size and save one PDF. Three routes cover most people: the free [Image to PDF tool](/tools/image-to-pdf) on this site, which its page says keeps pictures on your device, the built-in options on an iPhone, and Print to PDF on Windows or Preview on a Mac. Each is covered below.\n\n![Image to PDF page sizes: a page that fits the picture, an A4 page with a margin, and A4 automatic](/assets/blog/images-to-one-pdf-free-no-upload-art-page-sizes-hd.jpg \"Fit to each picture matches the page to the photo, while A4 puts it on a standard sheet with a margin.\")\n\n## Why one PDF beats a pile of photos\n\n[Cofferdock lists the usual jobs](https://cofferdock.com/blog/convert-photos-to-pdf): receipts for bookkeeping, a contract signed on paper and photographed, an ID or passport for an online form, and notebook pages. It adds that five loose photos sent by email or WhatsApp can arrive in the wrong order, and the other person has to open each one. One PDF keeps the pages in the order you chose.\n\n## Using the browser tool\n\nThe [tool page](https://aashishpandey.com/tools/image-to-pdf) walks through it in three steps.\n\n1. Add JPG, PNG or WebP pictures by dropping, pasting or choosing them. More can be added later.\n2. Put them in order with the arrows, rotate any that sit sideways, or sort by file name.\n3. Press Create PDF, look at the first page, then download.\n\nEach picture becomes one page. \"Fit to each picture\" makes every page match its picture, with no margin. The A4 options put the picture on a standard sheet with a margin you choose, which the tool page says looks better for scans of documents. \"A4, automatic\" lays wide pictures on a sideways page and tall ones on an upright page.\n\n## On an iPhone, without an app\n\nTwo of Inventive HQ's built-in routes work without an app.\n\n- The Files app: [Create PDF arrived in iOS 15](https://inventivehq.com/blog/convert-photos-to-pdf-on-iphone). Save the photos to Files, tap the three-dot menu, choose Select, pick the images, tap the three dots again and choose Create PDF. Cofferdock adds that you should select the photos in the order you want the pages.\n- The print preview: in Photos, tap Share, then Print, pinch outward on the preview with two fingers, tap Share again and save to Files. It is the quickest one-off, but Inventive HQ notes you get limited control over page size and layout, and the photos are sized to fit standard paper.\n\n## On Windows, a Mac or Android\n\nOn Windows 11, [MakeUseOf's guide](https://www.makeuseof.com/windows-11-merge-multiple-images-into-pdf-document/) says to select the pictures in File Explorer, right-click, choose Show more options, then Print, and pick Microsoft Print to PDF as the printer. \"Full page photo\" is the default. The 5 x 7 in. (two), 3.5 x 5 in. (four) and Wallet (nine) layouts put several pictures on one page. Press Print, name the file and save it.\n\nOn a Mac, Cofferdock says to open the photos together in Preview, select them all in the sidebar with Cmd+A, then choose File, Print, and PDF, Save as PDF. On Android, it says many gallery apps can print several selected photos with Save as PDF as the printer, though the options vary by brand.\n\n## When iPhone photos won't add\n\nApple recommends capturing photos in HEIF and says it uses less storage than JPEG. [Inventive HQ](https://inventivehq.com/blog/convert-photos-to-pdf-on-iphone) says it has been the iPhone default since iOS 11. The [tool page](https://aashishpandey.com/tools/image-to-pdf) says most browsers cannot read HEIC files, while Safari can. If a file is skipped, it suggests exporting that photo as a JPG, or changing the camera format.\n\n[Apple's steps](https://support.apple.com/en-us/116944) are Settings, Camera, Formats, then Most Compatible. All new photos and videos then use JPEG or H.264. To go back, choose High Efficiency.\n\n## Before you send the PDF\n\n- Size: if the file is too big, the tool page says to switch quality to Balanced or Small. Where a form sets an exact limit, such as 200 KB, build the PDF first and then pass it through the [PDF compressor](/tools/compress-pdf-to-size).\n- Transparency: the tool page says transparent areas in a PNG become white.\n- Photos of paper: [another converter's guide](https://www.sjpt.io/blog/how-to-combine-images-into-a-pdf) says to shoot straight down, fill most of the frame with the page, use even daylight and keep your own shadow off it.\n- Hidden details: [PDFWhisk](https://pdfwhisk.com/jpg-to-pdf-without-uploading) warns that phone photos can hold location and camera details. JPGs go into a PDF unchanged, so that data travels inside the PDF. On an iPhone you can remove the location in Photos with More, Adjust Info, Adjust Location, No Location.\n- Apps: Inventive HQ says third-party apps often upload images to their own servers, so for IDs, contracts or medical records it recommends the built-in routes and a read of the privacy policy.\n\n## My take\n\nFor IDs, contracts and anything medical, I'd use the Files app on an iPhone or the browser tool here, because the sources say both stay on your device. When the order, rotation or page size has to be right, I'd use the browser tool, since it lets you set all three.\n\n## Frequently asked questions\n\n### How do I combine several images into one PDF?\n\nPut the pictures in your chosen order in a converter or a built-in print tool, then save. The Image to PDF tool here accepts JPG, PNG and WebP, lets you reorder and rotate them, and gives one PDF with a page per picture. iPhone, Windows and Mac can all do it too.\n\n### Does making a PDF from photos upload them?\n\nNot with the tool on this site: its page says your browser reads the pictures and nothing goes to a server. Inventive HQ says the built-in iPhone methods also run on the device. Apps differ, because many send images to their own servers, so check the privacy policy before using one.\n\n### Why is my image PDF so large, and how do I shrink it?\n\nThe tool page says its quality levels stop a phone photo turning into a 20 MB file. Set quality to Balanced or Small before you press Create PDF. If a form insists on an exact limit like 200 KB, create the PDF first and then use the PDF compressor with that target.\n\n### Why does my iPhone photo not get added?\n\nIt is probably a HEIC file. The Image to PDF tool on this site says most browsers cannot read HEIC, though Safari can. Export the photo as a JPG, or open Settings, Camera, Formats and choose Most Compatible so new photos are saved as JPEG.\n\n### Which page size should I choose?\n\nPick Fit to each picture when every picture should fill its page. Pick A4 for forms and documents that should sit on a standard page with a margin. A4 automatic picks sideways or upright for each picture, which suits a mix of wide and tall photos.\n\n## Sources\n\n1. [Using HEIF or HEVC media on Apple devices](https://support.apple.com/en-us/116944), support.apple.com\n2. [How to Convert Photos to PDF on iPhone](https://inventivehq.com/blog/convert-photos-to-pdf-on-iphone), inventivehq.com\n3. [How to Merge Multiple Images Into a PDF Document in Windows 11](https://www.makeuseof.com/windows-11-merge-multiple-images-into-pdf-document/), makeuseof.com\n4. [How to combine multiple photos into one PDF (phone or computer)](https://cofferdock.com/blog/convert-photos-to-pdf), cofferdock.com\n5. [Image to PDF](https://www.sjpt.io/blog/how-to-combine-images-into-a-pdf), sjpt.io\n6. [JPG to PDF Without Uploading](https://pdfwhisk.com/jpg-to-pdf-without-uploading), pdfwhisk.com\n7. [Image to PDF: Convert JPG and PNG Photos to One PDF, Free](https://aashishpandey.com/tools/image-to-pdf), aashishpandey.com\n",
+  "cover": {
+    "src": "/assets/blog/images-to-one-pdf-free-no-upload-cover-hd.jpg",
+    "alt": "Image to PDF guide: four photos flowing into one PDF page, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "image to pdf",
+    "jpg to pdf",
+    "combine photos into pdf",
+    "iphone photos to pdf",
+    "print to pdf"
+  ],
+  "publishAt": 1797910200000,
+  "updated": 1797856065469,
+  "words": 1151,
+  "mins": 6,
+  "seo": {
+    "title": "Images to One PDF: 3 Free Ways, No Upload",
+    "description": "Turn several photos into one PDF with a free browser tool, the iPhone Files app or Windows Print to PDF. Steps, page size tips and a HEIC fix.",
+    "ogImage": "/assets/blog/images-to-one-pdf-free-no-upload-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "How do I combine several images into one PDF?",
+        "a": "Put the pictures in your chosen order in a converter or a built-in print tool, then save. The Image to PDF tool here accepts JPG, PNG and WebP, lets you reorder and rotate them, and gives one PDF with a page per picture. iPhone, Windows and Mac can all do it too."
+      },
+      {
+        "q": "Does making a PDF from photos upload them?",
+        "a": "Not with the tool on this site: its page says your browser reads the pictures and nothing goes to a server. Inventive HQ says the built-in iPhone methods also run on the device. Apps differ, because many send images to their own servers, so check the privacy policy before using one."
+      },
+      {
+        "q": "Why is my image PDF so large, and how do I shrink it?",
+        "a": "The tool page says its quality levels stop a phone photo turning into a 20 MB file. Set quality to Balanced or Small before you press Create PDF. If a form insists on an exact limit like 200 KB, create the PDF first and then use the PDF compressor with that target."
+      },
+      {
+        "q": "Why does my iPhone photo not get added?",
+        "a": "It is probably a HEIC file. The Image to PDF tool on this site says most browsers cannot read HEIC, though Safari can. Export the photo as a JPG, or open Settings, Camera, Formats and choose Most Compatible so new photos are saved as JPEG."
+      },
+      {
+        "q": "Which page size should I choose?",
+        "a": "Pick Fit to each picture when every picture should fill its page. Pick A4 for forms and documents that should sit on a standard page with a margin. A4 automatic picks sideways or upright for each picture, which suits a mix of wide and tall photos."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://support.apple.com/en-us/116944",
+        "title": "Using HEIF or HEVC media on Apple devices - Apple Support",
+        "outlet": "support.apple.com"
+      },
+      {
+        "url": "https://inventivehq.com/blog/convert-photos-to-pdf-on-iphone",
+        "title": "How to Convert Photos to PDF on iPhone: 5 Methods Without Installing Apps",
+        "outlet": "inventivehq.com"
+      },
+      {
+        "url": "https://www.makeuseof.com/windows-11-merge-multiple-images-into-pdf-document/",
+        "title": "How to Merge Multiple Images Into a PDF Document in Windows 11",
+        "outlet": "makeuseof.com"
+      },
+      {
+        "url": "https://cofferdock.com/blog/convert-photos-to-pdf",
+        "title": "How to combine multiple photos into one PDF (phone or computer) | Cofferdock",
+        "outlet": "cofferdock.com"
+      },
+      {
+        "url": "https://www.sjpt.io/blog/how-to-combine-images-into-a-pdf",
+        "title": "Image to PDF — Convert JPG or PNG to PDF Online, Free",
+        "outlet": "sjpt.io"
+      },
+      {
+        "url": "https://pdfwhisk.com/jpg-to-pdf-without-uploading",
+        "title": "JPG to PDF Without Uploading — Free, Private, Runs in Your Browser",
+        "outlet": "pdfwhisk.com"
+      },
+      {
+        "url": "https://aashishpandey.com/tools/image-to-pdf",
+        "title": "Image to PDF: Convert JPG and PNG Photos to One PDF, Free",
+        "outlet": "aashishpandey.com"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Image to PDF",
+      "PDF",
+      "HEIC",
+      "Files app",
+      "Microsoft Print to PDF"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Many photos. One PDF.",
+      "headline": "Many photos, one PDF"
+    },
+    "art": {
+      "palette": "bold"
+    }
+  }
+}

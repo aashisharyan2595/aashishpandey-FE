@@ -533,6 +533,17 @@
       "topic": "security"
     },
     "2026-12-22": {
+      "title": "How to convert images to one PDF on your phone or laptop (free, no upload)",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Image to PDF tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
+      "urls": [],
+      "score": 8,
+      "status": "written",
+      "key": "image-to-pdf-guide",
+      "slug": "images-to-one-pdf-free-no-upload"
+    },
+    "2026-12-23": {
       "title": "Chrome 158 patches 229 vulnerabilities: how to update and what it means",
       "kind": "news",
       "angle": "Biggest Chrome patch batch; plain steps to update, who is exposed",
@@ -543,16 +554,6 @@
       "topic": "security",
       "status": "planned",
       "key": "chrome-158-229-vulns"
-    },
-    "2026-12-23": {
-      "title": "How to convert images to one PDF on your phone or laptop (free, no upload)",
-      "kind": "explainer",
-      "topic": "explainer",
-      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Image to PDF tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
-      "urls": [],
-      "score": 8,
-      "status": "planned",
-      "key": "image-to-pdf-guide"
     },
     "2026-12-24": {
       "title": "Why Microsoft offered 60,000 employees buyouts, in Nadella's words",
@@ -6773,6 +6774,7 @@
     "boston-scientific-data-breach",
     "teamcity-build-agent-hijack",
     "whatsapp-sim-binding-2027",
-    "cisco-asa-ftd-cvss10-exploited"
+    "cisco-asa-ftd-cvss10-exploited",
+    "image-to-pdf-guide"
   ]
 }
