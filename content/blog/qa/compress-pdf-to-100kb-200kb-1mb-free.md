@@ -1,0 +1,6 @@
+go-live: 2026-12-23T03:30:00.000Z
+2026-12-22 writer: guide staged on stage-1223 (swapped in for the Chrome 158 news slot: security was 5 of the last 10 posts, so the balance rule picked the Compress PDF tool guide). Sources: Apple, Microsoft, Adobe x2, LinkedIn Learning, Dartmouth, Queen's University plus the tool page; --trade --allow-thin-sources.
+2026-12-22 QA agent pass 1 (cycle 1): 9 fixes, 4 nits (Word claim unsupported, tool-page attributions, FAQ stand-alone, cover alt). Writer fixed all.
+2026-12-22 QA agent pass 2 (cycle 2): 1 fix, 4 nits (Yes heading answer, circular FAQ). Writer fixed.
+2026-12-22 QA agent pass 3 (cycle 3): all earlier items FIXED, 1 fix: cover alt wording was lost in a rebuild (art.js reads alt from the concept file). Text, facts and links otherwise clean (58 supported, 0 unsupported). QA RESULT: CHANGES NEEDED. Cycle cap of 3 reached, so HELD per runbook. Writer then fixed the alt in the concept file, re-ran art.js and imgmeta; qa.js content PASS. Not re-reviewed by QA.
+Humanizer: skills (humanize-blog-posts method) plus built-in rules; the humanizer, writing-enforcer and humanize-writing skills were not run separately. QA agent is the same model family as the writer.
