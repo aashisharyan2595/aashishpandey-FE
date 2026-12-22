@@ -6948,9 +6948,10 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+        "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
       ],
-      "angle": "Single outlet so far; need Apple's own security notes and a second outlet. CVSS 7.0, targeted attacks only: calm 'update now' tone.",
+      "angle": "Two outlets now (The Hacker News, SecurityWeek, which says OpenAI GPT-6.2 Cyber helped the investigation); still need Apple's own security notes. CVSS 7.0, targeted attacks only: calm 'update now' tone.",
       "added": "2026-12-22"
     },
     {
@@ -6976,6 +6977,30 @@
       ],
       "angle": "Official page only; need independent tests and pricing.",
       "added": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-22",
+      "key": "shinyhunters-indictment-unsealed",
+      "title": "US unseals ShinyHunters indictment over alleged hacks of 60+ companies: what is confirmed",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+      ],
+      "angle": "DoJ unsealed it 22 Dec, names two members; only what the indictment says, allegations stay allegations, no detail on individuals beyond the DoJ record. Pair with the Okta INCEPTION item. Need a second outlet and the DoJ release."
+    },
+    {
+      "kind": "news",
+      "added": "2026-12-22",
+      "key": "claude-5-6-safeguards-backlash",
+      "title": "Claude 5.6 safeguards block security audits and family-tree research: what users report",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      ],
+      "angle": "HN threads 400 to 500 points. NO-BIAS RULE: writer is Claude; attribute user reports, give Anthropic stated policy evenly, compare with other vendors fairly. Fold into the Claude 5.6 post if that one is written first. Need Anthropic statement and a second outlet."
     }
   ],
   "covered": [
