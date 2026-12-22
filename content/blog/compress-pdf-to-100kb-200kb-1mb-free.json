@@ -1,0 +1,110 @@
+{
+  "title": "Compress a PDF to 100 KB, 200 KB or 1 MB, Free",
+  "slug": "compress-pdf-to-100kb-200kb-1mb-free",
+  "excerpt": "How to shrink a PDF under 100 KB, 200 KB or 1 MB for forms and email: tool steps, Mac, Word and Acrobat routes, and what you give up.",
+  "body": "> **Quick answer.** Choose your limit in the free Compress PDF to Size tool, press Compress and download the result. It works in your browser, with a catch: pages turn into pictures, so you lose selectable text and digital signatures.\n\n## Why does a PDF end up too big?\n\n[Adobe says](https://www.adobe.com/acrobat/hub/compress-a-pdf-to-200kb.html) a PDF can be larger than you expect when fonts are embedded or when it holds high-resolution images. A [LinkedIn Learning article](https://learning.linkedin.com/blog/design-tips/pdfs-to-go--reduce-pdf-size-for-email) names the pixel as the main cause: a file that is only text leaves little to compress, and vector logos and diagrams stay compact. The page for the [Compress PDF to Size tool](/tools/compress-pdf-to-size) adds that a scan from a phone is often 3 to 10 MB.\n\nPortals set hard caps. The tool page gives these examples of 100 KB for a certificate, 200 KB for a signed form and 1 MB for a statement, and [Adobe calls 1 MB](https://www.adobe.com/au/acrobat/hub/how-to-compress-pdf-1mb-less.html) a familiar limit on sites that take uploads.\n\n## How do I compress a PDF to a set size with the free tool?\n\nOpen the [Compress PDF to Size tool](/tools/compress-pdf-to-size). Its page describes three steps.\n\n1. Drop the PDF on the box or click to choose it.\n2. Tap a limit (50, 100, 200, 300 or 500 KB, or 1 MB) or type your own in KB or MB. Tick the black and white option if it is a plain scan.\n3. Press Compress, look at the preview and download.\n\nThe page says it steps the sharpness down bit by bit and stops at the best quality that still fits under your limit. You see the before and after sizes. When a target is out of reach, it says so and gives the smallest size it reached.\n\nA locked PDF is fine: the page says the tool asks for the password and opens the file on your device, though the saved copy is not password-protected. It also says there is no watermark and no daily limit, and that a file of a few hundred pages depends on your device memory and may be slow on a phone.\n\n![Compress PDF trade-off: a page with live text becomes a flat picture of the page](/assets/blog/compress-pdf-to-100kb-200kb-1mb-free-art-text-to-picture-hd.jpg \"Each page is saved as a compressed picture, so the text can no longer be selected and a digital signature is dropped.\")\n\n## What does the tool give up to get that small?\n\nTwo things, and its own page owns up to both. Every page becomes a compressed picture, so the text can't be selected or searched. A digital signature on the file does not survive either.\n\nFor a scan or a photographed certificate that costs nothing, the page argues, because there was no text to begin with. Where selectable text matters, it suggests a bigger target or the original file.\n\nThe signature point is not unique to this tool. [Dartmouth's guide to Acrobat](https://services.dartmouth.edu/TDClient/1806/Portal/KB/PrintArticle?ID=64816) says reducing the size of a digitally signed document removes the signature there too.\n\n## Can I do it on a Mac, in Word or in Acrobat?\n\nYes, but none of these lets you type \"200 KB\" the way the tool does.\n\n- **Mac Preview.** [Apple's steps](https://support.apple.com/guide/preview/prvw1509): open the PDF, choose File, then Export, pick Reduce File Size in the Quartz Filter menu and click Save. If Preview asks about replacing the file, choose Cancel and give the new file its own name in the Export As box. Apple warns the result may be lower quality and varies with the options you pick. Its options include saving images as JPEG and optimizing images for screen. Its page describes no way to set a target size.\n- **Word and other Office apps.** [Microsoft's page on saving PDFs](https://support.microsoft.com/en-us/office/save-or-convert-to-pdf-d85416c5-7d77-4fd6-a216-6f4bf7c7c110) lists two choices in the steps for Access and several other apps: Standard (publishing online and printing) for high print quality, and Minimum size (publishing online) when file size matters more. The Word steps on that page do not mention it, so I'd check the save options in your version.\n- **Acrobat.** [Adobe's steps](https://www.adobe.com/acrobat/hub/compress-a-pdf-to-200kb.html) are Tools, Optimize PDF, Reduce File Size, then save. Its extra options are downsampling images, lowering image quality, flattening transparency and discarding unnecessary objects. Dartmouth's note says the command resamples and recompresses images and trims embedded fonts, and that it does nothing if the file is already as small as it can go.\n\nAdobe also runs online compressors. The tool page points out that most online compressors send your file to a server, which matters for IDs and certificates.\n\n## What if the file will not fit?\n\nAdobe says reaching 300 KB or 200 KB [may be difficult or even impossible](https://www.adobe.com/au/acrobat/hub/how-to-compress-pdf-1mb-less.html) when the starting file is large, because compression can only do so much and does not guarantee a size. Adobe also says the more you compress, the lower the quality.\n\nWhat the sources suggest:\n\n- Pick a slightly bigger limit, such as 300 KB instead of 200 KB. The tool page suggests this.\n- Tick black and white for scanned pages, which the tool page says makes files much smaller.\n- Split a long file into parts. The tool page and Adobe both suggest it, and Adobe says three 200 KB files are sometimes easier to send than one large one. That only helps if the portal accepts more than one file.\n- Run the result through the compressor again. Adobe says you may be able to compress an already compressed file, at a further cost in quality.\n\n## Can I make the scan smaller before I compress it?\n\nOften. A [2015 LinkedIn Learning article](https://learning.linkedin.com/blog/design-tips/pdfs-to-go--reduce-pdf-size-for-email) says the best moment to fix size is when you create the PDF, and that downsampling discards pixels and so costs detail.\n\nFor scanners, [Queen's University guidance](https://www.queensu.ca/accessandprivacy/guidance/technical-considerations-scanning) says resolution in dpi has to be balanced against file size, and that greyscale can cut file size greatly when colour is not essential. It warns that pure black and white (1-bit) can lose too much information and is not normally advised unless the page is only black text on white. The tool's black and white option is a different setting from a scanner's, but the warning is a good reason to read the preview before you download.\n\n## What should I check before I upload?\n\n- Open the preview at full size and check that stamps, small print and numbers are still sharp.\n- Keep the original. The tool turns pages into pictures, so the original is the only copy with selectable text and any digital signature.\n- Check the portal's wording. If it asks for a digitally signed PDF, a compressed copy will not carry the signature.\n\n## My take\n\nFor an ID, a certificate or a bank statement, I'd use the on-device tool and aim for the largest limit the portal allows, since Adobe says each step down costs quality. I'd keep the original untouched. And if the text has to stay selectable or the file is digitally signed, I'd send the original or ask the portal for a bigger limit instead of compressing.\n\n## Frequently asked questions\n\n### How do I compress a PDF to 200 KB?\n\nAdd the file to the Compress PDF to Size tool, tap 200 KB and press Compress. The tool page says it lowers quality in steps until the file fits, and shows the size you got. If it cannot reach 200 KB it tells you the smallest size it managed, and you can pick a bigger limit.\n\n### Does compressing a PDF here upload my file?\n\nNo. The tool page says the work happens in your browser, so the file stays on your device and nothing is saved. It notes that most online compressors send the file to a server. For an ID or certificate, that difference is worth checking before you choose a tool.\n\n### Why can I not select text in the compressed PDF?\n\nThe tool saves each page as a compressed picture, which is how it reaches small sizes. Its page says the text cannot be selected or searched afterwards and that a digital signature is dropped. Need the text live? Choose a larger size or send the original.\n\n### How do I compress a PDF on a Mac without extra software?\n\nOpen the PDF in Preview, choose File, then Export, and pick Reduce File Size in the Quartz Filter menu. Apple warns the result may be lower quality. Its page offers no way to set a target size, so you cannot aim for exactly 200 KB with Preview alone.\n\n### What if my PDF will not get under the limit?\n\nAdobe says 300 KB or 200 KB can be hard or impossible when the starting file is big. Try a slightly larger limit, tick black and white for plain scans, or split the file into parts if the portal accepts several files. Adobe adds that more compression means lower quality.\n\n## Sources\n\n1. [Reduce the size of a PDF in Preview on Mac](https://support.apple.com/guide/preview/prvw1509), support.apple.com\n2. [How to compress a PDF to 200KB or less and reduce PDF size](https://www.adobe.com/acrobat/hub/compress-a-pdf-to-200kb.html), adobe.com\n3. [How to Compress a PDF to 1MB or Less](https://www.adobe.com/au/acrobat/hub/how-to-compress-pdf-1mb-less.html), adobe.com\n4. [PDFs to Go](https://learning.linkedin.com/blog/design-tips/pdfs-to-go--reduce-pdf-size-for-email), linkedin.com\n5. [Adobe Acrobat reduce file size for printing or emailing](https://services.dartmouth.edu/TDClient/1806/Portal/KB/PrintArticle?ID=64816), services.dartmouth.edu\n6. [Compress PDF to 100 KB, 200 KB or Any Size](https://aashishpandey.com/tools/compress-pdf-to-size), aashishpandey.com\n7. [Save or convert to PDF or XPS in Office Desktop apps](https://support.microsoft.com/en-us/office/save-or-convert-to-pdf-d85416c5-7d77-4fd6-a216-6f4bf7c7c110), support.microsoft.com\n8. [Technical Considerations for Scanning University Documents](https://www.queensu.ca/accessandprivacy/guidance/technical-considerations-scanning), queensu.ca\n",
+  "cover": {
+    "src": "/assets/blog/compress-pdf-to-100kb-200kb-1mb-free-cover-hd.jpg",
+    "alt": "Compress PDF: a heavy file squeezed under a 200 KB limit gauge, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "compress pdf",
+    "reduce pdf size",
+    "compress pdf to 200kb",
+    "pdf under 1mb",
+    "scanned pdf"
+  ],
+  "publishAt": 1797996600000,
+  "updated": 1797942206841,
+  "words": 1451,
+  "mins": 7,
+  "seo": {
+    "title": "Compress PDF to 100 KB, 200 KB or 1 MB (Free)",
+    "description": "Compress a PDF to 100 KB, 200 KB or 1 MB with a free on-device tool, or use Mac Preview, Word and Acrobat. Steps, limits and what you give up.",
+    "ogImage": "/assets/blog/compress-pdf-to-100kb-200kb-1mb-free-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "How do I compress a PDF to 200 KB?",
+        "a": "Add the file to the Compress PDF to Size tool, tap 200 KB and press Compress. The tool page says it lowers quality in steps until the file fits, and shows the size you got. If it cannot reach 200 KB it tells you the smallest size it managed, and you can pick a bigger limit."
+      },
+      {
+        "q": "Does compressing a PDF here upload my file?",
+        "a": "No. The tool page says the work happens in your browser, so the file stays on your device and nothing is saved. It notes that most online compressors send the file to a server. For an ID or certificate, that difference is worth checking before you choose a tool."
+      },
+      {
+        "q": "Why can I not select text in the compressed PDF?",
+        "a": "The tool saves each page as a compressed picture, which is how it reaches small sizes. Its page says the text cannot be selected or searched afterwards and that a digital signature is dropped. Need the text live? Choose a larger size or send the original."
+      },
+      {
+        "q": "How do I compress a PDF on a Mac without extra software?",
+        "a": "Open the PDF in Preview, choose File, then Export, and pick Reduce File Size in the Quartz Filter menu. Apple warns the result may be lower quality. Its page offers no way to set a target size, so you cannot aim for exactly 200 KB with Preview alone."
+      },
+      {
+        "q": "What if my PDF will not get under the limit?",
+        "a": "Adobe says 300 KB or 200 KB can be hard or impossible when the starting file is big. Try a slightly larger limit, tick black and white for plain scans, or split the file into parts if the portal accepts several files. Adobe adds that more compression means lower quality."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://support.apple.com/guide/preview/prvw1509",
+        "title": "Reduce the size of a PDF in Preview on Mac - Apple Support",
+        "outlet": "support.apple.com"
+      },
+      {
+        "url": "https://www.adobe.com/acrobat/hub/compress-a-pdf-to-200kb.html",
+        "title": "How to compress a PDF to 200KB or less and reduce PDF size | Adobe Acrobat",
+        "outlet": "adobe.com"
+      },
+      {
+        "url": "https://www.adobe.com/au/acrobat/hub/how-to-compress-pdf-1mb-less.html",
+        "title": "How to Compress a PDF to 1MB or Less | Adobe Acrobat",
+        "outlet": "adobe.com"
+      },
+      {
+        "url": "https://learning.linkedin.com/blog/design-tips/pdfs-to-go--reduce-pdf-size-for-email",
+        "title": "PDFs to Go: Reduce PDF Size for Email",
+        "outlet": "linkedin.com"
+      },
+      {
+        "url": "https://services.dartmouth.edu/TDClient/1806/Portal/KB/PrintArticle?ID=64816",
+        "title": "Adobe Acrobat reduce file size for printing or emailing",
+        "outlet": "services.dartmouth.edu"
+      },
+      {
+        "url": "https://aashishpandey.com/tools/compress-pdf-to-size",
+        "title": "Compress PDF to 100 KB, 200 KB or Any Size: Free, Nothing Uploaded",
+        "outlet": "aashishpandey.com"
+      },
+      {
+        "url": "https://support.microsoft.com/en-us/office/save-or-convert-to-pdf-d85416c5-7d77-4fd6-a216-6f4bf7c7c110",
+        "title": "Save or convert to PDF or XPS in Office Desktop apps | Microsoft Support",
+        "outlet": "support.microsoft.com"
+      },
+      {
+        "url": "https://www.queensu.ca/accessandprivacy/guidance/technical-considerations-scanning",
+        "title": "Technical Considerations for Scanning University Documents | Records Management and Privacy Office",
+        "outlet": "queensu.ca"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Compress PDF to Size",
+      "PDF",
+      "Preview",
+      "Adobe Acrobat",
+      "Quartz Filter"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Under the limit",
+      "headline": "Under the size limit"
+    },
+    "art": {
+      "palette": "dark"
+    }
+  }
+}

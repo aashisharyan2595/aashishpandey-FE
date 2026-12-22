@@ -544,16 +544,15 @@
       "slug": "images-to-one-pdf-free-no-upload"
     },
     "2026-12-23": {
-      "title": "Chrome 158 patches 229 vulnerabilities: how to update and what it means",
-      "kind": "news",
-      "angle": "Biggest Chrome patch batch; plain steps to update, who is exposed",
-      "urls": [
-        "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
-      ],
+      "title": "Compress a PDF to 100 KB, 200 KB or 1 MB, Free",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Compress PDF tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
+      "urls": [],
       "score": 8,
-      "topic": "security",
-      "status": "planned",
-      "key": "chrome-158-229-vulns"
+      "status": "written",
+      "key": "compress-pdf-guide",
+      "slug": "compress-pdf-to-100kb-200kb-1mb-free"
     },
     "2026-12-24": {
       "title": "Why Microsoft offered 60,000 employees buyouts, in Nadella's words",
@@ -580,14 +579,16 @@
       "status": "planned"
     },
     "2026-12-26": {
-      "title": "How to compress a PDF to under 1 MB or 200 KB for email and forms",
-      "kind": "explainer",
-      "topic": "explainer",
-      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Compress PDF tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
-      "urls": [],
+      "title": "China expands its GTA 6 ban after a Taiwan flag controversy: what is known",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Gaming controversy, facts only from outlets; do not take a political side.",
+      "urls": [
+        "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/"
+      ],
       "score": 8,
       "status": "planned",
-      "key": "compress-pdf-guide"
+      "key": "china-gta6-ban-taiwan-flag"
     },
     "2026-12-27": {
       "title": "Malicious GGUF models on Hugging Face reached 2,400 victims: how to vet local AI models",
@@ -6221,18 +6222,6 @@
       "added": "2026-12-18"
     },
     {
-      "key": "china-gta6-ban-taiwan-flag",
-      "title": "China expands its GTA 6 ban after a Taiwan flag controversy: what is known",
-      "kind": "news",
-      "topic": "gaming",
-      "score": 8,
-      "urls": [
-        "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/"
-      ],
-      "angle": "Gaming controversy, facts only from outlets; do not take a political side.",
-      "added": "2026-12-18"
-    },
-    {
       "key": "1password-autofill-leak",
       "title": "1Password autofill leaked name, email and partial card numbers: what to check",
       "kind": "news",
@@ -7001,6 +6990,18 @@
         "https://simonwillison.net/2026/Dec/21/claude-5-6/"
       ],
       "angle": "HN threads 400 to 500 points. NO-BIAS RULE: writer is Claude; attribute user reports, give Anthropic stated policy evenly, compare with other vendors fairly. Fold into the Claude 5.6 post if that one is written first. Need Anthropic statement and a second outlet."
+    },
+    {
+      "key": "chrome-158-229-vulns",
+      "title": "Chrome 158 patches 229 vulnerabilities: how to update and what it means",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
+      ],
+      "angle": "Biggest Chrome patch batch; plain steps to update, who is exposed",
+      "added": "2026-12-22"
     }
   ],
   "covered": [
@@ -7063,6 +7064,7 @@
     "teamcity-build-agent-hijack",
     "whatsapp-sim-binding-2027",
     "cisco-asa-ftd-cvss10-exploited",
-    "image-to-pdf-guide"
+    "image-to-pdf-guide",
+    "compress-pdf-guide"
   ]
 }
