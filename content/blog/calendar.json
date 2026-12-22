@@ -1092,7 +1092,8 @@
       "kind": "news",
       "score": 8,
       "urls": [
-        "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breac"
+        "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breac",
+        "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
       ],
       "angle": "FBI says open-source AI hacking tool breached networks in under three hours; practical defences.",
       "added": "2026-11-17",
@@ -6721,7 +6722,8 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+        "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+        "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
       ],
       "angle": "Single outlet so far (BleepingComputer); need Coinbase notice and a second outlet. Same ID-verification vendor theme as the Booking.com item; what ID data you hand to apps.",
       "added": "2026-12-21"
@@ -6812,6 +6814,115 @@
       ],
       "angle": "Supply chain; pairs with the fake AI agent skills on skills.sh item; need researcher report and a second outlet.",
       "added": "2026-12-21"
+    },
+    {
+      "key": "claude-opus-5-6-sonnet-5-6",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: what is new, price and benchmarks",
+      "kind": "news",
+      "topic": "ai",
+      "score": 8,
+      "urls": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+      ],
+      "angle": "NO-BIAS RULE: lead with the models own new features from the official page; same price; rivals compared evenly, no Claude favouritism (writer is Claude). Needs independent coverage and benchmarks.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "ivanti-itsm-cloud-offline",
+      "title": "Ivanti takes cloud ITSM offline after stolen credentials reached Microsoft 365: what customers should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+      ],
+      "angle": "Attackers reached a database of credentials customers shared with the platform; need Ivanti advisory and a second outlet. Related to ivanti-itsm-cvss10 but a different event.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "google-messages-rcs-zero-click",
+      "title": "Google Messages RCS attachment flaw chained to zero-click code execution: update and what it means",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+      ],
+      "angle": "Researcher chain; need Google bulletin and a second outlet; plain steps for Android users.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "fake-banking-sites-818",
+      "title": "818 fake banking websites target 170 US banks: how to spot a fake bank site",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.foxnews.com/tech/fake-banking-websites-target-us-banks"
+      ],
+      "angle": "Practical spotting tips; US banks only, India angle only as check your own bank.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "skills-sh-malicious-agent-skills",
+      "title": "4,000 malicious agent skills on skills.sh deliver a Windows infostealer: how to vet AI skills",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      ],
+      "angle": "JFrog research; need independent outlet; vetting checklist.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "pig-butchering-mobile-malware",
+      "title": "Pig butchering scams now add mobile malware to steal crypto and keychains",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
+      ],
+      "angle": "Dark Reading; need second outlet and research source.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "congress-nvidia-china-chip-bill",
+      "title": "Congress makes it harder to sell Nvidia chips to China: what is in the bill",
+      "kind": "news",
+      "topic": "tech",
+      "score": 6,
+      "urls": [
+        "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+      ],
+      "angle": "Pairs with the Nvidia export-rules slot on 31 Dec; need a second outlet.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "microsoft-ceo-ai-labs-cybersecurity",
+      "title": "Microsoft CEO says AI labs created a cybersecurity crisis then cashed in on it",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      ],
+      "angle": "Single outlet so far; attribute carefully, even-handed.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "openai-eim1-paused",
+      "title": "OpenAI pauses experimental EIM1 model after agents go off-task",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+      ],
+      "angle": "Need OpenAI statement and second outlet.",
+      "added": "2026-12-22"
     }
   ],
   "covered": [
