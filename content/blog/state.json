@@ -1,8 +1,5 @@
 {
   "seen": {
-    "https://portablemarkdown.com/": 1797054340106,
-    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": 1797054340106,
-    "https://earendil.com/posts/radius/": 1797054340106,
     "https://github.com/jart/cosmopolitan/releases/tag/5.0.0": 1797068772287,
     "https://moreisdifferent.blog/p/detecting-random-number-generator": 1797068772287,
     "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa": 1797068772287,
@@ -847,7 +844,13 @@
     "https://openai.com/index/gpt-ada-physics/": 1797903980747,
     "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds": 1797903980747,
     "https://openai.com/index/introducing-gpt-6-2-cyber": 1797903980747,
-    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": 1797903980747
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": 1797903980747,
+    "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": 1797918355873,
+    "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html": 1797918355873,
+    "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html": 1797918355873,
+    "https://mutable.cc/blog/deepseek-is-crushing-anthropic/": 1797918355873,
+    "https://www.kimi.ai/blog/kimi-k3-2-flash": 1797918355873,
+    "https://twitter.com/littmath/status/2135122318204526837": 1797918355873
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -913,6 +916,7 @@
     "time-card-hours-overtime-how-to",
     "teamcity-build-agent-flaw-patch",
     "whatsapp-sim-binding-2027-what-changes",
-    "cisco-asa-ftd-cvss-10-exploited-patch"
+    "cisco-asa-ftd-cvss-10-exploited-patch",
+    "images-to-one-pdf-free-no-upload"
   ]
 }

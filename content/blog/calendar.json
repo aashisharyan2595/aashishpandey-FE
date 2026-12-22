@@ -6835,9 +6835,10 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+        "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
       ],
-      "angle": "Attackers reached a database of credentials customers shared with the platform; need Ivanti advisory and a second outlet. Related to ivanti-itsm-cvss10 but a different event.",
+      "angle": "Attackers reached a database of credentials customers shared with the platform; need Ivanti advisory and a second outlet. Related to ivanti-itsm-cvss10 but a different event. 22 Dec: Microsoft disclosed the campaign it links to suspected AI-assisted Storm-3429 (Entra service principals, since 19 Dec). Need Microsoft's own post.",
       "added": "2026-12-22"
     },
     {
@@ -6938,6 +6939,42 @@
         "https://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio"
       ],
       "angle": "Breach 15 Nov, found 18 Nov, notice 2 Dec, 26.5M count from CA/TX AG filings (21 Dec). Yazio help page is behind a Cloudflare check from the container, so no primary page was readable on 22 Dec news watch; evening writer: use --trade --allow-thin-sources only if it can say so plainly, or find a readable regulator filing.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "apple-ios-zero-day-dec22",
+      "title": "Apple patches an iPhone zero-day exploited in targeted attacks: what to update",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      ],
+      "angle": "Single outlet so far; need Apple's own security notes and a second outlet. CVSS 7.0, targeted attacks only: calm 'update now' tone.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "clickdimensions-offline-app-secrets",
+      "title": "ClickDimensions goes offline after app secrets abused across 18 tenants: what customers should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+      ],
+      "angle": "Single outlet so far; need the vendor notice and a second outlet.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "kimi-k3-2-flash",
+      "title": "Kimi K3.2 Flash: what Moonshot launched",
+      "kind": "review",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      ],
+      "angle": "Official page only; need independent tests and pricing.",
       "added": "2026-12-22"
     }
   ],
