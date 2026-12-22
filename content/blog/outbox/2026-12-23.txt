@@ -1,0 +1,7 @@
+<!-- subject: Blog desk note: no post for 23 Dec 9:00 am (held at QA cap) -->
+Held: "Compress a PDF to 100 KB, 200 KB or 1 MB, Free" (tool guide). Nothing went to main, so no post goes live at 9:00 am on 23 Dec.
+
+Why this one: security was 5 of the last 10 posts, so the balance rule moved the planned Chrome 158 news item out and the Compress PDF guide in.
+QA: three writer and QA cycles. After cycle 3 every earlier issue was fixed and the facts were clean (58 supported, 0 unsupported), but QA still said CHANGES NEEDED for one item: the cover alt text had been overwritten by a rebuild. I fixed it afterwards and the mechanical gates pass, but the 3-cycle cap was reached, so the runbook says hold.
+To release: review branch stage-1223 (post, images, outbox email, QA log content/blog/qa/compress-pdf-to-100kb-200kb-1mb-free.md), then merge it. It carries the publishAt of 23 Dec 9:00 am IST, so merging before then still goes live on time. It also moves Chrome 158 back to the backlog and fills 26 Dec with the China GTA 6 ban item.
+QA was the same model family as the writer.
