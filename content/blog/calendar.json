@@ -6872,7 +6872,8 @@
       "topic": "security",
       "score": 7,
       "urls": [
-        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
       ],
       "angle": "JFrog research; need independent outlet; vetting checklist.",
       "added": "2026-12-22"
@@ -7001,6 +7002,82 @@
         "https://simonwillison.net/2026/Dec/21/claude-5-6/"
       ],
       "angle": "HN threads 400 to 500 points. NO-BIAS RULE: writer is Claude; attribute user reports, give Anthropic stated policy evenly, compare with other vendors fairly. Fold into the Claude 5.6 post if that one is written first. Need Anthropic statement and a second outlet."
+    },
+    {
+      "key": "usps-cyberattack-cabal-claims",
+      "title": "USPS confirms a cyberattack after \"The Cabal\" claims data theft: what is confirmed",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+      ],
+      "angle": "One outlet so far (22 Dec 22:15 IST); need a second and the USPS statement before writing. Separate what USPS confirmed from what the group claims.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "meta-muse-whatsapp-india-cci-complaint",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed: what it means for users",
+      "kind": "news",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "https://yourstory.com/2026/12/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw",
+        "https://theprint.in/tech/meta-whatsapp-ai-ban-rival-assistants/3131143/"
+      ],
+      "angle": "India angle: MeitY summoning Meta plus a new complaint to the competition regulator. Treat all sides evenly (Meta, rivals, regulator); no slant.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "playstation-no-disk-backlash",
+      "title": "PlayStation disc-less shift: why the backlash is still going and what Sony has said",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 8,
+      "urls": [
+        "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
+        "https://www.notebookcheck.net/1349366.html",
+        "https://www.tomshardware.com/video-games/playstation/playstation-disc-petition-approaches-200000-signatures"
+      ],
+      "angle": "Fan controversy running for weeks (petition near 200,000, deleted Christmas post 22 Dec). Facts only from fetched pages; attribute reports of staff restrictions.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "pymilvus-release-pipeline-abuse",
+      "title": "Hackers abused the PyMilvus release pipeline to target cloud and AI developer credentials: what to check",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+      ],
+      "angle": "Developer audience; pair with the malicious agent skills item if both go ahead.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "openwrt-13-year-old-flaw",
+      "title": "OpenWrt patches a 13-year-old router web interface flaw that can give root access: how to update",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+      ],
+      "angle": "Home and small-office routers; plain steps to update.",
+      "added": "2026-12-22"
+    },
+    {
+      "key": "aion-na-shutdown",
+      "title": "Aion shutting down in North America: what players get and when",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/"
+      ],
+      "angle": "Low priority, one outlet.",
+      "added": "2026-12-22"
     }
   ],
   "covered": [
