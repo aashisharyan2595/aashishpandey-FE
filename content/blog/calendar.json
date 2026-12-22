@@ -6923,6 +6923,22 @@
       ],
       "angle": "Need OpenAI statement and second outlet.",
       "added": "2026-12-22"
+    },
+    {
+      "key": "yazio-data-breach-26-million",
+      "title": "Yazio data breach hits 26.5 million calorie-app users: what was exposed and what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+        "https://cyberinsider.com/yazio-data-breach-26-million-users/",
+        "https://www.privacyaffairs.com/yazio-data-breach/",
+        "https://forethreat.com/news/yazio-data-breach-dec-2026/",
+        "https://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio"
+      ],
+      "angle": "Breach 15 Nov, found 18 Nov, notice 2 Dec, 26.5M count from CA/TX AG filings (21 Dec). Yazio help page is behind a Cloudflare check from the container, so no primary page was readable on 22 Dec news watch; evening writer: use --trade --allow-thin-sources only if it can say so plainly, or find a readable regulator filing.",
+      "added": "2026-12-22"
     }
   ],
   "covered": [
