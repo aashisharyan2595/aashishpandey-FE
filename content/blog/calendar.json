@@ -556,17 +556,15 @@
       "key": "chrome-158-229-vulns"
     },
     "2026-12-24": {
-      "title": "Why Microsoft offered 60,000 employees buyouts, in Nadella's words",
+      "title": "FTC sues Roblox and its CEO over child safety claims",
       "kind": "news",
-      "angle": "Numbers, dates and stated reason only; what is not known; confirm with a second outlet.",
-      "urls": [
-        "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/"
-      ],
-      "score": 7,
-      "status": "planned",
-      "slug": "",
-      "locked": false,
-      "key": "nadella-60k-buyouts"
+      "topic": "gaming",
+      "angle": "Allegations only; Roblox disputes",
+      "urls": [],
+      "score": 10,
+      "status": "written",
+      "slug": "ftc-sues-roblox-child-safety-claims",
+      "key": "ftc-sues-roblox-child-safety"
     },
     "2026-12-25": {
       "title": "S&P considers Nvidia credit downgrade over governance and key-man risk",
@@ -7084,21 +7082,6 @@
     {
       "kind": "news",
       "added": "2026-12-23",
-      "key": "ftc-sues-roblox-child-safety",
-      "title": "FTC sues Roblox over child safety claims: what parents should know",
-      "topic": "gaming",
-      "score": 10,
-      "urls": [
-        "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-        "https://www.nbcnews.com/tech/tech-news/ftc-suing-roblox-misleading-parents-child-safety-rcna615876",
-        "https://thenextweb.com/news/ftc-sues-roblox-baszucki-child-safety-coppa",
-        "https://gamesbeat.com/ftc-sues-roblox-alleging-it-deceived-parents-about-child-safety/"
-      ],
-      "angle": "Widely covered (NBC, TNW, GamesBeat, PC Gamer). Not breaking: gaming is outside the approved breaking lanes. Parent angle; allegations only, Roblox disputes."
-    },
-    {
-      "kind": "news",
-      "added": "2026-12-23",
       "key": "sompo-japan-supplier-breach-27m",
       "title": "Sompo Japan supplier breach: up to 27.6 million records",
       "topic": "security",
@@ -7154,6 +7137,18 @@
         "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
       ],
       "angle": "Pairs with the NSA post-quantum post; need Meta/WhatsApp own page and a second outlet.",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "nadella-60k-buyouts",
+      "title": "Why Microsoft offered 60,000 employees buyouts, in Nadella's words",
+      "kind": "news",
+      "topic": "tech",
+      "score": 7,
+      "urls": [
+        "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/"
+      ],
+      "angle": "Numbers, dates and stated reason only; what is not known; confirm with a second outlet.",
       "added": "2026-12-23"
     }
   ],
@@ -7217,6 +7212,7 @@
     "teamcity-build-agent-hijack",
     "whatsapp-sim-binding-2027",
     "cisco-asa-ftd-cvss10-exploited",
-    "image-to-pdf-guide"
+    "image-to-pdf-guide",
+    "ftc-sues-roblox-child-safety"
   ]
 }
