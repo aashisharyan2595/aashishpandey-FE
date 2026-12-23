@@ -6326,9 +6326,10 @@
       "score": 8,
       "topic": "security",
       "urls": [
-        "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+        "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+        "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
       ],
-      "angle": "Unauthenticated code execution, exploited in attacks; patch steps for admins; needs a second outlet and the ServiceNow advisory before writing",
+      "angle": "Unauthenticated code execution, exploited in attacks; patch steps for admins; needs a second outlet and the ServiceNow advisory before writing CISA KEV listing 23 Dec.",
       "added": "2026-12-18"
     },
     {
@@ -6836,7 +6837,8 @@
       "score": 8,
       "urls": [
         "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-        "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+        "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
       ],
       "angle": "Attackers reached a database of credentials customers shared with the platform; need Ivanti advisory and a second outlet. Related to ivanti-itsm-cvss10 but a different event. 22 Dec: Microsoft disclosed the campaign it links to suspected AI-assisted Storm-3429 (Entra service principals, since 19 Dec). Need Microsoft's own post.",
       "added": "2026-12-22"
@@ -7117,6 +7119,42 @@
         "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
       ],
       "angle": "One outlet (The Hacker News). Small-business angle."
+    },
+    {
+      "key": "trellix-critical-flaws-zero-day",
+      "title": "Critical Trellix vulnerabilities linked to zero-day attacks: what to patch",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+      ],
+      "angle": "Trade-only so far (SecurityWeek). Need vendor advisory and a second outlet; patch steps for admins.",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "voya-financial-data-breach",
+      "title": "Voya Financial discloses data breach affecting thousands: what customers should do",
+      "kind": "news",
+      "score": 6,
+      "topic": "finance",
+      "urls": [
+        "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+      ],
+      "angle": "Retirement and insurance firm; find the state AG notice for counts and what was exposed.",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "whatsapp-hybrid-post-quantum-encryption",
+      "title": "WhatsApp rolls out hybrid post-quantum encryption for one-on-one chats: what changes",
+      "kind": "news",
+      "score": 6,
+      "topic": "tech",
+      "urls": [
+        "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+      ],
+      "angle": "Pairs with the NSA post-quantum post; need Meta/WhatsApp own page and a second outlet.",
+      "added": "2026-12-23"
     }
   ],
   "covered": [
