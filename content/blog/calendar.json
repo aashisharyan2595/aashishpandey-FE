@@ -7150,6 +7150,102 @@
       ],
       "angle": "Numbers, dates and stated reason only; what is not known; confirm with a second outlet.",
       "added": "2026-12-23"
+    },
+    {
+      "key": "grafana-sql-expressions-critical-rce",
+      "title": "Grafana patches critical SQL expressions flaw that lets viewers run code: what to update",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+      ],
+      "angle": "",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "itchio-data-breach-early-users",
+      "title": "itch.io discloses data breach affecting early users: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+      ],
+      "angle": "",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "darksword-news-sites-iphone-theft",
+      "title": "DarkSword exploit kit on news sites steals iPhone passwords and crypto wallets: how to protect your phone",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+      ],
+      "angle": "",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "dnssec-forged-answers-flaw",
+      "title": "DNSSEC flaw let attackers get forged DNS answers accepted by major resolvers",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+      ],
+      "angle": "",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "cloudflare-3000-percent-attack-calls",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls as AI hacking takes off",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      ],
+      "angle": "",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "ai-hijacked-gaming-download-sites",
+      "title": "Attacker uses AI to hijack five gaming and software download sites to spread Windows malware",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+      ],
+      "angle": "",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "scylladb-jenkins-stolen-credentials",
+      "title": "ScyllaDB attacker got back in with credentials left in Jenkins: the credential-cleanup lesson",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+      ],
+      "angle": "",
+      "added": "2026-12-23"
+    },
+    {
+      "key": "ai-campaign-aerospace-defense",
+      "title": "AI-assisted campaign targets aerospace and defense firms in US and Europe",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
+      ],
+      "angle": "",
+      "added": "2026-12-23"
     }
   ],
   "covered": [
