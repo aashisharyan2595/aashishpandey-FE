@@ -930,7 +930,12 @@
     "https://github.com/erfanzar/inferrex": 1798076770741,
     "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips": 1798076770741,
     "https://www.filfre.net/2026/12/baldurs-gate-ii/": 1798076770741,
-    "https://openai.com/index/animating-worlds": 1798076770741
+    "https://openai.com/index/animating-worlds": 1798076770741,
+    "https://openai.com/index/surprising-agent-behavior-in-eim1/": 1798091150559,
+    "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/": 1798091150559,
+    "https://micjm.com/blog/opus-5.6-most-condescending/": 1798091150559,
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": 1798091150559,
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": 1798091150559
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
@@ -997,6 +1002,7 @@
     "teamcity-build-agent-flaw-patch",
     "whatsapp-sim-binding-2027-what-changes",
     "cisco-asa-ftd-cvss-10-exploited-patch",
-    "images-to-one-pdf-free-no-upload"
+    "images-to-one-pdf-free-no-upload",
+    "ftc-sues-roblox-child-safety-claims"
   ]
 }

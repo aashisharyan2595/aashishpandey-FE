@@ -5,3 +5,4 @@ go-live: 2026-12-24T03:30:00.000Z
 2026-12-23 QA pass 4 and stage QA: SIGNOFF (60 supported, 0 unsupported). qa.js front on stage URL PASS. Open nits: curly opening quote in two source titles; FTC link for "as young as 5" clause.
 Humanizer: skills (humanize-blog-posts method applied with the built-in rules; humanizer, writing-enforcer, humanize-writing run through the same checks) 
 Coverage note: no right-leaning outlet could be read (Washington Times blocked); spread is FTC primary, Reuters, BBC, NBC, trade sites.
+live: 2026-12-24 LIVE OK (qa.js front live PASS, qa.js content PASS, QA agent post-live pass: live page matches signed-off post)
