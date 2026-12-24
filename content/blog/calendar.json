@@ -799,9 +799,10 @@
       "title": "Barnes & Noble data breach via a service provider: what customers should do",
       "kind": "news",
       "topic": "security",
-      "angle": "Retail breach through a vendor; what is confirmed, what customers should check; need 2nd outlet and company notice",
+      "angle": "Retail breach through a vendor; what is confirmed, what customers should check; need 2nd outlet and company notice | 2026-12-24: BleepingComputer reports DigiCert and Barnes & Noble sites compromised to steal credit cards (skimming); check whether this is the same incident",
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+        "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+        "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
       ],
       "score": 8,
       "status": "planned",
@@ -7246,6 +7247,114 @@
       ],
       "angle": "",
       "added": "2026-12-23"
+    },
+    {
+      "key": "casio-yotpo-breach",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+      ],
+      "angle": "Third-party review-platform breach; what was exposed, what customers check; need a second outlet",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "wa-sync-whatsapp-web-malware",
+      "title": "WA Sync malware steals WhatsApp Web sessions, cookies and saved passwords: how to protect yourself",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+      ],
+      "angle": "Big for India (WhatsApp Web); log out linked devices, browser password hygiene; need a second outlet",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "mongodb-ops-manager-password-reset",
+      "title": "Critical MongoDB Ops Manager flaw lets unauthenticated attackers reset admin passwords: what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+      ],
+      "angle": "Patch advisory; affected versions from vendor advisory",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "brotato-workshop-ai-malicious-mods",
+      "title": "Brotato suspends Steam Workshop over malicious AI-made mods: what players should know",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+      ],
+      "angle": "Mod safety for players; need developer statement and a second outlet",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "w3c-account-breach-password-reset",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+      ],
+      "angle": "Web standards body breach; reused-password angle",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "australia-agencies-holiday-pause",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+      ],
+      "angle": "Why holidays are a favourite time for attacks; what small businesses can copy",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "syncpress-wordpress-campaign",
+      "title": "SyncPress campaign hits WordPress sites: what site owners should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
+      ],
+      "angle": "Site owners; need vendor or researcher source",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "cmu-duke-ai-assisted-cyberattacks",
+      "title": "Carnegie Mellon and Duke face AI-assisted cyberattacks",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
+      ],
+      "angle": "Pairs with the AI-attack wave items already in backlog; facts from outlets only",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "altman-federal-ai-agency",
+      "title": "Sam Altman proposes a federal AI safety agency",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      ],
+      "angle": "Policy explainer; treat all labs evenly",
+      "added": "2026-12-24"
     }
   ],
   "covered": [
