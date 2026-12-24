@@ -599,14 +599,16 @@
       "status": "planned"
     },
     "2026-12-28": {
-      "title": "GTA 6 morality system: what Rockstar says players may reject",
+      "title": "Dutch court orders Meta to halt smart glasses sales in the Netherlands: what it means",
       "kind": "news",
-      "topic": "gaming",
-      "angle": "Quotes from Rockstar North only as reported.",
+      "topic": "tech",
+      "angle": "Court ruling 24 Dec 2026, interim relief, who sued and why; Meta response only as reported",
       "urls": [
-        "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/"
+        "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+        "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
       ],
-      "score": 6,
+      "score": 8,
       "status": "planned"
     },
     "2026-12-29": {
@@ -7410,6 +7412,69 @@
         "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
       ],
       "angle": "What a credit watch means, what is stated",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "papercut-ai-assisted-zero-day",
+      "title": "PaperCut NG and MF servers hit by AI-assisted zero-day attacks: what admins should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      ],
+      "angle": "What PaperCut says, what is confirmed vs reported",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "kfc-japan-breach-17m",
+      "title": "KFC Japan warns of a breach affecting up to 17.45 million customers",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+      ],
+      "angle": "What the company says was exposed; what customers should check",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "card-skimming-300-payment-pages",
+      "title": "Card-skimming loaders found on 300+ payment pages, including tax and Social Security portals",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+      ],
+      "angle": "How to check a payment page; what is confirmed",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "meta-glasses-netherlands-ban",
+      "title": "Dutch court orders Meta to halt smart glasses sales in the Netherlands: what it means",
+      "kind": "news",
+      "topic": "tech",
+      "score": 8,
+      "urls": [
+        "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+        "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+      ],
+      "angle": "Court ruling 24 Dec 2026, interim relief, who sued and why; Meta response only as reported",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "gta6-morality-system",
+      "title": "GTA 6 morality system: what Rockstar says players may reject",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 6,
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/"
+      ],
+      "angle": "Quotes from Rockstar North only as reported.",
       "added": "2026-12-24"
     }
   ],
