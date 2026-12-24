@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/": 1797227152168,
-    "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": 1797227152168,
-    "https://news.ycombinator.com/item?id=50876124": 1797227152168,
-    "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/": 1797241554367,
-    "https://www.npr.org/2026/12/14/nx-s1-6074593/director-of-national-employment-law-project-discusses-hacking-in-several-states": 1797241554367,
-    "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/": 1797241554367,
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": 1797241554367,
-    "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": 1797241554367,
-    "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": 1797241554367,
-    "https://nvd.nist.gov/vuln/detail/cve-2026-146431": 1797241554367,
-    "https://vurt.org/articles/leaving-canonical/": 1797241554367,
-    "https://news.ycombinator.com/item?id=50880426": 1797241554367,
     "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/": 1797266759638,
     "https://www.foxnews.com/tech/apple-removes-19-fake-apps-targeting-facebook-accounts": 1797266759638,
     "https://www.gamespot.com/articles/injustice-3-has-a-new-batman-and-hes-already-got-some-experience-under-the-cowl/": 1797266759638,
@@ -935,7 +923,15 @@
     "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/": 1798091150559,
     "https://micjm.com/blog/opus-5.6-most-condescending/": 1798091150559,
     "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": 1798091150559,
-    "https://openai.com/index/surprising-agent-behavior-in-eim1": 1798091150559
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": 1798091150559,
+    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": 1798105556815,
+    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": 1798105556815,
+    "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/": 1798105556815,
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": 1798105556815,
+    "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/": 1798105556815,
+    "https://www.fermionresearch.com/research/neutrino-2/": 1798105556815,
+    "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": 1798105556815,
+    "https://devin.ai/blog/neon-vs-opus": 1798105556815
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",

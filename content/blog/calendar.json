@@ -7355,6 +7355,50 @@
       ],
       "angle": "Policy explainer; treat all labs evenly",
       "added": "2026-12-24"
+    },
+    {
+      "key": "windows-smb-signing-unpatched",
+      "title": "Microsoft warns of unpatched SMB signing flaw in Windows 11 and Server",
+      "kind": "news",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ],
+      "angle": "Who is affected (SMB over RDMA), the three temporary options, no patch date yet",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "hf-repos-ai-attack-tests",
+      "title": "40+ Hugging Face repositories used to test attacks on AI infrastructure",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+      ],
+      "angle": "Ties to the malicious GGUF slot; how to vet repos",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "anthropic-scanner-21000-fixes",
+      "title": "Open source projects fix 21,000 issues found by an AI scanner",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+      ],
+      "angle": "Neutral framing, vendor is Anthropic; cover maintainers view too",
+      "added": "2026-12-24"
+    },
+    {
+      "key": "quantum-catdv-zero-days",
+      "title": "Quantum CatDV zero-days exploited to create admin accounts",
+      "kind": "news",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+      ],
+      "angle": "Niche media-asset software",
+      "added": "2026-12-24"
     }
   ],
   "covered": [
