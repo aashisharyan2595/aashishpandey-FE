@@ -567,15 +567,15 @@
       "key": "ftc-sues-roblox-child-safety"
     },
     "2026-12-25": {
-      "title": "S&P considers Nvidia credit downgrade over governance and key-man risk",
-      "kind": "news",
-      "topic": "finance",
-      "angle": "What a credit watch means, what is stated",
-      "urls": [
-        "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-      ],
+      "title": "Character limits for X, SMS, Instagram and Google",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Character counter tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
+      "urls": [],
       "score": 8,
-      "status": "planned"
+      "status": "written",
+      "slug": "character-limits-x-sms-instagram-google",
+      "key": "character-counter-guide"
     },
     "2026-12-26": {
       "title": "How to compress a PDF to under 1 MB or 200 KB for email and forms",
@@ -752,14 +752,14 @@
       "topic": "security"
     },
     "2027-01-10": {
-      "title": "How many characters is that? Count characters, words and limits for forms, bios and SMS",
+      "title": "How to make a strong password that you can still remember",
       "kind": "explainer",
       "topic": "explainer",
-      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Character counter tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Password generator tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary (NIST or CISA); use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
       "urls": [],
       "score": 8,
       "status": "planned",
-      "key": "character-counter-guide"
+      "key": "password-generator-guide"
     },
     "2027-01-11": {
       "title": "How to make a strong password you can actually remember, and when to use a generator",
@@ -7399,6 +7399,18 @@
       ],
       "angle": "Niche media-asset software",
       "added": "2026-12-24"
+    },
+    {
+      "key": "sp-nvidia-credit-watch",
+      "title": "S&P considers Nvidia credit downgrade over governance and key-man risk",
+      "kind": "news",
+      "topic": "finance",
+      "score": 8,
+      "urls": [
+        "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+      ],
+      "angle": "What a credit watch means, what is stated",
+      "added": "2026-12-24"
     }
   ],
   "covered": [
@@ -7462,6 +7474,7 @@
     "whatsapp-sim-binding-2027",
     "cisco-asa-ftd-cvss10-exploited",
     "image-to-pdf-guide",
-    "ftc-sues-roblox-child-safety"
+    "ftc-sues-roblox-child-safety",
+    "character-counter-guide"
   ]
 }

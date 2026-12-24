@@ -1,0 +1,110 @@
+{
+  "title": "Character limits for X, SMS, Instagram and Google",
+  "slug": "character-limits-x-sms-instagram-google",
+  "excerpt": "Limits for X, SMS, Instagram and Google, and why an emoji, a link or a curly quote can change the count. A free tool counts yours as you type.",
+  "body": "> **Quick answer.** X allows 280 characters but counts an emoji as 2 and a link as 23. A basic SMS holds 160, and one emoji or curly quote cuts it to 70. Google sets no fixed limit and cuts titles by width. Use a free counter, then check in the app.\n\n## The short answer\n\nEach platform states its limit in characters and counts them its own way. X allows 280 characters in a post, yet an emoji counts as two and a link counts as 23. A standard SMS holds 160 characters, and one emoji or curly quote drops a message to 70. Google has no character limit for page titles or descriptions at all, only a point where it cuts them off. The free [Character counter](/tools/character-counter) shows your count next to eight common limits as you type. It counts an emoji as one, which matters for X and SMS, and the sections below cover how to adjust.\n\n![How X counts characters: a letter counts 1, an emoji counts 2 and a link counts 23](/assets/blog/character-limits-x-sms-instagram-google-art-x-weights-hd.jpg \"X counts a letter as 1, an emoji as 2 and any link as 23 characters, whatever its real length.\")\n\n## The limits most people look up\n\nThese come from the platforms' own pages where I could read one, and otherwise from [ContentMate's table](https://contentmate.eu/en/blog/social-media-character-limits-guide), which says every value was checked against help pages or developer documentation.\n\n- X post: 280 characters, per [X's developer documentation](https://docs.x.com/fundamentals/counting-characters). ContentMate lists 160 for an X bio and 25,000 for a post from a Premium account.\n- Instagram: 2,200 for a caption and 150 for a bio, according to ContentMate, which cites Meta's developer docs and Instagram Help.\n- LinkedIn: 3,000 for a post and 220 for a headline, again from ContentMate.\n- YouTube: 100 for a title, from the same table.\n- SMS: 160 for one message in the basic character set, 70 when the text needs Unicode, per [Twilio](https://www.twilio.com/docs/glossary/what-sms-character-limit).\n\n[Charcounter](https://charcounter.com/en/guides/social-media-character-limits/) adds a warning that platforms change their limits from time to time, and that the composer inside each app is the final authority.\n\n## How X counts a post\n\n[X's documentation](https://docs.x.com/fundamentals/counting-characters) says most characters, including Latin letters and punctuation, count as 1. Emoji and Chinese, Japanese and Korean characters count as 2, which caps a post at 140 of them. A family emoji built from four emoji joined together still counts as 2.\n\nLinks are the bigger surprise. X wraps every URL in its t.co shortener and counts it as 23 characters, whatever the original length. [AdaptlyPost](https://adaptlypost.com/blog/t-co-link) notes that X's consumer help page confirms the wrapping but publishes no figure, so the 23 comes from the developer docs. Attached media counts as 0, hashtags count like any other text, and the @mentions X fills in at the start of a reply do not count.\n\nOur counter treats an emoji as one character and a link as its real length. For an X post, add one for each emoji and check how long your link looks to X, which is 23. The tool's own page says some platforms count emoji as two, so leave a little room.\n\n## Why one emoji can halve an SMS\n\n[Twilio's guide](https://www.twilio.com/docs/glossary/what-sms-character-limit) explains the rule. SMS originally allowed 140 bytes, which is 160 characters when each takes 7 bits. That character set, GSM-7, has 128 characters and is not the same as ASCII. Anything outside it, such as an emoji or a Chinese character, switches the whole message to a two-byte encoding called UCS-2, and the limit for one message falls from 160 to 70.\n\nTwilio's own example is a curly quotation mark. A text editor can turn a straight quote into a curly one without telling you, and that single character is enough to cut the limit from 160 to 70. The [mujeebrehman.com cheat sheet](https://mujeebrehman.com/guides/character-limits-cheat-sheet/) warns that curly quotes and dashes pasted from a word processor can trigger Unicode in the same way.\n\nLonger messages are split into segments. A GSM-7 segment carries 153 characters, because seven are used for a header that tells the phone how to reassemble the parts. A UCS-2 segment carries 67. Twilio says a 161-character GSM-7 message goes out as two segments, one with 153 characters and one with 8, and that it bills SMS per segment. It also says a 140-character message with one non-GSM character splits into two segments.\n\nTwilio says scripts outside basic Latin need UCS-2. The Character counter's page says the same about Hindi: an SMS in it is about 70 characters per message. The tool's SMS bar always measures against 160, so with Hindi, an emoji or curly quotes, read the limit as 70 yourself.\n\n## Google titles and descriptions are about width\n\nGoogle's documentation says there is [no limit on how long a title element can be](https://developers.google.com/search/docs/appearance/title-link), but the title link is truncated in results as needed, typically to fit the device width. It says the same about [meta descriptions](https://developers.google.com/search/docs/appearance/snippet?hl=en), and adds that it sometimes uses the description and sometimes text from the page, whichever it thinks describes the page better.\n\nSo any number is a guide. Charcounter puts the title at roughly 580 pixels and the description at roughly 920 pixels. The mujeebrehman.com sheet says titles of about 50 to 60 characters and descriptions of about 150 to 160 usually show in full. The counter's bars use 60 and 160 for that reason.\n\n## What shows before \"more\"\n\nA caption can run to 2,200 characters on Instagram, but readers see only the start. Charcounter puts that at about the first 125 characters for Instagram and about 200 for LinkedIn. ContentMate says no major platform publishes a fixed number for regular posts, because it depends on the device, font size and line breaks, and that the widely quoted 125 for Instagram comes from Meta's recommendation for ad copy. Treat it as a rough guide and put the point in the first line.\n\n## Spaces, words and forms\n\nSpaces usually count, [the mujeebrehman.com sheet says](https://mujeebrehman.com/guides/character-limits-cheat-sheet/), but some forms count without them, so read the instructions on an application or exam answer. The Character counter shows both numbers, plus words, sentences, paragraphs and lines. Its page says reading time assumes 200 words a minute and speaking time 130.\n\n## What to do\n\n1. Paste your text into the [Character counter](/tools/character-counter). The page says counting happens in your browser and nothing is sent anywhere.\n2. Read the character count that matches your form, with or without spaces.\n3. Look at the bar for your platform. It turns red when you pass the limit.\n4. Adjust by hand for the cases above: one extra per emoji and 23 for a link on X, 70 for SMS with Hindi, emoji or curly quotes.\n5. If you pasted from a document, use Remove extra spaces or Remove line breaks, then Copy text.\n6. Paste it into the app and let its own composer have the last word.\n\n## What the counter does not know yet\n\nThe tool does not apply X's weights, does not switch the SMS limit to 70 by itself and does not measure pixels for Google. You apply those by hand.\n\n## My take\n\nI'd use any counter as a first check and let the app's own composer have the final word, since the sources agree that platforms change their limits and count differently. For SMS, I'd assume 70 whenever a message has Hindi, an emoji or text pasted from a word processor. For X, I'd leave a few characters spare when a post has emoji or a link. For Google, I'd put the main words early in the title and stop worrying about the exact count.\n\n## Frequently asked questions\n\n### How many characters can I post on X?\n\nA post can hold 280 characters, according to X. Most characters count as 1, but emoji and Chinese, Japanese and Korean characters count as 2, and every link counts as 23 whatever its length. Our Character counter counts an emoji as one, so add the difference yourself when a post is near the limit.\n\n### Why does one emoji change my SMS limit?\n\nAn emoji is not in the basic SMS character set, so the whole message switches to a two-byte encoding. Twilio says that cuts one message from 160 characters to 70, and each segment of a longer message from 153 to 67. A curly quote pasted from a word processor can do the same.\n\n### How long should a Google title and meta description be?\n\nGoogle sets no limit but cuts both to fit the device width. Charcounter puts the title at about 580 pixels and the description at about 920, and the mujeebrehman.com sheet says 50 to 60 characters and 150 to 160 usually show in full. The counter on this site uses 60 and 160 as its guide.\n\n### Do spaces count as characters?\n\nUsually yes, but some forms count without them, so read the form instructions first. The Character counter on this site shows the count with spaces and without, plus words, sentences, paragraphs and lines, so you can use whichever number your form asks for. The page says nothing you type is sent anywhere.\n\n### How much of an Instagram caption shows before more?\n\nCharcounter puts it at about the first 125 characters, though the full caption can run to 2,200. ContentMate says no major platform publishes a fixed number for regular posts and that 125 comes from Meta advice for ad copy, so treat it as a rough guide and put your point first.\n\n## Sources\n\n1. [How long can a message be?](https://www.twilio.com/docs/glossary/what-sms-character-limit), twilio.com\n2. [Counting Characters](https://docs.x.com/fundamentals/counting-characters), docs.x.com\n3. [Social Media Character Limits 2026](https://charcounter.com/en/guides/social-media-character-limits/), charcounter.com\n4. [Social Media Character Limits 2026: Instagram, LinkedIn, Facebook & X](https://contentmate.eu/en/blog/social-media-character-limits-guide), contentmate.eu\n5. [What a t.co Link Costs Your X Post](https://adaptlypost.com/blog/t-co-link), adaptlypost.com\n6. [Character Limits Cheat Sheet 2026](https://mujeebrehman.com/guides/character-limits-cheat-sheet/), mujeebrehman.com\n7. [Influencing Title Links in Google Search | Google Search Central | Documentation](https://developers.google.com/search/docs/appearance/title-link), developers.google.com\n8. [How to Write Meta Descriptions | Google Search Central | Documentation](https://developers.google.com/search/docs/appearance/snippet?hl=en), developers.google.com\n",
+  "cover": {
+    "src": "/assets/blog/character-limits-x-sms-instagram-google-cover-hd.jpg",
+    "alt": "Character limits: SMS bubble with one emoji dropping the limit from 160 to 70, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "character counter",
+    "character limits",
+    "SMS character limit",
+    "X character limit",
+    "Instagram bio length"
+  ],
+  "publishAt": 1798169400000,
+  "updated": 1798114988011,
+  "words": 1540,
+  "mins": 8,
+  "seo": {
+    "title": "Character limits: X, SMS, Instagram, Google",
+    "description": "Character limits for X, SMS, Instagram and Google, and how emoji, links and curly quotes change the count. Count your own text free in your browser.",
+    "ogImage": "/assets/blog/character-limits-x-sms-instagram-google-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "How many characters can I post on X?",
+        "a": "A post can hold 280 characters, according to X. Most characters count as 1, but emoji and Chinese, Japanese and Korean characters count as 2, and every link counts as 23 whatever its length. Our Character counter counts an emoji as one, so add the difference yourself when a post is near the limit."
+      },
+      {
+        "q": "Why does one emoji change my SMS limit?",
+        "a": "An emoji is not in the basic SMS character set, so the whole message switches to a two-byte encoding. Twilio says that cuts one message from 160 characters to 70, and each segment of a longer message from 153 to 67. A curly quote pasted from a word processor can do the same."
+      },
+      {
+        "q": "How long should a Google title and meta description be?",
+        "a": "Google sets no limit but cuts both to fit the device width. Charcounter puts the title at about 580 pixels and the description at about 920, and the mujeebrehman.com sheet says 50 to 60 characters and 150 to 160 usually show in full. The counter on this site uses 60 and 160 as its guide."
+      },
+      {
+        "q": "Do spaces count as characters?",
+        "a": "Usually yes, but some forms count without them, so read the form instructions first. The Character counter on this site shows the count with spaces and without, plus words, sentences, paragraphs and lines, so you can use whichever number your form asks for. The page says nothing you type is sent anywhere."
+      },
+      {
+        "q": "How much of an Instagram caption shows before more?",
+        "a": "Charcounter puts it at about the first 125 characters, though the full caption can run to 2,200. ContentMate says no major platform publishes a fixed number for regular posts and that 125 comes from Meta advice for ad copy, so treat it as a rough guide and put your point first."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.twilio.com/docs/glossary/what-sms-character-limit",
+        "title": "How long can a message be? | Twilio",
+        "outlet": "twilio.com"
+      },
+      {
+        "url": "https://docs.x.com/fundamentals/counting-characters",
+        "title": "Counting Characters - X",
+        "outlet": "docs.x.com"
+      },
+      {
+        "url": "https://charcounter.com/en/guides/social-media-character-limits/",
+        "title": "Social Media Character Limits 2026: X, Instagram, LinkedIn, TikTok & More",
+        "outlet": "charcounter.com"
+      },
+      {
+        "url": "https://contentmate.eu/en/blog/social-media-character-limits-guide",
+        "title": "Social Media Character Limits 2026: Instagram, LinkedIn, Facebook & X | ContentMate",
+        "outlet": "contentmate.eu"
+      },
+      {
+        "url": "https://adaptlypost.com/blog/t-co-link",
+        "title": "What a t.co Link Costs Your X Post | AdaptlyPost",
+        "outlet": "adaptlypost.com"
+      },
+      {
+        "url": "https://mujeebrehman.com/guides/character-limits-cheat-sheet/",
+        "title": "Character Limits Cheat Sheet 2026: Instagram, LinkedIn and TikTok",
+        "outlet": "mujeebrehman.com"
+      },
+      {
+        "url": "https://developers.google.com/search/docs/appearance/title-link",
+        "title": "Influencing Title Links in Google Search | Google Search Central | Documentation | Google for Developers",
+        "outlet": "developers.google.com"
+      },
+      {
+        "url": "https://developers.google.com/search/docs/appearance/snippet?hl=en",
+        "title": "How to Write Meta Descriptions | Google Search Central | Documentation | Google for Developers",
+        "outlet": "developers.google.com"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Character counter",
+      "X",
+      "SMS",
+      "Instagram",
+      "Google Search"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Emoji change the maths",
+      "headline": "Emoji change the maths"
+    },
+    "art": {
+      "palette": "dark"
+    }
+  }
+}
