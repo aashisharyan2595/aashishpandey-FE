@@ -1,17 +1,5 @@
 {
   "seen": {
-    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": 1797327949263,
-    "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/": 1797327949263,
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/": 1797327949263,
-    "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html": 1797327949263,
-    "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": 1797327949263,
-    "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/": 1797327949263,
-    "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/": 1797327949263,
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": 1797327949263,
-    "https://github.com/ds-kimi/keytremor": 1797327949263,
-    "https://rfd.shared.oxide.computer/rfd/0801": 1797327949263,
-    "https://mrlokans.work/posts/towards-a-more-secure-local-environment/": 1797327949263,
-    "https://www.lighthousereports.com/investigation/hidden-exploits/": 1797327949263,
     "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/": 1797353161597,
     "https://www.pcgamer.com/hardware/wikipedias-hardware-costs-tripled-this-year-with-no-sign-of-easing-in-the-near-future-as-costly-bot-and-scraper-traffic-hit/": 1797353161597,
     "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/": 1797353161597,
@@ -881,7 +869,15 @@
     "https://news.ycombinator.com/item?id=51039205": 1798163156040,
     "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/": 1798163156040,
     "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight": 1798163156040,
-    "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/": 1798177576301
+    "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/": 1798177576301,
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": 1798191957557,
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": 1798191957557,
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": 1798191957557,
+    "https://twitter.com/wufang40615703/status/2136311263143874671": 1798191957557,
+    "https://calif.io/research/airdrop": 1798191957557,
+    "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records": 1798191957557,
+    "https://mackgrenfell.com/berlin-wall": 1798191957557,
+    "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness": 1798191957557
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",

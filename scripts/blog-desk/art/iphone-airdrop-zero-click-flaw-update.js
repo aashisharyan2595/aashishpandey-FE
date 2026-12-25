@@ -1,0 +1,15 @@
+// Cover: a drawn iPhone with an open padlock and a file arriving by radio arcs, hook "Patched. Not finished." In-post: what iOS 27.3.1 closes and what Calif says is still open. Light cool ground, one blue accent.
+const { head, mk, svg } = require('../art.js');
+const BG = '#eaf1fb', INK = '#14182b', AC = '#2557d6', OK = '#2f7d4f', WARN = '#c2410c';
+const phone = `<g transform="rotate(-5 860 330)"><rect x="740" y="90" width="240" height="440" rx="40" fill="#fff" stroke="${INK}" stroke-width="8"/><rect x="766" y="150" width="188" height="320" rx="14" fill="#dfe8f7" stroke="${INK}" stroke-width="4"/><rect x="826" y="112" width="68" height="14" rx="7" fill="${INK}"/><rect x="800" y="300" width="120" height="96" rx="14" fill="${AC}"/><path d="M826 300 V272 a34 34 0 0 1 68 0 V280" fill="none" stroke="${AC}" stroke-width="12" stroke-linecap="round"/><circle cx="860" cy="346" r="12" fill="#fff"/></g><path d="M620 250 a130 130 0 0 1 0 160 M570 215 a190 190 0 0 1 0 230 M520 180 a250 250 0 0 1 0 300" fill="none" stroke="${AC}" stroke-width="10" stroke-linecap="round"/><g transform="translate(468 300) rotate(-8)"><rect width="104" height="130" rx="10" fill="#fff" stroke="${INK}" stroke-width="6"/><path d="M20 40 H84 M20 66 H84 M20 92 H60" stroke="${INK}" stroke-width="6" stroke-linecap="round"/></g>`;
+const row = (y, ok, t) => `<rect x="540" y="${y}" width="620" height="104" rx="18" fill="#fff" stroke="${INK}" stroke-width="4"/><circle cx="604" cy="${y + 52}" r="34" fill="${ok ? OK : WARN}"/>${ok ? `<path d="M588 ${y + 52} l12 14 l22 -26" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>` : `<path d="M604 ${y + 34} v22 M604 ${y + 68} v2" stroke="#fff" stroke-width="9" stroke-linecap="round"/>`}<text x="662" y="${y + 63}" font-family="Geist" font-weight="700" font-size="29" fill="${INK}">${t}</text>`;
+module.exports = {
+  slug: 'iphone-airdrop-zero-click-flaw-update',
+  palette: 'light',
+  cover: { alt: 'iPhone AirDrop flaw: phone with an open padlock and a file arriving by radio waves, Aashish Pandey blog',
+    html: `<div id="g" style="background:${BG};color:${INK}">${svg(phone)}
+${head(`Patched.<br><i style="color:${AC}">Not finished.</i>`, { c: INK, k: AC, kick: 'AIRDROP FLAW', t: 110, w: 480 })}${mk()}</div>` },
+  art: [{ name: 'open-routes', alt: 'AirDrop flaw routes: certificate bug closed in iOS 27.3.1, stolen key and nearby stranger bug still open, per Calif', caption: 'iOS 27.3.1 closes the certificate route; Calif says a stolen key and a separate nearby bug still work on it.', before: 'What the update does not close',
+    html: `<div id="g" style="background:${BG}">${svg(`${row(60, true, 'Certificate bug: fixed in 27.3.1')}${row(176, false, 'Stolen key from a hacked device')}${row(292, false, 'Separate nearby-stranger bug')}${row(408, false, 'Lockdown: asks, sender trusted')}`)}
+${head(`Fixed, and<br>what is <i style="color:${AC}">not.</i>`, { c: INK, k: AC, kick: 'AFTER THE UPDATE', t: 110, w: 480, font: "400 84px/.92 'Instrument Serif'" })}${mk('right:auto;left:64px')}</div>` }],
+};

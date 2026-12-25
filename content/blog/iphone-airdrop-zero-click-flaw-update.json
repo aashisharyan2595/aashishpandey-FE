@@ -1,0 +1,96 @@
+{
+  "title": "iPhone AirDrop flaw: what Calif showed and what to do",
+  "slug": "iphone-airdrop-zero-click-flaw-update",
+  "excerpt": "Calif showed a patched iOS flaw could open files over AirDrop without a tap. Here is what is confirmed, what is not, and what to do.",
+  "body": "> **Quick answer.** Calif showed on December 24, 2026 that a flaw Apple fixed in iOS 27.3.1 could let a nearby laptop push a file onto an iPhone over AirDrop with no tap. Update every device on your Apple Account. Calif says two other routes still work.\n\n## What happened\n\nOn December 24, 2026, the security firm Calif published research showing that a bug Apple had already patched could be turned into a [zero-click attack through AirDrop](https://calif.io/research/airdrop). The bug, CVE-2026-114015, was fixed on December 21 in iOS 27.3.1. [The Hacker News reports](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html) that Apple's advisory described it only as a risk of intercepted network traffic and said nothing about AirDrop.\n\nCalif says the flaw sat in Apple's own build of BoringSSL, the library behind secure connections. A certificate that failed to parse was dropped, the handshake carried on, and the next one in line was treated as genuine. A broken certificate followed by the owner's real records was enough to make a laptop pass as the owner of a nearby iPhone, according to the [researchers](https://calif.io/research/airdrop). The attacker needs the owner's account certificate and a signed validation record, but not the private key, and a saved contact can collect both without anything showing on screen.\n\n## What is confirmed and what is not\n\nIn Calif's test, an iPhone 18 Pro on iOS 27.3 was set to receive AirDrop from Contacts Only. A laptop sent it a PDF, and the phone [opened the file without a tap](https://www.tokenpost.com/news/technology/82171). Calif says this works because AirDrop skips the prompt when it thinks the sender is signed in to the same Apple Account.\n\nThe researchers chained that first step to three more exploits, a PDF viewer bug, a sandbox escape and a kernel bug, and say the chain took over the phone. They withheld those three. [The Hacker News](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html) points out that the published logs end when the file opens, so the takeover has not been independently verified. When The Hacker News reported, there were no public reports of attacks and Apple had not publicly responded.\n\n![AirDrop flaw routes: certificate bug closed in iOS 27.3.1, stolen key and nearby stranger bug still open, per Calif](/assets/blog/iphone-airdrop-zero-click-flaw-update-art-open-routes-hd.jpg \"iOS 27.3.1 closes the certificate route; Calif says a stolen key and a separate nearby bug still work on it.\")\n\n## What the update does not close\n\nUpdating to iOS 27.3.1 closes the impersonation route, but Calif says two others remain. The first needs an Apple Account where one device is already compromised: the attacker can copy that device's AirDrop private key and use it against the account's other phones, including one on iOS 27.3.1. The second is a different bug, unrelated to TLS, that [Calif says](https://sqmagazine.co.uk/apple-airdrop-flaw-iphone-files/) lets a nearby stranger push a file with no tap even on iOS 27.3.1. Calif has reported it to Apple and kept the details back.\n\n## What to do\n\n- Update every Apple device signed in to your Apple Account to the current release. [Apple lists](https://support.apple.com/en-us/100100) iOS 27.3.1 for iPhone 11 and later. The Hacker News reports the same fix shipped in iOS 18.7.13 for iPhone XS, XS Max and XR.\n- Set AirDrop to Receiving Off on any device you cannot update. Calif found that Contacts Only did not stop the attack, so I'd use Receiving Off in public too.\n- Decline unexpected AirDrop requests, even when the sender's name looks familiar.\n\nCalif's own tests found that Lockdown Mode stopped the automatic acceptance and showed a prompt, though the forged sender still looked trusted.\n\nNo mainstream news outlets had covered this when I wrote it, so the sources are Apple's release list, Calif's own research and tech and security sites.\n\n## My take\n\nThis is a lab demonstration with no reported attacks, so I wouldn't treat it as an emergency. The update still matters, and since Calif says two routes are open, I'd keep AirDrop on Receiving Off in public until Apple answers.\n\n## Frequently asked questions\n\n### What is CVE-2026-114015?\n\nIt is a certificate flaw in Apple's build of the BoringSSL library, fixed on December 21, 2026 in iOS 27.3.1. Apple's advisory described only a risk of intercepted network traffic. Calif later showed it could also let a nearby laptop pose as an iPhone's owner over AirDrop and push a file that opened without a tap.\n\n### Does updating to iOS 27.3.1 fully protect me?\n\nIt closes the certificate route. Calif says two other routes still work on iOS 27.3.1: using a private key copied from a compromised device on the same Apple Account, and a separate bug that lets a nearby stranger trigger the same no-tap delivery. Calif has reported the second bug to Apple and has not published details.\n\n### Has anyone been attacked using this?\n\nNo attacks have been publicly reported. The Hacker News said that as of its report there was no public sign of attacks using the technique, no independent reproduction of the full chain and no public response from Apple. Calif's demonstration was a lab test on its own phones, and it withheld the details of the final three exploits.\n\n### What should I set AirDrop to?\n\nCalif recommends updating every device on your Apple Account first. For devices that cannot be updated, or that may already be compromised, it advises setting AirDrop to Receiving Off. It also says to decline unexpected requests, even if the sender's name looks familiar, because a forged sender can appear to be you.\n\n## Sources\n\n1. [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html), thehackernews.com\n2. [AirDrop Me If You Can](https://calif.io/research/airdrop), calif.io\n3. [Apple AirDrop Flaw Let Files Open on iPhones Without a Tap](https://sqmagazine.co.uk/apple-airdrop-flaw-iphone-files/), sqmagazine.co.uk\n4. [Apple AirDrop Flaw Enabled Zero-Click iPhone Attack in Calif Test](https://www.tokenpost.com/news/technology/82171), tokenpost.com\n5. [Apple fixes iOS AirDrop flaw that let nearby attackers push files…](https://thecircuitry.to/brief/2458d291-d759-4e3f-b2cd-2cdbfa7088d9), thecircuitry.to\n6. [Apple security releases](https://support.apple.com/en-us/100100), support.apple.com\n",
+  "cover": {
+    "src": "/assets/blog/iphone-airdrop-zero-click-flaw-update-cover-hd.jpg",
+    "alt": "iPhone AirDrop flaw: phone with an open padlock and a file arriving by radio waves, Aashish Pandey blog"
+  },
+  "category": "Security",
+  "tags": [
+    "AirDrop",
+    "iOS 27.3.1",
+    "CVE-2026-114015",
+    "zero-click",
+    "Calif"
+  ],
+  "publishAt": 1798192119883,
+  "updated": 1798192334221,
+  "words": 791,
+  "mins": 4,
+  "seo": {
+    "title": "iPhone AirDrop flaw: what's fixed, what is not",
+    "description": "Calif says a patched iOS certificate flaw let a laptop push a PDF onto an iPhone over AirDrop without a tap. What is fixed, what is not, and what to do.",
+    "ogImage": "/assets/blog/iphone-airdrop-zero-click-flaw-update-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "security",
+    "faq": [
+      {
+        "q": "What is CVE-2026-114015?",
+        "a": "It is a certificate flaw in Apple's build of the BoringSSL library, fixed on December 21, 2026 in iOS 27.3.1. Apple's advisory described only a risk of intercepted network traffic. Calif later showed it could also let a nearby laptop pose as an iPhone's owner over AirDrop and push a file that opened without a tap."
+      },
+      {
+        "q": "Does updating to iOS 27.3.1 fully protect me?",
+        "a": "It closes the certificate route. Calif says two other routes still work on iOS 27.3.1: using a private key copied from a compromised device on the same Apple Account, and a separate bug that lets a nearby stranger trigger the same no-tap delivery. Calif has reported the second bug to Apple and has not published details."
+      },
+      {
+        "q": "Has anyone been attacked using this?",
+        "a": "No attacks have been publicly reported. The Hacker News said that as of its report there was no public sign of attacks using the technique, no independent reproduction of the full chain and no public response from Apple. Calif's demonstration was a lab test on its own phones, and it withheld the details of the final three exploits."
+      },
+      {
+        "q": "What should I set AirDrop to?",
+        "a": "Calif recommends updating every device on your Apple Account first. For devices that cannot be updated, or that may already be compromised, it advises setting AirDrop to Receiving Off. It also says to decline unexpected requests, even if the sender's name looks familiar, because a forged sender can appear to be you."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+        "outlet": "thehackernews.com"
+      },
+      {
+        "url": "https://calif.io/research/airdrop",
+        "title": "AirDrop Me If You Can | Calif",
+        "outlet": "calif.io"
+      },
+      {
+        "url": "https://sqmagazine.co.uk/apple-airdrop-flaw-iphone-files/",
+        "title": "Apple AirDrop Flaw Let Files Open on iPhones Without a Tap",
+        "outlet": "sqmagazine.co.uk"
+      },
+      {
+        "url": "https://www.tokenpost.com/news/technology/82171",
+        "title": "Apple AirDrop Flaw Enabled Zero-Click iPhone Attack in Calif Test | TokenPost",
+        "outlet": "tokenpost.com"
+      },
+      {
+        "url": "https://thecircuitry.to/brief/2458d291-d759-4e3f-b2cd-2cdbfa7088d9",
+        "title": "Apple fixes iOS AirDrop flaw that let nearby attackers push files… — The Circuitry",
+        "outlet": "thecircuitry.to"
+      },
+      {
+        "url": "https://support.apple.com/en-us/100100",
+        "title": "Apple security releases - Apple Support",
+        "outlet": "support.apple.com"
+      }
+    ],
+    "kind": "breaking",
+    "about": [
+      "Apple AirDrop",
+      "iOS 27.3.1",
+      "Calif",
+      "BoringSSL",
+      "Apple Account"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Patched. Not finished.",
+      "headline": "AirDrop flaw: patched, not finished"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}

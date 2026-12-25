@@ -7508,9 +7508,22 @@
       "score": 8,
       "topic": "security",
       "urls": [
-        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
       ],
-      "angle": "Only the oss-security post so far; needs a second outlet and distro advisories before it can be planned or breaking",
+      "angle": "Only the oss-security post so far; needs a second outlet and distro advisories before it can be planned or breaking Dec 25: Google disclosure covered by The Hacker News.",
+      "added": "2026-12-25"
+    },
+    {
+      "key": "adoptium-temurin-key-leak",
+      "title": "Leaked Adoptium key used to sign Temurin 17 listing with altered download URL: what Java users should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+      ],
+      "angle": "Dec 25 THN report; bot account pointed Linux Temurin 17 marketplace link to outside host for about 4 minutes; need Adoptium advisory + 2 more outlets.",
       "added": "2026-12-25"
     }
   ],
@@ -7576,6 +7589,7 @@
     "cisco-asa-ftd-cvss10-exploited",
     "image-to-pdf-guide",
     "ftc-sues-roblox-child-safety",
-    "character-counter-guide"
+    "character-counter-guide",
+    "ios-airdrop-zero-click-calif"
   ]
 }
