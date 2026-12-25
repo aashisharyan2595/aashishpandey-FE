@@ -5,3 +5,4 @@ go-live: 2026-12-25T09:48:39.883Z
 Humanizer: humanize-blog-posts skill method + built-in rules (humanizer, writing-enforcer, humanize-writing plugin skills not run separately)
 2026-12-25 stage QA: qa.js front on stage URL PASS (phone and desktop, 5 images each); QA agent SIGNOFF FOR GO-LIVE.
 go-live: pushed to main 2026-12-25 with publishAt now (no release step needed)
+live: 2026-12-25 qa.js front (live URL) PASS, qa.js content PASS, live page title matches the signed-off post (checked by the news watch, no separate QA subagent pass)
