@@ -4,3 +4,4 @@ go-live: 2026-12-25T03:30:00.000Z
 2026-12-24 Stage QA: SIGNOFF. qa.js front on stage URL PASS (39 links, 5 images sharp).
 Humanizer: skills (humanize-blog-posts method applied with the built-in rules; humanizer, writing-enforcer, humanize-writing not run separately)
 Coverage note: tool guide; sources are X docs, Twilio, Google Search Central (primary) plus ContentMate, Charcounter, mujeebrehman.com, AdaptlyPost (trade/how-to), pick run with --trade.
+live: 2026-12-25 PASS (qa.js front on aashishpandey.com PASS, qa.js content PASS; no QA subagent pass in the 11:13 news run)
