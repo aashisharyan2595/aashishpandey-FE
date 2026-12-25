@@ -578,15 +578,14 @@
       "key": "character-counter-guide"
     },
     "2026-12-26": {
-      "title": "Compress a PDF to 100 KB, 200 KB or 1 MB, Free",
+      "title": "How to compress a PDF to under 1 MB or 200 KB for email and forms",
       "kind": "explainer",
       "topic": "explainer",
       "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Compress PDF tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
       "urls": [],
       "score": 8,
-      "status": "written",
-      "key": "compress-pdf-guide",
-      "slug": "compress-pdf-to-100kb-200kb-1mb-free"
+      "status": "planned",
+      "key": "compress-pdf-guide"
     },
     "2026-12-27": {
       "title": "Malicious GGUF models on Hugging Face reached 2,400 victims: how to vet local AI models",
@@ -7591,7 +7590,6 @@
     "image-to-pdf-guide",
     "ftc-sues-roblox-child-safety",
     "character-counter-guide",
-    "ios-airdrop-zero-click-calif",
-    "compress-pdf-guide"
+    "ios-airdrop-zero-click-calif"
   ]
 }
