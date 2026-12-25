@@ -588,15 +588,20 @@
       "key": "compress-pdf-guide"
     },
     "2026-12-27": {
-      "title": "Malicious GGUF models on Hugging Face reached 2,400 victims: how to vet local AI models",
+      "title": "Anacron backdoor (CVE-2026-159651) hid in Debian, Ubuntu and Kali for a year: who is affected and what to check",
       "kind": "news",
       "topic": "security",
-      "angle": "Single research blog so far (2026-11-29); need independent coverage and the Hugging Face response.",
+      "angle": "Several outlets now cover it (BleepingComputer, Security Boulevard, THN) plus the oss-security post; fetch distro advisories for fixed versions. Debian anacron 2.3-46 to 2.3-53, reported by Google. Not breaking: mostly admins, and security is at the topic cap.",
       "urls": [
-        "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "https://securityboulevard.com/2026/12/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor/",
+        "https://dev.to/mmontuori/a-year-old-backdoor-in-debians-anacron-cve-2026-159651-shipped-in-ubuntu-2610-12f7"
       ],
-      "score": 8,
-      "status": "planned"
+      "score": 10,
+      "status": "planned",
+      "key": "anacron-upstream-backdoor"
     },
     "2026-12-28": {
       "title": "Dutch court orders Meta to halt smart glasses sales in the Netherlands: what it means",
@@ -5305,7 +5310,8 @@
       "score": 8,
       "topic": "security",
       "urls": [
-        "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+        "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+        "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks"
       ],
       "angle": "Government benefits system, what is known vs not",
       "added": "2026-12-14"
@@ -7502,19 +7508,6 @@
       "added": "2026-12-25"
     },
     {
-      "key": "anacron-upstream-backdoor",
-      "title": "Backdoor found in upstream anacron since Dec 2025: who is affected and what to check",
-      "kind": "news",
-      "score": 8,
-      "topic": "security",
-      "urls": [
-        "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-      ],
-      "angle": "Only the oss-security post so far; needs a second outlet and distro advisories before it can be planned or breaking Dec 25: Google disclosure covered by The Hacker News.",
-      "added": "2026-12-25"
-    },
-    {
       "key": "adoptium-temurin-key-leak",
       "title": "Leaked Adoptium key used to sign Temurin 17 listing with altered download URL: what Java users should check",
       "kind": "news",
@@ -7525,6 +7518,42 @@
       ],
       "angle": "Dec 25 THN report; bot account pointed Linux Temurin 17 marketplace link to outside host for about 4 minutes; need Adoptium advisory + 2 more outlets.",
       "added": "2026-12-25"
+    },
+    {
+      "key": "lazarus-blindingcan-rewritten",
+      "title": "Lazarus deploys rewritten BLINDINGCAN to decrypt Chrome and Edge passwords",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+      ],
+      "angle": "State-linked malware; what it takes from browsers and basic steps. Single outlet so far.",
+      "added": "2026-12-25"
+    },
+    {
+      "key": "wolfssl-client-cert-bypasses",
+      "title": "Three wolfSSL client certificate bypasses patched with no CVEs",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+      ],
+      "angle": "Developer-facing; who ships wolfSSL, how to update. Single outlet so far.",
+      "added": "2026-12-25"
+    },
+    {
+      "key": "malicious-gguf-hugging-face",
+      "title": "Malicious GGUF models on Hugging Face reached 2,400 victims: how to vet local AI models",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      ],
+      "angle": "Single research blog so far (2026-11-29); need independent coverage and the Hugging Face response.",
+      "added": "2026-11-29"
     }
   ],
   "covered": [
