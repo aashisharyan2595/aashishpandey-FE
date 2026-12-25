@@ -7476,6 +7476,42 @@
       ],
       "angle": "Quotes from Rockstar North only as reported.",
       "added": "2026-12-24"
+    },
+    {
+      "key": "singapore-healthcare-breach-1-1m",
+      "title": "Singapore healthcare data breach affects 1.1 million people: what is known and what to do",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+      ],
+      "angle": "Health data of 1.1M people; one outlet so far, confirm with 2+ and an official statement before writing",
+      "added": "2026-12-25"
+    },
+    {
+      "key": "fortnite-48m-refunds-ftc",
+      "title": "Fortnite players get another $48 million in FTC refunds: who qualifies and how to claim",
+      "kind": "news",
+      "score": 7,
+      "topic": "gaming",
+      "urls": [
+        "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/"
+      ],
+      "angle": "Practical claim steps from the FTC page; check the eligibility window",
+      "added": "2026-12-25"
+    },
+    {
+      "key": "anacron-upstream-backdoor",
+      "title": "Backdoor found in upstream anacron since Dec 2025: who is affected and what to check",
+      "kind": "news",
+      "score": 8,
+      "topic": "security",
+      "urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      ],
+      "angle": "Only the oss-security post so far; needs a second outlet and distro advisories before it can be planned or breaking",
+      "added": "2026-12-25"
     }
   ],
   "covered": [
