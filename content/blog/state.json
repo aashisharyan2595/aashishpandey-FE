@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": 1797399958195,
-    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": 1797399958195,
-    "https://openintelligence.foundation/protect-open-models/": 1797399958195,
-    "https://www.youtube.com/watch?v=1Lka-hNXP74": 1797399958195,
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/": 1797399958195,
-    "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": 1797399958195,
-    "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/": 1797399958195,
-    "https://news.ycombinator.com/item?id=50908326": 1797399958195,
-    "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/": 1797399958195,
     "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/": 1797414397471,
     "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/": 1797414397471,
     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/": 1797414397471,
@@ -813,7 +804,10 @@
     "https://news.ycombinator.com/item?id=51050528": 1798249551143,
     "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793": 1798249551143,
     "https://twitter.com/_sholtodouglas/status/2136543791209455758": 1798263954466,
-    "https://news.ycombinator.com/item?id=51053147": 1798263954466
+    "https://news.ycombinator.com/item?id=51053147": 1798263954466,
+    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": 1798278359365,
+    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": 1798278359365,
+    "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era": 1798278359365
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",

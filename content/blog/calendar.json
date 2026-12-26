@@ -888,6 +888,79 @@
       "score": 8,
       "status": "planned",
       "key": "principal-financial-cyberattack"
+    },
+    "2027-01-21": {
+      "title": "Google will let parents and schools turn off AI in Search after $1B FTC deal",
+      "kind": "news",
+      "topic": "tech",
+      "angle": "What the deal changes for parents and schools and how to switch it off; note the reversal reported by PC Gamer",
+      "urls": [
+        "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+        "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+        "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+        "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "google-ftc-ai-schools"
+    },
+    "2027-01-22": {
+      "title": "Gemini Decision 2 review: what is new, benchmarks, pros and cons",
+      "kind": "review",
+      "topic": "ai",
+      "angle": "Google blog post 15 Dec, HN 316 points; need independent hands-on tests and pricing before writing",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "gemini-decision-2"
+    },
+    "2027-01-23": {
+      "title": "China expands its GTA 6 ban after a Taiwan flag controversy: what is known",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Gaming controversy, facts only from outlets; do not take a political side.",
+      "urls": [
+        "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "china-gta6-ban-taiwan-flag"
+    },
+    "2027-01-24": {
+      "title": "Nexi breach exposes card data from about 42,000 transactions, including some CVVs: what customers should check",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Payments processor breach; what is confirmed (about 42,000 transactions, some CVVs); what cardholders and merchants should do; facts only",
+      "urls": [
+        "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "nexi-payments-breach-cvv"
+    },
+    "2027-01-25": {
+      "title": "How to check if a photo or video is AI-made",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Practical checks, tools, limits of detectors.",
+      "urls": [],
+      "score": 5,
+      "status": "planned",
+      "key": "how-to-check-if-a-photo-or-video-is-ai-m"
+    },
+    "2027-01-26": {
+      "title": "EU fines TikTok EUR 1.91 billion over addictive design: what changes for users",
+      "kind": "news",
+      "topic": "tech",
+      "angle": "DSA fine, facts and what the Commission says; needs a second outlet",
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+      ],
+      "score": 7,
+      "status": "planned",
+      "key": "tiktok-eu-dsa-fine-addictive-design"
     }
   },
   "backlog": [
@@ -7613,6 +7686,18 @@
         "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
       ],
       "angle": "Seen on Hacker News (54); confirm with a real outlet before writing.",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "nexi-payments-breach-cvv",
+      "title": "Nexi breach exposes card data from about 42,000 transactions, including some CVVs: what customers should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+      ],
+      "angle": "Payments processor breach; what is confirmed (about 42,000 transactions, some CVVs); what cardholders and merchants should do; facts only",
       "added": "2026-12-26"
     }
   ],
