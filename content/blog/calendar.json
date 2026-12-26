@@ -7554,6 +7554,66 @@
       ],
       "angle": "Single research blog so far (2026-11-29); need independent coverage and the Hugging Face response.",
       "added": "2026-11-29"
+    },
+    {
+      "key": "adminer-preauth-rce-docker-image",
+      "title": "Adminer fixes a critical pre-auth RCE, but the official Docker image still ships the old version: what to check",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+      ],
+      "angle": "Fixed in 6.3.4; official Docker image still vulnerable. Need Adminer advisory plus a second outlet.",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "coinbase-deposit-bug-corporate-funds",
+      "title": "Hackers exploit a Coinbase deposit bug to steal the exchange's own funds: what customers should know",
+      "kind": "news",
+      "topic": "finance",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+      ],
+      "angle": "Coinbase calls the loss a small amount of corporate cash; bug patched. Single outlet so far; need Coinbase statement and another outlet.",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "interpol-cyber-fraud-142m",
+      "title": "INTERPOL-led operation seizes $142 million and identifies 5,760 fraud suspects",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+      ],
+      "angle": "Scam-protection angle for ordinary people; need the INTERPOL release.",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "klm-employee-data-breach",
+      "title": "Hackers steal KLM employees' personal information: what is known",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach"
+      ],
+      "angle": "Employee data only so far; wait for KLM statement and a second outlet.",
+      "added": "2026-12-26"
+    },
+    {
+      "key": "nvidia-frontier-model-company",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company: what changes",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      ],
+      "angle": "Seen on Hacker News (54); confirm with a real outlet before writing.",
+      "added": "2026-12-26"
     }
   ],
   "covered": [
