@@ -1,0 +1,100 @@
+{
+  "title": "How to calculate exact age in years, months and days",
+  "slug": "calculate-exact-age-years-months-days",
+  "excerpt": "Work out an exact age by hand or with a free tool, and see why the end date, month ends, leap days and exam cut-offs change the answer by a day.",
+  "body": "> **Quick answer.** Subtract the birth date from the date you need, borrowing days from the previous month and 12 months from a year when a column goes negative. Check whether the end date counts and which date the form uses. The free calculator does the sums on your device.\n\n## The short answer\n\nSubtract the earlier date from the later one, starting with days, then months, then years. When the days column goes negative, borrow a month. When the months column goes negative, borrow a year. The free [Age and date calculator](/tools/age-and-date-calculator) does the same sums in your browser. Set its \"Age as on\" box with care, because the tool's page says most forms ask for your age on a fixed date, such as a closing date or 1 August of the exam year, and not for your age today.\n\n## How the hand method works\n\n[CalculatorSoup](https://www.calculatorsoup.com/calculators/time/age-calculator.php) describes it as long subtraction. Write the later date on top and the earlier one underneath, each as year, month and day, then subtract from the right. If the days don't work, borrow a month: add the previous month's days to the day column and take one off the months. If the months don't work, borrow a year and add 12 months.\n\nIts worked example is someone born on 15 November 2006, checked on 10 March 2026.\n\n- Days: 10 minus 15 is negative, so borrow from March. February has 28 days, so 10 + 28 = 38, and 38 minus 15 leaves 23 days.\n- Months: March is now month 2, and 2 minus 11 is negative. Borrow a year, which makes 14 months, and 14 minus 11 leaves 3 months.\n- Years: the borrowed year turns 2026 into 2025, and 2025 minus 2006 leaves 19.\n\nThat's 19 years, 3 months and 23 days. For a total in days, the same page adds 365 for each ordinary year, 366 for each leap year, and the days left in the current partial year.\n\nThe tool's page uses a different example: 15 August 1995, as on 1 August 2026, comes out at 30 years, 11 months and 17 days. It's a good one to try by hand, because you borrow from July for the days and then a year for the months.\n\n![Counting days from the 1st to the 4th: 3 days without the end date, 4 days with it](/assets/blog/calculate-exact-age-years-months-days-art-end-date-hd.jpg \"From the 1st to the 4th is 3 days if the end date is left out and 4 days if it is counted, according to timeanddate.\")\n\n## Does the last day count?\n\nWhether the end date counts can make two counts differ by a day. [timeanddate's help page](https://www.timeanddate.com/date/duration-help.html) says its calculator always counts the first day, and \"Include end date\" adds the final day. From the 1st to and including the 4th is 4 days with the box ticked and 3 without. For someone's age, it says to leave the box unticked. CalculatorSoup counts the same way and treats the start date as day 0, so 15 March to 18 March 2027 is 3 days.\n\nThe tool on this site leaves the end date out by default, so 1 January to 2 January is 1 day. Its \"Count the end date too\" box is for deadlines and leave applications, which its page says are often counted with both days. For an age, timeanddate's advice above is to leave the end date out. A leave form or a deadline follows whatever wording the form uses.\n\n## Why two calculators can differ by a day\n\nMonths aren't the same length, so adding a month isn't always a clean step. timeanddate says its calculator adds years first, then months, then days. In a common year, 28 January to 1 March and 31 January to 1 March both come out as 1 month and 1 day, because 31 January plus one month lands on 28 February before the extra day is added. Its own explanation is that the calendar makes a perfect method impossible. So a one-day gap between two tools near a month end isn't automatically a bug in either.\n\nExcel has its own quirk. The [Microsoft Support page for DATEDIF](https://support.microsoft.com/en-us/office/datedif-function-25dba1a4-2812-480b-84dd-8b32a451b35c) lists units for complete years, complete months and days, but doesn't recommend the \"MD\" unit, which can return a negative number, a zero or an inaccurate result. A start date later than the end date gives #NUM!.\n\n## If you were born on 29 February\n\n[timeanddate](https://www.timeanddate.com/date/leap-day-timeline.html) says people born on a leap day celebrate on 28 February or 1 March in common years. Many countries have laws that fix the date for legal purposes. In New Zealand the official birthday falls on 28 February, while in the United Kingdom leap year babies wait until 1 March. The next leap day is 29 February 2028.\n\nThe tool treats the birthday as 28 February in years that aren't leap years, for the next-birthday countdown only. The page warns that some forms and legal settings use 1 March instead, so check which one applies. It adds that your age in years, months and days stays the same.\n\n## Which date do exams use?\n\n[ClearIAS](https://www.clearias.com/upsc-age-calculator/) explains the rule for the UPSC Civil Services Examination. Age is counted on 1 August of the exam year, not on the Prelims date, and a candidate must have attained 21 and must not have attained 32 on that day. For a General or EWS candidate, turning 32 exactly on 1 August means being out. It also says to enter the date of birth from the certificate UPSC accepts, and it calls its own result a planning estimate to confirm against the official notification.\n\n[FreeJobAlert](https://www.freejobalert.com/articles/upsc-exam-age-limit-3045192) reports that the 2026 notification came out on 4 February 2026, with an age range of 21 to 32 for General and EWS candidates as on 1 August 2026. That means born from 2 August 1994 to 1 August 2005. It lists relaxation of 3 years for OBC, 5 for SC and ST, and 10 for PwBD. These figures come from FreeJobAlert's summary, not from UPSC's notification, so check them against the official notification.\n\nOther notifications word the upper limit differently. Some say candidates must be not more than a certain age and others say below it, and the two treat someone who turns that age on the cut-off date differently. The tool's page says its exam age-limit check lets you choose either reading and add category relaxation, and that the official notification always decides.\n\n## How to do it with the tool\n\n1. Open the [Age and date calculator](/tools/age-and-date-calculator) and stay on the Age tab.\n2. Enter the date of birth, then set \"Age as on\" to the date the form uses. The Today button fills in today's date.\n3. Read the result in years, months and days. The tool also shows total months, weeks, days and hours, and a countdown to the next birthday.\n4. For an exam, open the optional age limit check, enter the minimum and maximum age and any relaxation, and pick the upper-limit wording from the notification. It tells you whether you're within the limit and which birth dates qualify.\n5. For the gap between two dates, use the Days between tab. Tick \"Count the end date too\" only when the form counts both days. It shows working days from Monday to Friday as well.\n\nThe page says nothing you type is uploaded or saved, because the arithmetic runs in your browser.\n\n## What to check before you submit\n\nCheck which date the form means (the cut-off, the closing date or today), what the wording says (attained, completed or below), and which certificate the board accepts for your date of birth. If you were born on 29 February, find out which date applies.\n\n## My take\n\nI'd write the cut-off date next to the age before copying it anywhere, because the same birth date gives a different answer on a different day. If your result sits within a day of a limit, I'd run both readings of the wording and trust the notification over any calculator, this one included.\n\n## Frequently asked questions\n\n### How do I calculate my age in years, months and days?\n\nSubtract the birth date from the date you need, starting with days. If days go negative, add the previous month's days and take one off the months. If months go negative, borrow a year and add 12 months. A birth on 15 November 2006 checked on 10 March 2026 gives 19 years, 3 months and 23 days.\n\n### Should I count the end date when I count days between two dates?\n\nIt depends on what you are counting. timeanddate always counts the first day and adds the last day only if you tick Include end date, so the 1st to the 4th is 3 days or 4. For someone's age it says to leave the end date out. For a leave form or a deadline, follow the form's wording.\n\n### Which date do exams use to check my age?\n\nThe notification sets a cut-off date, not today. For the UPSC Civil Services Examination, ClearIAS says age is counted on 1 August of the exam year, whatever the Prelims date is. Use the date of birth on the certificate the board accepts, and confirm the cut-off and the wording in the official notification.\n\n### When is the birthday of someone born on 29 February in a normal year?\n\nThere is no single rule. According to timeanddate, people born on a leap day celebrate on 28 February or 1 March in common years. New Zealand's official birthday is 28 February, while UK leap year babies wait until 1 March. Check which date a form or law uses for your case.\n\n## Sources\n\n1. [FAQ: Date Duration Calculator](https://www.timeanddate.com/date/duration-help.html), timeanddate.com\n2. [Age Calculator](https://www.calculatorsoup.com/calculators/time/age-calculator.php), calculatorsoup.com\n3. [Leap Day Birthdays](https://www.timeanddate.com/date/leap-day-timeline.html), timeanddate.com\n4. [UPSC Age Calculator](https://www.clearias.com/upsc-age-calculator/), clearias.com\n5. [DATEDIF function](https://support.microsoft.com/en-us/office/datedif-function-25dba1a4-2812-480b-84dd-8b32a451b35c), support.microsoft.com\n6. [UPSC Exam Age Limit 2026 - Category Wise Age Limit, Relaxation & Eligibility Criteria](https://www.freejobalert.com/articles/upsc-exam-age-limit-3045192), freejobalert.com\n7. [Age & Date Calculator: Age as on a Date, Days Between Dates & Date Add/Subtract](https://aashishpandey.com/tools/age-and-date-calculator), aashishpandey.com\n",
+  "cover": {
+    "src": "/assets/blog/calculate-exact-age-years-months-days-cover-hd.jpg",
+    "alt": "Age and date calculator: calendar with a start date, an end date and one day in question, Aashish Pandey blog"
+  },
+  "category": "Explainers",
+  "tags": [
+    "age calculator",
+    "date calculator",
+    "days between dates",
+    "exam age limit",
+    "leap day birthday"
+  ],
+  "publishAt": 1798287991187,
+  "updated": 1798288018308,
+  "words": 1555,
+  "mins": 8,
+  "seo": {
+    "title": "Calculate exact age in years, months and days",
+    "description": "How to calculate exact age in years, months and days by hand or in your browser, and how the end date, leap days and exam cut-offs change the answer.",
+    "ogImage": "/assets/blog/calculate-exact-age-years-months-days-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "explainer",
+    "faq": [
+      {
+        "q": "How do I calculate my age in years, months and days?",
+        "a": "Subtract the birth date from the date you need, starting with days. If days go negative, add the previous month's days and take one off the months. If months go negative, borrow a year and add 12 months. A birth on 15 November 2006 checked on 10 March 2026 gives 19 years, 3 months and 23 days."
+      },
+      {
+        "q": "Should I count the end date when I count days between two dates?",
+        "a": "It depends on what you are counting. timeanddate always counts the first day and adds the last day only if you tick Include end date, so the 1st to the 4th is 3 days or 4. For someone's age it says to leave the end date out. For a leave form or a deadline, follow the form's wording."
+      },
+      {
+        "q": "Which date do exams use to check my age?",
+        "a": "The notification sets a cut-off date, not today. For the UPSC Civil Services Examination, ClearIAS says age is counted on 1 August of the exam year, whatever the Prelims date is. Use the date of birth on the certificate the board accepts, and confirm the cut-off and the wording in the official notification."
+      },
+      {
+        "q": "When is the birthday of someone born on 29 February in a normal year?",
+        "a": "There is no single rule. According to timeanddate, people born on a leap day celebrate on 28 February or 1 March in common years. New Zealand's official birthday is 28 February, while UK leap year babies wait until 1 March. Check which date a form or law uses for your case."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.timeanddate.com/date/duration-help.html",
+        "title": "FAQ: Date Duration Calculator: Days Between 2 Dates",
+        "outlet": "timeanddate.com"
+      },
+      {
+        "url": "https://www.calculatorsoup.com/calculators/time/age-calculator.php",
+        "title": "Age Calculator",
+        "outlet": "calculatorsoup.com"
+      },
+      {
+        "url": "https://www.timeanddate.com/date/leap-day-timeline.html",
+        "title": "Leap Day Birthdays - When Do Leaplings Party?",
+        "outlet": "timeanddate.com"
+      },
+      {
+        "url": "https://www.clearias.com/upsc-age-calculator/",
+        "title": "UPSC Age Calculator | ClearIAS",
+        "outlet": "clearias.com"
+      },
+      {
+        "url": "https://support.microsoft.com/en-us/office/datedif-function-25dba1a4-2812-480b-84dd-8b32a451b35c",
+        "title": "DATEDIF function | Microsoft Support",
+        "outlet": "support.microsoft.com"
+      },
+      {
+        "url": "https://www.freejobalert.com/articles/upsc-exam-age-limit-3045192",
+        "title": "UPSC Exam Age Limit 2026 - Category Wise Age Limit, Relaxation & Eligibility Criteria",
+        "outlet": "freejobalert.com"
+      },
+      {
+        "url": "https://aashishpandey.com/tools/age-and-date-calculator",
+        "title": "Age & Date Calculator: Age as on a Date, Days Between Dates & Date Add/Subtract",
+        "outlet": "aashishpandey.com"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Age and date calculator",
+      "UPSC Civil Services Examination",
+      "Microsoft Excel DATEDIF",
+      "Leap day"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Off by one day?",
+      "headline": "Off by one day?"
+    },
+    "art": {
+      "palette": "dark"
+    }
+  }
+}

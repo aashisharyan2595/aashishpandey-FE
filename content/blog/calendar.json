@@ -588,20 +588,15 @@
       "key": "compress-pdf-guide"
     },
     "2026-12-27": {
-      "title": "Anacron backdoor (CVE-2026-159651) hid in Debian, Ubuntu and Kali for a year: who is affected and what to check",
-      "kind": "news",
-      "topic": "security",
-      "angle": "Several outlets now cover it (BleepingComputer, Security Boulevard, THN) plus the oss-security post; fetch distro advisories for fixed versions. Debian anacron 2.3-46 to 2.3-53, reported by Google. Not breaking: mostly admins, and security is at the topic cap.",
-      "urls": [
-        "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-        "https://securityboulevard.com/2026/12/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor/",
-        "https://dev.to/mmontuori/a-year-old-backdoor-in-debians-anacron-cve-2026-159651-shipped-in-ubuntu-2610-12f7"
-      ],
-      "score": 10,
-      "status": "planned",
-      "key": "anacron-upstream-backdoor"
+      "title": "How to calculate exact age in years, months and days",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Age and date calculator tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
+      "urls": [],
+      "score": 8,
+      "status": "written",
+      "key": "age-calculator-guide",
+      "slug": "calculate-exact-age-years-months-days"
     },
     "2026-12-28": {
       "title": "Dutch court orders Meta to halt smart glasses sales in the Netherlands: what it means",
@@ -617,14 +612,20 @@
       "status": "planned"
     },
     "2026-12-29": {
-      "title": "How to calculate exact age in years, months and days (and between two dates)",
-      "kind": "explainer",
-      "topic": "explainer",
-      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Age and date calculator tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
-      "urls": [],
-      "score": 8,
+      "title": "Anacron backdoor (CVE-2026-159651) hid in Debian, Ubuntu and Kali for a year: who is affected and what to check",
+      "kind": "news",
+      "topic": "security",
+      "angle": "Several outlets now cover it (BleepingComputer, Security Boulevard, THN) plus the oss-security post; fetch distro advisories for fixed versions. Debian anacron 2.3-46 to 2.3-53, reported by Google. Not breaking: mostly admins, and security is at the topic cap.",
+      "urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "https://securityboulevard.com/2026/12/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor/",
+        "https://dev.to/mmontuori/a-year-old-backdoor-in-debians-anacron-cve-2026-159651-shipped-in-ubuntu-2610-12f7"
+      ],
+      "score": 10,
       "status": "planned",
-      "key": "age-calculator-guide"
+      "key": "anacron-upstream-backdoor"
     },
     "2026-12-30": {
       "title": "Android malware Godfather Tech targets 182 banks and uses AI to pick rich victims: how to protect your banking app",
@@ -7764,6 +7765,7 @@
     "image-to-pdf-guide",
     "ftc-sues-roblox-child-safety",
     "character-counter-guide",
-    "ios-airdrop-zero-click-calif"
+    "ios-airdrop-zero-click-calif",
+    "age-calculator-guide"
   ]
 }
