@@ -677,14 +677,17 @@
       "status": "planned"
     },
     "2027-01-03": {
-      "title": "Bernie Sanders calls AI a national emergency: what he proposes",
+      "title": "Coinbase confirms Christmas Day exploit, about $80 million taken: are customer funds safe?",
       "kind": "news",
-      "topic": "ai",
-      "angle": "Policy explainer, both sides, no political side",
+      "topic": "security",
+      "angle": "Deposit-bug exploit on 25 Dec 2026; Coinbase says customer funds untouched, losses from corporate cash; what ordinary holders should check. Facts only from outlets.",
       "urls": [
-        "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+        "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+        "https://ca.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5029196",
+        "https://shiftdelete.net/en/coinbase-christmas-day-exploit-deposit-bug-corporate-funds"
       ],
-      "score": 6,
+      "score": 8,
       "status": "planned"
     },
     "2027-01-04": {
@@ -1173,9 +1176,10 @@
       "score": 8,
       "urls": [
         "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breac",
-        "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+        "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+        "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
       ],
-      "angle": "FBI says open-source AI hacking tool breached networks in under three hours; practical defences.",
+      "angle": "FBI says open-source AI hacking tool breached networks in under three hours; practical defences. Update 2026-12-27: Orlando Health confirmed a disruption it ties to ARTEX.",
       "added": "2026-11-17",
       "topic": "security"
     },
@@ -7700,6 +7704,42 @@
       ],
       "angle": "Payments processor breach; what is confirmed (about 42,000 transactions, some CVVs); what cardholders and merchants should do; facts only",
       "added": "2026-12-26"
+    },
+    {
+      "key": "bernie-sanders-ai-emergency",
+      "title": "Bernie Sanders calls AI a national emergency: what he proposes",
+      "kind": "news",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+      ],
+      "angle": "Policy explainer, both sides, no political side",
+      "added": "2026-12-27",
+      "topic": "ai"
+    },
+    {
+      "key": "ai-chatbots-medical-advice-pushback",
+      "title": "AI chatbots drop safe medical advice when users push back: what the study found",
+      "kind": "news",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      ],
+      "angle": "Study result and what ordinary users should do with health questions.",
+      "added": "2026-12-27",
+      "topic": "ai"
+    },
+    {
+      "key": "north-korea-ai-crypto-hacks",
+      "title": "North Korean crypto hacks reportedly powered by AI and social engineering",
+      "kind": "news",
+      "score": 6,
+      "urls": [
+        "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      ],
+      "angle": "Report on AI-assisted social engineering behind crypto thefts; link to Coinbase if both run.",
+      "added": "2026-12-27",
+      "topic": "security"
     }
   ],
   "covered": [
