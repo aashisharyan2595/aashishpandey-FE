@@ -599,17 +599,15 @@
       "slug": "calculate-exact-age-years-months-days"
     },
     "2026-12-28": {
-      "title": "Dutch court orders Meta to halt smart glasses sales in the Netherlands: what it means",
+      "title": "Allstate AI cyberattack outage: what we know",
       "kind": "news",
-      "topic": "tech",
-      "angle": "Court ruling 24 Dec 2026, interim relief, who sued and why; Meta response only as reported",
-      "urls": [
-        "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-        "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
-      ],
+      "topic": "finance",
+      "angle": "Experiment slot (least-covered topic: finance). 8-K Dec 15, CEO letter, what is unknown, what customers and small businesses should check.",
+      "urls": [],
       "score": 8,
-      "status": "planned"
+      "status": "written",
+      "slug": "allstate-ai-cyberattack-outage-what-we-know",
+      "key": "allstate-intentional-outage"
     },
     "2026-12-29": {
       "title": "Anacron backdoor (CVE-2026-159651) hid in Debian, Ubuntu and Kali for a year: who is affected and what to check",
@@ -4510,21 +4508,6 @@
       "added": "2026-12-08"
     },
     {
-      "key": "allstate-intentional-outage",
-      "title": "Allstate CEO says widespread tech outage was intentional: what customers should know",
-      "kind": "news",
-      "topic": "finance",
-      "score": 8,
-      "urls": [
-        "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-        "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-        "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
-        "https://www.wgcu.org/science-tech/2026-12-15/allstate-says-ai-sourced-attack-behind-november-outage-issues"
-      ],
-      "angle": "Update 2026-12-15: Allstate filing says it suspects AI-driven attacks behind the November outage (earlier the CEO called it intentional). What is confirmed vs suspected, what policyholders should check. Three outlets now.",
-      "added": "2026-12-08"
-    },
-    {
       "key": "nyt-sues-spacexai-grok",
       "title": "New York Times sues SpaceXAI over Grok training on its articles: what it means",
       "kind": "news",
@@ -7818,6 +7801,7 @@
     "ftc-sues-roblox-child-safety",
     "character-counter-guide",
     "ios-airdrop-zero-click-calif",
-    "age-calculator-guide"
+    "age-calculator-guide",
+    "allstate-intentional-outage"
   ]
 }

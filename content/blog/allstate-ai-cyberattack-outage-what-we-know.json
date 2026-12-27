@@ -1,0 +1,105 @@
+{
+  "title": "Allstate AI cyberattack outage: what we know",
+  "slug": "allstate-ai-cyberattack-outage-what-we-know",
+  "excerpt": "Allstate told the SEC that AI-driven cyberattacks, first seen November 18, led it to take systems offline. What it says, what it hasn't, what to check.",
+  "body": "> **Quick answer.** Allstate told the SEC on December 15, 2026 that suspicious activity it first saw on November 18 was, it now believes, AI-driven cyberattacks, and that it took systems offline in response. It says customers did not lose coverage or pay late fees, but it has not said whether any data was taken.\n\n## What did Allstate say caused the outage?\n\nAllstate says it saw suspicious activity in its technology systems starting November 18, 2026, and now believes it was AI-driven cyberattacks. The wording comes from an SEC filing dated December 15, as reported by [BleepingComputer](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/) and [Help Net Security](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/). It pulled applications offline and cut access to certain systems, which it says disrupted customer service, agent support and new business sales. Backup plans handled claims and roadside help.\n\nCEO Tom Wilson's letter to customers says Allstate had been \"attacked almost continuously\" by AI tools built to break into or disable systems, and that defending against them meant rolling outages, according to [FOX 5 Atlanta](https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages). Allstate sells property and auto insurance in the US and Canada ([BleepingComputer](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/)), so this is not about Indian policies. The questions it raises about vendors and shutdowns apply anywhere.\n\n## Was the shutdown on purpose?\n\nYes, according to Allstate's own CEO. [TechCrunch](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) reported on December 7 on an internal recording for agency owners in which Wilson said the shutdown was necessary and that the company did it \"intentionally\". He did not say what triggered it. TechCrunch dates the outage from November 23, just before Thanksgiving. Help Net Security reports that on November 25 Allstate said some access had been restricted for 48 hours and gave no cause.\n\nThe stated cause arrived three weeks later. [TechCrunch](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/) points out that public companies must file a Form 8-K within four business days of deciding an incident is material, and that Allstate filed nothing until December 15. On money, the filing says Allstate does not expect the incident to dent its financial results in a material way ([Help Net Security](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/)).\n\n## What happened to customers and agents?\n\nAllstate says customers would not lose coverage or pay late fees. Its letter adds that it reversed late fees and reinstated policies that had expired, and will make good any further losses ([BleepingComputer](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/)). Help Net Security, citing Insurance Journal, lists email, phones, payments, quoting and claims among the things customers and agents had trouble with.\n\nRestoring took a while. Allstate said on December 1 that virtually all customer support services were back, but [TechCrunch](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) reported that agent systems such as eAgent were still down on December 7. Agencies were offered financial help of $500 to $15,000, averaging about $2,000 ([TechCrunch](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)), and agency representatives told [TechCrunch](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) some customers had left for other carriers for good.\n\n![Allstate outage timeline from November 18 to the December 15 SEC filing naming AI-driven attacks](/assets/blog/allstate-ai-cyberattack-outage-what-we-know-art-five-dates-hd.jpg \"Allstate says suspicious activity began on November 18; TechCrunch dates the outage from November 23, and the SEC filing naming AI-driven attacks is dated December 15.\")\n\n## What is still unknown?\n\n- How Allstate concluded the attacks were AI-driven, and what the AI actually did ([Live Insurance News](https://www.liveinsurancenews.com/allstate-explains-its-outage-suspected-ai-attacks/8578725/)).\n- Whether customer or employee data was taken. The filing mentions no compromised data and says Allstate is still working out how far the incident reached ([Live Insurance News](https://www.liveinsurancenews.com/allstate-explains-its-outage-suspected-ai-attacks/8578725/)).\n- Who is behind it. [BleepingComputer](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/) says no ransomware or extortion group had claimed responsibility when it published.\n\nWhat to watch: any update from Allstate on whether data was affected, since the company says it will share relevant updates as more information becomes available ([WGCU](https://www.wgcu.org/science-tech/2026-12-15/allstate-says-ai-sourced-attack-behind-november-outage-issues)). Allstate keeps saying it believes this was AI-driven, so read that as the company's view, not an independent finding. If sensitive data turns out to be involved, Allstate says it will offer personalized help to the people affected ([ConsumerAffairs](https://www.consumeraffairs.com/news/allstate-blames-ai-driven-cyberattacks-for-widespread-system-outages-122326.html)).\n\n## Is this part of a pattern, and what should you do?\n\nOther US insurers have reported incidents too. BleepingComputer says Principal Financial Group took all systems offline and MetLife confirmed a breach of its group benefits portals. [TechCrunch](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/) adds that Athene said hackers stole personal information from a substantial number of people. Rajiv Garg, a professor at Emory University, told [FOX 5 Atlanta](https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages) that AI lets attackers launch hundreds of thousands or even millions of automated password attacks at once.\n\nFor Allstate customers, [ConsumerAffairs](https://www.consumeraffairs.com/news/allstate-blames-ai-driven-cyberattacks-for-widespread-system-outages-122326.html) suggests six steps:\n\n1. Check that your policy is active, especially if a payment or renewal fell during the outage.\n2. Look over billing statements for wrong charges or late fees.\n3. Use a strong, unique password and turn on multifactor authentication.\n4. Watch your financial accounts and credit reports.\n5. Expect scams from people pretending to be Allstate, and contact the company directly instead of answering unsolicited emails or texts.\n6. Keep receipts for any expenses the disruption caused you.\n\nIf you run a business, [Live Insurance News](https://www.liveinsurancenews.com/allstate-explains-its-outage-suspected-ai-attacks/8578725/) raises a separate point. Whether a cyber policy pays for income lost when you shut your own systems down on purpose, or when a vendor's systems go dark, depends on the wording and the waiting period. That article says it does not know what cover Allstate itself holds.\n\n## My take\n\nThe order of events is what stands out: a deliberate shutdown, weeks without a stated cause, then a cause. The sources report it in that order, and none can say whether data was taken. I'd wait for that answer before judging how serious this was.\n\nFor a small business, I'd ask each key vendor one plain question: if you ever have to switch your systems off on purpose, how will we hear about it and what keeps working? For an Allstate customer, I'd confirm the policy status and treat any message about the outage with suspicion until I had checked it with the company directly.\n\n## Frequently asked questions\n\n### Did Allstate say customer data was stolen?\n\nNo. Allstate has not said whether attackers got into its systems or whether any customer information was exposed, and its SEC filing describes no compromised data. It says it is still working out how far the incident reached. If it finds sensitive data was accessed, it says it will notify the people affected and offer personalized help.\n\n### Did Allstate customers lose their coverage during the outage?\n\nAllstate says no. Its letter says customers would not lose coverage or be charged late fees, and that it reversed late fees and reinstated policies that had expired. It also says it will make good any other losses customers suffered because of the attack. Claims and roadside assistance ran on backup plans during the disruption.\n\n### Was the Allstate shutdown deliberate?\n\nAccording to CEO Tom Wilson, yes. In an internal recording TechCrunch reported on December 7, he said the shutdown was necessary and that the company did it intentionally, but gave no reason. The December 15 SEC filing later said Allstate took applications offline and suspended access to certain systems as part of its response.\n\n### Has anyone claimed responsibility for the Allstate attacks?\n\nNot as of BleepingComputer's December 16 report, which said no ransomware or extortion group had claimed it. Allstate has also not named who it believes is behind the activity, or said which AI tools were involved. The company says it has told law enforcement and is answering questions from regulators.\n\n## Sources\n\n1. [Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/), TechCrunch\n2. [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/), TechCrunch\n3. [Allstate says AI-sourced attack behind November outage issues](https://www.wgcu.org/science-tech/2026-12-15/allstate-says-ai-sourced-attack-behind-november-outage-issues), WGCU (PBS/NPR)\n4. [Allstate blames service disruptions on AI-driven cyberattacks](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/), BleepingComputer\n5. [Allstate says ‘almost continuous’ AI cyberattacks caused recent outages](https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages), FOX 5 Atlanta\n6. [Allstate blames AI-driven cyberattacks for widespread system outages](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/), Help Net Security\n7. [Allstate blames AI-driven cyberattacks for widespread system outages](https://www.consumeraffairs.com/news/allstate-blames-ai-driven-cyberattacks-for-widespread-system-outages-122326.html), ConsumerAffairs\n8. [Allstate Explains Its Outage: Suspected AI Attacks, Rolling Shutdowns and a Cyber Insurance Test](https://www.liveinsurancenews.com/allstate-explains-its-outage-suspected-ai-attacks/8578725/), Live Insurance News\n",
+  "cover": {
+    "src": "/assets/blog/allstate-ai-cyberattack-outage-what-we-know-cover-hd.jpg",
+    "alt": "Allstate AI cyberattack outage: a power button icon, Aashish Pandey blog"
+  },
+  "category": "Finance",
+  "tags": [
+    "Allstate",
+    "AI cyberattack",
+    "insurance outage",
+    "8-K filing",
+    "cyber insurance"
+  ],
+  "publishAt": 1798374328619,
+  "updated": 1798374361811,
+  "words": 1194,
+  "mins": 6,
+  "seo": {
+    "title": "Allstate outage and AI attack: the facts",
+    "description": "Allstate told the SEC on December 15, 2026 that AI-driven cyberattacks forced outages. What it confirmed, what is unknown and what customers should check.",
+    "ogImage": "/assets/blog/allstate-ai-cyberattack-outage-what-we-know-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "finance",
+    "faq": [
+      {
+        "q": "Did Allstate say customer data was stolen?",
+        "a": "No. Allstate has not said whether attackers got into its systems or whether any customer information was exposed, and its SEC filing describes no compromised data. It says it is still working out how far the incident reached. If it finds sensitive data was accessed, it says it will notify the people affected and offer personalized help."
+      },
+      {
+        "q": "Did Allstate customers lose their coverage during the outage?",
+        "a": "Allstate says no. Its letter says customers would not lose coverage or be charged late fees, and that it reversed late fees and reinstated policies that had expired. It also says it will make good any other losses customers suffered because of the attack. Claims and roadside assistance ran on backup plans during the disruption."
+      },
+      {
+        "q": "Was the Allstate shutdown deliberate?",
+        "a": "According to CEO Tom Wilson, yes. In an internal recording TechCrunch reported on December 7, he said the shutdown was necessary and that the company did it intentionally, but gave no reason. The December 15 SEC filing later said Allstate took applications offline and suspended access to certain systems as part of its response."
+      },
+      {
+        "q": "Has anyone claimed responsibility for the Allstate attacks?",
+        "a": "Not as of BleepingComputer's December 16 report, which said no ransomware or extortion group had claimed it. Allstate has also not named who it believes is behind the activity, or said which AI tools were involved. The company says it has told law enforcement and is answering questions from regulators."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ | TechCrunch",
+        "outlet": "TechCrunch"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks | TechCrunch",
+        "outlet": "TechCrunch"
+      },
+      {
+        "url": "https://www.wgcu.org/science-tech/2026-12-15/allstate-says-ai-sourced-attack-behind-november-outage-issues",
+        "title": "Allstate says AI-sourced attack behind November outage issues | WGCU News | PBS & NPR for Southwest Florida",
+        "outlet": "WGCU (PBS/NPR)"
+      },
+      {
+        "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+        "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+        "outlet": "bleepingcomputer.com"
+      },
+      {
+        "url": "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages",
+        "title": "Allstate says ‘almost continuous’ AI cyberattacks caused recent outages | FOX 5 Atlanta",
+        "outlet": "FOX 5 Atlanta"
+      },
+      {
+        "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
+        "title": "Allstate blames AI-driven cyberattacks for widespread system outages - Help Net Security",
+        "outlet": "helpnetsecurity.com"
+      },
+      {
+        "url": "https://www.consumeraffairs.com/news/allstate-blames-ai-driven-cyberattacks-for-widespread-system-outages-122326.html",
+        "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
+        "outlet": "consumeraffairs.com"
+      },
+      {
+        "url": "https://www.liveinsurancenews.com/allstate-explains-its-outage-suspected-ai-attacks/8578725/",
+        "title": "Allstate Explains Its Outage: Suspected AI Attacks, Rolling Shutdowns and a Cyber Insurance Test",
+        "outlet": "liveinsurancenews.com"
+      }
+    ],
+    "kind": "news",
+    "about": [
+      "Allstate",
+      "SEC Form 8-K",
+      "cyber insurance",
+      "Tom Wilson"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Shut down on purpose",
+      "headline": "Shut down on purpose"
+    },
+    "art": {
+      "palette": "bold"
+    }
+  }
+}
