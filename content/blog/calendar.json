@@ -7740,6 +7740,18 @@
       "angle": "Report on AI-assisted social engineering behind crypto thefts; link to Coinbase if both run.",
       "added": "2026-12-27",
       "topic": "security"
+    },
+    {
+      "key": "fidelity-uk-customer-data-breach",
+      "title": "Fidelity UK data breach exposes customer details: what to check",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://www.computing.co.uk/news/2026/security/fidelity-data-breach-exposes-uk-customer-details"
+      ],
+      "angle": "Finance firm breach; confirm scope with a second outlet before planning.",
+      "added": "2026-12-27",
+      "topic": "security"
     }
   ],
   "covered": [
