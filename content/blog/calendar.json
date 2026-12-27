@@ -7735,6 +7735,54 @@
       "angle": "Finance firm breach; confirm scope with a second outlet before planning.",
       "added": "2026-12-27",
       "topic": "security"
+    },
+    {
+      "key": "vodafone-uk-banking-details-breach",
+      "title": "Vodafone data breach exposes banking details of some UK customers: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+      ],
+      "angle": "What was exposed, who is affected, what customers should check on their bank accounts.",
+      "added": "2026-12-27"
+    },
+    {
+      "key": "rogers-internet-tv-breach",
+      "title": "Rogers warns of data breach affecting internet and TV customers: what is known",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+      ],
+      "angle": "Canadian telecom breach; confirm scope with a second outlet before writing.",
+      "added": "2026-12-27"
+    },
+    {
+      "key": "sha512-practical-collisions-reduced-rounds",
+      "title": "New practical collisions on reduced-round SHA-512: does it break anything?",
+      "kind": "explainer",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://eprint.iacr.org/2026/3595"
+      ],
+      "angle": "Plain-English explainer: 37 and 38 step collisions are on reduced rounds, full SHA-512 is untouched. Needs independent coverage first.",
+      "added": "2026-12-27"
+    },
+    {
+      "key": "us-copyright-office-head-president",
+      "title": "President now picks the head of the Copyright Office: what it means for AI training rules",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office"
+      ],
+      "angle": "Policy shift tied to AI copyright fights; need a second outlet.",
+      "added": "2026-12-27"
     }
   ],
   "covered": [
