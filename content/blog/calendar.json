@@ -610,20 +610,15 @@
       "key": "allstate-intentional-outage"
     },
     "2026-12-29": {
-      "title": "Anacron backdoor (CVE-2026-159651) hid in Debian, Ubuntu and Kali for a year: who is affected and what to check",
-      "kind": "news",
-      "topic": "security",
-      "angle": "Several outlets now cover it (BleepingComputer, Security Boulevard, THN) plus the oss-security post; fetch distro advisories for fixed versions. Debian anacron 2.3-46 to 2.3-53, reported by Google. Not breaking: mostly admins, and security is at the topic cap.",
-      "urls": [
-        "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-        "https://securityboulevard.com/2026/12/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor/",
-        "https://dev.to/mmontuori/a-year-old-backdoor-in-debians-anacron-cve-2026-159651-shipped-in-ubuntu-2610-12f7"
-      ],
-      "score": 10,
-      "status": "planned",
-      "key": "anacron-upstream-backdoor"
+      "title": "Strong password you can remember: how to make one",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide for the Password generator (EFF/CISA/NCSC/NIST).",
+      "urls": [],
+      "score": 8,
+      "status": "written",
+      "slug": "strong-password-you-can-remember",
+      "key": "password-generator-guide"
     },
     "2026-12-30": {
       "title": "Android malware Godfather Tech targets 182 banks and uses AI to pick rich victims: how to protect your banking app",
@@ -759,26 +754,6 @@
       "score": 8,
       "status": "planned",
       "topic": "security"
-    },
-    "2027-01-10": {
-      "title": "How to make a strong password that you can still remember",
-      "kind": "explainer",
-      "topic": "explainer",
-      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Password generator tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary (NIST or CISA); use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
-      "urls": [],
-      "score": 8,
-      "status": "planned",
-      "key": "password-generator-guide"
-    },
-    "2027-01-11": {
-      "title": "How to make a strong password you can actually remember, and when to use a generator",
-      "kind": "explainer",
-      "topic": "explainer",
-      "angle": "Tool guide (runbook: Tool guides first). Short answer, why people hit it, steps with the Password generator tool, what to check afterwards, My take. Facts from 4+ fetched pages, one primary; use --trade --allow-thin-sources if needed. Link the tool page once or twice and add a link back from the tool page about list.",
-      "urls": [],
-      "score": 8,
-      "status": "planned",
-      "key": "password-generator-guide"
     },
     "2027-01-12": {
       "title": "Valve Steam antitrust lawsuit finally heads to a jury trial: what players and developers should know",
@@ -7848,6 +7823,22 @@
       ],
       "angle": "Outage across Americas, Europe, Middle East, Africa, Asia Pacific and US government cloud; what is confirmed, what school users should do",
       "added": "2026-12-28"
+    },
+    {
+      "key": "anacron-upstream-backdoor",
+      "title": "Anacron backdoor (CVE-2026-159651) hid in Debian, Ubuntu and Kali for a year: who is affected and what to check",
+      "kind": "news",
+      "topic": "security",
+      "score": 10,
+      "urls": [
+        "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "https://securityboulevard.com/2026/12/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor/",
+        "https://dev.to/mmontuori/a-year-old-backdoor-in-debians-anacron-cve-2026-159651-shipped-in-ubuntu-2610-12f7"
+      ],
+      "angle": "Several outlets now cover it (BleepingComputer, Security Boulevard, THN) plus the oss-security post; fetch distro advisories for fixed versions. Debian anacron 2.3-46 to 2.3-53, reported by Google. Not breaking: mostly admins, and security is at the topic cap.",
+      "added": "2026-12-28"
     }
   ],
   "covered": [
@@ -7915,6 +7906,7 @@
     "character-counter-guide",
     "ios-airdrop-zero-click-calif",
     "age-calculator-guide",
-    "allstate-intentional-outage"
+    "allstate-intentional-outage",
+    "password-generator-guide"
   ]
 }
