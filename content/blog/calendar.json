@@ -7839,6 +7839,66 @@
       ],
       "angle": "Several outlets now cover it (BleepingComputer, Security Boulevard, THN) plus the oss-security post; fetch distro advisories for fixed versions. Debian anacron 2.3-46 to 2.3-53, reported by Google. Not breaking: mostly admins, and security is at the topic cap.",
       "added": "2026-12-28"
+    },
+    {
+      "key": "litellm-react2shell-master-key-theft",
+      "title": "React2Shell attacker steals LiteLLM master key and creates a $1 million virtual key: what AI teams should rotate",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+      ],
+      "angle": "Campaign targeting AI infrastructure; what to rotate; trade-only so far",
+      "added": "2026-12-28"
+    },
+    {
+      "key": "adalflow-pypi-backdoor",
+      "title": "Nine AdalFlow releases on PyPI carried a stealer that survives uninstall: how to check your environment",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-backdoor-9-adalflow-releases-on.html"
+      ],
+      "angle": "Supply chain; versions and checks; trade-only so far",
+      "added": "2026-12-28"
+    },
+    {
+      "key": "cryraster-npm-svg-rat",
+      "title": "CryRaster hid a 64 MB Windows installer for the CryBound RAT inside an npm package logo: what developers should check",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+      ],
+      "angle": "npm supply chain; facts only",
+      "added": "2026-12-28"
+    },
+    {
+      "key": "google-gemini-encryption-cracking-ban",
+      "title": "Google bans use of Gemini to crack encryption, following OpenAI and Anthropic: what the rule covers",
+      "kind": "news",
+      "topic": "ai",
+      "score": 6,
+      "urls": [
+        "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+      ],
+      "angle": "AI policy; compare all three vendors evenly (no-bias rule)",
+      "added": "2026-12-28"
+    },
+    {
+      "key": "fake-etsy-support-gift-card-scam",
+      "title": "Returning a gift? How a fake Etsy support call cost one person nearly $5,000 in gift cards",
+      "kind": "news",
+      "topic": "security",
+      "score": 6,
+      "urls": [
+        "https://www.foxnews.com/tech"
+      ],
+      "angle": "Scam explainer for ordinary people; need more outlets",
+      "added": "2026-12-28"
     }
   ],
   "covered": [
