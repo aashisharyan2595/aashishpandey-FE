@@ -819,48 +819,226 @@
       "widget": "no",
       "palette": "light",
       "words": 1305
+    },
+    {
+      "slug": "whatsapp-sim-binding-2027-what-changes",
+      "publishAt": 1797737400000,
+      "views7": 0,
+      "reads7": 1,
+      "ctr": 0,
+      "topic": "tech",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "question",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1526
+    },
+    {
+      "slug": "teamcity-build-agent-flaw-patch",
+      "publishAt": 1797651000000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1284
+    },
+    {
+      "slug": "time-card-hours-overtime-how-to",
+      "publishAt": 1797566400000,
+      "views7": 1,
+      "reads7": 1,
+      "ctr": 0.063,
+      "topic": "explainer",
+      "kind": "explainer",
+      "headline": "statement",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 666
+    },
+    {
+      "slug": "boston-scientific-vishing-breach-what-to-do",
+      "publishAt": 1797564600000,
+      "views7": 0,
+      "reads7": 1,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1342
+    },
+    {
+      "slug": "translate-morse-code-text-guide",
+      "publishAt": 1797480000000,
+      "views7": 0,
+      "reads7": 1,
+      "ctr": 0,
+      "topic": "explainer",
+      "kind": "explainer",
+      "headline": "question",
+      "length": "short",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 637
+    },
+    {
+      "slug": "game-awards-2026-gta-6-wins-reveals",
+      "publishAt": 1797478200000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "gaming",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "bold",
+      "words": 1306
+    },
+    {
+      "slug": "resize-photo-50kb-exam-form",
+      "publishAt": 1797393600000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "explainer",
+      "kind": "explainer",
+      "headline": "statement",
+      "length": "short",
+      "hook": "question",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 624
+    },
+    {
+      "slug": "make-transparent-signature-png-for-pdf-forms",
+      "publishAt": 1797391800000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "explainer",
+      "kind": "explainer",
+      "headline": "statement",
+      "length": "short",
+      "hook": "words",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1096
+    },
+    {
+      "slug": "cgpa-to-percentage-formula-examples",
+      "publishAt": 1797307200000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "explainer",
+      "kind": "explainer",
+      "headline": "statement",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "light",
+      "words": 651
+    },
+    {
+      "slug": "perplexity-ai-agent-attack-cloud-keys",
+      "publishAt": 1797305400000,
+      "views7": 0,
+      "reads7": 0,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "news",
+      "headline": "statement",
+      "length": "long",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1482
+    },
+    {
+      "slug": "nestle-data-breach-what-is-confirmed",
+      "publishAt": 1797219000000,
+      "views7": 0,
+      "reads7": 1,
+      "ctr": 0,
+      "topic": "security",
+      "kind": "news",
+      "headline": "statement",
+      "length": "short",
+      "hook": "number",
+      "image": "drawn",
+      "widget": "no",
+      "palette": "dark",
+      "words": 1099
     }
   ],
   "adj": {
-    "security": -1
+    "ai": 1,
+    "security": -1,
+    "explainer": -1
   },
-  "adjAt": 1797825985342,
+  "adjAt": 1798430825755,
   "topics": {
     "ai": {
       "n": 16,
       "sum": 37,
       "mean": 2.3,
-      "rel": 1.38
+      "rel": 1.62
     },
     "security": {
-      "n": 22,
+      "n": 26,
       "sum": 18,
-      "mean": 0.8,
+      "mean": 0.7,
       "rel": 0.57
     },
     "tech": {
-      "n": 6,
+      "n": 7,
       "sum": 14,
-      "mean": 2.3,
-      "rel": 1.31
+      "mean": 2,
+      "rel": 1.35
     },
     "gaming": {
-      "n": 3,
+      "n": 4,
       "sum": 9,
-      "mean": 3,
-      "rel": 1.44
+      "mean": 2.3,
+      "rel": 1.39
     },
     "finance": {
       "n": 3,
       "sum": 1,
       "mean": 0.3,
-      "rel": 0.6
+      "rel": 0.63
     },
     "explainer": {
-      "n": 2,
-      "sum": 4,
-      "mean": 2,
-      "rel": 1.1
+      "n": 7,
+      "sum": 5,
+      "mean": 0.7,
+      "rel": 0.68
     }
   },
   "kinds": {
@@ -868,87 +1046,87 @@
       "n": 10,
       "sum": 18,
       "mean": 1.8,
-      "rel": 1.1
+      "rel": 1.27
     },
     "news": {
-      "n": 22,
+      "n": 28,
       "sum": 41,
-      "mean": 1.9,
-      "rel": 1.15
+      "mean": 1.5,
+      "rel": 1.09
     },
     "breaking": {
       "n": 17,
       "sum": 18,
       "mean": 1.1,
-      "rel": 0.71
+      "rel": 0.83
     },
     "explainer": {
-      "n": 3,
-      "sum": 6,
-      "mean": 2,
-      "rel": 1.13
+      "n": 8,
+      "sum": 7,
+      "mean": 0.9,
+      "rel": 0.75
     }
   },
   "headlines": {
     "statement": {
-      "n": 20,
-      "sum": 53,
-      "mean": 2.6,
-      "rel": 1.37
+      "n": 30,
+      "sum": 54,
+      "mean": 1.8,
+      "rel": 1.23
     },
     "number": {
       "n": 4,
       "sum": 5,
       "mean": 1.3,
-      "rel": 0.81
+      "rel": 0.93
     },
     "question": {
-      "n": 11,
+      "n": 12,
       "sum": 7,
       "mean": 0.6,
-      "rel": 0.48
+      "rel": 0.53
     }
   },
   "lengths": {
     "long": {
-      "n": 22,
+      "n": 27,
       "sum": 50,
-      "mean": 2.3,
-      "rel": 1.2
+      "mean": 1.9,
+      "rel": 1.26
     },
     "short": {
-      "n": 13,
-      "sum": 15,
-      "mean": 1.2,
-      "rel": 0.69
+      "n": 19,
+      "sum": 16,
+      "mean": 0.8,
+      "rel": 0.64
     }
   },
   "hooks": {
     "words": {
-      "n": 10,
+      "n": 15,
       "sum": 24,
-      "mean": 2.4,
-      "rel": 1.22
+      "mean": 1.6,
+      "rel": 1.1
     },
     "number": {
-      "n": 15,
-      "sum": 23,
-      "mean": 1.5,
-      "rel": 0.85
+      "n": 19,
+      "sum": 24,
+      "mean": 1.3,
+      "rel": 0.9
     },
     "question": {
-      "n": 10,
+      "n": 12,
       "sum": 18,
-      "mean": 1.8,
-      "rel": 0.98
+      "mean": 1.5,
+      "rel": 1.04
     }
   },
   "images": {
     "drawn": {
-      "n": 34,
-      "sum": 65,
-      "mean": 1.9,
-      "rel": 1.03
+      "n": 45,
+      "sum": 66,
+      "mean": 1.5,
+      "rel": 1.02
     },
     "photo": {
       "n": 1,
@@ -960,69 +1138,69 @@
   "ab": {
     "cover": {
       "a": {
-        "v": 44,
-        "r": 34
+        "v": 50,
+        "r": 42
       },
       "b": {
-        "v": 42,
-        "r": 42
+        "v": 49,
+        "r": 63
       }
     },
     "list": {
       "a": {
-        "v": 13,
+        "v": 17,
         "r": 5
       },
       "b": {
-        "v": 21,
+        "v": 28,
         "r": 12
       }
     },
     "nl": {
       "a": {
-        "v": 48,
-        "r": 43
+        "v": 55,
+        "r": 54
       },
       "b": {
-        "v": 38,
-        "r": 33
+        "v": 44,
+        "r": 51
       }
     }
   },
-  "abAt": 1797825985342,
-  "updated": 1797825985342,
+  "abAt": 1798430825755,
+  "updated": 1798430825755,
   "widgets": {
     "no": {
-      "n": 33,
-      "sum": 59,
-      "mean": 1.8,
-      "rel": 0.97
+      "n": 44,
+      "sum": 60,
+      "mean": 1.4,
+      "rel": 0.95
     },
     "yes": {
       "n": 2,
       "sum": 6,
       "mean": 3,
-      "rel": 1.25
+      "rel": 1.44
     }
   },
   "palettes": {
     "dark": {
-      "n": 10,
+      "n": 16,
       "sum": 23,
-      "mean": 2.3,
-      "rel": 1.18
+      "mean": 1.4,
+      "rel": 1
     },
     "bold": {
-      "n": 3,
+      "n": 4,
       "sum": 7,
-      "mean": 2.3,
+      "mean": 1.8,
       "rel": 1.13
     },
     "light": {
-      "n": 18,
-      "sum": 15,
-      "mean": 0.8,
-      "rel": 0.53
+      "n": 22,
+      "sum": 16,
+      "mean": 0.7,
+      "rel": 0.57
     }
   }
 }
