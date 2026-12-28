@@ -7785,6 +7785,54 @@
       ],
       "angle": "Policy shift tied to AI copyright fights; need a second outlet.",
       "added": "2026-12-27"
+    },
+    {
+      "key": "mistral-vibe-sandbox-breach",
+      "title": "Mistral AI says an intruder reached Vibe sandboxes: what customers should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+      ],
+      "angle": "Early-November intrusion into limited Vibe sandboxes, customer code and secrets exposure unresolved; one outlet so far, find a second plus Mistral notice",
+      "added": "2026-12-28"
+    },
+    {
+      "key": "activemq-websocket-rce-5-19-13",
+      "title": "Apache ActiveMQ Classic critical flaw allows unauthenticated RCE with WebSockets enabled",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+      ],
+      "angle": "Fixed releases 5.19.13 and later; check who is exposed and how to check; get Apache advisory and CVE",
+      "added": "2026-12-28"
+    },
+    {
+      "key": "halopsa-exploit-platform-offline",
+      "title": "Halo takes its hosted PSA platform offline after a public HaloPSA exploit",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+      ],
+      "angle": "No-login exploit chain with public PoC; hosted platform offline; what MSP and IT-service customers should do",
+      "added": "2026-12-28"
+    },
+    {
+      "key": "vim-modeline-flaw-command-exec",
+      "title": "Vim flaw can run commands when you open a text file, despite strict modeline checks",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+      ],
+      "angle": "Patch advisory from Vim project; who is affected and how to update",
+      "added": "2026-12-28"
     }
   ],
   "covered": [
