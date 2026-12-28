@@ -10,10 +10,10 @@ const row = words.map((w, i) => `<rect x="${60 + i * 178}" y="350" width="150" h
 module.exports = {
   slug: 'strong-password-you-can-remember',
   palette: 'light',
-  cover: { alt: 'Strong password: six word tiles on a chain leading to a padlock, Aashish Pandey blog',
+  cover: { alt: 'Strong password: six word tiles under a green padlock, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`${chain}${lock(860, 130)}${grid}`)}
 ${head(`Six random<br><i style="color:${GREEN}">words?</i>`, { c: INK, k: GREEN, kick: 'PASSPHRASE VS PASSWORD', t: 110, w: 520, font: "400 104px/.92 'Instrument Serif'" })}${mk()}</div>` },
-  art: [{ name: 'six-words', alt: 'Six tiles each picked from a list of 7,776 words, giving about 2 to the power of 77 possible passphrases', caption: 'The EFF suggests six words from its 7,776-word list, which gives about 2 to the power of 77 possible passphrases.', before: 'Why a password you can remember',
+  art: [{ name: 'six-words', alt: 'Six tiles each picked from a list of 7,776 words, giving about 2 to the power of 77 possible passphrases', caption: 'The EFF suggests six words from its 7,776-word list, which gives about 2 to the power of 77 possible passphrases.', before: 'Why remembered passwords',
     html: `<div id="g" style="background:${PALE};color:${INK}">${svg(`<text x="60" y="318" font-family="Geist" font-weight="700" font-size="34" fill="${INK}">Each tile is one pick from 7,776 words</text>${row}<text x="60" y="545" font-family="Geist" font-weight="700" font-size="34" fill="${GREEN}">About 2 to the power of 77 possible phrases</text>`)}
 ${head(`Six words,<br><i style="color:${GREEN}">one story</i>`, { c: INK, k: GREEN, kick: 'THE EFF METHOD', t: 40, w: 560, font: "400 96px/.92 'Instrument Serif'" })}${mk()}</div>` }],
 };
