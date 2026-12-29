@@ -7899,6 +7899,20 @@
       ],
       "angle": "Scam explainer for ordinary people; need more outlets",
       "added": "2026-12-28"
+    },
+    {
+      "key": "ansible-galaxy-compromise",
+      "title": "Ansible Galaxy registry compromised in December: how to check your collections",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://lava.security/blog/ansible-galaxy-compromise",
+        "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
+        "https://securityboulevard.com/2026/12/lava-uncovers-major-breach-of-ansibles-official-registry-raising-software-supply-chain-risks/"
+      ],
+      "angle": "Official registry hit around 7 Dec 2026; 1,026 collection versions checked by StepSecurity; what DevOps teams should verify. Trade-only sources, not breaking (3 weeks old).",
+      "added": "2026-12-29"
     }
   ],
   "covered": [
