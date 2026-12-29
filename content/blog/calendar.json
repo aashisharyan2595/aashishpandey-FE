@@ -7910,7 +7910,9 @@
       "urls": [
         "https://lava.security/blog/ansible-galaxy-compromise",
         "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
-        "https://securityboulevard.com/2026/12/lava-uncovers-major-breach-of-ansibles-official-registry-raising-software-supply-chain-risks/"
+        "https://securityboulevard.com/2026/12/lava-uncovers-major-breach-of-ansibles-official-registry-raising-software-supply-chain-risks/",
+        "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
       ],
       "angle": "Official registry hit around 7 Dec 2026; 1,026 collection versions checked by StepSecurity; what DevOps teams should verify. Trade-only sources, not breaking (3 weeks old).",
       "added": "2026-12-29"
@@ -7922,7 +7924,8 @@
       "topic": "security",
       "score": 8,
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+        "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
       ],
       "angle": "Attackers stole credentials and API keys from the cloud service on 24 Dec; what admins should rotate. Enterprise lane, not breaking (one outlet seen so far).",
       "added": "2026-12-29"
@@ -7973,6 +7976,55 @@
         "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
       ],
       "angle": "Open-source AI agent flaw under active exploitation; what developers using the packages should do. Trade-only.",
+      "added": "2026-12-29"
+    },
+    {
+      "key": "google-gemini-4-code-stolen",
+      "title": "Google confirms hackers stole Gemini 4 model code: what was taken and what it means",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      ],
+      "angle": "Google says an attacker copied Hydrogen and Carbon code from a testing environment; read Google post first. Not a breaking lane (no direct user impact), so slot it, do not publish now.",
+      "added": "2026-12-29"
+    },
+    {
+      "key": "wyoming-cyber-emergency",
+      "title": "Wyoming declares a state of emergency after a flood of cyberattacks: what residents should know",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+      ],
+      "angle": "One outlet so far; find the governor order and a second outlet before planning.",
+      "added": "2026-12-29"
+    },
+    {
+      "key": "sony-playstation-ai-privacy-no-opt-out",
+      "title": "Sony updates PlayStation privacy policy with AI rules players cannot opt out of",
+      "kind": "news",
+      "topic": "gaming",
+      "score": 7,
+      "urls": [
+        "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+      ],
+      "angle": "Ordinary-player impact; confirm against Sony policy text before writing.",
+      "added": "2026-12-29"
+    },
+    {
+      "key": "defender-iphone-fails-block-sites",
+      "title": "Microsoft Defender on iPhone fails to block malicious sites: what to do",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+      ],
+      "angle": "Everyday-user angle; need Microsoft statement.",
       "added": "2026-12-29"
     }
   ],
