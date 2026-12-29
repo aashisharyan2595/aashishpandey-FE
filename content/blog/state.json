@@ -577,7 +577,22 @@
     "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html": 1798523770031,
     "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html": 1798523770031,
     "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html": 1798523770031,
-    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": 1798523770031
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": 1798523770031,
+    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/": 1798537547439,
+    "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/": 1798537547439,
+    "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/": 1798537547439,
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/": 1798537547439,
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": 1798537547439,
+    "https://openuncensored.com/": 1798537547439,
+    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/": 1798537547439,
+    "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": 1798537547439,
+    "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/": 1798537547439,
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": 1798537547439,
+    "https://www.qbasically.com/": 1798537547439,
+    "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": 1798537547439,
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/": 1798537547439,
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/": 1798537547439,
+    "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/": 1798537547439
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",

@@ -7913,6 +7913,66 @@
       ],
       "angle": "Official registry hit around 7 Dec 2026; 1,026 collection versions checked by StepSecurity; what DevOps teams should verify. Trade-only sources, not breaking (3 weeks old).",
       "added": "2026-12-29"
+    },
+    {
+      "key": "citrix-endpoint-management-cloud-breach",
+      "title": "Citrix Endpoint Management cloud breached on Christmas Eve: rotate credentials and API keys",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+      ],
+      "angle": "Attackers stole credentials and API keys from the cloud service on 24 Dec; what admins should rotate. Enterprise lane, not breaking (one outlet seen so far).",
+      "added": "2026-12-29"
+    },
+    {
+      "key": "japan-my-number-portal-breach",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+      ],
+      "angle": "Digital Agency says about 300,000 people may be exposed; what is confirmed and what residents should do. Needs a second outlet.",
+      "added": "2026-12-29"
+    },
+    {
+      "key": "springer-nature-cyberattack",
+      "title": "Springer Nature takes systems offline after a Christmas Eve cyberattack",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+      ],
+      "angle": "Platforms offline since 24 Dec; what authors and researchers should know. Thin so far.",
+      "added": "2026-12-29"
+    },
+    {
+      "key": "phoenix-contact-cyberattack",
+      "title": "Phoenix Contact hit by cyberattack, data stolen ahead of suspected ransomware",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+      ],
+      "angle": "German industrial automation maker; IT offline; what customers in manufacturing should check.",
+      "added": "2026-12-29"
+    },
+    {
+      "key": "bytedance-ui-tars-cvss10-exploited",
+      "title": "ByteDance UI-TARS CVSS 10 flaw exploited, three npm packages still unpatched",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      ],
+      "angle": "Open-source AI agent flaw under active exploitation; what developers using the packages should do. Trade-only.",
+      "added": "2026-12-29"
     }
   ],
   "covered": [
