@@ -4,3 +4,4 @@ go-live: 2026-12-29T05:51:46.451Z
 2026-12-29 QA pass 2: CHANGES NEEDED (4 fixes, 2 nits). Fixed. QA agent is the same model family as the writer.
 2026-12-29 stage pass: SIGNOFF FOR GO-LIVE (front gate PASS on stage URL; 2 nits left)
 2026-12-29 release: publishAt restored, waiting for the push to main (blocked by auto mode, asked Aashish)
+live: 2026-12-29 LIVE OK (qa.js front on aashishpandey.com PASS, QA agent post-live pass LIVE OK)
