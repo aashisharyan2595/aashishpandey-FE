@@ -14,5 +14,5 @@ module.exports = {
 ${head(`Scanned,<br>then <i style="color:${CORAL}">pulled</i>`, { c: INK, k: CORAL, kick: 'CLAUDE DESKTOP', t: 110, w: 520, font: "400 104px/.92 'Instrument Serif'" })}${mk()}</div>` },
   art: [{ name: 'two-lists', alt: 'Two lists: details Anthropic named, and extra items the researchers found the code could query', caption: 'Anthropic named machine IDs, disk encryption and VPN use; the researchers also saw queries for usernames, open ports and keyboard and mouse counts.', before: 'What is confirmed',
     html: `<div id="g" style="background:${PALE};color:${INK}">${svg(`<text x="60" y="270" font-family="Geist" font-weight="700" font-size="32" fill="${INK}">On Anthropic's list</text><text x="640" y="270" font-family="Geist" font-weight="700" font-size="32" fill="${CORAL}">Only in the researchers' run</text>${left}${right}`)}
-${head(`Two <i style="color:${CORAL}">lists</i>`, { c: INK, k: CORAL, kick: 'WHAT IT COULD ASK', t: 40, w: 560, font: "400 96px/.92 'Instrument Serif'" })}${mk()}</div>` }],
+${head(`Two <i style="color:${CORAL}">lists</i>`, { c: INK, k: CORAL, kick: 'ANTHROPIC VS RESEARCHERS', t: 40, w: 560, font: "400 96px/.92 'Instrument Serif'" })}${mk()}</div>` }],
 };
