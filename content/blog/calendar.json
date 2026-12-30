@@ -7469,7 +7469,8 @@
       "urls": [
         "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
         "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-        "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+        "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+        "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
       ],
       "angle": "What PaperCut says, what is confirmed vs reported",
       "added": "2026-12-24"
@@ -7971,9 +7972,10 @@
       "title": "ByteDance UI-TARS CVSS 10 flaw exploited, three npm packages still unpatched",
       "kind": "news",
       "topic": "security",
-      "score": 7,
+      "score": 8,
       "urls": [
-        "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+        "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
       ],
       "angle": "Open-source AI agent flaw under active exploitation; what developers using the packages should do. Trade-only.",
       "added": "2026-12-29"
@@ -7986,7 +7988,8 @@
       "score": 9,
       "urls": [
         "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
       ],
       "angle": "Google says an attacker copied Hydrogen and Carbon code from a testing environment; read Google post first. Not a breaking lane (no direct user impact), so slot it, do not publish now.",
       "added": "2026-12-29"
@@ -8026,6 +8029,30 @@
       ],
       "angle": "Everyday-user angle; need Microsoft statement.",
       "added": "2026-12-29"
+    },
+    {
+      "key": "glibc-26-year-old-local-root-bug",
+      "title": "26-year-old glibc bug gives local root without a password: who is affected and what to patch",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://wakefield.co/research/glibc-local-privilege-escalation"
+      ],
+      "angle": "Researcher write-up, 722 HN points; need distro advisories and CVE before writing. Local only, so say who is really at risk.",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "qemu-vm-escape-netcup-power-cycle",
+      "title": "QEMU VM escape flaw: why a reboot is not enough and a VPS must be powered off and on",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+      ],
+      "angle": "Netcup told customers to power cycle; what that means for anyone on a VPS. Trade-only, needs the QEMU advisory.",
+      "added": "2026-12-30"
     }
   ],
   "covered": [
