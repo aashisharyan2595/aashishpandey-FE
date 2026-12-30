@@ -8053,6 +8053,18 @@
       ],
       "angle": "Netcup told customers to power cycle; what that means for anyone on a VPS. Trade-only, needs the QEMU advisory.",
       "added": "2026-12-30"
+    },
+    {
+      "key": "apache-foundation-syncope-demo-breach",
+      "title": "Apache Software Foundation breached through a public Syncope demo: backups and credentials exposed",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+      ],
+      "angle": "ASF security notice: intruder reached internal systems, backups and stored credentials via a public demo. What open-source users should rotate. Trade-only, needs the ASF notice.",
+      "added": "2026-12-30"
     }
   ],
   "covered": [
