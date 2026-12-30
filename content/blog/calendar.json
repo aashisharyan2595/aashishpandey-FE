@@ -8065,6 +8065,42 @@
       ],
       "angle": "ASF security notice: intruder reached internal systems, backups and stored credentials via a public demo. What open-source users should rotate. Trade-only, needs the ASF notice.",
       "added": "2026-12-30"
+    },
+    {
+      "key": "oscar-health-breach-8m",
+      "title": "Oscar Health data breaches hit 8.1 million people",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+      ],
+      "angle": "Three separate incidents; SSNs and insurance details stolen. Check what US readers should do.",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "iphone-logo-c2-stealer",
+      "title": "iPhone malware hides C2 addresses in brand logos",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+      ],
+      "angle": "Thousands of iPhones in 90+ countries infected by data stealer.",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "eztaxreturn-breach-2m",
+      "title": "ezTaxReturn breach hits 2.6 million people",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+      ],
+      "angle": "Tax filing service breach; what to do.",
+      "added": "2026-12-30"
     }
   ],
   "covered": [
