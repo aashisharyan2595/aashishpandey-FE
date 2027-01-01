@@ -1,0 +1,105 @@
+{
+  "title": "RBI fraud rules from 1 Jan 2027: 5 changes that matter",
+  "slug": "rbi-fraud-rules-2027-compensation-sms-alerts",
+  "excerpt": "From 1 January 2027, RBI rules offer up to ₹25,000 back on small online frauds, set a five-day reporting clock and make small-payment SMS optional.",
+  "body": "> **Quick answer.** From 1 January 2027, commercial banks must count payments made under coercion or with credentials taken by fraud as fraud. An eligible individual with a loss up to ₹50,000 can get 85% of the net loss back, capped at ₹25,000 and paid once, if they report within five calendar days. Banks only have to text you about payments above ₹500.\n\nThe RBI's new fraud rules for commercial banks apply to transactions made on or after 1 January 2027, according to outlets quoting the directions. They cover UPI, cards and other electronic banking, and they change two things you will notice: who pays when a scam empties your account, and whether your bank still texts you about small payments. Here is what changed and what to do in the first five days.\n\n## What did the RBI change, and which banks does it cover?\n\nThe Reserve Bank of India (RBI) issued its Third Amendment Directions, 2026, to the Responsible Business Conduct rules for commercial banks on 24 June 2026 (reference RBI/2026-27/167). The opening of the directions says they apply to electronic banking transactions made on or after 1 January 2027, as [CA Sansaar](https://www.casansaar.com/notification-rbi-updates/reserve-bank-of-india-commercial-banks-responsible-business-conduct-third-amendment-directions-2026/6218.html) shows it. It leaves out small finance banks, payments banks, regional rural banks and local area banks. [CitizenPower](https://citizenpower.in/blog/unauthorised-transaction-bank-refund-rbi-rules) says the RBI issued parallel directions for other bank types, so check your own bank's policy.\n\nI couldn't open the RBI's own page when I wrote this. The details below come from outlets and trackers that quote the directions.\n\n## What are the five changes?\n\n1. The fraud definition is wider. According to [Open Magazine](https://openthemagazine.com/business/explained-new-year-2027-rbi-changes-upi-alerts-from-january-1-can-cyber-fraud-victims-now-get-25000-back), the definition now covers payments made with credentials a fraudster obtained from you and payments you authorised under coercion or duress. Open adds that a wrong transfer, a fraudulent investment or a disputed purchase does not automatically qualify.\n2. There's a one-time payout for small losses. If you're an individual, including a sole proprietor, and lose up to ₹50,000 in a fraud where some negligence on your side played a part, you can get 85% of your net loss, up to ₹25,000. You get it once in your lifetime.\n3. The reporting window and the bank's deadlines both change. [Probe42](https://resources.probe42.in/regulatory-updates/rbi-circulars/rbi-responsible-business-conduct-third-amendment/) and Open report zero liability for a third-party breach if you report within five calendar days. CitizenPower says the old window was three working days from the bank's alert, while the new one runs five calendar days from the transaction. Banks must decide liability and respond within 45 days (60 for cross-border); CitizenPower says the old limit was 90. On a credit card complaint, the customer gets a temporary reversal within five calendar days.\n4. Small payments no longer need a text alert. More on that below.\n5. Banks must take fraud reports at any hour. Probe42 lists 24x7 reporting channels, a complaint reference number at once, and prompt blocking of further unauthorised transactions.\n\n## How much could you get back?\n\nIt depends on who slipped. The sources split it three ways.\n\n- If the bank was at fault, Open says you get a full reversal, whether or not you reported it.\n- If a third party was breached and neither of you was at fault, you have zero liability when you report within five calendar days.\n- If you were tricked and the gross loss was ₹50,000 or less, you can get 85% of the net loss after any recovery, capped at ₹25,000. [Oneindia](https://www.oneindia.com/india/9-new-rules-from-jan-1-2027-upi-alerts-whatsapp-cyber-fraud-compensation-to-income-tax-8305585.html) gives an example: lose ₹20,000, recover nothing, and you could receive ₹17,000 after verification. Open's example is a ₹40,000 loss with no recovery. Eighty-five percent is ₹34,000, so the cap of ₹25,000 applies.\n\nA loss above ₹50,000 falls outside this payout, according to Open, though other protections may still apply. Open also says the cost is shared between the RBI and the two banks involved, and you do not file separate claims with them. Once your application is in, the bank has five calendar days to pay.\n\n![Three RBI fraud cases: bank at fault, third-party breach, tricked for ₹50,000 or less, and what each gets back](/assets/blog/rbi-fraud-rules-2027-compensation-sms-alerts-art-three-cases-hd.jpg \"What you get back depends on who was at fault: a full reversal, zero liability with a five-day report, or 85% of the loss up to ₹25,000.\")\n\n## What should you do in the first five days?\n\nThe payout needs a report to both the bank and the national cybercrime system within five calendar days, says Open. Moving faster is better than using the whole window.\n\n1. Report to your bank through a 24x7 channel and note the complaint number.\n2. Call 1930 or file at cybercrime.gov.in. CitizenPower points to the same two routes.\n3. Block the card or payment channel. CitizenPower says losses from later unauthorised transactions fall on the bank once you have reported.\n4. Keep the transaction references, statements and messages. Open advises holding on to these.\n\n## Will your bank still send SMS alerts?\n\nFor electronic transactions above ₹500, banks must send an instant SMS. At ₹500 or below it is the bank's choice, and Open says banks cannot charge you for the optional ones. Banks must also send an email alert for every transaction if you have given them an address. [Goodreturns](https://www.goodreturns.in/news/new-banking-rules-from-january-2027-digital-fraud-compensation-upi-refunds-atm-charges-sms-alert-1557207.html) words the threshold as \"Rs 500 or more\", while the others say above ₹500, so ask your bank how it treats a payment of exactly ₹500.\n\nBanks are already choosing different policies. [Outlook Money](https://www.outlookmoney.com/banking/new-upi-rules-from-january-1-2027-no-sms-alerts-for-transactions-up-to-rs-500-check-what-changes-for-customers) reports that HDFC Bank will drop SMS alerts for UPI payments of ₹500 or less from 1 January, with email continuing. Oneindia says ICICI Bank applies its revised policy from 7 January. Canara Bank will text for debits above ₹200 and credit card transactions above ₹500, Outlook Money reports. [Sentinel Assam](https://www.sentinelassam.com/breakingnews/5-major-banking-rules-effective-1st-january-2027-what-changes-for-customers) adds that free email and app alerts continue for smaller payments.\n\nOpen points out the trade-off: a low-value unauthorised payment can be the first sign that an account is compromised.\n\n## What is still unclear?\n\nThree things. First, what counts as negligence. CitizenPower says ignoring a specific, clear warning from your bank counts, and Open says the bank must establish the complaint is genuine under its own procedures. I haven't seen any bank's application form. Second, what happens after the first year: Open says the payout is available initially for frauds in the year after the rules take effect, and the sources I read do not say more. Third, how many banks apply the rules the same way in practice.\n\n## My take\n\nI'd treat the ₹25,000 as a backstop. The five-day clock and the once-in-a-lifetime limit mean the habit that pays is reporting fast, to the bank and to 1930, before you work out whose fault it was. If your bank has dropped SMS alerts for small payments, I'd check that your registered email is correct and that its app alerts are on.\n\n## Frequently asked questions\n\n### How much compensation can I get for an online fraud in India from 2027?\n\nIf your gross loss is ₹50,000 or less and you were tricked into the payment, you can get 85% of the net loss after any recovery, up to ₹25,000. You can use it once in your lifetime, and you must report to your bank and the cybercrime system within five calendar days. Bank-fault cases are refunded in full.\n\n### How long do I have to report a digital fraud to my bank?\n\nFive calendar days. For the new small-value payout you must report to both your bank and the National Cyber Crime Reporting Portal or the 1930 helpline in that time. The same five days give you zero liability when a third-party breach caused the loss. Report as soon as you notice: Open Magazine says a late report may leave you bearing part of the loss.\n\n### Will my bank still send SMS alerts for UPI payments?\n\nFor electronic transactions above ₹500, yes, the rules require an instant SMS. At ₹500 or below it is the bank's choice, and it cannot charge you for the optional texts. Banks must email you every alert if you gave them an address. HDFC Bank has said it is dropping SMS for UPI payments of ₹500 or less.\n\n### Does the ₹25,000 compensation apply if I lose more than ₹50,000?\n\nNot under the new small-value scheme, which covers gross losses up to ₹50,000. A person who loses more cannot simply claim on the first ₹50,000, according to Open Magazine. Other protections, such as zero liability when the bank was negligent or a third party was breached, may still apply depending on the facts.\n\n## Sources\n\n1. [New UPI Rules From January 1, 2027: SMS Alert Changes](https://www.outlookmoney.com/banking/new-upi-rules-from-january-1-2027-no-sms-alerts-for-transactions-up-to-rs-500-check-what-changes-for-customers), outlookmoney.com\n2. [RBI new UPI Rules January 2027: ₹500 SMS Alerts, ₹25,000 Fraud Compensation and what It Means for You on New Year's Eve](https://openthemagazine.com/business/explained-new-year-2027-rbi-changes-upi-alerts-from-january-1-can-cyber-fraud-victims-now-get-25000-back), openthemagazine.com\n3. [New Banking Rules From January 2027: Digital Fraud Compensation, UPI Refunds, ATM Charges, SMS Alerts and More](https://www.goodreturns.in/news/new-banking-rules-from-january-2027-digital-fraud-compensation-upi-refunds-atm-charges-sms-alert-1557207.html), goodreturns.in\n4. [9 New Rules From Jan 1, 2027: UPI Alerts, WhatsApp, Cyber Fraud Compensation To Income Tax](https://www.oneindia.com/india/9-new-rules-from-jan-1-2027-upi-alerts-whatsapp-cyber-fraud-compensation-to-income-tax-8305585.html), oneindia.com\n5. [New Banking Rules January 1, 2027](https://www.sentinelassam.com/breakingnews/5-major-banking-rules-effective-1st-january-2027-what-changes-for-customers), sentinelassam.com\n6. [Money taken from your account without permission? RBI zero-liability rules, deadlines and the new 2027 compensation](https://citizenpower.in/blog/unauthorised-transaction-bank-refund-rbi-rules), citizenpower.in\n7. [RBI: Responsible Business Conduct, 3rd Amendment](https://resources.probe42.in/regulatory-updates/rbi-circulars/rbi-responsible-business-conduct-third-amendment/), resources.probe42.in\n8. [Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026](https://www.casansaar.com/notification-rbi-updates/reserve-bank-of-india-commercial-banks-responsible-business-conduct-third-amendment-directions-2026/6218.html), casansaar.com\n",
+  "cover": {
+    "src": "/assets/blog/rbi-fraud-rules-2027-compensation-sms-alerts-cover-hd.jpg",
+    "alt": "RBI fraud rules: a phone with a shield and a ₹25,000 refund tag, Aashish Pandey blog"
+  },
+  "category": "Finance",
+  "tags": [
+    "RBI",
+    "digital fraud",
+    "UPI",
+    "bank fraud compensation",
+    "SMS alerts"
+  ],
+  "publishAt": 1798806301117,
+  "updated": 1798806274835,
+  "words": 1356,
+  "mins": 7,
+  "seo": {
+    "title": "RBI Fraud Rules 2027: ₹25,000 Payout, SMS Alerts",
+    "description": "RBI fraud rules for 2027: who pays when you are scammed, how to get up to ₹25,000 if you report within five days, and which UPI payments still get an SMS.",
+    "ogImage": "/assets/blog/rbi-fraud-rules-2027-compensation-sms-alerts-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "finance",
+    "faq": [
+      {
+        "q": "How much compensation can I get for an online fraud in India from 2027?",
+        "a": "If your gross loss is ₹50,000 or less and you were tricked into the payment, you can get 85% of the net loss after any recovery, up to ₹25,000. You can use it once in your lifetime, and you must report to your bank and the cybercrime system within five calendar days. Bank-fault cases are refunded in full."
+      },
+      {
+        "q": "How long do I have to report a digital fraud to my bank?",
+        "a": "Five calendar days. For the new small-value payout you must report to both your bank and the National Cyber Crime Reporting Portal or the 1930 helpline in that time. The same five days give you zero liability when a third-party breach caused the loss. Report as soon as you notice: Open Magazine says a late report may leave you bearing part of the loss."
+      },
+      {
+        "q": "Will my bank still send SMS alerts for UPI payments?",
+        "a": "For electronic transactions above ₹500, yes, the rules require an instant SMS. At ₹500 or below it is the bank's choice, and it cannot charge you for the optional texts. Banks must email you every alert if you gave them an address. HDFC Bank has said it is dropping SMS for UPI payments of ₹500 or less."
+      },
+      {
+        "q": "Does the ₹25,000 compensation apply if I lose more than ₹50,000?",
+        "a": "Not under the new small-value scheme, which covers gross losses up to ₹50,000. A person who loses more cannot simply claim on the first ₹50,000, according to Open Magazine. Other protections, such as zero liability when the bank was negligent or a third party was breached, may still apply depending on the facts."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.outlookmoney.com/banking/new-upi-rules-from-january-1-2027-no-sms-alerts-for-transactions-up-to-rs-500-check-what-changes-for-customers",
+        "title": "New UPI Rules From January 1, 2027: SMS Alert Changes - Outlook Money",
+        "outlet": "outlookmoney.com"
+      },
+      {
+        "url": "https://openthemagazine.com/business/explained-new-year-2027-rbi-changes-upi-alerts-from-january-1-can-cyber-fraud-victims-now-get-25000-back",
+        "title": "RBI new UPI Rules January 2027: ₹500 SMS Alerts, ₹25,000 Fraud Compensation and what It Means for You on New Year's Eve",
+        "outlet": "openthemagazine.com"
+      },
+      {
+        "url": "https://www.goodreturns.in/news/new-banking-rules-from-january-2027-digital-fraud-compensation-upi-refunds-atm-charges-sms-alert-1557207.html",
+        "title": "New Banking Rules From January 2027: Digital Fraud Compensation, UPI Refunds, ATM Charges, SMS Alerts and More - Goodreturns",
+        "outlet": "goodreturns.in"
+      },
+      {
+        "url": "https://www.oneindia.com/india/9-new-rules-from-jan-1-2027-upi-alerts-whatsapp-cyber-fraud-compensation-to-income-tax-8305585.html",
+        "title": "9 New Rules From Jan 1, 2027: UPI Alerts, WhatsApp, Cyber Fraud Compensation To Income Tax - Oneindia News",
+        "outlet": "oneindia.com"
+      },
+      {
+        "url": "https://www.sentinelassam.com/breakingnews/5-major-banking-rules-effective-1st-january-2027-what-changes-for-customers",
+        "title": "New Banking Rules January 1, 2027: 5 Major Changes",
+        "outlet": "sentinelassam.com"
+      },
+      {
+        "url": "https://citizenpower.in/blog/unauthorised-transaction-bank-refund-rbi-rules",
+        "title": "Money taken from your account without permission? RBI zero-liability rules, deadlines and the new 2027 compensation — CitizenPower",
+        "outlet": "citizenpower.in"
+      },
+      {
+        "url": "https://resources.probe42.in/regulatory-updates/rbi-circulars/rbi-responsible-business-conduct-third-amendment/",
+        "title": "RBI: Responsible Business Conduct, 3rd Amendment",
+        "outlet": "resources.probe42.in"
+      },
+      {
+        "url": "https://www.casansaar.com/notification-rbi-updates/reserve-bank-of-india-commercial-banks-responsible-business-conduct-third-amendment-directions-2026/6218.html",
+        "title": "Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026",
+        "outlet": "casansaar.com"
+      }
+    ],
+    "kind": "explainer",
+    "about": [
+      "Reserve Bank of India",
+      "UPI",
+      "National Cyber Crime Reporting Portal",
+      "1930 cybercrime helpline"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Get ₹25,000 back?",
+      "headline": "RBI fraud rules 2027"
+    },
+    "art": {
+      "palette": "bold"
+    }
+  }
+}

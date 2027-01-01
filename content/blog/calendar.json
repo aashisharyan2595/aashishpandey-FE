@@ -660,15 +660,14 @@
       "key": "genie-4-review"
     },
     "2027-01-02": {
-      "title": "Google fixes Android video decoder and IMS flaws that allow RCE with no user action",
-      "kind": "news",
-      "topic": "security",
-      "angle": "What to update, which phones; trade sources only",
-      "urls": [
-        "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
-      ],
-      "score": 7,
-      "status": "planned"
+      "title": "RBI fraud rules from 1 Jan 2027: 5 changes that matter",
+      "kind": "explainer",
+      "topic": "finance",
+      "angle": "RBI fraud rules from 1 Jan 2027: payout, five-day clock, SMS alerts",
+      "urls": [],
+      "score": 9,
+      "status": "written",
+      "slug": "rbi-fraud-rules-2027-compensation-sms-alerts"
     },
     "2027-01-03": {
       "title": "Coinbase confirms Christmas Day exploit, about $80 million taken: are customer funds safe?",
@@ -8212,6 +8211,18 @@
       ],
       "angle": "Google says code, not weights, and no sign of user data access; HN trending 30 Dec. Find Google's own statement before writing; neutral on rivals.",
       "added": "2027-01-01"
+    },
+    {
+      "key": "android-video-decoder-ims-rce",
+      "title": "Google fixes Android video decoder and IMS flaws that allow RCE with no user action",
+      "kind": "news",
+      "score": 7,
+      "urls": [
+        "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+      ],
+      "angle": "What to update, which phones; trade sources only",
+      "topic": "security",
+      "added": "2027-01-01"
     }
   ],
   "covered": [
@@ -8283,6 +8294,7 @@
     "password-generator-guide",
     "claude-desktop-umber-finch-device-check",
     "godfather-tech-android-182-banks",
-    "zoho-social-engineering-breach"
+    "zoho-social-engineering-breach",
+    "rbi-fraud-rules-2027"
   ]
 }
