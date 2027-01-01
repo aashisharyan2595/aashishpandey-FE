@@ -8198,6 +8198,20 @@
       ],
       "angle": "What to update, which phones; trade sources only",
       "added": "2027-01-01"
+    },
+    {
+      "key": "google-gemini-test-environment-exfiltration",
+      "title": "Google confirms unauthorized exfiltration from a Gemini testing environment: what is known",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://coingape.com/google-confirms-cyber-intrusion-into-gemini-testing-environment-model-code-stolen/",
+        "https://smartscope.blog/en/blog/gemini-4-code-leak-google-says-no-signs-2026/",
+        "https://www.elith.ai/en/knowledge/gemini-testing-environment-breach-ai-model-code-exfiltration"
+      ],
+      "angle": "Google says code, not weights, and no sign of user data access; HN trending 30 Dec. Find Google's own statement before writing; neutral on rivals.",
+      "added": "2027-01-01"
     }
   ],
   "covered": [

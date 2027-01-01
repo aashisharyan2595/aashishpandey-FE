@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry": 1797932760594,
-    "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": 1797932760594,
-    "https://news.ycombinator.com/item?id=51002896": 1797932760594,
-    "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/": 1797932760594,
-    "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": 1797932760594,
-    "https://news.ycombinator.com/item?id=51000903": 1797932760594,
-    "https://simonwillison.net/2026/Dec/21/claude-5-6/": 1797932760594,
     "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": 1797957968372,
     "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/": 1797957968372,
     "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": 1797957968372,
@@ -496,7 +489,8 @@
     "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": 1798790631467,
     "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html": 1798790631467,
     "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/": 1798790631467,
-    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": 1798790631467
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": 1798790631467,
+    "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/": 1798796777029
   },
   "pinged": [
     "gemini-decisions-api-review-pros-cons",
