@@ -8101,6 +8101,54 @@
       ],
       "angle": "Tax filing service breach; what to do.",
       "added": "2026-12-30"
+    },
+    {
+      "key": "zapier-looker-breach-api-keys",
+      "title": "Zapier breach: a staff account used to read customer records and Zap configs",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+      ],
+      "angle": "Disclosed 1 Jan 2027; Looker access 30 Mar to 27 Jul 2026; credentials typed into Zap steps may be exposed; rotate keys. Needs a second outlet and the Zapier notice before it can go live.",
+      "added": "2027-01-01"
+    },
+    {
+      "key": "foxit-admin-console-breach",
+      "title": "Foxit confirms Admin Console breach: revoke Entra app secrets",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+      ],
+      "angle": "Cross-tenant authorization flaw; hotfix does not revoke credentials; customers must rotate SSO secrets. Trade-only, needs the Foxit advisory.",
+      "added": "2027-01-01"
+    },
+    {
+      "key": "zerotier-breach-zero-day",
+      "title": "ZeroTier discloses breach linked to suspected zero-day",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+      ],
+      "angle": "Users urged to recreate networks. Trade-only, needs the ZeroTier notice.",
+      "added": "2027-01-01"
+    },
+    {
+      "key": "grok-5-launch",
+      "title": "Grok 5: what SpaceXAI announced",
+      "kind": "news",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://spacexsi.com/news/grok-5"
+      ],
+      "angle": "Official page plus independent coverage needed; treat all model makers evenly (no-bias rule).",
+      "added": "2027-01-01"
     }
   ],
   "covered": [
@@ -8171,6 +8219,7 @@
     "allstate-intentional-outage",
     "password-generator-guide",
     "claude-desktop-umber-finch-device-check",
-    "godfather-tech-android-182-banks"
+    "godfather-tech-android-182-banks",
+    "zoho-customer-records-breach"
   ]
 }

@@ -1,0 +1,84 @@
+{
+  "title": "Zoho confirms customer records were copied: what to do",
+  "slug": "zoho-customer-records-breach-what-to-do",
+  "excerpt": "Zoho says attackers used two employee accounts to copy customer contact and billing records. What is confirmed, what is missing, and what to do.",
+  "body": "> **Quick answer.** Zoho said on December 30, 2026 that attackers used two employee accounts to copy customer contact, billing and contract records. It says passwords and card or bank numbers were not exposed. Treat any request to pay a new bank account as suspect.\n\n## What happened?\n\nZoho published a security notice on December 30, 2026, saying attackers took over two employees' work accounts through social engineering, according to [MediaNama](https://www.medianama.com/2026/12/223-zoho-hackers-customer-records-compromising-employee-accounts/) and [CyberInsider](https://cyberinsider.com/zoho-data-breach-exposes-customer-records/). One account was then used to copy information from the system where Zoho keeps its customer records, [The Hacker News](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html) reports. Zoho sells business software for CRM, accounting, email, HR and team collaboration.\n\nAccess from both accounts is cut off, Zoho says, and it's writing to affected customers directly.\n\n## What is confirmed and what is not?\n\nZoho says the copied records may include names, job titles, email addresses, phone numbers, company names and addresses. They may also include subscription, renewal, invoice, payment and contract details, plus records of customers' chats with Zoho's sales and support teams.\n\nZoho says these weren't exposed: passwords and tokens, payment card and bank account numbers, and the business data customers keep inside Zoho apps ([The Federal](https://thefederal.com/category/business/zoho-reports-security-breach-involving-customer-records-268058), quoting a PTI report, says the same about passwords, tokens and financial account numbers).\n\nSeveral basics are still missing. The notice doesn't say how many customers are affected, when the attackers got in, or how the employees were tricked. It also doesn't say which authorities were told, which countries' customers are involved, or whether any misuse has been seen, MediaNama notes. The investigation is ongoing and Zoho has promised updates.\n\n![Two invoice lines: a bank detail you already have, and a new one that should be checked first](/assets/blog/zoho-customer-records-breach-what-to-do-art-real-vs-fake-hd.jpg \"Zoho warns that a request to pay a different bank account, even one quoting a real invoice, should be verified before you pay.\")\n\n## What does this mean for you?\n\nThe main risk is a convincing payment scam. A fake email or call that cites your real invoice or your real renewal date looks far more believable, and the copied data may include both. Zoho also warns that attackers could pose as suppliers or colleagues.\n\nWhat Zoho advises, as reported:\n\n- Ignore any message or call that asks you to pay into a different bank account or use a different payment method, and verify payment requests before you pay.\n- Tell your finance team and whoever manages your Zoho subscriptions.\n- Zoho says it will never ask for passwords, one-time codes or backup codes by phone or email, never ask you to approve a sign-in you did not start, and never ask for payment to a personal account, gift cards or cryptocurrency.\n- The US toll-free number in the notice takes incoming calls only. A call that appears to come from it isn't from Zoho.\n- Questions go to breach-notification@zohocorp.com.\n\nThe Hacker News adds the FBI's guidance on business email compromise: check any change of bank details using a phone number you look up yourself, not one from the message. If money has already gone out, contact your bank right away and ask it to contact the receiving bank.\n\n## My take\n\nNothing in the notice suggests your passwords or your Zoho data were touched, so I wouldn't rush to change them. I'd spend the effort on invoices instead: for the next few months, confirm any bank detail change by phone, using a number you already had.\n\n## Frequently asked questions\n\n### What did the Zoho breach expose?\n\nZoho says the copied customer records may include names, job titles, email addresses, phone numbers, company names and addresses, plus subscription, renewal, invoice, payment and contract details and records of contact with its sales and support teams. It says passwords, tokens, card and bank account numbers and the business data stored in its apps were not exposed.\n\n### Do I need to change my Zoho password?\n\nZoho says login credentials, including passwords and tokens, were not exposed, and that data stored in its applications is unaffected. The notice does not ask customers to reset passwords. The real risk it names is payment fraud built from copied invoice and renewal details, so the safer step is to verify any payment request before you act on it.\n\n### How do I spot a fake Zoho payment request?\n\nBe wary of any email or call asking you to pay into a different bank account or use a new payment method, even if it quotes a real invoice. Zoho says it never asks for payment to personal accounts, gift cards or cryptocurrency. Confirm through official Zoho channels, or by phone using a number you already had.\n\n### How many Zoho customers were affected?\n\nZoho has not said. Its notice does not give a number of affected customers, the date of the intrusion, how the employees were deceived, or which authorities were told. Zoho says it is contacting affected customers directly and that the investigation is ongoing, so the details may change as it publishes updates.\n\n## Sources\n\n1. [Zoho says hackers copied customer records after compromising employee accounts](https://www.medianama.com/2026/12/223-zoho-hackers-customer-records-compromising-employee-accounts/), MediaNama\n2. [Zoho discloses customer data breach after employee accounts compromised](https://cyberinsider.com/zoho-data-breach-exposes-customer-records/), cyberinsider.com\n3. [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html), thehackernews.com\n4. [Zoho reports security breach involving customer records](https://thefederal.com/category/business/zoho-reports-security-breach-involving-customer-records-268058), thefederal.com\n",
+  "cover": {
+    "src": "/assets/blog/zoho-customer-records-breach-what-to-do-cover-hd.jpg",
+    "alt": "Zoho breach: an invoice sheet with a second copy behind it and a dashed red box, Aashish Pandey blog"
+  },
+  "category": "Security",
+  "tags": [
+    "Zoho",
+    "data breach",
+    "social engineering",
+    "invoice fraud",
+    "small business"
+  ],
+  "publishAt": 1798790787246,
+  "updated": 1798790811317,
+  "words": 774,
+  "mins": 4,
+  "seo": {
+    "title": "Zoho breach: what was copied and what to do",
+    "description": "Zoho says attackers copied customer contact, invoice and contract records via two hacked staff accounts. What is confirmed and how to avoid invoice fraud.",
+    "ogImage": "/assets/blog/zoho-customer-records-breach-what-to-do-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "security",
+    "faq": [
+      {
+        "q": "What did the Zoho breach expose?",
+        "a": "Zoho says the copied customer records may include names, job titles, email addresses, phone numbers, company names and addresses, plus subscription, renewal, invoice, payment and contract details and records of contact with its sales and support teams. It says passwords, tokens, card and bank account numbers and the business data stored in its apps were not exposed."
+      },
+      {
+        "q": "Do I need to change my Zoho password?",
+        "a": "Zoho says login credentials, including passwords and tokens, were not exposed, and that data stored in its applications is unaffected. The notice does not ask customers to reset passwords. The real risk it names is payment fraud built from copied invoice and renewal details, so the safer step is to verify any payment request before you act on it."
+      },
+      {
+        "q": "How do I spot a fake Zoho payment request?",
+        "a": "Be wary of any email or call asking you to pay into a different bank account or use a new payment method, even if it quotes a real invoice. Zoho says it never asks for payment to personal accounts, gift cards or cryptocurrency. Confirm through official Zoho channels, or by phone using a number you already had."
+      },
+      {
+        "q": "How many Zoho customers were affected?",
+        "a": "Zoho has not said. Its notice does not give a number of affected customers, the date of the intrusion, how the employees were deceived, or which authorities were told. Zoho says it is contacting affected customers directly and that the investigation is ongoing, so the details may change as it publishes updates."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.medianama.com/2026/12/223-zoho-hackers-customer-records-compromising-employee-accounts/",
+        "title": "Zoho says hackers copied customer records after compromising employee accounts",
+        "outlet": "MediaNama"
+      },
+      {
+        "url": "https://cyberinsider.com/zoho-data-breach-exposes-customer-records/",
+        "title": "Zoho discloses customer data breach after employee accounts compromised",
+        "outlet": "cyberinsider.com"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+        "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "outlet": "thehackernews.com"
+      },
+      {
+        "url": "https://thefederal.com/category/business/zoho-reports-security-breach-involving-customer-records-268058",
+        "title": "Zoho reports security breach involving customer records",
+        "outlet": "thefederal.com"
+      }
+    ],
+    "kind": "breaking",
+    "about": [
+      "Zoho",
+      "Social engineering",
+      "Business email compromise"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Fake invoice risk",
+      "headline": "Zoho customer records were copied"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
