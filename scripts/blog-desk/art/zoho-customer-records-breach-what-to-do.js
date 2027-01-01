@@ -8,8 +8,8 @@ module.exports = {
   palette: 'light',
   cover: { alt: 'Zoho breach: an invoice sheet with a second copy behind it and a dashed red box, Aashish Pandey blog',
     html: `<div id="g" style="background:${GROUND};color:${INK}">${svg(`${sheet(960, 330, 8, PALE)}${sheet(900, 300, -5, PAPER)}`)}
-${head(`Copied,<br>then <i style="color:${RED}">faked</i>`, { c: INK, k: RED, kick: 'ZOHO BREACH', t: 110, w: 520, font: "400 104px/.92 'Instrument Serif'" })}${mk()}</div>` },
-  art: [{ name: 'real-vs-fake', alt: 'Two invoice lines: a bank detail you already have, and a new one that should be checked first', caption: 'Zoho warns that a request to pay a different bank account, even one quoting a real invoice, should be verified before you pay.', before: 'What does this mean for you?',
+${head(`Copied,<br>so <i style="color:${RED}">verify</i>`, { c: INK, k: RED, kick: 'ZOHO BREACH', t: 110, w: 520, font: "400 104px/.92 'Instrument Serif'" })}${mk()}</div>` },
+  art: [{ name: 'real-vs-fake', alt: 'Two boxes: bank details you already have, pay as usual; a message saying we changed our bank, stop and verify', caption: 'Zoho warns that a request to pay a different bank account, even one quoting a real invoice, should be verified before you pay.', before: 'What does this mean for you?',
     html: `<div id="g" style="background:${PALE};color:${INK}">${svg(`<text x="60" y="270" font-family="Geist" font-weight="700" font-size="32" fill="${INK}">Bank details you already have</text>${row(60, 300, 500, 'Pay as usual', false)}<text x="640" y="270" font-family="Geist" font-weight="700" font-size="32" fill="${RED}">"We changed our bank"</text>${row(640, 300, 500, 'Stop and verify', true)}`)}
 ${head(`Check <i style="color:${RED}">first</i>`, { c: INK, k: RED, kick: 'BEFORE YOU PAY', t: 40, w: 560, font: "400 96px/.92 'Instrument Serif'" })}${mk()}</div>` }],
 };
