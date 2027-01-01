@@ -1,0 +1,100 @@
+{
+  "title": "Zoho breach: customer records copied, what to check now",
+  "slug": "zoho-breach-customer-records-what-to-do",
+  "excerpt": "Zoho says two employees were tricked and customer records were copied. What may be exposed, what is not, and how to spot a fake invoice.",
+  "body": "> **Quick answer.** Zoho says two employees were tricked and an attacker copied customer records, including contact details and invoice and renewal information. It says logins and data inside Zoho apps were not affected. The risk is a fake payment request that quotes a real invoice.\n\n## What happened?\n\nOn December 30, 2026, Zoho published a security notice saying two of its employees in the United States, both in customer-facing roles, were tricked into giving an attacker their Zoho login details. The attacker used that access to copy Zoho's own records of its customers. Zoho says it has told US law enforcement, secured both accounts, and is contacting affected customers directly.\n\n[The Hacker News](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html) reports that one of the accounts was used to \"copy information from the system where we keep our customer records.\" [SecurityWeek](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/) and [YourStory](https://yourstory.com/2026/12/zoho-customer-data-breach) carry the same account, and the notice was updated on December 31.\n\n## What may have been copied?\n\nThe list covers who you are and how to reach you: your name, job title, email, phone number, and your company's name and address. It also covers what you buy from Zoho, meaning subscription, renewal, invoice, payment and contract details, plus records of your talks with its sales and support teams.\n\n![Two lists: what Zoho says may have been copied, and what it says was not exposed, Zoho breach](/assets/blog/zoho-breach-customer-records-what-to-do-art-copied-vs-not-hd.jpg \"Zoho says contact, subscription and invoice records may have been copied, while data inside its apps, card and bank numbers and passwords were not.\")\n\n## What does Zoho say was not exposed?\n\nBy Zoho's account, the attacker did not get the data you keep inside Zoho apps, card or bank account numbers, or login credentials such as password hashes and tokens. It says the two employees had no access to customer-owned data. It also says ManageEngine and other Zoho Corp brands are not affected, because they run on separate systems. All of this comes from Zoho's own notice, and the investigation is still open.\n\n## What is still unknown?\n\nZoho has not said when the attacker got in or how many customers are affected, [according to YourStory](https://yourstory.com/2026/12/zoho-customer-data-breach). [SecurityWeek](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/) adds that it did not say who is behind the attack or whether it received any extortion demand. [BreachNews](https://breachnews.com/breaches/zoho-social-engineering-customer-data-breach/) notes that the company has not said how the two employees were deceived. The Hacker News says Zoho has not explained what the second account was used for.\n\n## What does it mean for you?\n\nThe stolen records are not passwords, so the risk is a convincing fake request. Zoho warns that a fake email or call could mention your real invoice or renewal date and ask for a payment. The same trick could come from someone posing as a supplier or a colleague. The Hacker News adds that billing details make payment fraud easier to disguise, and it points to FBI guidance: confirm any change of bank details using a phone number you look up yourself.\n\nZoho's advice is to ignore any message or call that pushes you toward a different bank account or payment method, and to share the notice with your finance team and whoever manages your Zoho account. It says it will never ask for your password, a one-time code or a backup code by call or email. It will never ask you to approve a sign-in you did not start, or to pay into a personal account, by gift card or in cryptocurrency. Its US toll-free number only takes incoming calls, so a call that seems to come from it is not Zoho. Questions go to breach-notification@zohocorp.com.\n\n## My take\n\nThe real danger here is a bill that looks right, because the details in it would be true. If you pay Zoho, I'd make one rule today: no payment to new bank details until someone confirms it on a number you found yourself.\n\n## Frequently asked questions\n\n### Was my Zoho password or app data stolen?\n\nZoho says no. Its notice says login credentials, including password hashes and tokens, and the business data stored in Zoho applications were not exposed. The copied records were Zoho's own notes about customer interactions. The investigation is still open, so check Zoho's notice for updates.\n\n### What customer information may have been copied?\n\nContact details such as your name, job title, email, phone number and company address, plus what you buy from Zoho: subscription, renewal, invoice, payment and contract details. Records of your talks with its sales and support teams may be in there too. Card and bank account numbers were not part of it, Zoho says.\n\n### What should I do if a message mentions my Zoho invoice?\n\nDo not pay into a new bank account or switch payment method because of a message or call, Zoho says. Check the request by contacting the sender on a number you look up yourself, and tell your finance team. Zoho says it never asks for passwords or one-time codes by call or email.\n\n### Are ManageEngine customers affected by the Zoho breach?\n\nZoho says no. ManageEngine and other Zoho Corp brands sit on separate systems, so their customers are not affected, according to the notice. That is Zoho's own statement, and the company says its investigation is continuing and it will update customers on anything that affects them.\n\n## Sources\n\n1. [Security incident involving some customers’ information: application data and logins unaffected](https://www.zoho.com/blog/general/security-notice.html), zoho.com\n2. [Zoho Customer Data Exfiltrated in Social Engineering Attack](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/), securityweek.com\n3. [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html), thehackernews.com\n4. [Zoho says hackers stolen employee information to access its systems and steal customer data](https://www.techradar.com/pro/security/zoho-says-hackers-stolen-employee-information-to-access-its-systems-and-steal-customer-data), techradar.com\n5. [Zoho hit by data breach, customer logins unaffected](https://yourstory.com/2026/12/zoho-customer-data-breach), YourStory\n6. [Zoho Customer Data Exposed in Targeted Social Engineering Security Hack](https://newsable.asianetnews.com/business/zoho-customer-data-exposed-in-targeted-social-engineering-security-hack-articleshow-q1kgzhn), newsable.asianetnews.com\n7. [Zoho Confirms Customer Data Breach via Social Engineering](https://breachnews.com/breaches/zoho-social-engineering-customer-data-breach/), breachnews.com\n",
+  "cover": {
+    "src": "/assets/blog/zoho-breach-customer-records-what-to-do-cover-hd.jpg",
+    "alt": "Invoice with a hook on the payment line, Zoho breach warning, Aashish Pandey blog"
+  },
+  "category": "Security",
+  "tags": [
+    "Zoho",
+    "data breach",
+    "social engineering",
+    "invoice fraud",
+    "small business"
+  ],
+  "publishAt": 1798790774378,
+  "updated": 1798790796030,
+  "words": 858,
+  "mins": 4,
+  "seo": {
+    "title": "Zoho data breach: what customers should do now",
+    "description": "Zoho says two employees were tricked and customer records were copied. What may be exposed, what is not, and how to spot a fake invoice.",
+    "ogImage": "/assets/blog/zoho-breach-customer-records-what-to-do-cover-v2.jpg"
+  },
+  "extra": {
+    "topic": "security",
+    "faq": [
+      {
+        "q": "Was my Zoho password or app data stolen?",
+        "a": "Zoho says no. Its notice says login credentials, including password hashes and tokens, and the business data stored in Zoho applications were not exposed. The copied records were Zoho's own notes about customer interactions. The investigation is still open, so check Zoho's notice for updates."
+      },
+      {
+        "q": "What customer information may have been copied?",
+        "a": "Contact details such as your name, job title, email, phone number and company address, plus what you buy from Zoho: subscription, renewal, invoice, payment and contract details. Records of your talks with its sales and support teams may be in there too. Card and bank account numbers were not part of it, Zoho says."
+      },
+      {
+        "q": "What should I do if a message mentions my Zoho invoice?",
+        "a": "Do not pay into a new bank account or switch payment method because of a message or call, Zoho says. Check the request by contacting the sender on a number you look up yourself, and tell your finance team. Zoho says it never asks for passwords or one-time codes by call or email."
+      },
+      {
+        "q": "Are ManageEngine customers affected by the Zoho breach?",
+        "a": "Zoho says no. ManageEngine and other Zoho Corp brands sit on separate systems, so their customers are not affected, according to the notice. That is Zoho's own statement, and the company says its investigation is continuing and it will update customers on anything that affects them."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.zoho.com/blog/general/security-notice.html",
+        "title": "Security incident involving some customers’ information: application data and logins unaffected - Zoho Blog",
+        "outlet": "zoho.com"
+      },
+      {
+        "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+        "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack - SecurityWeek",
+        "outlet": "securityweek.com"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+        "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "outlet": "thehackernews.com"
+      },
+      {
+        "url": "https://www.techradar.com/pro/security/zoho-says-hackers-stolen-employee-information-to-access-its-systems-and-steal-customer-data",
+        "title": "Zoho says hackers stolen employee information to access its systems and steal customer data | TechRadar",
+        "outlet": "techradar.com"
+      },
+      {
+        "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+        "title": "Zoho hit by data breach, customer logins unaffected | YourStory",
+        "outlet": "YourStory"
+      },
+      {
+        "url": "https://newsable.asianetnews.com/business/zoho-customer-data-exposed-in-targeted-social-engineering-security-hack-articleshow-q1kgzhn",
+        "title": "Zoho Customer Data Exposed in Targeted Social Engineering Security Hack | Asianet Newsable",
+        "outlet": "newsable.asianetnews.com"
+      },
+      {
+        "url": "https://breachnews.com/breaches/zoho-social-engineering-customer-data-breach/",
+        "title": "Zoho Confirms Customer Data Breach via Social Engineering",
+        "outlet": "breachnews.com"
+      }
+    ],
+    "kind": "breaking",
+    "about": [
+      "Zoho",
+      "ManageEngine",
+      "Social engineering",
+      "Invoice fraud"
+    ],
+    "auto": true,
+    "thumb": {
+      "text": "Fake bills, real details",
+      "headline": "Real invoice, fake bill"
+    },
+    "art": {
+      "palette": "light"
+    }
+  }
+}
