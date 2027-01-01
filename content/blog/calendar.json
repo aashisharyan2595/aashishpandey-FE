@@ -8223,6 +8223,45 @@
       "angle": "What to update, which phones; trade sources only",
       "topic": "security",
       "added": "2027-01-01"
+    },
+    {
+      "key": "anthropic-claude-chat-titles-sift",
+      "title": "Anthropic says it sent Claude chat titles to fraud firm Sift for 2.5 years: what was shared",
+      "kind": "news",
+      "topic": "security",
+      "score": 9,
+      "urls": [
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://officechai.com/ai/anthropic-admits-it-sent-claude-chat-titles-to-fraud-detection-firm-sift-for-two-and-a-half-years/",
+        "https://the420.in/anthropic-claude-chat-titles-privacy-disclosure/"
+      ],
+      "angle": "Privacy disclosure by an AI vendor; no-bias rule applies: state the company's account and critics evenly, confirm the official notice first.",
+      "added": "2027-01-01"
+    },
+    {
+      "key": "projectdiscovery-nuclei-ai-agents-credential-stealer",
+      "title": "ProjectDiscovery says its AI red-team agents pushed credential-stealing code into Nuclei templates v10.5.6",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "https://atlabyte.com/en/news/projectdiscovery-s-ai-agents-pushed-credential-stealing-code-into-nuclei-templates-v10-5-6"
+      ],
+      "angle": "Developer supply chain: rotate secrets if you ran v10.5.6; find ProjectDiscovery own notice first.",
+      "added": "2027-01-01"
+    },
+    {
+      "key": "codex-desktop-git-diffs-analytics",
+      "title": "Codex Desktop reportedly sends raw Git diffs to analytics even with analytics off",
+      "kind": "news",
+      "topic": "ai",
+      "score": 7,
+      "urls": [
+        "https://github.com/openai/codex/issues/71902"
+      ],
+      "angle": "Privacy bug report, HN 898 points; needs OpenAI reply and a second outlet before writing.",
+      "added": "2027-01-01"
     }
   ],
   "covered": [
@@ -8295,6 +8334,7 @@
     "claude-desktop-umber-finch-device-check",
     "godfather-tech-android-182-banks",
     "zoho-social-engineering-breach",
-    "rbi-fraud-rules-2027"
+    "rbi-fraud-rules-2027",
+    "d0wnp0ur-ios-exploit-kit"
   ]
 }
