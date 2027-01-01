@@ -1,1 +1,2 @@
 go-live: 2026-12-31T03:30:00.000Z
+- 2027-01-01 QA agent (fresh subagent, same model family): pass 1 CHANGES NEEDED (1 blocker, 10 fixes, 3 nits), pass 2 CHANGES NEEDED (1 fix, 2 nits), pass 3 content clean (45 supported, 0 unsupported, 0 contradicted); stage pass: qa.js front local PASS (13 checks), screenshots fine, only open item is the go-live slot (31 Dec 9:00 IST has passed). HELD for Aashish: choose a new publish time, then rebuild outbox date and calendar slot. Humanizer: account skill humanize-blog-posts plus built-in rules (plugin skills not run).
