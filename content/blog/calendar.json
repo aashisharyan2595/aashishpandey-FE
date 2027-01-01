@@ -634,18 +634,15 @@
       "slug": "godfather-tech-android-malware-bank-apps"
     },
     "2026-12-31": {
-      "title": "Nvidia pauses server shipments to four Southeast Asian countries: what it means for export rules",
-      "kind": "news",
-      "topic": "tech",
-      "angle": "",
-      "urls": [
-        "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeastern-asian-countries",
-        "https://www.forbes.com/sites/siladityaray/2026/11/26/nvidia-reportedly-halts-ai-chip-shipments-to-southeast-asia-as-us-tightens-china-curbs/"
-      ],
+      "title": "PDF to JPG: Convert Pages to Images Free, No Upload",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide for PDF to JPG (Apple, Adobe India, Microsoft Q&A, Soda PDF, DEV).",
+      "urls": [],
       "score": 8,
-      "status": "planned",
-      "key": "nvidia-sea-shipments-pause"
+      "status": "written",
+      "slug": "pdf-to-jpg-free-no-upload",
+      "key": "pdf-to-jpg-guide"
     },
     "2027-01-01": {
       "title": "Genie 4 review: Google DeepMind world model, pros and cons",
@@ -8101,6 +8098,20 @@
       ],
       "angle": "Tax filing service breach; what to do.",
       "added": "2026-12-30"
+    },
+    {
+      "key": "nvidia-sea-shipments-pause",
+      "title": "Nvidia pauses server shipments to four Southeast Asian countries: what it means for export rules",
+      "kind": "news",
+      "topic": "tech",
+      "score": 8,
+      "urls": [
+        "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+        "https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeastern-asian-countries",
+        "https://www.forbes.com/sites/siladityaray/2026/11/26/nvidia-reportedly-halts-ai-chip-shipments-to-southeast-asia-as-us-tightens-china-curbs/"
+      ],
+      "angle": "",
+      "added": "2026-12-30"
     }
   ],
   "covered": [
@@ -8171,6 +8182,7 @@
     "allstate-intentional-outage",
     "password-generator-guide",
     "claude-desktop-umber-finch-device-check",
-    "godfather-tech-android-182-banks"
+    "godfather-tech-android-182-banks",
+    "pdf-to-jpg-guide"
   ]
 }
