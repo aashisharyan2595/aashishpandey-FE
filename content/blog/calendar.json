@@ -660,18 +660,14 @@
       "key": "genie-4-review"
     },
     "2027-01-02": {
-      "title": "Zoho confirms customer records copied after two employee accounts were phished: what Zoho customers should check",
+      "title": "Google fixes Android video decoder and IMS flaws that allow RCE with no user action",
       "kind": "news",
       "topic": "security",
-      "angle": "Indian SaaS vendor, used by many Indian small businesses. Zoho says names, emails, phones, subscription, invoice and contract records were copied; passwords, cards and app data were not. Risk is invoice-themed payment fraud. Zoho own notice (security notice, posted on X 30-31 Dec) was not fetchable, so an official page is still missing; breaking run held on that rule.",
+      "angle": "What to update, which phones; trade sources only",
       "urls": [
-        "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-        "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
-        "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-        "https://thefederal.com/category/business/zoho-reports-security-breach-involving-customer-records-268058",
-        "https://breachnews.com/breaches/zoho-social-engineering-customer-data-breach/"
+        "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
       ],
-      "score": 10,
+      "score": 7,
       "status": "planned"
     },
     "2027-01-03": {
@@ -8272,6 +8268,7 @@
     "allstate-intentional-outage",
     "password-generator-guide",
     "claude-desktop-umber-finch-device-check",
-    "godfather-tech-android-182-banks"
+    "godfather-tech-android-182-banks",
+    "zoho-social-engineering-breach"
   ]
 }
