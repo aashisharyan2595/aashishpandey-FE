@@ -670,18 +670,15 @@
       "slug": "rbi-fraud-rules-2027-compensation-sms-alerts"
     },
     "2027-01-03": {
-      "title": "Coinbase confirms Christmas Day exploit, about $80 million taken: are customer funds safe?",
-      "kind": "news",
-      "topic": "security",
-      "angle": "Deposit-bug exploit on 25 Dec 2026; Coinbase says customer funds untouched, losses from corporate cash; what ordinary holders should check. Facts only from outlets.",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-        "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-        "https://ca.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5029196",
-        "https://shiftdelete.net/en/coinbase-christmas-day-exploit-deposit-bug-corporate-funds"
-      ],
-      "score": 8,
-      "status": "planned"
+      "title": "WebP to JPG or PNG: convert it free, no upload",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "Tool guide for the Image converter",
+      "urls": [],
+      "score": 7,
+      "status": "written",
+      "slug": "convert-webp-to-jpg-png-free",
+      "key": "webp-to-jpg-png-guide"
     },
     "2027-01-04": {
       "title": "Take-Two confirms a commercial GTA 6 PC release while taking down fan ports",
@@ -8387,6 +8384,21 @@
       ],
       "angle": "Small-business tool maker breach; needs the company notice and a second outlet before writing.",
       "added": "2027-01-02"
+    },
+    {
+      "key": "coinbase-christmas-exploit",
+      "title": "Coinbase confirms Christmas Day exploit, about $80 million taken: are customer funds safe?",
+      "kind": "news",
+      "topic": "security",
+      "score": 8,
+      "urls": [
+        "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+        "https://ca.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5029196",
+        "https://shiftdelete.net/en/coinbase-christmas-day-exploit-deposit-bug-corporate-funds"
+      ],
+      "angle": "Deposit-bug exploit on 25 Dec 2026; Coinbase says customer funds untouched, losses from corporate cash; what ordinary holders should check. Facts only from outlets.",
+      "added": "2027-01-02"
     }
   ],
   "covered": [
@@ -8460,6 +8472,7 @@
     "godfather-tech-android-182-banks",
     "zoho-social-engineering-breach",
     "rbi-fraud-rules-2027",
-    "d0wnp0ur-ios-exploit-kit"
+    "d0wnp0ur-ios-exploit-kit",
+    "webp-to-jpg-png-guide"
   ]
 }
