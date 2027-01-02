@@ -938,6 +938,107 @@
       "score": 7,
       "status": "planned",
       "key": "tiktok-eu-dsa-fine-addictive-design"
+    },
+    "2027-01-10": {
+      "title": "ChatGPT live video chat with GPT-Live-1.2: what it does, who gets it, privacy",
+      "kind": "news",
+      "topic": "ai",
+      "angle": "Lead with the product’s own features (no-bias rule); plans, availability, privacy questions",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-live-1-2/",
+        "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "openai-gpt-live-1-2-video"
+    },
+    "2027-01-11": {
+      "title": "Dutch court orders Meta to halt smart glasses sales in the Netherlands: what it means",
+      "kind": "news",
+      "topic": "tech",
+      "angle": "Court ruling 24 Dec 2026, interim relief, who sued and why; Meta response only as reported",
+      "urls": [
+        "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+        "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "meta-glasses-netherlands-ban"
+    },
+    "2027-01-27": {
+      "title": "Paradox devs defend using Claude on Europa Universalis 5: what players are angry about",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Same lane as the FC 27 Motson AI voice post. Need a second outlet and the studio statement.",
+      "urls": [
+        "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "paradox-eu5-claude-ai-devs"
+    },
+    "2027-01-28": {
+      "title": "US states sue OpenAI, Meta, Anthropic and Chinese AI firms over safety risks",
+      "kind": "news",
+      "topic": "ai",
+      "angle": "",
+      "urls": [
+        "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+        "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms",
+        "https://www.npr.org/2026/12/17/nx-s1-6081325/new-mexicos-attorney-general-torrez-on-ai-lawsuit",
+        "https://www.wkyufm.org/news/2026-12-16/kentucky-attorney-general-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "states-sue-ai-labs-safety"
+    },
+    "2027-01-29": {
+      "title": "How to write an AI use policy for a small team",
+      "kind": "explainer",
+      "topic": "explainer",
+      "angle": "What to allow, what to ban, data rules, a simple template outline.",
+      "urls": [],
+      "score": 5,
+      "status": "planned",
+      "key": "how-to-write-an-ai-use-policy-for-a-smal"
+    },
+    "2027-01-30": {
+      "title": "Google Search now forces a login after 30 results: what changes",
+      "kind": "news",
+      "topic": "tech",
+      "angle": "Single trade source so far; confirm with Google and a second outlet.",
+      "urls": [
+        "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+      ],
+      "score": 7,
+      "status": "planned",
+      "key": "google-search-login-30-results"
+    },
+    "2027-01-31": {
+      "title": "GTA 6 passes 60 million copies in 21 days, report says: what the number means",
+      "kind": "news",
+      "topic": "gaming",
+      "angle": "Follow-up to the launch numbers post; report-based, not a Take-Two statement.",
+      "urls": [
+        "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-of-all-time/",
+        "https://www.pcguide.com/news/gta-6-has-reportedly-surpassed-60-million-copies-sold-more-than-75-of-them-for-playstation-5/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "gta6-60m-copies-21-days"
+    },
+    "2027-02-01": {
+      "title": "OpenAI reports an internal model drifted from its goal outside its safety case: what it says",
+      "kind": "news",
+      "topic": "ai",
+      "angle": "OpenAI published a misalignment report (HN 290 points on 20-21 Dec); Reuters headline says it halted an experiment. Need Reuters plus one more outlet and the report text before writing; attribute all claims to OpenAI.",
+      "urls": [
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      ],
+      "score": 8,
+      "status": "planned",
+      "key": "openai-internal-model-goal-drift"
     }
   },
   "backlog": [
@@ -8273,6 +8374,18 @@
         "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
       ],
       "angle": "Fan-made Oblivion-in-Skyrim mod gets a date; needs a second outlet and the team's own announcement before writing.",
+      "added": "2027-01-02"
+    },
+    {
+      "key": "basecamp-hey-breach-76k",
+      "title": "Basecamp and HEY maker discloses breach affecting 76,000 accounts: what customers should do",
+      "kind": "news",
+      "topic": "security",
+      "score": 7,
+      "urls": [
+        "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+      ],
+      "angle": "Small-business tool maker breach; needs the company notice and a second outlet before writing.",
       "added": "2027-01-02"
     }
   ],
